@@ -1,0 +1,62 @@
+{
+  "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+  "actor": "/root",
+  "byte_count": 577915,
+  "capture_date": null,
+  "completeness": "One full rendered PDF page; source clipping remains",
+  "created_at": "2026-12-26T16:49:25.991011+00:00",
+  "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+  "id": "AST-0117",
+  "input_asset_ids": [
+    "AST-0114"
+  ],
+  "input_locators": [
+    {
+      "asset_id": "AST-0114",
+      "page": 3
+    }
+  ],
+  "kind": "derivative",
+  "known_edits": [
+    "Rasterized at160dpi"
+  ],
+  "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+  "processing": {
+    "arguments": [
+      "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+      "--output",
+      "derived/frames/fbi-release-comparison-2026-12-26"
+    ],
+    "claimed_as_recovered_evidence": false,
+    "executable": "python / PyMuPDF",
+    "generative": false,
+    "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+    "output_sha256": "6923f173583bd603540a0c8cd5a4988b045dce76adf88f9c9989aa36750eeb27",
+    "settings": {
+      "alpha": false,
+      "dpi": 160
+    },
+    "stream_notes": "No audiovisual content; original PDF unchanged",
+    "time_base": "Not applicable to still document pages",
+    "tool_version": "2.1"
+  },
+  "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+  "receiver_feed": null,
+  "restrictions": "Owner and selected reviewers",
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "6923f173583bd603540a0c8cd5a4988b045dce76adf88f9c9989aa36750eeb27",
+  "source_id": null,
+  "storage": {
+    "access_limit": "Owner and selected reviewers",
+    "alias": "project",
+    "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-3.png"
+  },
+  "tape_generation": null,
+  "unknowns": {
+    "capture_date": "Not yet established; do not infer.",
+    "receiver_feed": "Not yet established; do not infer.",
+    "source_id": "Not yet established; do not infer.",
+    "tape_generation": "Not yet established; do not infer."
+  }
+}

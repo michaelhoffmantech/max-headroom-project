@@ -1,0 +1,130 @@
+{
+  "schema": "Separate generalist milestone assessment; Lead owns canonical publication",
+  "reviewer_identity": "/root/visual_inventory_review",
+  "reviewer_instance": "/root/visual_inventory_review:visual-inventory:2026-12-25",
+  "reviewer_type": "Separate AI agent instance from Lead and analyst authors; no specialist qualification",
+  "reviewed_at_utc": "2026-12-25T17:50:11Z",
+  "decision": "continue",
+  "content_assessment": "accepted_with_limits",
+  "target": {
+    "kind": "milestone_document",
+    "milestone": "review",
+    "document": {
+      "access_limit": "Owner and selected reviewers; source restrictions remain",
+      "alias": "project",
+      "relative_path": "reports/milestones/delivery-review.md"
+    },
+    "sha256": "13ccc4aa5226220add0c2f3de47e8741d7316cedad0ab64a9a7448056d0f9f0b",
+    "byte_count": 16289,
+    "reviewed_copy": {
+      "access_limit": "Owner and selected reviewers; source restrictions remain",
+      "alias": "project",
+      "relative_path": "reports/findings/reviews/artifacts/RVW-0011/document.md"
+    },
+    "basis_manifest": "work/visual-inventory-2026-12-25/final-milestone-target.json",
+    "basis_manifest_sha256": "76700e936fe5c4b85da2e1f27a91725a02de8169e1ec8fad54653ccfbf30d4e2",
+    "basis_file_count": 111,
+    "basis_record_count": 287
+  },
+  "exposure": "Not blind. Same actual separate reviewer who inspected all78 images and reviewed fixed row wording; saved prior finding and the Lead's preferred scope/wording were shown. This continuation is not a fresh-reader exercise, a new independent instance, blind listening, source authentication or historical corroboration.",
+  "inspected_scope": {
+    "content": "Read full delivery-review target, current STATUS, new plan checkpoint, methods/decisions additions, workstreams update, media-inventory/comparison extensions, visual annotation support and relevant T067/T068/T085 task text. Read actual current source14/17r4 passages, TASK7/8/12 current fields, full CYC2r5, CLM25r1 and published RVW10 identity/target/decision/findings/limits. Original FND0001 narrative was read in bootstrap and exact unchanged hash rechecked.",
+    "native_evidence": "All78 actual native selected PNGs were individually inspected earlier in this same separate instance; exact per-row coverage/exposure is retained in unchanged row-review.json. Current milestone pass reuses that actual content assessment; it does not substitute hashes for image inspection.",
+    "integrity": "Read fixed target manifest. Independently checked document plus111 basis files:112 actual file hashes/bytecounts match. All287 pinned current record revisions match, including CYC2r5. No mismatch or duplicate path. Existing images/data remain exact accepted bytes.",
+    "historical_reliance": "Historical baseline/CYC1 conclusions rely on retained prior finding/review chain, whose pinned records/files remain in the basis. This milestone does not repeat old newspaper/agency image inspection, old audio/decode work or prior fresh-reader exercises.",
+    "rendering": "Report scope prose and renderer read; all78 rendered row field strings/CSV embedded records had been checked against accepted JSON. No browser graphical-layout review claimed."
+  },
+  "exact_new_evidence": [
+    {
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json",
+      "id": "AST-0113",
+      "revision": 1,
+      "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed"
+    },
+    {
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.csv",
+      "sha256": "d64550e9cefac6694dc2add6d473da69d356c202db5e4dd94f243349462117c6"
+    },
+    {
+      "path": "reports/media/visual-inventory-2026-12-25.md",
+      "sha256": "312999a2e37e9594aa1d48431ae063eb4a29a7c4dfa52662d6b23afee8ad168e"
+    },
+    {
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/row-review.json",
+      "sha256": "4b792961a2f08af4fd4ba21f94fee682fb3f0e36c68ec7aaaa71f1dd43fa7fef"
+    },
+    {
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/coverage-claim-review.json",
+      "sha256": "b15cf5b72d4e88f957512604c560b78e008afeb8aa5c4b81adde7bedf228d0fe"
+    },
+    {
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/coverage-claim.json",
+      "id": "CLM-0025",
+      "revision": 1,
+      "sha256": "9378489fa2c989a81d636cd51373ef84a7bd9e51ef07b27d9e9c98e848044b9a"
+    },
+    {
+      "path": "reports/findings/reviews/RVW-0010.json",
+      "id": "RVW-0010",
+      "revision": 1,
+      "sha256": "4a47dcb16de36ae7f64aaa6a7715bfeb34a9290c2f542877ba930c61bfda1234"
+    },
+    {
+      "path": "reports/findings/FND-0001.md",
+      "id": "FND-0001",
+      "revision": 2,
+      "sha256": "1193a27b6e8166e77508a5f6f44834da0d15e340106a5e2c2f5bf8366e7c21f0"
+    }
+  ],
+  "checks": [
+    {
+      "name": "bounded inventory and canonical review",
+      "result": "pass_with_limits",
+      "evidence": "Actual78-row visual checking supports the extraction product. RVW0010 targets actual CLM0025r1 coverage observation and binds AST0113/native chain. No new historical finding manufactured; original rejected AST extraction target was not published and validation was not weakened."
+    },
+    {
+      "name": "current task and source state",
+      "result": "pass",
+      "evidence": "TASK0012r2 done matches scoped completion; T085 checked. TASK0007r3 and TASK0008r2 remain waiting; T067/T068 unchecked. Source14/17r4 distinguish current protected sampled-image scope from labelled historical blocked/no-acquired discovery wording."
+    },
+    {
+      "name": "historical finding and current handoff",
+      "result": "pass_with_limits",
+      "evidence": "FND0001r2 and narrative bytes unchanged; source/capture/audio/engineering limits preserved. New STATUS has three owned/dependent actions and owner-only unsent-records/outreach controls. Current remote visibility remains unverified."
+    },
+    {
+      "name": "records verification",
+      "result": "pass",
+      "evidence": "Actual read-only python tools/dossier.py --format json validate --gate records --verify-files exited0 with statusok, errors[] and blockers[]; named records-context gaps remain. This is records-gate verification, not final delivery/session closure."
+    },
+    {
+      "name": "fixed basis identity",
+      "result": "pass",
+      "evidence": "112 actual document/basis files hash/size matched;287 current revisions matched. CYC2r5 removes only resolved uncertainty residue while retaining actual method/result/frozen plan; current target manifest hash recorded above."
+    }
+  ],
+  "questions_answers": [
+    {
+      "question": "Does the old delivery handoff list claim current priorities despite new STATUS actions?",
+      "answer": "Lead labelled that section Historical2026-11-08 handoff and acceptance; old priorities are explicitly historical and current three point to STATUS/Dec25 increment.",
+      "verification": "Read corrected actual heading and paragraph; final narrative SHA13ccc4aa5226220add0c2f3de47e8741d7316cedad0ab64a9a7448056d0f9f0b,16289bytes.",
+      "resolved": true
+    },
+    {
+      "question": "CYC2r4 populated method/result contradicted stale unknowns entries.",
+      "answer": "Lead CHG0075 removed resolved unknowns.method/result, producing CYC2r5; actual method/result and frozen plan unchanged.",
+      "verification": "Full current CYC2r5 inspected: unknowns{}, method/result populated, state reviewed, original frozen plan hash7c76f4f0c089a97c93242bd99ae991259b62ab23f03fd8f814750e3e4f498f9c retained; final basis pinsr5.",
+      "resolved": true
+    }
+  ],
+  "blocking_corrections": [],
+  "remaining_limits": [
+    "This is a qualified visual inventory and coverage increment, not authenticated source history, original physical detail, capture independence, complete-video inspection, historical clock/duration, product/material/store, identity, motive, location or mechanism finding.",
+    "Both new inputs are video-only. No speech transcript, lip-reading, disputed-word adoption or actual unprimed listener; original listening/culture dependencies remain waiting.",
+    "Restored WTTW processing and capture/edit chain are unverified. Sparse stills cannot prove continuous movement/contact or absence between samples.",
+    "Historical broadcast mechanism needs dated architecture and qualified specialist review; disputed wording needs actual protected audio and an unprimed listener; product-history identification needs dated primary evidence.",
+    "Separate AI agreement adds no independent historical corroboration. No new external contact, spending, records submission or publication is certified here."
+  ],
+  "final_protection_condition": "Ready for Lead to preserve the exact final reviewed notes, records, review artifacts and required reproducibility files, confirm SES0006 exact-byte backup, publish coherently mirrored controls, then run read-only delivery --verify-files. This assessment does not certify that future backup, closure or current delivery completion. Same-C: separate directory protects copies, not loss of the drive. Any later covered content change requires appropriate re-review/protection.",
+  "publication_packaging": "Lead may add a byte-identical immutable copy of this assessment to the final milestone basis before publication; this known packaging addition does not change reviewed prose, data, native images or record conclusions. Retain the exact inspected base manifest separately. Session6 mutable closure fields are excluded from this review target, not from required final preservation."
+}

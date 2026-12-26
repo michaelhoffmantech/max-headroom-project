@@ -1,0 +1,25 @@
+{
+  "assembly_started_at": "2026-12-25T14:44:10.690281+00:00",
+  "assembly_finished_at": "2026-12-25T14:44:10.711826+00:00",
+  "python_version": "3.13.12",
+  "command": "python work/investigators/research-analyst/wgn-still-review-2026-12-25/build_packet.py",
+  "external_searches": [],
+  "external_search_reason": "None required by Lead assignment; existing protected assets only.",
+  "image_display_method": "28 exact native PNGs opened with view_image in ascending order, six batches; actual execution times in inspection-log.json",
+  "upstream_method": "Preserved trial manifest and per-asset processing sidecars; FFmpeg 9.0.2-essentials_build-www.gyan.dev. Analyst did not rerun extraction or assume WTTW restoration labels apply to WGN.",
+  "metadata_inputs": [
+    {
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/frame-index.json",
+      "sha256": "7c46512fe4d1fbf983775dda3f2a31ce9d83e988af7848e1489d459b59b91fb6"
+    },
+    {
+      "path": "work/youtube-stills-trial/manifest-final.json",
+      "sha256": "40ccad1bcbaf87565949a502cc7e52ddbb1ce6f3ae3f44f69c87e055ad05b905"
+    },
+    {
+      "path": "analysis/cycles/CYC-0002.json",
+      "sha256": "1b03f3b576fadbffcabcbbd7bb960ea6e6307fdcd57124cb27c9ad946fd76aee"
+    }
+  ],
+  "reproduction": "Run the named script from project root to reassemble metadata and check source hashes. Reproduction of subjective visual assessments requires another actual viewer to open each source PNG; running this script does not perform a fresh visual review."
+}

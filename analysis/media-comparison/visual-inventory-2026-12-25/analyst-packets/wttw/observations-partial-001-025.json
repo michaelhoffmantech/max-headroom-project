@@ -1,0 +1,2025 @@
+{
+  "status": "partial analyst draft: rows 1-25 only; separate review pending",
+  "author": "/root/wttw_still_analysis",
+  "created_at": "2026-12-25T14:44:37.916Z",
+  "cycle": {
+    "id": "CYC-0002",
+    "revision": 2,
+    "frozen_at": "2026-12-25T14:39:42.337818+00:00",
+    "analysis_started_at": "2026-12-25T14:39:43.308493+00:00"
+  },
+  "rows": [
+    {
+      "asset_id": "AST-0063",
+      "byte_count": 304006,
+      "frame_id": "WTTW-001",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0001.png",
+      "sha256": "b8b17d2424d57db136c4cdd35b9e6e5ee1e0e1331917fa73be5004eeef272e76",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 0,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0001.png",
+      "scene_context": "program context",
+      "observations": [
+        "Close side view of an unmasked person's head and upper torso on the right, face directed downward and toward image left.",
+        "Light cream-colored garment has a tall folded collar with pronounced parallel ribs; dark background occupies most of the left and top.",
+        "A narrow horizontal distorted strip runs along the lower edge."
+      ],
+      "objects": [
+        {
+          "appearance": "Light garment with high folded ribbed collar.",
+          "candidate_label": "turtleneck/polo-neck garment",
+          "confidence": "high",
+          "reasons": "High collar and parallel ribs are visible.",
+          "limitations": "Fiber, brand and original color unknown."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Program-context image, distinct from the masked figure and banded background in later selected stills; program title is not identified from this image."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Dim background features cannot be classified.",
+        "No readable scene text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 1,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0001.png",
+        "started_at": "2026-12-25T14:40:24.146Z",
+        "finished_at": "2026-12-25T14:40:24.574Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0064",
+      "byte_count": 212512,
+      "frame_id": "WTTW-002",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0002.png",
+      "sha256": "ded40548b2db9178cda7ba07ecdba767999feb5496e289129e80a5d4069bc31e",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 2.002,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0002.png",
+      "scene_context": "program context",
+      "observations": [
+        "Back and shoulders of a person in a light garment fill the lower-left and center; the ribbed collar is visible while the head is mostly out of view.",
+        "Background is dark; a soft-edged brown rectangular patch is at image left and small bright irregular patches at image right.",
+        "A narrow horizontal distorted strip crosses the bottom."
+      ],
+      "objects": [
+        {
+          "appearance": "Light garment with high folded ribbed collar.",
+          "candidate_label": "turtleneck/polo-neck garment",
+          "confidence": "high",
+          "reasons": "High collar and parallel ribs are visible.",
+          "limitations": "Fiber, brand and original color unknown."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Program-context framing; the still does not establish an action or location."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Background patches remain unidentified.",
+        "Face is not visible.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 2,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0002.png",
+        "started_at": "2026-12-25T14:40:24.146Z",
+        "finished_at": "2026-12-25T14:40:25.029Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0065",
+      "byte_count": 1078076,
+      "frame_id": "WTTW-003",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0003.png",
+      "sha256": "3fbcaa5a78cd994d804aa2b29b2e3d8eb05be9703bb9793fec09471eb4bfce98",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 4.004,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0003.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Predominantly grayscale upper-body view of a pale exaggerated face/head form near center, dark paired lens shapes across the eyes, raised swept-back ridges and an open molded-looking mouth.",
+        "A lapelled outer garment, pale collar and dark narrow strip below the chin are visible.",
+        "Alternating light and dark parallel bands run diagonally across the background; irregular bright patches appear among upper bands.",
+        "Dense waviness affects dark face/garment areas; lower edge has horizontal distortion."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "The face form resembles a character mask; the image alone does not establish mask material, maker or wearer."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Grayscale/overexposure and upstream restoration limit surface detail.",
+        "Dark left face area may include shadow and image distortion.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 3,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0003.png",
+        "started_at": "2026-12-25T14:40:24.146Z",
+        "finished_at": "2026-12-25T14:40:25.048Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0066",
+      "byte_count": 1382396,
+      "frame_id": "WTTW-004",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0004.png",
+      "sha256": "2d1fcdb1c99073761490bd92df950787d9dfb61c261e7402201dc2e6367d3fc5",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 6.006,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0004.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Front-facing pale peach/orange head form with swept raised ridges, deep angular cheeks and dark paired lenses; mouth opening has light tooth-like shapes.",
+        "Brown/orange lapelled outer garment over a light collar with a narrow dark neck strip.",
+        "Light/dark parallel background bands slope downward toward image right; bright irregular patches interrupt upper bands.",
+        "Dark irregular region covers much of the figure's image-left chest and cheek; bottom edge is horizontally displaced."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Broad mask, eyewear and jacket/tie candidate labels are supported by shape; exact construction and color fidelity remain unknown."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "The dark region is not separately identifiable as a hand or object.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 4,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0004.png",
+        "started_at": "2026-12-25T14:40:24.146Z",
+        "finished_at": "2026-12-25T14:40:25.050Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0067",
+      "byte_count": 1393186,
+      "frame_id": "WTTW-005",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0005.png",
+      "sha256": "f650fe56c70bd4c0db5451a0317b75b322e8437f62d808935b532784837d76d4",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 8.008,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0005.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Head form is tilted toward image left; dark lenses, exaggerated angular nose/cheeks, raised swept ridges and mouth opening remain visible.",
+        "Brown/orange shoulder and lapel occupy lower right; pale collar and part of the dark neck strip appear below the chin.",
+        "Parallel light/dark background bands rise toward image right; bright rippled patches appear near the upper-right.",
+        "Wavy texture and bottom-edge distortion affect the image."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Tilted mask-and-eyewear appearance; no separate handheld object is securely resolved."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Fine textures and apparent seams may be introduced or changed by processing.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 5,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0005.png",
+        "started_at": "2026-12-25T14:40:40.469Z",
+        "finished_at": "2026-12-25T14:40:40.607Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0068",
+      "byte_count": 1252463,
+      "frame_id": "WTTW-006",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0006.png",
+      "sha256": "337b986b2ae7d86c4fc0b2960a5930317e348cdd3c6646131478de605b92c4c9",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 10.01,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0006.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Upper-body figure is in lower-right/center, head angled toward image right; high bright forehead/ridges and dark paired lenses are prominent.",
+        "Brown/orange lapelled shoulders surround a light central collar; mouth and lower face are heavily darkened and distorted.",
+        "Background consists of almost horizontal light/dark parallel bands with a bright irregular patch above the head.",
+        "Waviness and a displaced lower strip obscure garment edges."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Mask and jacket candidates remain clear at broad scale; the dark lower-face area cannot be assigned a separate object."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Neck strip/tie not securely resolved in this frame.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 6,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0006.png",
+        "started_at": "2026-12-25T14:40:40.469Z",
+        "finished_at": "2026-12-25T14:40:40.575Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0069",
+      "byte_count": 1285991,
+      "frame_id": "WTTW-007",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0007.png",
+      "sha256": "dd8849b53ad4061743c3db7cb5943de355e5fde37fc5bf253789d28bfe6c2ad5",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 12.012,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0007.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Figure is bent far toward lower-left; only the side of the pale head form, an ear-shaped relief, dark lens edge, neck and brown/orange shoulder are visible.",
+        "Top of the head has swept ridged shapes; most of face is cropped below/left.",
+        "Light/dark parallel bands fill the rest of the frame at a shallow diagonal; bright irregular patches lie among upper-right bands.",
+        "Lower edge is horizontally distorted."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale head-side with ear-shaped relief and swept ridges.",
+          "candidate_label": "profile of mask/head covering",
+          "confidence": "moderate",
+          "reasons": "Side relief visible while front is cropped.",
+          "limitations": "No underlying-person or material inference."
+        },
+        {
+          "appearance": "Cropped dark lens/frame-like edge beside head-side.",
+          "candidate_label": "partial eyewear component",
+          "confidence": "moderate",
+          "reasons": "Partial edge next to ear-shaped relief.",
+          "limitations": "Full geometry outside crop."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Side/profile portion of the head covering; no inference about the underlying person or activity follows from the bent pose."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Most face and hands are out of view.",
+        "Collar/tie cannot be described securely.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 7,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0007.png",
+        "started_at": "2026-12-25T14:40:40.470Z",
+        "finished_at": "2026-12-25T14:40:40.585Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0070",
+      "byte_count": 1351455,
+      "frame_id": "WTTW-008",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0008.png",
+      "sha256": "214d5600fb4580658d0f9410bc95d288af9c86efc7c74d7997d6bc60b1563839",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 14.014,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0008.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Pale side of head form with ear-like relief and a small dark lens edge is cropped at lower-left.",
+        "Brown/orange shoulder/outer garment extends across the bottom-left and lower center; torso and hands lie beyond the crop.",
+        "Almost all remaining image is light/dark parallel bands rising toward image right; several bright irregular patches break the upper-right pattern.",
+        "Lower boundary contains a narrow displaced strip."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale head-side with ear-shaped relief and swept ridges.",
+          "candidate_label": "profile of mask/head covering",
+          "confidence": "moderate",
+          "reasons": "Side relief visible while front is cropped.",
+          "limitations": "No underlying-person or material inference."
+        },
+        {
+          "appearance": "Cropped dark lens/frame-like edge beside head-side.",
+          "candidate_label": "partial eyewear component",
+          "confidence": "moderate",
+          "reasons": "Partial edge next to ear-shaped relief.",
+          "limitations": "Full geometry outside crop."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Cropped side/profile portion of the same type of masked presentation; a static still cannot establish a continuous movement."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Face front and neck strip are not visible.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 8,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0008.png",
+        "started_at": "2026-12-25T14:40:40.470Z",
+        "finished_at": "2026-12-25T14:40:40.600Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0071",
+      "byte_count": 1172611,
+      "frame_id": "WTTW-009",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0009.png",
+      "sha256": "f02d878f315d7d23e34c8cac3669d258186160cc4661acc2688a6bc875dcda9b",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 16.016,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0009.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Only a pale cropped head/neck portion at the extreme lower-left and a brown/orange shoulder along the bottom are visible.",
+        "Most of the image is alternating light/dark parallel bands at a steep diagonal rising toward image right.",
+        "Irregular bright patches interrupt the upper-right bands; waviness and a displaced strip affect the lower edge."
+      ],
+      "objects": [
+        {
+          "appearance": "Small pale head/neck-like fragment at edge.",
+          "candidate_label": "cropped head-covering or neck portion",
+          "confidence": "low",
+          "reasons": "Only a small fragment is available.",
+          "limitations": "No face, eyewear or construction identification from fragment."
+        },
+        {
+          "appearance": "Curved shoulder/upper-body garment fragment along edge.",
+          "candidate_label": "partial outer garment/shoulder",
+          "confidence": "moderate",
+          "reasons": "Only a shoulder-like cropped portion visible.",
+          "limitations": "Complete garment identification unavailable."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Heavily cropped figure; background can be described as banded but its construction is undetermined."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Eyewear, mouth and hands are outside the visible crop.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 9,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0009.png",
+        "started_at": "2026-12-25T14:41:17.488Z",
+        "finished_at": "2026-12-25T14:41:17.541Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0072",
+      "byte_count": 1122173,
+      "frame_id": "WTTW-010",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0010.png",
+      "sha256": "6dc1eacebf59d68a51d0df40ec34189ff8297c5af7a395facc1512190e306f2c",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 18.018,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0010.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Pale ridged side/top of the head form is cropped across lower-left; a brown/orange shoulder extends across the bottom center.",
+        "The exposed head portion has a dark angular inset; full eye and mouth geometry is outside the crop.",
+        "Parallel light/dark bands are nearly horizontal, with broad bright patches at upper center-right.",
+        "Strong zigzag/wavy texture affects the dark bands and garment."
+      ],
+      "objects": [
+        {
+          "appearance": "Small pale head/neck-like fragment at edge.",
+          "candidate_label": "cropped head-covering or neck portion",
+          "confidence": "low",
+          "reasons": "Only a small fragment is available.",
+          "limitations": "No face, eyewear or construction identification from fragment."
+        },
+        {
+          "appearance": "Curved shoulder/upper-body garment fragment along edge.",
+          "candidate_label": "partial outer garment/shoulder",
+          "confidence": "moderate",
+          "reasons": "Only a shoulder-like cropped portion visible.",
+          "limitations": "Complete garment identification unavailable."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Cropped head-covering and garment appearance; no secure separate prop."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "The angular dark inset cannot independently identify an eyewear component.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 10,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0010.png",
+        "started_at": "2026-12-25T14:41:17.488Z",
+        "finished_at": "2026-12-25T14:41:17.610Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0073",
+      "byte_count": 1190988,
+      "frame_id": "WTTW-011",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0011.png",
+      "sha256": "91020cae9c5cff7f34c8aa99590b1edda63455a688c6f1a55738d301a69308a9",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 20.02,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0011.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Pale exaggerated head form and dark paired lenses face toward camera in the lower-right/center.",
+        "Brown/orange lapelled shoulders, a light collar and dark central neck strip are visible below the head.",
+        "A dark irregular foreground region reaches in front of the image-left cheek/chest; its boundary is poorly resolved.",
+        "Light/dark parallel bands cross behind at a shallow diagonal, with bright rippled patches above."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Mask/eyewear/garment labels remain supported; the dark foreground shape is unclassified."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "No confident hand, glove or handheld-object identification for the dark shape.",
+        "Wavy detail is not material evidence.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 11,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0011.png",
+        "started_at": "2026-12-25T14:41:17.488Z",
+        "finished_at": "2026-12-25T14:41:17.605Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0074",
+      "byte_count": 1172978,
+      "frame_id": "WTTW-012",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0012.png",
+      "sha256": "98c9372182f11d36f7cc3c0dda8497d3ddbb8a34c8da3efb7505228059938e0d",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 22.022,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0012.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Bright head form is angled downward in the lower-right/center; swept ridges and paired dark lens regions remain visible.",
+        "Brown/orange image-right lapel borders a pale collar.",
+        "A large dark irregular shape obscures much of the lower-left head/chest area, with a small light oval patch near its center.",
+        "Almost horizontal light/dark bands and bright upper-center patches fill the background."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Mask and outer garment broad labels; the dark foreground shape/light patch remain unresolved rather than named."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Lower face, neck strip and any grasped object are obscured.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 12,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0012.png",
+        "started_at": "2026-12-25T14:41:17.488Z",
+        "finished_at": "2026-12-25T14:41:17.619Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0075",
+      "byte_count": 1274379,
+      "frame_id": "WTTW-013",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0013.png",
+      "sha256": "f02dc8bea67e258ea50d0329d6749f2d6571778babe1c16935355132dc41c006",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 24.024,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0013.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Near-frontal pale head form with dark paired lenses, raised ridges and exaggerated mouth/cheek geometry.",
+        "A pale hand is raised vertically at image left beside the head, with several extended separated digits; dark sleeve and a pale cuff area are visible at the wrist.",
+        "Brown/orange outer garment and pale central collar are visible, with a dark neck strip beneath the head.",
+        "Parallel diagonal light/dark background bands and bright irregular upper-right patches; bottom strip is displaced."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Pale palm/hand with separated extended digits beside head.",
+          "candidate_label": "raised open hand",
+          "confidence": "high",
+          "reasons": "Palm, wrist and several digits visibly separated.",
+          "limitations": "Exact digit posture and gesture meaning unassessed."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Raised open hand is clear; the pose alone does not establish a particular gesture's meaning."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Exact digit posture and wrist surface details are affected by blur/waviness.",
+        "No object can be identified between the digits.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 13,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0013.png",
+        "started_at": "2026-12-25T14:41:27.571Z",
+        "finished_at": "2026-12-25T14:41:27.647Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0076",
+      "byte_count": 1295168,
+      "frame_id": "WTTW-014",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0014.png",
+      "sha256": "e0d109eb244e69b43d6e6396d8f000650cfd6a699f2ee0ddb49c934b30806019",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 26.026,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0014.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Head form tilted toward image left, with high pale ridged forehead, dark paired lenses, long angular nose and open mouth.",
+        "Brown/orange lapel and light collar at lower right; dark foreground region obscures image-left lower face/chest.",
+        "Light/dark bands slope steeply down toward image right behind the head.",
+        "Lower boundary is horizontally displaced."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Tilted mask/eyewear presentation; dark foreground shape remains unidentified."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Neck strip/tie and any separate hand are not securely resolved.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 14,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0014.png",
+        "started_at": "2026-12-25T14:41:27.571Z",
+        "finished_at": "2026-12-25T14:41:27.733Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0077",
+      "byte_count": 1091691,
+      "frame_id": "WTTW-015",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0015.png",
+      "sha256": "5c9177dd8e495f14030e1c252754dcc445ebc5b835e43493f4730e4374825ff0",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 28.028,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0015.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Large close, heavily darkened and blurred head/face-shaped region fills the center; bright yellow/orange swept-ridge area is cropped at top-right.",
+        "Brown/orange shoulder and lapel occupy lower right; an irregular pale strip is visible beside the dark central region.",
+        "Light/dark diagonal bands remain visible around the left and right margins.",
+        "Heavy waviness obscures facial and foreground boundaries."
+      ],
+      "objects": [
+        {
+          "appearance": "Dark head/face-like region with bright ridged upper portion.",
+          "candidate_label": "obscured masked head",
+          "confidence": "moderate",
+          "reasons": "Broad outline and ridged top remain apparent.",
+          "limitations": "Darkness/smear prevents finer labels."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Close masked-head candidate remains plausible from broad outline; this frame does not reliably resolve eyewear or a distinct handheld object."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Darkness, close crop and smear prevent finer object naming.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 15,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0015.png",
+        "started_at": "2026-12-25T14:41:27.571Z",
+        "finished_at": "2026-12-25T14:41:27.723Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0078",
+      "byte_count": 1130431,
+      "frame_id": "WTTW-016",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0016.png",
+      "sha256": "a6f43cc02bfed6fb6a2e1bc5b5a66e45bb1b97959be7886baffef4f4bbe4b1f9",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 30.03,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0016.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "A small pale cropped head/neck portion appears at lower-left, next to a brown/orange shoulder along the bottom.",
+        "The rest of the frame is filled with nearly horizontal, gently diagonal light/dark bands.",
+        "Broad bright irregular patches interrupt the upper-center/right bands; small wavy texture appears throughout.",
+        "The lower edge is displaced."
+      ],
+      "objects": [
+        {
+          "appearance": "Small pale head/neck-like fragment at edge.",
+          "candidate_label": "cropped head-covering or neck portion",
+          "confidence": "low",
+          "reasons": "Only a small fragment is available.",
+          "limitations": "No face, eyewear or construction identification from fragment."
+        },
+        {
+          "appearance": "Curved shoulder/upper-body garment fragment along edge.",
+          "candidate_label": "partial outer garment/shoulder",
+          "confidence": "moderate",
+          "reasons": "Only a shoulder-like cropped portion visible.",
+          "limitations": "Complete garment identification unavailable."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Very cropped figure; visible background pattern alone cannot establish construction or location."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "No complete face, eyewear, hand or prop is visible.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 16,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0016.png",
+        "started_at": "2026-12-25T14:41:27.571Z",
+        "finished_at": "2026-12-25T14:41:27.728Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0079",
+      "byte_count": 1118901,
+      "frame_id": "WTTW-017",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0017.png",
+      "sha256": "4ee4534bcf48af0eed11dceb05c119427eaa51a36cc02cf0f9069fec3d39945d",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 32.032,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0017.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Near-frontal pale head form is high at image right with dark paired lenses and exaggerated nose/mouth.",
+        "Both pale hands are low in front of the chest near the bottom; several digits overlap or curl, with dark shapes between/behind them.",
+        "Brown/orange lapelled outer garment, pale collar and dark central neck strip are visible.",
+        "Background bands rise toward image right; bright irregular patches and top-edge distortion are present."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Two pale hand-like regions with curled/overlapping digits low at chest.",
+          "candidate_label": "hands",
+          "confidence": "moderate",
+          "reasons": "Digits/palm contours visible but overlap and crop.",
+          "limitations": "Held item and specific gesture unresolved."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Two hands are apparent, but their overlapping shapes do not securely identify a held object or a particular gesture."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Hands and any intervening item are partly cut by the lower edge.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 17,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0017.png",
+        "started_at": "2026-12-25T14:42:07.043Z",
+        "finished_at": "2026-12-25T14:42:07.205Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0080",
+      "byte_count": 1161182,
+      "frame_id": "WTTW-018",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0018.png",
+      "sha256": "e8cdeeb9dbc95f30b603789b52b7e0ea7ba7d277b45796d337113c33bb75a582",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 34.034,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0018.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Close upper-body head form faces slightly toward image left; swept ridges, dark paired lenses and open mouth shape are prominent.",
+        "Brown/orange image-right lapel and pale collar are visible; a dark foreground/shadow region merges with the image-left face/chest.",
+        "Light/dark background bands rise toward image right, with irregular bright patches near top-right.",
+        "Waviness and bottom-edge displacement affect the image."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Mask and eyewear remain clear; the dark merged region cannot be identified separately."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "No secure hand or prop outline within the dark region.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 18,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0018.png",
+        "started_at": "2026-12-25T14:42:07.043Z",
+        "finished_at": "2026-12-25T14:42:07.199Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0081",
+      "byte_count": 1007431,
+      "frame_id": "WTTW-019",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0019.png",
+      "sha256": "179e41bbf970cba0c29e39d10b7c1130880a0f4217aa4fc3adf54e4c12f0001f",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 36.036,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0019.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Head form occupies lower-right, angled downward; pale ridged forehead and two dark lens-like regions are visible.",
+        "Brown/orange shoulder/lapel appears at image right; a long pale oblique strip lies beside the image-left lens and descends toward the bottom.",
+        "Dark lower-face/chest regions and zigzag texture obscure boundaries.",
+        "Almost horizontal light/dark bands and bright upper-center patches form the background."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Bow-like head angle is visible; the pale oblique strip is unclassified and could include a hand/garment edge or distorted image boundary."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "The pale strip is not promoted to an identified prop.",
+        "Blur and waviness limit lower-face detail; no readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 19,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0019.png",
+        "started_at": "2026-12-25T14:42:07.043Z",
+        "finished_at": "2026-12-25T14:42:07.118Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0082",
+      "byte_count": 1321297,
+      "frame_id": "WTTW-020",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0020.png",
+      "sha256": "176f131905a5fc15f32c8948fc5321b0c8ea944004907e306c2a40afd4a9a044",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 38.038,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0020.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Head form tilted toward image left, with ridged swept top, dark paired lenses and a wide mouth opening with light tooth-like forms.",
+        "Brown/orange image-right lapel, light collar and dark central neck strip are visible.",
+        "Large dark region obscures the image-left lower face/chest without a resolved separate outline.",
+        "Parallel diagonal background bands rise toward image right; lower edge is displaced."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Broad mask/eyewear/jacket/tie resemblance; no secure independent object within the dark region."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Apparent fine texture is processing-dependent.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 20,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0020.png",
+        "started_at": "2026-12-25T14:42:07.043Z",
+        "finished_at": "2026-12-25T14:42:07.209Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0083",
+      "byte_count": 967500,
+      "frame_id": "WTTW-021",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0021.png",
+      "sha256": "a273966343a66cb413feb8a7d7c342194ed18bf0014741200a14d73d24a26f5e",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 40.04,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0021.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Head form is tilted toward image left near center, with pale high forehead/ridges, dark paired lenses, angular cheeks and open mouth.",
+        "Brown/orange right shoulder/lapel and pale collar frame a dark neck strip.",
+        "A broad dark merged region extends across the image-left lower face/chest.",
+        "Background bands are nearly horizontal with irregular bright patches above the head."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Mask/eyewear/outer garment and neck strip are supported at broad scale; dark region remains unclassified."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "No hand or separate prop can be resolved confidently.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 21,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0021.png",
+        "started_at": "2026-12-25T14:42:29.742Z",
+        "finished_at": "2026-12-25T14:42:29.798Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0084",
+      "byte_count": 1319086,
+      "frame_id": "WTTW-022",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0022.png",
+      "sha256": "887ab2d74a82c6d717a265cd65b5c3adcac2a225c85e200d17215285cccb5f5e",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 42.042,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0022.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Pale head form tilted markedly toward image left, showing raised swept ridges, paired dark lenses and angular open mouth.",
+        "Brown/orange lapelled shoulder is at image right; pale collar and dark neck strip extend into lower center.",
+        "Large dark area crosses image-left face/chest; a small pale patch appears low at center.",
+        "Light/dark background bands are steep diagonals rising toward image right; bright irregular patches are near top-right."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Tilted mask-and-eyewear presentation; the low pale patch does not securely identify a hand or object."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "Strong waviness affects dark and pale boundaries.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 22,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0022.png",
+        "started_at": "2026-12-25T14:42:29.743Z",
+        "finished_at": "2026-12-25T14:42:29.880Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0085",
+      "byte_count": 1141589,
+      "frame_id": "WTTW-023",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0023.png",
+      "sha256": "1757282236fb6f31d432c3200543dab82a94146a9efb10b6e93271e32f3e67ef",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 44.044,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0023.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Near-frontal head form is offset toward image right; pale swept top, dark paired lenses and exaggerated mouth/cheek shapes.",
+        "Brown/orange shoulders/lapels, pale central collar and narrow dark neck strip.",
+        "A dense dark irregular area crosses the image-left chest/cheek.",
+        "Background has shallow diagonal parallel light/dark bands with bright rippled patches above/right."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Mask/eyewear/garment forms are broad descriptive candidates; the dark patch is unresolved."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "No reliable separate hand/prop outline.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 23,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0023.png",
+        "started_at": "2026-12-25T14:42:29.743Z",
+        "finished_at": "2026-12-25T14:42:29.885Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0086",
+      "byte_count": 1010000,
+      "frame_id": "WTTW-024",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0024.png",
+      "sha256": "3980d4391301264113a75d547ab218da179f9dd0b8719d286cf7159409b61339",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 46.046,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0024.png",
+      "scene_context": "intrusion imagery, severely distorted",
+      "observations": [
+        "A central yellow/orange head-like area and lower dark paired lens-like patches are broken into repeated, horizontally displaced bands.",
+        "Light/dark background pattern is segmented into repeated zigzag and near-vertical pieces across the entire frame.",
+        "Brown/orange garment-like region is fragmented at lower-right; a pale lower-center patch is also displaced.",
+        "Large horizontal break lines cross the face and torso."
+      ],
+      "objects": [
+        {
+          "appearance": "Bright head-like area and dark paired patches split into displaced horizontal segments.",
+          "candidate_label": "severely distorted mask/head and eyewear presentation",
+          "confidence": "low",
+          "reasons": "Only broad correspondence survives image breakup.",
+          "limitations": "No finer component/prop reading reliable."
+        },
+        {
+          "appearance": "Brown/orange fragmented lower-right torso-like patch.",
+          "candidate_label": "outer garment fragment",
+          "confidence": "low",
+          "reasons": "Position compatible with outer garment; severe breakup.",
+          "limitations": "Edges and fine features unreliable."
+        },
+        {
+          "appearance": "Repeated light/dark pattern broken into zigzag/vertical-looking segments.",
+          "candidate_label": "distorted banded backdrop",
+          "confidence": "moderate",
+          "reasons": "Repeated high-contrast structure recognizable.",
+          "limitations": "Cannot locate breakup in transmission/capture/processing chain."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Broad mask/outer garment presentation is suggested, but severe image breakup prevents finer object classification."
+      ],
+      "confidence": "low",
+      "confidence_reasons": "Severe displaced bands obscure geometry; only broad forms retained.",
+      "limitations": [
+        "No reliable hand, prop, mouth detail, seam or material reading.",
+        "Image breakup cannot by itself be assigned to the original transmission rather than copying/processing.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would the less-processed corresponding frame retain the same breakup?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 24,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0024.png",
+        "started_at": "2026-12-25T14:42:29.743Z",
+        "finished_at": "2026-12-25T14:42:29.869Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    },
+    {
+      "asset_id": "AST-0087",
+      "byte_count": 1032051,
+      "frame_id": "WTTW-025",
+      "input_asset_id": "AST-0034",
+      "path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0025.png",
+      "sha256": "28bac9b2842765dfafd01e09964ba975d32ceb6dd149402aa5d7d828b13b1c0e",
+      "source_id": "SRC-0017",
+      "station": "WTTW",
+      "youtube_seconds": 48.048,
+      "source_revision": 2,
+      "input_asset_revision": 1,
+      "asset_revision": 1,
+      "filename": "frame-0025.png",
+      "scene_context": "intrusion imagery",
+      "observations": [
+        "Near-frontal pale head form, slightly angled toward image left; swept raised top, paired dark lenses and angular nose/cheek/mouth shapes.",
+        "Brown/orange image-right lapel and pale collar with dark narrow neck strip.",
+        "Dark irregular region extends across image-left face/chest; wavy pattern is dense in dark portions.",
+        "Almost horizontal light/dark bands fill the background; bright patches and a narrow noisy band appear near the top."
+      ],
+      "objects": [
+        {
+          "appearance": "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+          "candidate_label": "character-style mask/head covering",
+          "confidence": "high",
+          "reasons": "Exaggerated facial relief and hair-like ridges support this broad label.",
+          "limitations": "Material, maker, wearer and fidelity unknown."
+        },
+        {
+          "appearance": "Two dark lens-shaped areas joined across the nose.",
+          "candidate_label": "dark sunglasses-style eyewear",
+          "confidence": "high",
+          "reasons": "Paired lenses, bridge and frame-like edges visible.",
+          "limitations": "Separate glasses versus combined mask component unknown; no maker/material inferred."
+        },
+        {
+          "appearance": "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+          "candidate_label": "lapelled jacket",
+          "confidence": "high",
+          "reasons": "Shoulder and lapel geometry visible.",
+          "limitations": "Fabric, maker, store, date and original color unknown."
+        },
+        {
+          "appearance": "Narrow dark strip below pale collar.",
+          "candidate_label": "necktie",
+          "confidence": "moderate",
+          "reasons": "Position and elongated strip resemble a tie.",
+          "limitations": "Occlusion/crop prevents complete outline."
+        },
+        {
+          "appearance": "Alternating light/dark parallel background bands.",
+          "candidate_label": "banded backdrop",
+          "confidence": "high",
+          "reasons": "Repeated high-contrast bands visible.",
+          "limitations": "Construction, material, mounting and location unknown; deformation may reflect processing."
+        }
+      ],
+      "visible_text": {
+        "status": "none legible in inspected frame",
+        "transcript": [],
+        "scope": "entire displayed PNG; no audio-derived text"
+      },
+      "interpretations": [
+        "Broad mask/eyewear/garment appearance; texture cannot establish material or a separate foreground object."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "Direct native-PNG inspection supports broad appearance; upstream restoration, waviness, shadow and cropping limit finer labels.",
+      "limitations": [
+        "No secure separate hand or prop.",
+        "No readable text.",
+        "Selected static still only; unsampled intervals, continuity and action sequence unassessed.",
+        "Restored/upscaled copy; apparent fine texture is not recovered original evidence."
+      ],
+      "questions": [
+        "Would a less-processed corresponding view support or contradict the qualified object labels?"
+      ],
+      "speech_status": "unavailable: video-only; no transcription",
+      "inspection": {
+        "frame": 25,
+        "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0025.png",
+        "started_at": "2026-12-25T14:42:40.036Z",
+        "finished_at": "2026-12-25T14:42:40.175Z",
+        "tool": "functions.tools.view_image",
+        "status": "success"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+﻿{
+    "recorded_at_utc":  "2026-12-26T16:48:40.1214560Z",
+    "basis":  [
+                  {
+                      "path":  "analysis/cycles/CYC-0004.json",
+                      "bytes":  5470,
+                      "sha256":  "9bfcc5a007e7c28b8ecf9f9ed18ac02f1ee8262955da2672bb4e4ef694ccbb58"
+                  },
+                  {
+                      "path":  "analysis/records/fbi-release-comparison-2026-12-26/analysis-start-result.json",
+                      "bytes":  26776,
+                      "sha256":  "511c86bb836fe9569d0fd09be754d4f35caedfb31d29ce7ff835e92200f15ca4"
+                  },
+                  {
+                      "path":  "analysis/records/fbi-release-comparison-2026-12-26/acquisition.json",
+                      "bytes":  1617,
+                      "sha256":  "353712e06246030cfd2a79510ce5604cbbce7469a86000392b128ac20ad0dbd8"
+                  },
+                  {
+                      "path":  "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+                      "bytes":  2324,
+                      "sha256":  "8ef6b58229f19bfdd6ff0d37ba5c780ee9599ee2f78319880da1e7b45818a174"
+                  },
+                  {
+                      "path":  "derived/frames/fbi-release-comparison-2026-12-26/manifest.json",
+                      "bytes":  27809,
+                      "sha256":  "9bede796f66aa060dabb5381acc739e7f63bd93680930c02d643634b63d8c760"
+                  },
+                  {
+                      "path":  "evidence/metadata/assets/AST-0114.json",
+                      "bytes":  1480,
+                      "sha256":  "40fb42bb5ac2c5cf51a9792fd1ae17a34ddf3b1d8f091a49d85ae2de8275bafa"
+                  },
+                  {
+                      "path":  "evidence/metadata/assets/AST-0011.json",
+                      "bytes":  1467,
+                      "sha256":  "6537d9d5c4ed7f82efea32b1609e87a2d0f6ec972028cf917b569bd9f03f01bf"
+                  },
+                  {
+                      "path":  "evidence/metadata/assets/AST-0012.json",
+                      "bytes":  1471,
+                      "sha256":  "93f57233ce3b273abce00b27a3b86c517d5b82385366273bca110707ac1bd670"
+                  },
+                  {
+                      "path":  "reports/records/inventory.md",
+                      "bytes":  7750,
+                      "sha256":  "18eebbd5e749687e7b3c4016a46f681a73305d8d860fa6a1f71afab115d6e52d"
+                  }
+              ],
+    "commands":  [
+                     "tools.view_image for all16 pages, separately emitted native images",
+                     "Get-FileHash -Algorithm SHA256 for original inputs and displayed PNGs compared to manifest"
+                 ],
+    "inspection_interval_utc":  [
+                                    "2026-12-26 16:46:11",
+                                    "2026-12-26 16:46:40"
+                                ],
+    "actual_exposure":  "Prior inventory and catalog counts known; not blind",
+    "web_queries":  "None during comparison",
+    "limitations":  "No pixel-level identity proof, altered rendering, OCR or generative enhancement"
+}

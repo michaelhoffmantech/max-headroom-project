@@ -1,0 +1,1669 @@
+{
+  "change_integrity": {
+    "byte_count": 199780,
+    "sha256": "776b1fc46e32d81151bc3c6c2fd10afea74998a673f7a925bd4ab01c543d4e20"
+  },
+  "closure": null,
+  "id": "CHG-0091",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 19611,
+        "sha256": "2c6f636fc04c17e75c4e48b874eabb3aaf43ad0df4f122b28471bc39f369c91b"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/000-delivery-review.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.000-delivery-review.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 235,
+        "sha256": "4281650cab2a1b6f91bd9f009386d4549ef1c98198abb333990ca27731fbb412"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/001-.gitignore",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.001-.gitignore.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 15407,
+        "sha256": "297f3a04b2dba16189cef2bd6bc5c8e1496767c8b71dcb3cd08f9e722d49c69b"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/002-constitution.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.002-constitution.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 35010,
+        "sha256": "38916dbbf17dc3d656357e35cb9ae8045e869e99203b0cbb7c31249660c840dd"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/003-INVESTIGATION_PLAN.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.003-INVESTIGATION_PLAN.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1810,
+        "sha256": "bccca431a761e5483bb23914e71fd4f2161508cfda5ed61e4f7c1aa96e1e9dbb"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/004-README.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.004-README.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3264,
+        "sha256": "630260da7cc62a6ed866a1f31711e687dbc4059f22ae9de979facc8e17eb6573"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/005-comparison-report.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.005-comparison-report.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 9342,
+        "sha256": "e032b7854c5e64397a60b26e1efa622b9586dc9ce5bf1aa2171d5e4a9dfa9c9c"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/006-recording-inventory.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.006-recording-inventory.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1967,
+        "sha256": "dad84145ffc9dd74cc397e29876189276cc9a0897ec97fb9ae6b18959e54c0f9"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/007-reproduce_still.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.007-reproduce_still.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 28760,
+        "sha256": "90ddfa3b1c22273ba46de48b2885ec96a5cdddbac2ba51928416758642eada5d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/008-context-before-review.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.008-context-before-review.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 4574,
+        "sha256": "b15cf5b72d4e88f957512604c560b78e008afeb8aa5c4b81adde7bedf228d0fe"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/009-coverage-claim-review.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.009-coverage-claim-review.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2385,
+        "sha256": "9378489fa2c989a81d636cd51373ef84a7bd9e51ef07b27d9e9c98e848044b9a"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/010-coverage-claim.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.010-coverage-claim.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 28587,
+        "sha256": "7c46512fe4d1fbf983775dda3f2a31ce9d83e988af7848e1489d459b59b91fb6"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/011-frame-index.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.011-frame-index.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 629920,
+        "sha256": "d64550e9cefac6694dc2add6d473da69d356c202db5e4dd94f243349462117c6"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/012-observations.csv",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.012-observations.csv.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 466447,
+        "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/013-observations.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.013-observations.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1487,
+        "sha256": "54184810ca09a7cf5a027d5d8ada6a3eda0729aa9e01d95b8992999bb0ca2aae"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/014-reproduction-checks.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.014-reproduction-checks.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 39560,
+        "sha256": "4b792961a2f08af4fd4ba21f94fee682fb3f0e36c68ec7aaaa71f1dd43fa7fef"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/015-row-review.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.015-row-review.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1617,
+        "sha256": "353712e06246030cfd2a79510ce5604cbbce7469a86000392b128ac20ad0dbd8"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/016-acquisition.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.016-acquisition.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 26776,
+        "sha256": "511c86bb836fe9569d0fd09be754d4f35caedfb31d29ce7ff835e92200f15ca4"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/017-analysis-start-result.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.017-analysis-start-result.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3186,
+        "sha256": "6f7af3d22b10f375f66c973a9e2b4c79874773fc3bcd69494d80b9beba66dced"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/018-basis-manifest.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.018-basis-manifest.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 12630,
+        "sha256": "c1c3ea93b13af40142b95a5ef7ccc398a29f1b677aaf0399684e5789d3747eab"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/019-inspection-log.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.019-inspection-log.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 7317,
+        "sha256": "2806fe69915698428f91b10baebb38ef25e4a3a88d8f83c02a25fe3c2d82908b"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/020-method.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.020-method.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1001,
+        "sha256": "063b941a7dcc34bb241758b081f11f3534cfe44ab6e01dd1af7dca710c261ed1"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/021-packet-file-hashes.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.021-packet-file-hashes.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 12647,
+        "sha256": "972cbc3cdda2d1a94fe667d8769097e27dfbe78eb4d0938d25cbd367cae0ea6d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/022-packet.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.022-packet.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1637,
+        "sha256": "94bfad451b49e4e5dddc412400d8400a615eef9497b87aa76b18f4ffcf339ec5"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/023-page-crosswalk.csv",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.023-page-crosswalk.csv.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 33,
+        "sha256": "72b5207d5da812745f9aeb89e24f6f1b4046d88ed7d894e7cddff70b53493ea3"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/024-preparation-timestamp.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.024-preparation-timestamp.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 247213,
+        "sha256": "c61f8e28687e3b460cdf8b78bf9ab5726a36816f003d8f1b3d8bbb805cd1bb1b"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/025-bootstrap-records.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.025-bootstrap-records.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1727,
+        "sha256": "cb3354b5f82ffaa9fa9da4e5505978aebcceeecb80d48b4d2fd1f8d562b6fe82"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/026-compare_rasters.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.026-compare_rasters.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 4305,
+        "sha256": "901a327e71a4f87197813d69ccecadc4e342c69ca64e73fa5ab068b021b215a3"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/027-embedded-raster-comparison.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.027-embedded-raster-comparison.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 26490,
+        "sha256": "df65145614181cbc099a5e243ec15c0928ae972b1eb458af5330da1ad2a317e6"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/028-ingest-result.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.028-ingest-result.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 26641,
+        "sha256": "ece4ef0e01af42635009d9da2d140c8e612d514f90c7a64eaeeb54f9c7a9b653"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/029-original-backup-result.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.029-original-backup-result.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 18521,
+        "sha256": "d1bc0d6da3ed0097b69c6e00efcaa52189342347394a1c50f143cd60b290d3df"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/030-page-geometry.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.030-page-geometry.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2641,
+        "sha256": "2a9aeee00bc341644ef8547d647c348260576a16f050b1686e39d36821a35dcc"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/031-prior-project-coverage-search.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.031-prior-project-coverage-search.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2324,
+        "sha256": "8ef6b58229f19bfdd6ff0d37ba5c780ee9599ee2f78319880da1e7b45818a174"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/032-render_compare.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.032-render_compare.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 18031,
+        "sha256": "3d19f1df54624280c7377bdac629ec5a272fbd1dc5088ac6d69521c0fcd6826a"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/033-assessment.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.033-assessment.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 22690,
+        "sha256": "8498b8eb0b9b32a3d398d229c3677843e6eaa3b1ad351b02f0386fc4f603d615"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/034-first-fixed-target-basis.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.034-first-fixed-target-basis.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 13346,
+        "sha256": "8b5963fd4ecbd425dbc74e3cdeed128df101362dfb63c4af18c9800839c9b179"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/035-independent-observations-v2.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.035-independent-observations-v2.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 12971,
+        "sha256": "6f13befef277d9d5df44b1f7bbd3408151b09cb0a0b737bf97da387e0a110433"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/036-independent-observations.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.036-independent-observations.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 23481,
+        "sha256": "09411ca085d7c85fc701291ca0a4aa9088d2871f5fd4320676c7e27407ffaf09"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/037-reviewed-target-basis.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.037-reviewed-target-basis.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 326,
+        "sha256": "e470a5e7153fbc2e02d34da1e329696456a314ba8c93e1b926c7cd467fa172c5"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/038-README.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.038-README.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 4718,
+        "sha256": "139ee39b548f83baee56833be4385f1991097bd70b6cf486e4ec084889a38f83"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/039-fbi_comparison_accept.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.039-fbi_comparison_accept.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2397,
+        "sha256": "d769abd9bc1c01663b5d8e442c4ce5cd85865c571c1d5172f9ffa242818c069c"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/040-fbi_comparison_acquire.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.040-fbi_comparison_acquire.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2006,
+        "sha256": "d27aacbbd314132c6d15da55edf9b14047c016ba5d7990ce4fa39c8ccb117fd1"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/041-fbi_comparison_correct.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.041-fbi_comparison_correct.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 12630,
+        "sha256": "f41abc49784a24781b6e8d824c81b0b581dbecf48069a65b24e96f7a5dd7020c"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/042-fbi_comparison_notes.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.042-fbi_comparison_notes.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 10292,
+        "sha256": "edb4a3339ed4bb76e1367464de97a64e72e468bbbb0f5cc74e34127d30bd650d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/043-fbi_comparison_register.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.043-fbi_comparison_register.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 7919,
+        "sha256": "8487b63ec3cd7a1dc804f3a3d6dfb256e195bf2a0e670134e9ac26d5a38398a9"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/044-fbi_comparison_session.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.044-fbi_comparison_session.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1482,
+        "sha256": "5bf2dd6e05176fe4ee73d5b16ff40d1c4ddc8bbadfba8a719619ead2217d497b"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/045-fbi_comparison_start.py",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.045-fbi_comparison_start.py.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/046-AST-0011-page-1-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.046-AST-0011-page-1-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 148462,
+        "sha256": "e2647604c3285008f61702d779317de6728297a764ec8b2ed57fc128f264a15d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/047-AST-0011-page-1.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.047-AST-0011-page-1.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/048-AST-0011-page-2-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.048-AST-0011-page-2-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 413741,
+        "sha256": "1565fb013601fd8380a0a2903dbe7e157410c2ed5bb7625c635b9bbec6420ca9"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/049-AST-0011-page-2.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.049-AST-0011-page-2.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/050-AST-0011-page-3-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.050-AST-0011-page-3-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 307504,
+        "sha256": "3fae691e9a1f5ab808b85f08175896048c40fcdc60970307759e1dde7036775d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/051-AST-0011-page-3.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.051-AST-0011-page-3.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/052-AST-0011-page-4-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.052-AST-0011-page-4-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 232629,
+        "sha256": "2ca728985c5f8f89f4ff723d4952f6ab7ac1346229d3c0fc67b1a528c049c7a4"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/053-AST-0011-page-4.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.053-AST-0011-page-4.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/054-AST-0011-page-5-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.054-AST-0011-page-5-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 478993,
+        "sha256": "8d4b591e7ecaf5a7237db8e31931d801c8b639d3110868517e6515d806f2791c"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/055-AST-0011-page-5.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.055-AST-0011-page-5.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2913,
+        "sha256": "3fa2b4916b2297c68d1b6280e66bb309643ff095886c8edf1557328227b73fa4"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/056-AST-0012-page-1-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.056-AST-0012-page-1-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 341972,
+        "sha256": "719b95174e424815c44f870ba92d44c0a31a357e9a785d1d1a8bd7841c6c7685"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/057-AST-0012-page-1.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.057-AST-0012-page-1.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3785,
+        "sha256": "08b502f8c79a9645ea92cdf684ae2781f42c88f79cbe6fa1273356d01e9b3704"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/058-AST-0012-page-2-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.058-AST-0012-page-2-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 333681,
+        "sha256": "66c4de4487a98c3bc49ddeedb8bed37c3db1e864502f8dcc1a31034e9befbb4e"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/059-AST-0012-page-2.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.059-AST-0012-page-2.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 891,
+        "sha256": "1a2d2dc9348b061ac43abd99cfe7199d7e45dadf9ab335c999a1190aa32ccef0"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/060-AST-0012-page-3-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.060-AST-0012-page-3-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 110209,
+        "sha256": "36353fb48a44fbb85b0ebe3a08b9be9564dc88ace8aec4ab31cf5527f8776dcf"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/061-AST-0012-page-3.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.061-AST-0012-page-3.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 6262,
+        "sha256": "86556bfcdf16266ebf0507faff8e0ed0c09630217c1b3ad9cbf867d14ddcfe33"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/062-AST-0012-page-4-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.062-AST-0012-page-4-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 513453,
+        "sha256": "b722fbe6116672e054b99e7adb74bc313fda5fa68325cf10aa3ff5379b11d03c"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/063-AST-0012-page-4.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.063-AST-0012-page-4.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 4870,
+        "sha256": "2913e5845891f1e7908d2629033f18347707539a8e18a4cc1e0ad334dbab00ae"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/064-AST-0012-page-5-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.064-AST-0012-page-5-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 358370,
+        "sha256": "b2661c0cb7a2276ace2d00139e8c2b9108e928c00037eef8412d3362cbb50365"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/065-AST-0012-page-5.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.065-AST-0012-page-5.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/066-AST-0114-page-1-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.066-AST-0114-page-1-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 63674,
+        "sha256": "2f229ecdd2103eda0d6d28f6974c8fa76574feaa48de8c8d77063717dcdd62e2"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/067-AST-0114-page-1.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.067-AST-0114-page-1.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/068-AST-0114-page-2-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.068-AST-0114-page-2-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 205125,
+        "sha256": "1429bde86854be49a67fe9404b8b2bc80344b6f2b0142f782ce82d9d56f8ce3e"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/069-AST-0114-page-2.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.069-AST-0114-page-2.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/070-AST-0114-page-3-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.070-AST-0114-page-3-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 577915,
+        "sha256": "6923f173583bd603540a0c8cd5a4988b045dce76adf88f9c9989aa36750eeb27"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/071-AST-0114-page-3.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.071-AST-0114-page-3.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/072-AST-0114-page-4-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.072-AST-0114-page-4-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 647818,
+        "sha256": "10d38156528923a8f6f336c38d49471dfcbede41655c41291ecb415c36cb0b46"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/073-AST-0114-page-4.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.073-AST-0114-page-4.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/074-AST-0114-page-5-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.074-AST-0114-page-5-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 591707,
+        "sha256": "9dfefda0cbc7daf8fdc621b6710a0ba6c634516745baa35517cc1bdd2928306b"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/075-AST-0114-page-5.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.075-AST-0114-page-5.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/076-AST-0114-page-6-embedded-text.txt",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.076-AST-0114-page-6-embedded-text.txt.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 748732,
+        "sha256": "704a3545abf21ff2e3462475a04c8c214c5bda99f956d8b46c767ac2c76a5bb4"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/077-AST-0114-page-6.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.077-AST-0114-page-6.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 27809,
+        "sha256": "9bede796f66aa060dabb5381acc739e7f63bd93680930c02d643634b63d8c760"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/078-manifest.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.078-manifest.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 31234,
+        "sha256": "dced1f808f4f5ab888a912893e911759cbf2555548e102e7d5ad6f772a1da792"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/079-wgn-30.030s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.079-wgn-30.030s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 31167,
+        "sha256": "c6c4e59942d39cb4934770fb6fb501b2e32ec08e6e9da6b12429747a90cbf9bc"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/080-wgn-31.031s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.080-wgn-31.031s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 31812,
+        "sha256": "1567ee9eec9803f566cc40bb37da573ecaef0c7baed3939f7c67aa83334dbe4d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/081-wgn-32.032s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.081-wgn-32.032s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 31181,
+        "sha256": "ef3763434cdd2afdcfafcd8af2d0f48b89de318853679404d2785cd241f1b2f6"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/082-wgn-33.033s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.082-wgn-33.033s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 31699,
+        "sha256": "10c2d278a334014595d335b52641935005365520d24774969701a6ab88a4cfe2"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/083-wgn-34.034s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.083-wgn-34.034s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 681952,
+        "sha256": "0c6e439411f8d2e1661111dab8b5008287790ed8524170406ab5709e8ac8b1a7"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/084-wgn-35.035s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.084-wgn-35.035s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 780018,
+        "sha256": "921956deff595c17467f1fd493a7385775ff40368290a883411358e9154acd74"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/085-wgn-36.036s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.085-wgn-36.036s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 474968,
+        "sha256": "3dbceffcd8e69dd34723f64728335c2b59f66635f1f94ac979e9f66d237e528c"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/086-wgn-37.037s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.086-wgn-37.037s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 747932,
+        "sha256": "4c5a15a6f1cc8244d078c67e281c1845fab00e8f75077de88fad55374dd83e8d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/087-wgn-38.038s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.087-wgn-38.038s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 663834,
+        "sha256": "3ed90d78c4925432c7f81c5b83549ef037465b6ea39133503ffdc680e05abea9"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/088-wgn-39.039s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.088-wgn-39.039s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 753778,
+        "sha256": "b6813493b02656209db5024c6bf48833ed2f14c6873f4356fad35f5088ce8949"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/089-wgn-40.040s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.089-wgn-40.040s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 642623,
+        "sha256": "c5b8dde802fc49a938fda1f0f38e4d1980798a67351dd883347c49d073d0a47f"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/090-wgn-41.041s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.090-wgn-41.041s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 578607,
+        "sha256": "6e0dbca7354c6d7773289b207e9d77a4b0b669e570a4d409d6b25732fa098da8"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/091-wgn-42.042s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.091-wgn-42.042s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 762019,
+        "sha256": "28dd7a1a566ae47cda2f75bfad69ce7178bee8b6d731342cde0981a17d08cf67"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/092-wgn-43.043s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.092-wgn-43.043s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 715036,
+        "sha256": "1b43720c0b95493db3a2120bb23cf75f39e5e277f96ae55d400c8d45ed3d4ec2"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/093-wgn-44.044s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.093-wgn-44.044s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 769541,
+        "sha256": "f944ce1e77b4aef93231c3250409c9badd56b8f5caafd39c3c4102e00623439f"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/094-wgn-45.045s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.094-wgn-45.045s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 637211,
+        "sha256": "6ef6be2b1646729749f16db458f4808894fd4676bfed3de0dbe01d307c3fab68"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/095-wgn-46.046s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.095-wgn-46.046s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 674289,
+        "sha256": "c787b38db4e109668b94845b60b21c0a964f4cc9c54e6cd64c563fb7f7830dbd"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/096-wgn-47.047s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.096-wgn-47.047s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 759074,
+        "sha256": "10d18d38634f40107080f0b075a8c5bbe40117d84fbe23687a10b835b9de919f"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/097-wgn-48.048s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.097-wgn-48.048s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 751366,
+        "sha256": "547744740aa50229c8f45c617f48180b9a0d0e6dd4bc6e8df9f30875b73a5d97"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/098-wgn-49.049s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.098-wgn-49.049s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 686991,
+        "sha256": "1a588e93c13a2e01a7fed8460031fd5c3dcd5f38a5d52b3382babe55ab392f47"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/099-wgn-50.050s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.099-wgn-50.050s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 38482,
+        "sha256": "dbd0046815bba440a6a5dda7cec966005ec4f2830aa2a47c34f5de5235b5f534"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/100-wgn-51.051s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.100-wgn-51.051s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 37795,
+        "sha256": "1ae2f427c364364e797c8e31b5c4f943d4cffe49d729a160f405b67de486d244"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/101-wgn-52.052s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.101-wgn-52.052s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 50811,
+        "sha256": "f0dc27e6f978e3fd63adc2e1954e09f91469fd948f2e55910afdee7e987e79f3"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/102-wgn-53.053s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.102-wgn-53.053s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 45075,
+        "sha256": "16bedc2137daa08f0051bf8f3e74ef831e4d04f44ec31c0c2d517caa3345d8be"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/103-wgn-54.054s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.103-wgn-54.054s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 47496,
+        "sha256": "821181c75354bff727b9a0dff06b5b64b564454007ab4c5a6da09f7f5fe62f17"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/104-wgn-55.055s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.104-wgn-55.055s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 41839,
+        "sha256": "74d63413aef62bf9feee0704beba6f86df1855ba38126e0211f40fbf061c8672"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/105-wgn-56.056s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.105-wgn-56.056s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 42646,
+        "sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/106-wgn-56.990s.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.106-wgn-56.990s.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 304006,
+        "sha256": "b8b17d2424d57db136c4cdd35b9e6e5ee1e0e1331917fa73be5004eeef272e76"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/107-frame-0001.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.107-frame-0001.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 212512,
+        "sha256": "ded40548b2db9178cda7ba07ecdba767999feb5496e289129e80a5d4069bc31e"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/108-frame-0002.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.108-frame-0002.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1078076,
+        "sha256": "3fbcaa5a78cd994d804aa2b29b2e3d8eb05be9703bb9793fec09471eb4bfce98"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/109-frame-0003.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.109-frame-0003.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1382396,
+        "sha256": "2d1fcdb1c99073761490bd92df950787d9dfb61c261e7402201dc2e6367d3fc5"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/110-frame-0004.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.110-frame-0004.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1393186,
+        "sha256": "f650fe56c70bd4c0db5451a0317b75b322e8437f62d808935b532784837d76d4"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/111-frame-0005.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.111-frame-0005.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1252463,
+        "sha256": "337b986b2ae7d86c4fc0b2960a5930317e348cdd3c6646131478de605b92c4c9"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/112-frame-0006.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.112-frame-0006.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1285991,
+        "sha256": "dd8849b53ad4061743c3db7cb5943de355e5fde37fc5bf253789d28bfe6c2ad5"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/113-frame-0007.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.113-frame-0007.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1351455,
+        "sha256": "214d5600fb4580658d0f9410bc95d288af9c86efc7c74d7997d6bc60b1563839"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/114-frame-0008.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.114-frame-0008.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1172611,
+        "sha256": "f02d878f315d7d23e34c8cac3669d258186160cc4661acc2688a6bc875dcda9b"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/115-frame-0009.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.115-frame-0009.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1122173,
+        "sha256": "6dc1eacebf59d68a51d0df40ec34189ff8297c5af7a395facc1512190e306f2c"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/116-frame-0010.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.116-frame-0010.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1190988,
+        "sha256": "91020cae9c5cff7f34c8aa99590b1edda63455a688c6f1a55738d301a69308a9"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/117-frame-0011.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.117-frame-0011.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1172978,
+        "sha256": "98c9372182f11d36f7cc3c0dda8497d3ddbb8a34c8da3efb7505228059938e0d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/118-frame-0012.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.118-frame-0012.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1274379,
+        "sha256": "f02dc8bea67e258ea50d0329d6749f2d6571778babe1c16935355132dc41c006"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/119-frame-0013.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.119-frame-0013.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1295168,
+        "sha256": "e0d109eb244e69b43d6e6396d8f000650cfd6a699f2ee0ddb49c934b30806019"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/120-frame-0014.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.120-frame-0014.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1091691,
+        "sha256": "5c9177dd8e495f14030e1c252754dcc445ebc5b835e43493f4730e4374825ff0"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/121-frame-0015.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.121-frame-0015.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1130431,
+        "sha256": "a6f43cc02bfed6fb6a2e1bc5b5a66e45bb1b97959be7886baffef4f4bbe4b1f9"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/122-frame-0016.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.122-frame-0016.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1118901,
+        "sha256": "4ee4534bcf48af0eed11dceb05c119427eaa51a36cc02cf0f9069fec3d39945d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/123-frame-0017.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.123-frame-0017.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1161182,
+        "sha256": "e8cdeeb9dbc95f30b603789b52b7e0ea7ba7d277b45796d337113c33bb75a582"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/124-frame-0018.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.124-frame-0018.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1007431,
+        "sha256": "179e41bbf970cba0c29e39d10b7c1130880a0f4217aa4fc3adf54e4c12f0001f"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/125-frame-0019.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.125-frame-0019.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1321297,
+        "sha256": "176f131905a5fc15f32c8948fc5321b0c8ea944004907e306c2a40afd4a9a044"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/126-frame-0020.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.126-frame-0020.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 967500,
+        "sha256": "a273966343a66cb413feb8a7d7c342194ed18bf0014741200a14d73d24a26f5e"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/127-frame-0021.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.127-frame-0021.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1319086,
+        "sha256": "887ab2d74a82c6d717a265cd65b5c3adcac2a225c85e200d17215285cccb5f5e"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/128-frame-0022.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.128-frame-0022.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1141589,
+        "sha256": "1757282236fb6f31d432c3200543dab82a94146a9efb10b6e93271e32f3e67ef"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/129-frame-0023.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.129-frame-0023.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1010000,
+        "sha256": "3980d4391301264113a75d547ab218da179f9dd0b8719d286cf7159409b61339"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/130-frame-0024.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.130-frame-0024.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1032051,
+        "sha256": "28bac9b2842765dfafd01e09964ba975d32ceb6dd149402aa5d7d828b13b1c0e"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/131-frame-0025.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.131-frame-0025.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1267828,
+        "sha256": "c53106dd27fc33c08a45723de9c6af039f8b0ca5a3536e6a8e4435ba0c12cb6e"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/132-frame-0026.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.132-frame-0026.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1286290,
+        "sha256": "fb2c32867aada125defb169dd8115e1f93801fd8ec217849e13a721d42f66c69"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/133-frame-0027.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.133-frame-0027.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1476187,
+        "sha256": "02436d6c5e7f6161a63546edb0429ea0e309a2024b1b1bc96a20c0c7e9edce8d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/134-frame-0028.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.134-frame-0028.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1150582,
+        "sha256": "e01006f75db1af959feec05f5c83995e65a426f6c54b070296c1dcb46f482317"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/135-frame-0029.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.135-frame-0029.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1308524,
+        "sha256": "207be945146f8276295fa22af867112f292fcb0d6b958e6efd79322544f56e58"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/136-frame-0030.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.136-frame-0030.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1226631,
+        "sha256": "e157c30c3d30d7217985ee2d62dcb191a78eec98de3949676e8c84a5cb1ecb0b"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/137-frame-0031.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.137-frame-0031.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1396572,
+        "sha256": "3b5bcd8cb7a414c6f5baf32edbdc4e310e5a7be58dde4ca86a0a0dd5f7414b85"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/138-frame-0032.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.138-frame-0032.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1134456,
+        "sha256": "2e6881fbd53395385b469675f1bfdeb6ce7ae2efedab34104e5f765a6346a0c8"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/139-frame-0033.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.139-frame-0033.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1217687,
+        "sha256": "ebace59451e7a3b1f636547a23727a7749562cdf478841a2f1af8167a64c5c4e"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/140-frame-0034.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.140-frame-0034.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1154888,
+        "sha256": "660f8d24d388bb01bb7eb2305d9972d145615a8907f2fd5c355b18c460fd0f23"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/141-frame-0035.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.141-frame-0035.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1356374,
+        "sha256": "b14c92c5a1fe82be2cb0e2e563f9af976704753f3c39fe19cc136784fdb36341"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/142-frame-0036.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.142-frame-0036.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1453184,
+        "sha256": "5e2f871ed88cad86d0652893f56d92d6b6eea4f7531ec3214768340f7a8717fe"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/143-frame-0037.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.143-frame-0037.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1424776,
+        "sha256": "ee2a10ce938a7f2157ec8a16fc4987358fc357285af2694acc51b7a750cb57ac"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/144-frame-0038.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.144-frame-0038.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1356081,
+        "sha256": "fd7cb09c2f3f155075eab0fe47d030a20012c4a81b5d954997e189314566572a"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/145-frame-0039.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.145-frame-0039.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1337816,
+        "sha256": "21a30a2c6c68991bdec5adfc507fe5ac8b1a65bbb731f9face66235edb5c24c1"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/146-frame-0040.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.146-frame-0040.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1065986,
+        "sha256": "1e4fe0db816ec6bb24e0efb1d58bf6b91ac5cddf47993815eaf9e8ed584a3eff"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/147-frame-0041.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.147-frame-0041.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1055364,
+        "sha256": "df6b1ebefa2107d9a2f1922bd95272d0e415e9eaf893372883f0d470f489d572"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/148-frame-0042.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.148-frame-0042.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1025950,
+        "sha256": "74fcdef1e807232a8f8ad463909ab99f62b87ee6a1f3c8c559701ca1fd742f65"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/149-frame-0043.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.149-frame-0043.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1267610,
+        "sha256": "52f8a559fc895cac9cc026153bae059a4a0b3534c6c8de7184dff5ee40b318ff"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/150-frame-0044.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.150-frame-0044.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1086919,
+        "sha256": "ef4dbf42e5a4cba15e7fa24b4013dc728c1aea056ace7dccb216518f50462013"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/151-frame-0045.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.151-frame-0045.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1118482,
+        "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/152-frame-0046.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.152-frame-0046.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 17317,
+        "sha256": "16fd8a106e80fb96e33f5c604894d4632f81b35f6a696f09fcf64c34a59a743d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/153-frame-0047.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.153-frame-0047.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 19054,
+        "sha256": "b7c4d8db023611e2d7bf513019acf07167d3c9ee029e0d49f2ff9945a31aac09"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/154-frame-0048.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.154-frame-0048.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1338958,
+        "sha256": "7bd9468b49ed6cb8bb6d7ec722c587df81f25cfae9cfc12dfd0954c7c958326d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/155-frame-0049.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.155-frame-0049.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 423920,
+        "sha256": "21e8f3280267765950fde430340561a3ed6c5a90dd3c5ccbb385eadea1559299"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/156-frame-0050.png",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.156-frame-0050.png.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 632,
+        "sha256": "76bbaa70e2625e24035774961b5027fe08079e1236f451ef82799fa593b55a10"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/157-visual-annotation-support.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.157-visual-annotation-support.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 9336,
+        "sha256": "b9df7fa9818611cca30b50fbe0882f1c8260cfab1a475d481a8cdba44ba73c62"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/158-web-reference-final-review.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.158-web-reference-final-review.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 5073,
+        "sha256": "e4fd4787edbb584adaaba139676587a0ee888b4cc66ee9092dce8499517a92e0"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/159-web-reference-independent-check.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.159-web-reference-independent-check.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 87889,
+        "sha256": "8cd08cd11a35aada00fd0b1f438036612ae82b2df664a6f7254f4795aacc60d1"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/160-web-reference-review-base.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.160-web-reference-review-base.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 4679,
+        "sha256": "90093df7ba8eb23b11935bc18bd0505b34c37af563c684fc4b81f3cea18e64a8"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/161-web-transcript-references.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.161-web-transcript-references.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 13331,
+        "sha256": "0eb919e1d5f36678e43b2b990b2e467e96878d8614de79044fa6a32d45521c8d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/162-DECISIONS.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.162-DECISIONS.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 15128,
+        "sha256": "4a693f68ab7e1e7be25c9d44219d5506c4201b2ba3e5efe1114ef09855849d96"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/163-METHODS.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.163-METHODS.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 5468,
+        "sha256": "20e2e646532919b7f91fff4c941d6f04321f4852a54f548694990ba7e11f06f7"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/164-STATUS.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.164-STATUS.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1447,
+        "sha256": "c3bef6a7837f499d9b127dd05bc7b478086884f2cd201c0fde70c3abe1e83c4d"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/165-BAK-0017.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.165-BAK-0017.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 20550,
+        "sha256": "9a1098454a3d1a2b0715b5c767b0cfee90368e3ece089b00d6e3d65a495c83d2"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/166-RVW-0001.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.166-RVW-0001.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 28857,
+        "sha256": "7ab56d16af57462e70a1836e76e9ce4e959f0d2cb6ad16505c444ba46e587ad2"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/167-RVW-0002.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.167-RVW-0002.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 10416,
+        "sha256": "36119cad4dd75f3c96e8ed6b887152b0b976d075aabe5c08d86d33876482eb67"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/168-RVW-0003.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.168-RVW-0003.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 9855,
+        "sha256": "e39bef171981aa9177b781709dd6529a7add4be0c8ca487d1e6ad24adf2fd874"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/169-RVW-0004.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.169-RVW-0004.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 9855,
+        "sha256": "2a0dcf90939cad63cdb08ed5bdab1c4e69856588670ea69ae52051f66457bb8a"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/170-RVW-0005.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.170-RVW-0005.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 26062,
+        "sha256": "06be5bed79cccb15d49a97aff175c6ebb0eb06fca8b6d96e1d1a209fb2a7d562"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/171-RVW-0006.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.171-RVW-0006.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 60360,
+        "sha256": "f8bdca9d09c61c64e9ce74613a0fad30f5a1761acb1c49798cb2dfeac4b0bdc4"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/172-RVW-0007.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.172-RVW-0007.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 62805,
+        "sha256": "de650bcc4fe643cdad86d2ae9125af1481db80a64084cdac604f274e731c135c"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/173-RVW-0008.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.173-RVW-0008.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 67086,
+        "sha256": "9a32969e5e20032cec09c6e716fe688d25be34879e06ed350853bfd3a65aed4c"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/174-RVW-0009.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.174-RVW-0009.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 39018,
+        "sha256": "4a47dcb16de36ae7f64aaa6a7715bfeb34a9290c2f542877ba930c61bfda1234"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/175-RVW-0010.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.175-RVW-0010.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 100578,
+        "sha256": "bd5281dd4d4ca70035d5b561b5dc839b9c2072fedc952eea9330bc8dfc963153"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/176-RVW-0011.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.176-RVW-0011.json.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 280811,
+        "sha256": "312999a2e37e9594aa1d48431ae063eb4a29a7c4dfa52662d6b23afee8ad168e"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/177-visual-inventory-2026-12-25.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.177-visual-inventory-2026-12-25.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 5187,
+        "sha256": "3498c6f9f65a604613c3974876c3764281638f32a5f18c88d86cdb08fb043bf8"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/178-workstreams.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.178-workstreams.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 9216,
+        "sha256": "d454c0ef3e53061c9e6e77b5f8145c7c6c6c272bf13ca0eb8963ffc24ddccf43"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/179-fbi-release-comparison-2026-12-26.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.179-fbi-release-comparison-2026-12-26.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 8706,
+        "sha256": "85bd2e03a5faa00655cf17bd11981012cdfc8c32c0b702733fd5f1cd4aaa4ce5"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/180-inventory.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.180-inventory.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 43826,
+        "sha256": "dd23eac3e16d8945c0fe82c413c324b88ccf61be452ddc4e4ac6e10f5ddb16c4"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/181-spec.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.181-spec.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 65444,
+        "sha256": "b0ca711453d08de4b68219b743798f0583b3762b869220ace45695a271a6cd5f"
+      },
+      "path": "reports/findings/reviews/artifacts/RVW-0017/182-tasks.md",
+      "previous": null,
+      "staged": "reports/findings/reviews/artifacts/RVW-0017/.182-tasks.md.CHG-0091.stage"
+    },
+    {
+      "new": {
+        "byte_count": 138821,
+        "sha256": "a5186e362de713e21e5c1fda18f370fcaf01e4c73b025935dc0a90fe72f885b4"
+      },
+      "path": "reports/findings/reviews/RVW-0017.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/.RVW-0017.json.CHG-0091.stage"
+    }
+  ],
+  "prepared_at": "2026-12-26T16:56:18.430582+00:00",
+  "published_at": "2026-12-26T16:56:18.846091+00:00",
+  "state": "published"
+}

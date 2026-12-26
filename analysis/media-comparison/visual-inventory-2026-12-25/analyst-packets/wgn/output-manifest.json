@@ -1,0 +1,221 @@
+{
+  "created_at": "2026-12-25T14:46:28.805907+00:00",
+  "files": [
+    {
+      "path": "authored-notes.json",
+      "sha256": "8ccbd370292ae7dbdface3051a7bdeb514c985cad01d39e1cbca83fc53d3888e",
+      "bytes": 17814
+    },
+    {
+      "path": "basis/analysis/cycles/CYC-0002.json",
+      "sha256": "1b03f3b576fadbffcabcbbd7bb960ea6e6307fdcd57124cb27c9ad946fd76aee",
+      "bytes": 4597
+    },
+    {
+      "path": "basis/analysis/media-comparison/visual-inventory-2026-12-25/frame-index.json",
+      "sha256": "7c46512fe4d1fbf983775dda3f2a31ce9d83e988af7848e1489d459b59b91fb6",
+      "bytes": 28587
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0035.json",
+      "sha256": "6322e51e43f37bd9b165cf96ba88ffdd26daed92413fec30f770d9623a66686e",
+      "bytes": 3047
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0036.json",
+      "sha256": "8f0c6bc898ed89f4e6d306bacfa388a37ddc391089e767720550ece1d48a23eb",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0037.json",
+      "sha256": "312970e65ce2df98d77eed7a9c4528cf32bb77f7b61ed98e2e056f90ace8a77a",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0038.json",
+      "sha256": "e575fd8f30b7a04dec958ec24d56dfa95b00647d438733ebd9283ad3503aac16",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0039.json",
+      "sha256": "3bee0f3292d7ff83c87faaf1cfdf327ce07fd72a82da4cf65714e73434cd35b9",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0040.json",
+      "sha256": "deb9f11e5946e4ddafcf149ab3b520cf7237202966bdc324cc9afded8ec30432",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0041.json",
+      "sha256": "1a580a4d65f39c231b276b5f418389828f619771b71aeb312ca50ae8492e3f64",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0042.json",
+      "sha256": "2701b927a2e7c7d605efd80e6fb65c41df09930bfde56b6b1e8bf3a799caf19c",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0043.json",
+      "sha256": "d46dd663b94652d9907f4f3210059aee788e1cb51186d9bf496e46b518f21f63",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0044.json",
+      "sha256": "019ff1604d1c8332377f01fa036c5861a31c508c108c17103dce3c20e677fc1b",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0045.json",
+      "sha256": "67d6cf9ef4affec8e89f57ab684d39c984e93fa169d4b95a6380454f570a7d53",
+      "bytes": 3048
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0046.json",
+      "sha256": "9c0e3c58dc30666b4f573ec7d2edec2f11052e03cd14660f0015fc174f3e3bf3",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0047.json",
+      "sha256": "88695cc5bea0db41632e737e51239c01c483804077c7166615191916b3de1eae",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0048.json",
+      "sha256": "e19f51d9d11b4a90a9e13e95b03a5a47ef7b7c8001a09feee2eb15dc7d2df803",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0049.json",
+      "sha256": "04920bf95a308359b4155cf4fecfafa69efc35aec4157ee719e61d6ebb64de8b",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0050.json",
+      "sha256": "6563bbb7c47b05c43e909f75c328d88a3b60de82a522229fcc637cc3a7428550",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0051.json",
+      "sha256": "c9c76bd9cea1cf169995e9e215184a573883a36894c62abb4fefa6ad0d4477dd",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0052.json",
+      "sha256": "ed26a977f59b6f2183b4203c2f3f9734248fe6224b618d06869edcf0cde904d3",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0053.json",
+      "sha256": "4c646cd4471d4e6ccdce78c02f5f4b7b3e6200294e4fd5e628a3252c006803fa",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0054.json",
+      "sha256": "152d53a4a066fc9ad0e6de0696f4be8a6a51fdf45650f09a751873898a53447c",
+      "bytes": 3050
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0055.json",
+      "sha256": "f6bda3be26e45e3d935c8930e63839ada6cff530799c1afdc1b389243099054e",
+      "bytes": 3048
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0056.json",
+      "sha256": "ca50c72e2bcf349321c191ae0fe8310ee3ae7e77ba1ace709f8725f804a7c8fd",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0057.json",
+      "sha256": "164225da7bdc9855dc536d14c9d9812cc3ff30de240217b08f0de5e7f2e85f6d",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0058.json",
+      "sha256": "e04b52b4319c81f2f21218f547ab41182a543c64336ddfd24ef8702aa172a5bf",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0059.json",
+      "sha256": "4e8d7401e39cd848158fa0493b4e047baeecc05d9bef2af0558701b69f7fd6f4",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0060.json",
+      "sha256": "9e78ef18b3cc7f25cfa7a60e45b925eb4d4ea6d9abd4a8b5ccb8dd55fc5a113c",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0061.json",
+      "sha256": "a61241c6de3dd89b94d9dd4c6e48c9f6fb0c0cfaa5474024c7de83eb910efb82",
+      "bytes": 3049
+    },
+    {
+      "path": "basis/evidence/metadata/assets/AST-0062.json",
+      "sha256": "30fec4e44fc6236b315e014b61cfd1dab29e2dafc30cc212880b334942cc99f4",
+      "bytes": 2957
+    },
+    {
+      "path": "basis/work/youtube-stills-trial/manifest-final.json",
+      "sha256": "40ccad1bcbaf87565949a502cc7e52ddbb1ce6f3ae3f44f69c87e055ad05b905",
+      "bytes": 12257
+    },
+    {
+      "path": "basis-manifest.json",
+      "sha256": "046bfb9141612dd6b5aae10d298c0f1a795c523bd56344bd1b534ae44ff1f4db",
+      "bytes": 6065
+    },
+    {
+      "path": "build_packet.py",
+      "sha256": "9b8f0d4595f9a8e5fd2c2121a7e085f3dfa67584e953774d87899734a85fdbd9",
+      "bytes": 12042
+    },
+    {
+      "path": "finalize_packet.py",
+      "sha256": "b74116ec753948b4402328d076162371e566dec6f2d2e77333157773ba7ef8a4",
+      "bytes": 2242
+    },
+    {
+      "path": "inspection-log.json",
+      "sha256": "a258425a4d1e45328149bceecfb84c47343cd2e9db13142abf8569c98e10f6e5",
+      "bytes": 6097
+    },
+    {
+      "path": "method-log.json",
+      "sha256": "de97fd327dc243704b759cd80de52b9421982758d46a5b952852a0202c993dfe",
+      "bytes": 1553
+    },
+    {
+      "path": "observations.json",
+      "sha256": "13f95fa779de2b0e36988123fed770a671f3903ccb5661a456b2465b39463398",
+      "bytes": 146446
+    },
+    {
+      "path": "preparation.md",
+      "sha256": "90373c7ab3b9427b09b05ee1d7b16e574e14a825953f3bb557f01c077b3c78bc",
+      "bytes": 4472
+    },
+    {
+      "path": "query-log.json",
+      "sha256": "62ac1abe24350b9290c96bd0e689224b7ec4d218a7b303744d0a54e71635634c",
+      "bytes": 3361
+    },
+    {
+      "path": "report.md",
+      "sha256": "2379f71b121f420fd1726d4ca3c08a8e898393900107e1f22b97fabc5094afce",
+      "bytes": 8867
+    },
+    {
+      "path": "review-response.md",
+      "sha256": "86967d92f5d7fc5897a89c69ae101118ff88e6015bf3b7002f809d916b248b97",
+      "bytes": 1570
+    },
+    {
+      "path": "verification.json",
+      "sha256": "c0f5c5328432742a07bebf680fb338662ed7a9f968cb2edac3c170be8f5a40b3",
+      "bytes": 21738
+    }
+  ],
+  "limits": "Scratch handoff hash inventory; not a backup receipt or canonical record. Manifest excludes its own hash."
+}

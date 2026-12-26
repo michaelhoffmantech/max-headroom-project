@@ -1,0 +1,227 @@
+{
+  "actor": "research_assistant",
+  "created_at": "2026-12-25T17:51:11.627675+00:00",
+  "id": "CHG-0077",
+  "intended_final_file_manifest": {
+    "docs/STATUS.md": {
+      "byte_count": 4764,
+      "sha256": "c83835bec60ad2f60733d0d3a1fb3cdddc128543f446cbe1195052a954a221a4"
+    },
+    "evidence/metadata/sessions/SES-0006.json": {
+      "byte_count": 3544,
+      "sha256": "150cf6ea98723872bc375b9677c79f079b82e9150e2d9f7c9a1e66c2a0ae5f22"
+    }
+  },
+  "operations": [
+    {
+      "entity_type": "sessions",
+      "previous": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": null,
+        "completed_task_outputs": [
+          {
+            "output_refs": [
+              "reports/media/visual-inventory-2026-12-25.md",
+              {
+                "id": "AST-0113",
+                "revision": 1
+              }
+            ],
+            "result": "78 selected native images individually described and separately checked"
+          },
+          {
+            "output_refs": [
+              "analysis/media-comparison/visual-inventory-2026-12-25/reproduction-checks.json"
+            ],
+            "result": "All78 PNG hashes matched; two selected frames reproduced byte-identically"
+          },
+          {
+            "output_refs": [
+              "reports/findings/reviews/RVW-0010.json",
+              "reports/findings/reviews/RVW-0011.json",
+              "analysis/media-comparison/visual-inventory-2026-12-25/final-milestone-review.json"
+            ],
+            "result": "Actual separate extraction and current final milestone reviews preserve row-level corrections and honest limits"
+          }
+        ],
+        "created_at": "2026-12-25T14:39:20.407725+00:00",
+        "current_milestone": "Evidence-linked visual still inventory",
+        "current_question": "Which directly visible observations and text can be verified in every selected WGN and restored WTTW still?",
+        "deferred_branches": [
+          "RF mechanism/site/power pending dated architecture and qualified review"
+        ],
+        "disagreements": [
+          "Earlier overlay insertion-history and cropped garment wording was narrowed after separate review"
+        ],
+        "final_handoff": null,
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Qualified selected-file program-return context observation",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Silent inputs cannot support speech transcription",
+          "Restoration/capture history unverified",
+          "Sparse samples omit intermediate frames"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0006",
+        "intended_completion_at": null,
+        "intended_state": "active",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected suitable inputs",
+              "New bounded prospective question"
+            ],
+            "output": "Compare mask/eyewear/backdrop features with less-processed WTTW and denser selected frames",
+            "owner": "AI Lead and separate reviewer"
+          },
+          {
+            "dependencies": [
+              "Audio-bearing suitable sources",
+              "Preferred words withheld",
+              "TASK-0007"
+            ],
+            "output": "Actual time-coded speech and blind second transcription if words are used",
+            "owner": "Owner with unprimed listener and AI assistance"
+          },
+          {
+            "dependencies": [
+              "Verified diagnostic visual features",
+              "TASK-0012"
+            ],
+            "output": "Bounded mask/product availability check against dated primary catalogs/ads/packaging",
+            "owner": "AI Lead and analyst"
+          }
+        ],
+        "reopening_condition": "Audio, less-processed WTTW copy, denser samples or product primary evidence may refine the inventory",
+        "reserved_receipt_id": null,
+        "revision": 3,
+        "schema_version": 1,
+        "started_at": "2026-12-25T14:39:20.407742+00:00",
+        "stopping_condition": "Review all78 selected stills; publish traceable observations with separate checking; close exact final backup",
+        "unknowns": {
+          "closure_snapshot_id": "Pending actual close-session",
+          "final_handoff": "Pending actual close-session",
+          "intended_completion_at": "Pending actual close-session",
+          "reserved_receipt_id": "Pending actual close-session"
+        },
+        "waits": [
+          "T067 actual audio and unprimed listener",
+          "T068 completedT07 and dated primary reference evidence",
+          "Optional owner-only unsent records request"
+        ]
+      },
+      "proposed": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": "BAK-0015",
+        "completed_task_outputs": [
+          {
+            "output_refs": [
+              "reports/media/visual-inventory-2026-12-25.md",
+              {
+                "id": "AST-0113",
+                "revision": 1
+              }
+            ],
+            "result": "78 selected native images individually described and separately checked"
+          },
+          {
+            "output_refs": [
+              "analysis/media-comparison/visual-inventory-2026-12-25/reproduction-checks.json"
+            ],
+            "result": "All78 PNG hashes matched; two selected frames reproduced byte-identically"
+          },
+          {
+            "output_refs": [
+              "reports/findings/reviews/RVW-0010.json",
+              "reports/findings/reviews/RVW-0011.json",
+              "analysis/media-comparison/visual-inventory-2026-12-25/final-milestone-review.json"
+            ],
+            "result": "Actual separate extraction and current final milestone reviews preserve row-level corrections and honest limits"
+          }
+        ],
+        "created_at": "2026-12-25T14:39:20.407725+00:00",
+        "current_milestone": "Evidence-linked visual still inventory",
+        "current_question": "Which directly visible observations and text can be verified in every selected WGN and restored WTTW still?",
+        "deferred_branches": [
+          "RF mechanism/site/power pending dated architecture and qualified review"
+        ],
+        "disagreements": [
+          "Earlier overlay insertion-history and cropped garment wording was narrowed after separate review"
+        ],
+        "final_handoff": {
+          "access_limit": "Private research state",
+          "alias": "project",
+          "relative_path": "docs/STATUS.md"
+        },
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Qualified selected-file program-return context observation",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Silent inputs cannot support speech transcription",
+          "Restoration/capture history unverified",
+          "Sparse samples omit intermediate frames"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0006",
+        "intended_completion_at": "2026-12-25T17:51:11.546736+00:00",
+        "intended_state": "complete",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected suitable inputs",
+              "New bounded prospective question"
+            ],
+            "output": "Compare mask/eyewear/backdrop features with less-processed WTTW and denser selected frames",
+            "owner": "AI Lead and separate reviewer"
+          },
+          {
+            "dependencies": [
+              "Audio-bearing suitable sources",
+              "Preferred words withheld",
+              "TASK-0007"
+            ],
+            "output": "Actual time-coded speech and blind second transcription if words are used",
+            "owner": "Owner with unprimed listener and AI assistance"
+          },
+          {
+            "dependencies": [
+              "Verified diagnostic visual features",
+              "TASK-0012"
+            ],
+            "output": "Bounded mask/product availability check against dated primary catalogs/ads/packaging",
+            "owner": "AI Lead and analyst"
+          }
+        ],
+        "reopening_condition": "Audio, less-processed WTTW copy, denser samples or product primary evidence may refine the inventory",
+        "reserved_receipt_id": "BAK-0015",
+        "revision": 4,
+        "schema_version": 1,
+        "started_at": "2026-12-25T14:39:20.407742+00:00",
+        "stopping_condition": "Review all78 selected stills; publish traceable observations with separate checking; close exact final backup",
+        "unknowns": {},
+        "waits": [
+          "T067 actual audio and unprimed listener",
+          "T068 completedT07 and dated primary reference evidence",
+          "Optional owner-only unsent records request"
+        ]
+      }
+    }
+  ],
+  "reason": "Protect exact final session bytes before completion",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

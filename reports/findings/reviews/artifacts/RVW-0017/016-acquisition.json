@@ -1,0 +1,32 @@
+{
+  "byte_count": 4123689,
+  "completed_at": "2026-12-26T16:45:10.179538+00:00",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Age": "452",
+    "CF-RAY": "a7018de6daa9b46e-ORD",
+    "Cache-Control": "public, max-age=18000",
+    "Connection": "close",
+    "Content-Length": "4123689",
+    "Content-Type": "application/pdf",
+    "Date": "Sat, 26 Dec 2026 16:45:09 GMT",
+    "Server": "cloudflare",
+    "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+    "Vary": "accept-encoding",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cf-cache-status": "HIT",
+    "content-disposition": "attachment; filename=\"Max Headroom Incident on November 22- 1987 -Final.pdf\"",
+    "expires": "Sat, 26 Dec 2026 21:45:09 GMT",
+    "last-modified": "Sat, 26 Dec 2026 16:45:09 GMT",
+    "set-cookie": "_cfuvid=Gm6Lq6KgW.EHF6pfnGOvKkgi0A1S0uo8sAQcb7QYYOk-1798303509.5756822-1.0.1.1-QTbfdwS97LG0cdtZMLdiwoFgCYB2y.5diw99YMGvnx8; HttpOnly; SameSite=None; Secure; Path=/; Domain=fbi.gov",
+    "x-frame-options": "SAMEORIGIN"
+  },
+  "requested_url": "https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+  "resolved_url": "https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+  "sha256": "4536541929f6e486b6858cdeacd92486376c6de6272c4ede69acad16726b99a2",
+  "started_at": "2026-12-26T16:45:09.418564+00:00",
+  "status": 200
+}

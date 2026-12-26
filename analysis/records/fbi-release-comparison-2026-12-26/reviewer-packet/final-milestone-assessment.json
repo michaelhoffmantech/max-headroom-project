@@ -1,0 +1,260 @@
+{
+  "author_identity": "/root",
+  "author_type": "AI Lead Investigator",
+  "basis": {
+    "basis_files": 182,
+    "byte_count": 105007,
+    "document_files": 1,
+    "manifest_path": "analysis/records/fbi-release-comparison-2026-12-26/final-review-basis.json",
+    "mismatches": [],
+    "records_verified": 323,
+    "sha256": "750a293b5fc08f0ce53dcec5bdf477094d54a83629a0fe31947bef5050ae0bdb",
+    "total_files_verified": 183,
+    "verification_output": {
+      "byte_count": 608,
+      "path": "work/investigators/reviewing_investigator/fbi-release-comparison-2026-12-26/final-basis-verification.json",
+      "sha256": "9cde0b9683536295581b9e2c23a7f692f587f59ae14566897c0bf62693241372"
+    }
+  },
+  "blocking_errors": [],
+  "content_checks": [
+    {
+      "item": "FND-0001 and prior78still inventory",
+      "result": "Preserved as bounded prior results. No new historical duration, product/material identification, capture authentication or mechanism finding. Actual earlier frame/media work relies on retained prior reviews."
+    },
+    {
+      "item": "T067/T068 and TASK7/8",
+      "result": "Current source records remain administratively closed with original scope unperformed. Dependency/reopening conditions preserved; published transcripts remain attributed leads."
+    },
+    {
+      "item": "FBI comparison limits",
+      "result": "Different1759592-000 and1612675-000 request contexts, unidentified excludedPage3, clipped landscape margins, no global redaction equivalence, absent July20letter/Q1/prints, unknown posting/custody/scan lineage all remain explicit."
+    },
+    {
+      "item": "Actual separate review IDs",
+      "result": "RVW0013/14/15 extraction targets CLM26/27/28r2; RVW0016 finding target FND2r2. Records accurately identify /root/fbi_release_review and independent pre-draft images followed by exposed fixed-target review."
+    },
+    {
+      "item": "CYC-0003 correction",
+      "result": "Retired blocked attempt retains erroneous self-dependency, no analysis_started timestamp/content test, inherited retrieval and explicit correction. CYC4 frozen after acquisition before content inspection; no false prospective-search claim."
+    },
+    {
+      "changed_fields": {
+        "revision": {
+          "previous": 3,
+          "proposed": 4
+        },
+        "state": {
+          "previous": "tested",
+          "proposed": "reviewed"
+        }
+      },
+      "item": "CYC-0004 r4 administrative transition",
+      "result": "CHG0090 previous/proposed actual payload differs solely in revision3to4 and state testedto reviewed. RVW0016 reviewed_basis matches current CYC4r4 exact hash. No substantive re-review needed for administrative transition."
+    },
+    {
+      "item": "TASK13 / SES8",
+      "result": "Task comparison outcome and reviewed records preserved; SES8 is active, final_handoff/receipt/closure unset. Handoff explicitly requires final protection and mirrored closure before effective completion."
+    },
+    {
+      "item": "Next actions and access controls",
+      "result": "Three owned next actions/dependencies, stop/reopen conditions, same-Cdrive failure domain and owner-only outreach/spending/publication preserved."
+    }
+  ],
+  "corrections": [],
+  "decision": "continue",
+  "nonblocking_limits": [
+    "Older checkpoint paragraphs remain dated historical scope and current owner override supersedes original waits; no new performance implied.",
+    "Supplementary reproduction-check read as Lead computational result, not independently rerun or source authentication.",
+    "Final backup, receipt exact-byte validation, mirrored control closure and delivery gate remain Lead follow-through; this review does not certify them.",
+    "Same separate reviewer instance handled extraction/finding and milestone checks; these are distinct review scopes, not multiple independent historical corroborators."
+  ],
+  "preferred_theory_exposure": "Full current preferred narrative/claims and prior own review shown; not blind. This instance already independently inspected all16native PDFpage images before original Lead draft and froze observations. No audio or old video analysis performed.",
+  "questions_answers": [
+    {
+      "answer": "No; state/revision only.",
+      "basis": "Actual CHG0090 previous/proposed payload and RVW0016 reviewed_basis inspected.",
+      "question": "Does RVW0016 current cycle basis change substantive reviewed content?",
+      "status": "resolved"
+    }
+  ],
+  "record_checks": {
+    "CLM-0026": {
+      "revision": 2,
+      "sha256": "39b7c30d295e57949c77da706677b729753f3a8751b2318c62464cb1e53f2583"
+    },
+    "CLM-0027": {
+      "revision": 2,
+      "sha256": "61b0282cd355db6ebbaf6f150c80dce1d9b54de6b4b622d8a2fc482f5644120f"
+    },
+    "CLM-0028": {
+      "revision": 2,
+      "sha256": "6bb916a7da3772542359756d23eb9dfa0562c4e840bdae2d9ed9aff8565519bb"
+    },
+    "CYC-0003": {
+      "revision": 3,
+      "sha256": "582cdaad51a0d6e0ed1053b2cf89e00cfaa4199d14586e9f919663a64911a55f"
+    },
+    "CYC-0004": {
+      "revision": 4,
+      "sha256": "bafe98c1537e107a7bc841da7541285b3d3153bc959d76f6134cb03096c2826a"
+    },
+    "FND-0001": {
+      "revision": 2,
+      "sha256": "c75f5d24d5d697b4a7569edab55686bd8342aa90836974053320e0211138a453"
+    },
+    "FND-0002": {
+      "revision": 2,
+      "sha256": "ef7868181a6def3f4ea8665fcefbeb2f6a7fb8b5b91c8aaa143de8ddbff6fb34"
+    },
+    "RVW-0013": {
+      "revision": 1,
+      "sha256": "004624e8d17a2997d61cc7af12d5c7183313e1638cc1c173504ea5f5396f9102"
+    },
+    "RVW-0014": {
+      "revision": 1,
+      "sha256": "2b753fa18a103da19ad5c1e059ba69a23f3c32ae8b13d144784d452bbaedc3ce"
+    },
+    "RVW-0015": {
+      "revision": 1,
+      "sha256": "45cece8d8ade7452b2fa4165da1c887de2603a942a2f60fa4c0d3520828917ec"
+    },
+    "RVW-0016": {
+      "revision": 1,
+      "sha256": "9425c339f069d45e9d188db304ac3466bfd6c288ec7197abb65f4f673f8a296c"
+    },
+    "SES-0008": {
+      "revision": 2,
+      "sha256": "da4c8b6070f222494ee998897d28658ab83b7c7b003522a1b0bfa9ca05e7e2ac"
+    },
+    "SRC-0018": {
+      "revision": 3,
+      "sha256": "268032aca1ada86cfc339b96f27e1dd2c270f91076bf8465feea062d56e4a2af"
+    },
+    "SRC-0019": {
+      "revision": 3,
+      "sha256": "d5edacc3e077c33e6c9c202de33fc280ea83947760169827c4132f8ec5eb3af7"
+    },
+    "SRC-0031": {
+      "revision": 5,
+      "sha256": "79830e22727aa7b71758f4927d868f7bda50d5cefa6585d8bf83d5391b195e2b"
+    },
+    "TASK-0007": {
+      "revision": 4,
+      "sha256": "a9b05b0eacff6d865344a1e829dee7beb21963cfde37d8d0264f014440ea4c00"
+    },
+    "TASK-0008": {
+      "revision": 3,
+      "sha256": "ad56b073f6144380ec139e90f18c015316fbceb0a7c4df4ab95d94a53b53daa2"
+    },
+    "TASK-0013": {
+      "revision": 2,
+      "sha256": "5f26b401656df966dc51436ed4c2f996cad39207de49e03e7cab60d84ee7fff6"
+    }
+  },
+  "records_validation": {
+    "blockers": [],
+    "checks": [
+      {
+        "name": "records",
+        "result": "pass"
+      }
+    ],
+    "command": "python tools/dossier.py --format json validate --gate records --verify-files",
+    "errors": [],
+    "exit_code": 0,
+    "finding_states": {
+      "FND-0001": "shareable_for_selected_reviewers",
+      "FND-0002": "shareable_for_selected_reviewers"
+    },
+    "known_records_context_gaps": 8,
+    "output_scope": "Observed completed tool result; full stdout was UI-truncated. This summary does not claim a separate retained complete raw validator output.",
+    "readiness": "ready",
+    "status": "ok"
+  },
+  "review_type": "scoped_milestone",
+  "reviewed_at": "2026-12-26T16:55:48.749860+00:00",
+  "reviewer_identity": "/root/fbi_release_review",
+  "reviewer_instance": "/root/fbi_release_review",
+  "reviewer_type": "separate AI generalist Reviewing Investigator",
+  "scope": "Current December26 appended milestone and handoff sections; exact fixed current record/file integrity; new review chain and administrative cycle transition. Older research content retains prior review basis and is not freshly reauthenticated or reperformed.",
+  "specialist_needs": "No specialist needed for this bounded handoff review. Agency/archival records for completeness/custody and qualified historical broadcast review for mechanism questions remain future dependencies.",
+  "supported_decision": "Continue to Lead final protection and closure. No source/claim/narrative revision is required by this scoped milestone review.",
+  "target": {
+    "byte_count": 19611,
+    "file": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "project",
+      "relative_path": "reports/milestones/delivery-review.md"
+    },
+    "sha256": "2c6f636fc04c17e75c4e48b874eabb3aaf43ad0df4f122b28471bc39f369c91b"
+  },
+  "text_inspected": [
+    {
+      "byte_count": 5468,
+      "path": "docs/STATUS.md",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "20e2e646532919b7f91fff4c941d6f04321f4852a54f548694990ba7e11f06f7"
+    },
+    {
+      "byte_count": 35010,
+      "path": "INVESTIGATION_PLAN.md",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "38916dbbf17dc3d656357e35cb9ae8045e869e99203b0cbb7c31249660c840dd"
+    },
+    {
+      "byte_count": 13331,
+      "path": "docs/DECISIONS.md",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "0eb919e1d5f36678e43b2b990b2e467e96878d8614de79044fa6a32d45521c8d"
+    },
+    {
+      "byte_count": 8706,
+      "path": "reports/records/inventory.md",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "85bd2e03a5faa00655cf17bd11981012cdfc8c32c0b702733fd5f1cd4aaa4ce5"
+    },
+    {
+      "byte_count": 5187,
+      "path": "reports/milestones/workstreams.md",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "3498c6f9f65a604613c3974876c3764281638f32a5f18c88d86cdb08fb043bf8"
+    },
+    {
+      "byte_count": 19611,
+      "path": "reports/milestones/delivery-review.md",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "2c6f636fc04c17e75c4e48b874eabb3aaf43ad0df4f122b28471bc39f369c91b"
+    },
+    {
+      "byte_count": 9216,
+      "path": "reports/records/fbi-release-comparison-2026-12-26.md",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "d454c0ef3e53061c9e6e77b5f8145c7c6c6c272bf13ca0eb8963ffc24ddccf43"
+    },
+    {
+      "byte_count": 18031,
+      "path": "analysis/records/fbi-release-comparison-2026-12-26/reviewer-packet/assessment.json",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "3d19f1df54624280c7377bdac629ec5a272fbd1dc5088ac6d69521c0fcd6826a"
+    },
+    {
+      "byte_count": 12647,
+      "path": "analysis/records/fbi-release-comparison-2026-12-26/analyst-packet/packet.md",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "972cbc3cdda2d1a94fe667d8769097e27dfbe78eb4d0938d25cbd367cae0ea6d"
+    },
+    {
+      "byte_count": 95716,
+      "path": "evidence/metadata/changes/CHG-0090.json",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "18713cc2db942345fbf028d965b93655bebd24ae5318d6e04e5c4491af46a052"
+    },
+    {
+      "byte_count": 1903,
+      "path": "analysis/records/fbi-release-comparison-2026-12-26/reproduction-check.json",
+      "scope": "Current relevant text/metadata read; older unchanged source content not freshly content-reviewed",
+      "sha256": "f122542595bc236fd800299df632b3e4b35de4d356601c170128c98c0765e99c"
+    }
+  ]
+}

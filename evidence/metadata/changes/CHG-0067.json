@@ -1,0 +1,228 @@
+{
+  "actor": "research_assistant",
+  "created_at": "2026-12-25T14:39:43.366544+00:00",
+  "id": "CHG-0067",
+  "intended_final_file_manifest": {
+    "analysis/cycles/CYC-0002.json": {
+      "byte_count": 4597,
+      "sha256": "1b03f3b576fadbffcabcbbd7bb960ea6e6307fdcd57124cb27c9ad946fd76aee"
+    }
+  },
+  "operations": [
+    {
+      "entity_type": "cycles",
+      "previous": {
+        "actor": "research_assistant",
+        "alternatives": [
+          "Repeated visible features support limited descriptive observations",
+          "Apparent details are ambiguous, frame-specific or processing-dependent and cannot support identification"
+        ],
+        "analysis_started_at": null,
+        "created_at": "2026-12-25T14:39:42.017380+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0004"
+          }
+        ],
+        "evidence_needs": [
+          "All78 existing trial stills, exact manifests and protected video-only inputs",
+          "Existing dossier analyses as context only; no new product-history claims"
+        ],
+        "expected_output": "78-row reviewed visual inventory and report; task coverage and explicit unperformed audio/culture work",
+        "finding_ids": [],
+        "frozen_at": "2026-12-25T14:39:42.337818+00:00",
+        "frozen_plan_sha256": "7c76f4f0c089a97c93242bd99ae991259b62ab23f03fd8f814750e3e4f498f9c",
+        "hidden_assumptions": [
+          "Decoded appearance may differ from original physical object"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0002",
+        "input_assets": [
+          {
+            "id": "AST-0033",
+            "revision": 1
+          },
+          {
+            "id": "AST-0034",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior trial extraction/contact sheets already seen; this plan prospectively bounds new systematic per-frame review, not earlier acquisition"
+        ],
+        "method": null,
+        "necessary_conditions": [
+          "Exact frame/source identity and integrity",
+          "Actual image inspection plus separate review for each row"
+        ],
+        "plan": {
+          "alternatives": [
+            "Repeated visible features support limited descriptive observations",
+            "Apparent details are ambiguous, frame-specific or processing-dependent and cannot support identification"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0004"
+            }
+          ],
+          "evidence_needs": [
+            "All78 existing trial stills, exact manifests and protected video-only inputs",
+            "Existing dossier analyses as context only; no new product-history claims"
+          ],
+          "expected_output": "78-row reviewed visual inventory and report; task coverage and explicit unperformed audio/culture work",
+          "necessary_conditions": [
+            "Exact frame/source identity and integrity",
+            "Actual image inspection plus separate review for each row"
+          ],
+          "predictions": [
+            "Clear features recur in more than one selected view; single-frame/blurred readings remain qualified",
+            "Visible overlays can be distinguished from scene content; silent frames cannot establish speech",
+            "Restored appearance alone does not identify original materials, products, people or locations"
+          ],
+          "question": "Which directly visible text and object features are supportable in each selected WGN/WTTW still, and which remain indeterminate?",
+          "timebox": "One session; analysts60minutes each and independent review; stop on unavailable image or unsupported reading"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Clear features recur in more than one selected view; single-frame/blurred readings remain qualified",
+          "Visible overlays can be distinguished from scene content; silent frames cannot establish speech",
+          "Restored appearance alone does not identify original materials, products, people or locations"
+        ],
+        "question": "Which directly visible text and object features are supportable in each selected WGN/WTTW still, and which remain indeterminate?",
+        "reopening_condition": "New audio/copy/frame/primary product evidence",
+        "result": null,
+        "reversal_evidence": [
+          "Less-processed or denser frames contradict a reading"
+        ],
+        "revision": 1,
+        "schema_version": 1,
+        "search_ids": [],
+        "source_dependence": "Different hosted files do not establish independent capture lineages",
+        "state": "planned",
+        "stopping_condition": "All78 frames accounted with checked or unresolved decisions",
+        "strongest_alternative": "Similar-looking features may be restoration, copying or sampling artefacts",
+        "timebox": "One session; analysts60minutes each and independent review; stop on unavailable image or unsupported reading",
+        "unknowns": {
+          "analysis_started_at": "Not yet established; do not infer.",
+          "method": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      },
+      "proposed": {
+        "actor": "research_assistant",
+        "alternatives": [
+          "Repeated visible features support limited descriptive observations",
+          "Apparent details are ambiguous, frame-specific or processing-dependent and cannot support identification"
+        ],
+        "analysis_input_manifest": [
+          {
+            "id": "AST-0033",
+            "revision": 1,
+            "sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441"
+          },
+          {
+            "id": "AST-0034",
+            "revision": 1,
+            "sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42"
+          }
+        ],
+        "analysis_started_at": "2026-12-25T14:39:43.308493+00:00",
+        "analysis_tool_manifest": [],
+        "created_at": "2026-12-25T14:39:42.017380+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0004"
+          }
+        ],
+        "evidence_needs": [
+          "All78 existing trial stills, exact manifests and protected video-only inputs",
+          "Existing dossier analyses as context only; no new product-history claims"
+        ],
+        "expected_output": "78-row reviewed visual inventory and report; task coverage and explicit unperformed audio/culture work",
+        "finding_ids": [],
+        "frozen_at": "2026-12-25T14:39:42.337818+00:00",
+        "frozen_plan_sha256": "7c76f4f0c089a97c93242bd99ae991259b62ab23f03fd8f814750e3e4f498f9c",
+        "hidden_assumptions": [
+          "Decoded appearance may differ from original physical object"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0002",
+        "input_assets": [
+          {
+            "id": "AST-0033",
+            "revision": 1
+          },
+          {
+            "id": "AST-0034",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior trial extraction/contact sheets already seen; this plan prospectively bounds new systematic per-frame review, not earlier acquisition"
+        ],
+        "method": null,
+        "necessary_conditions": [
+          "Exact frame/source identity and integrity",
+          "Actual image inspection plus separate review for each row"
+        ],
+        "plan": {
+          "alternatives": [
+            "Repeated visible features support limited descriptive observations",
+            "Apparent details are ambiguous, frame-specific or processing-dependent and cannot support identification"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0004"
+            }
+          ],
+          "evidence_needs": [
+            "All78 existing trial stills, exact manifests and protected video-only inputs",
+            "Existing dossier analyses as context only; no new product-history claims"
+          ],
+          "expected_output": "78-row reviewed visual inventory and report; task coverage and explicit unperformed audio/culture work",
+          "necessary_conditions": [
+            "Exact frame/source identity and integrity",
+            "Actual image inspection plus separate review for each row"
+          ],
+          "predictions": [
+            "Clear features recur in more than one selected view; single-frame/blurred readings remain qualified",
+            "Visible overlays can be distinguished from scene content; silent frames cannot establish speech",
+            "Restored appearance alone does not identify original materials, products, people or locations"
+          ],
+          "question": "Which directly visible text and object features are supportable in each selected WGN/WTTW still, and which remain indeterminate?",
+          "timebox": "One session; analysts60minutes each and independent review; stop on unavailable image or unsupported reading"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Clear features recur in more than one selected view; single-frame/blurred readings remain qualified",
+          "Visible overlays can be distinguished from scene content; silent frames cannot establish speech",
+          "Restored appearance alone does not identify original materials, products, people or locations"
+        ],
+        "question": "Which directly visible text and object features are supportable in each selected WGN/WTTW still, and which remain indeterminate?",
+        "reopening_condition": "New audio/copy/frame/primary product evidence",
+        "result": null,
+        "reversal_evidence": [
+          "Less-processed or denser frames contradict a reading"
+        ],
+        "revision": 2,
+        "schema_version": 1,
+        "search_ids": [],
+        "source_dependence": "Different hosted files do not establish independent capture lineages",
+        "state": "active",
+        "stopping_condition": "All78 frames accounted with checked or unresolved decisions",
+        "strongest_alternative": "Similar-looking features may be restoration, copying or sampling artefacts",
+        "timebox": "One session; analysts60minutes each and independent review; stop on unavailable image or unsupported reading",
+        "unknowns": {
+          "method": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      }
+    }
+  ],
+  "reason": "Verify protected inputs and record actual analysis start",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

@@ -1,0 +1,810 @@
+{
+  "created_at": "2026-12-26T16:45:54.981682+00:00",
+  "items": [
+    {
+      "asset_id": "AST-0114",
+      "input": {
+        "access_limit": "Owner and selected reviewers; no external publication",
+        "alias": "primary_evidence",
+        "relative_path": "AST-0114/fbi-vault-max-headroom.pdf"
+      },
+      "input_sha256": "4536541929f6e486b6858cdeacd92486376c6de6272c4ede69acad16726b99a2",
+      "page_count": 6,
+      "pages": [
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-1-embedded-text.txt",
+          "images": [
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "10501cabe80d828acfb1334d874c32a848f060bdc8de7451c4563d43e1950a3f",
+              "width": 3300,
+              "xref": 44
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "743bced6f776f4ae5119fff14e50422b45de6264d19d9651a6c5fdd94d3c74b9",
+              "width": 3300,
+              "xref": 45
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "5a8f55335b0ba1a0e018b5aa75beb692666a0af374cb4a0af2b9a4ae56c85bed",
+              "width": 3300,
+              "xref": 46
+            },
+            {
+              "extension": "jpeg",
+              "height": 50,
+              "image_bytes_sha256": "e7b26f6f264dcd6f27205868c525d5cbcc3a5f08b9e756ad1edc92aa64dc5907",
+              "width": 3300,
+              "xref": 47
+            }
+          ],
+          "number": 1,
+          "pixel_sha256": "4db4f2521b1ff50948e077b16655cf34ceb08b5e49aef56adc5bfd50620837a0",
+          "pixel_size": [
+            1360,
+            1760
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-1.png",
+          "render_hash": {
+            "byte_count": 63674,
+            "sha256": "2f229ecdd2103eda0d6d28f6974c8fa76574feaa48de8c8d77063717dcdd62e2"
+          },
+          "rotation": 90
+        },
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-2-embedded-text.txt",
+          "images": [
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "6f7c803de270329acd9cb44911728a7d658aa1583f49ed1d23ab9ab8cfb1eac8",
+              "width": 3320,
+              "xref": 3
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "79d9143a4bcc05dc4a26d0e27a79e08f38128291f5cd06992e5a8554529853cc",
+              "width": 3320,
+              "xref": 4
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "9cc534ddff57a14177663a5390ac107ac57f5b08b7cd96bb3468ae7be5ecccd9",
+              "width": 3320,
+              "xref": 5
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "01fb6b59d5c8eaa90873b9e639c364a4889feae6d6964afc4b32df62ef20cc1d",
+              "width": 3320,
+              "xref": 6
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "d97910e0f004b68013c8a011b75f1bdee78ba42a5dcbb4fdd42301c76673f408",
+              "width": 3320,
+              "xref": 7
+            },
+            {
+              "extension": "jpeg",
+              "height": 56,
+              "image_bytes_sha256": "71b22d70c1f1886c7b30b04fa673149720bf92eee0665b8161025f2ac2dce781",
+              "width": 3320,
+              "xref": 8
+            }
+          ],
+          "number": 2,
+          "pixel_sha256": "74b67d063956ed181ed66ec4c1c22a70ee1726a9ac58958f21bccdd6cb966d1c",
+          "pixel_size": [
+            1360,
+            1760
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-2.png",
+          "render_hash": {
+            "byte_count": 205125,
+            "sha256": "1429bde86854be49a67fe9404b8b2bc80344b6f2b0142f782ce82d9d56f8ce3e"
+          },
+          "rotation": 90
+        },
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-3-embedded-text.txt",
+          "images": [
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "4bfc4db23d9049ab394fa4add76261056b9f441c7b133f4c015f480010b4f130",
+              "width": 3324,
+              "xref": 11
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "c564f2d4374b69b969288644f3d606ed39a2018c385deb7d8e8cfc3fea72941b",
+              "width": 3324,
+              "xref": 12
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "f1c01bca2b3d1153b4e2fc76a3e3c5b6519817f5e38399b7ac5e11e804259e89",
+              "width": 3324,
+              "xref": 13
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "0ccd56a95c150a25c723da4d47c2f77671ef1308c084ede6053caef7ad8a1db7",
+              "width": 3324,
+              "xref": 14
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "cd97964d9201596f30d8f1ff4caf0bfaf71b22cecaee93db6ad466e71f94c98c",
+              "width": 3324,
+              "xref": 15
+            },
+            {
+              "extension": "jpeg",
+              "height": 56,
+              "image_bytes_sha256": "0b7c177a00d77520a8a0770b2d32f5cf28889fbb0d2f51a5edb38d1a5a10431c",
+              "width": 3324,
+              "xref": 16
+            }
+          ],
+          "number": 3,
+          "pixel_sha256": "99a1793781a66206a7a80b225ff9130c7217e1ac2a949ce8fcd9d5e55e0e8bd9",
+          "pixel_size": [
+            1360,
+            1760
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-3.png",
+          "render_hash": {
+            "byte_count": 577915,
+            "sha256": "6923f173583bd603540a0c8cd5a4988b045dce76adf88f9c9989aa36750eeb27"
+          },
+          "rotation": 90
+        },
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-4-embedded-text.txt",
+          "images": [
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "eb857faa44c6a7719bf5d13f3b19ff708a813f338ed1ed2bf202ee17d6db2ccb",
+              "width": 3304,
+              "xref": 19
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "2cb22aa9df74b6cc1a6efb63a2a97704a84dd823b57a29a1217891502eb9a0eb",
+              "width": 3304,
+              "xref": 20
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "316ce444d5104022f6a29ce3718a11dfe866275f30d8ea520189dfd666ee8e22",
+              "width": 3304,
+              "xref": 21
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "e34f77d731f0da678f79ecda3e8f253dcefb3dac3f7498e93dd2b7517246ddbe",
+              "width": 3304,
+              "xref": 22
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "a551fa72c62f0007e1d6bab2f5aa3bb7d1acbd1e14c9d017672a5f906137ec32",
+              "width": 3304,
+              "xref": 23
+            },
+            {
+              "extension": "jpeg",
+              "height": 55,
+              "image_bytes_sha256": "5454178c24140aee7e6bb223a556f23b6a795d8a317d2a963ac6f73451bc71fb",
+              "width": 3304,
+              "xref": 24
+            }
+          ],
+          "number": 4,
+          "pixel_sha256": "2cd94c731f53b222e3ed9aeba1c9c3368afca4eb69b6bc3108fefa980506fef7",
+          "pixel_size": [
+            1360,
+            1760
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-4.png",
+          "render_hash": {
+            "byte_count": 647818,
+            "sha256": "10d38156528923a8f6f336c38d49471dfcbede41655c41291ecb415c36cb0b46"
+          },
+          "rotation": 90
+        },
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-5-embedded-text.txt",
+          "images": [
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "8a61f67aac5d67a65f85a048e2e77d5980cb4fcc73f15c3ab67a6be20eaeccd1",
+              "width": 2551,
+              "xref": 27
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "6feb331609ad317d236034d31e87c01a5c44635b0e0fd1f622af232b4d3a0936",
+              "width": 2551,
+              "xref": 28
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "21a7d0ad5e2bba11027242fb518bfa987796e59b74ced958462c9a4bfa0b6f2a",
+              "width": 2551,
+              "xref": 29
+            },
+            {
+              "extension": "jpeg",
+              "height": 177,
+              "image_bytes_sha256": "693ed78365fd8a65e8a24e7e2438f9c3e3f1664def2d83397e9ebfab6e1d574f",
+              "width": 2551,
+              "xref": 30
+            }
+          ],
+          "number": 5,
+          "pixel_sha256": "d8ed3fca441325388c9737cb35f366a7f53d3e9044ea1588e44dbb2c6b9be12e",
+          "pixel_size": [
+            1760,
+            1360
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            792.0,
+            612.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-5.png",
+          "render_hash": {
+            "byte_count": 591707,
+            "sha256": "9dfefda0cbc7daf8fdc621b6710a0ba6c634516745baa35517cc1bdd2928306b"
+          },
+          "rotation": 0
+        },
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-6-embedded-text.txt",
+          "images": [
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "073d8ddd524322069d4624b598694f2af8c53b33e66c2bce94734ac99504f156",
+              "width": 2552,
+              "xref": 33
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "de2ec8e35a988c4c02fe8b6b7809f3512c1340e210707e4a3f89747a43d32496",
+              "width": 2552,
+              "xref": 34
+            },
+            {
+              "extension": "jpeg",
+              "height": 500,
+              "image_bytes_sha256": "015f2f277246ed9b1effe65e64d6011e9c910000ff3763b1cc552acdeaa5313d",
+              "width": 2552,
+              "xref": 35
+            },
+            {
+              "extension": "jpeg",
+              "height": 179,
+              "image_bytes_sha256": "7ea563a327a41eaf84db80f648198f4fd15ddeb44a7aff5f1bfb8af6796be77e",
+              "width": 2552,
+              "xref": 36
+            }
+          ],
+          "number": 6,
+          "pixel_sha256": "980e2d363a0a8403908cbe9dcd682aa5752ac3024417758e5af2e9ebfb08998c",
+          "pixel_size": [
+            1760,
+            1360
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            792.0,
+            612.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-6.png",
+          "render_hash": {
+            "byte_count": 748732,
+            "sha256": "704a3545abf21ff2e3462475a04c8c214c5bda99f956d8b46c767ac2c76a5bb4"
+          },
+          "rotation": 0
+        }
+      ],
+      "pdf_metadata": {
+        "author": "",
+        "creationDate": "",
+        "creator": "",
+        "encryption": null,
+        "format": "PDF 1.6",
+        "keywords": "",
+        "modDate": "",
+        "producer": "",
+        "subject": "",
+        "title": "",
+        "trapped": ""
+      }
+    },
+    {
+      "asset_id": "AST-0011",
+      "input": {
+        "access_limit": "Private owner/selected-reviewer research; no public publication",
+        "alias": "primary_evidence",
+        "relative_path": "AST-0011/muckrock-lab-report.pdf"
+      },
+      "input_sha256": "5a38af2d759f2a2f927de8fbef71f3ce049f7c4a372f065da21e00f59e919e69",
+      "page_count": 5,
+      "pages": [
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-1-embedded-text.txt",
+          "images": [
+            {
+              "extension": "png",
+              "height": 3320,
+              "image_bytes_sha256": "3cbcdd4c681f219a87b0516d80563902adcf36fd8568b863714efaf0c6e61580",
+              "width": 2556,
+              "xref": 7
+            }
+          ],
+          "number": 1,
+          "pixel_sha256": "1ab570a2c8d074bef710f5bef391febcb17865d488e47b23353bf126f94f5bd3",
+          "pixel_size": [
+            1365,
+            1772
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            614.0,
+            797.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-1.png",
+          "render_hash": {
+            "byte_count": 148462,
+            "sha256": "e2647604c3285008f61702d779317de6728297a764ec8b2ed57fc128f264a15d"
+          },
+          "rotation": 0
+        },
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-2-embedded-text.txt",
+          "images": [
+            {
+              "extension": "png",
+              "height": 3324,
+              "image_bytes_sha256": "f0c6545e06a0e88831e214e8ac288d0118c2af8a4274e8ec971168eb8c814723",
+              "width": 2556,
+              "xref": 14
+            }
+          ],
+          "number": 2,
+          "pixel_sha256": "5532a7e2cb7d1f597ff1995198dffb321477e6af40dfe4a687cdb6e9ac84772f",
+          "pixel_size": [
+            1365,
+            1774
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            614.0,
+            798.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-2.png",
+          "render_hash": {
+            "byte_count": 413741,
+            "sha256": "1565fb013601fd8380a0a2903dbe7e157410c2ed5bb7625c635b9bbec6420ca9"
+          },
+          "rotation": 0
+        },
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-3-embedded-text.txt",
+          "images": [
+            {
+              "extension": "png",
+              "height": 1679,
+              "image_bytes_sha256": "c7a1604b286e455d74627daa1e4a541183d623eff52f39cfa061b568354d885a",
+              "width": 2552,
+              "xref": 21
+            }
+          ],
+          "number": 3,
+          "pixel_sha256": "df459daac13636a18226643190d1fbf48b83dcf078d9fb0dcc1ef34fd503d353",
+          "pixel_size": [
+            1363,
+            896
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            613.0,
+            403.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-3.png",
+          "render_hash": {
+            "byte_count": 307504,
+            "sha256": "3fae691e9a1f5ab808b85f08175896048c40fcdc60970307759e1dde7036775d"
+          },
+          "rotation": 0
+        },
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-4-embedded-text.txt",
+          "images": [
+            {
+              "extension": "png",
+              "height": 1677,
+              "image_bytes_sha256": "f5d2db34c1fbf9a9111eb7f1ebce9e8a95d313713ede3ae461ee31b5dba2cddb",
+              "width": 2551,
+              "xref": 28
+            }
+          ],
+          "number": 4,
+          "pixel_sha256": "79a7cb2834ed1d2ebf34e0f50d9e527c442837e916be4a0270df3f58b78fe080",
+          "pixel_size": [
+            1363,
+            896
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            613.0,
+            403.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-4.png",
+          "render_hash": {
+            "byte_count": 232629,
+            "sha256": "2ca728985c5f8f89f4ff723d4952f6ab7ac1346229d3c0fc67b1a528c049c7a4"
+          },
+          "rotation": 0
+        },
+        {
+          "embedded_text_characters": 0,
+          "embedded_text_hash": {
+            "byte_count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-5-embedded-text.txt",
+          "images": [
+            {
+              "extension": "png",
+              "height": 3304,
+              "image_bytes_sha256": "acb462f49e09e12c81ed87c22492a892f9a2499e82815e718bc4b0faba706fc2",
+              "width": 2555,
+              "xref": 35
+            }
+          ],
+          "number": 5,
+          "pixel_sha256": "02f7ff85769910ddea37bdcada40f5f99206e089591c2ff57dee0e84e7168ad4",
+          "pixel_size": [
+            1365,
+            1763
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            614.0,
+            793.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-5.png",
+          "render_hash": {
+            "byte_count": 478993,
+            "sha256": "8d4b591e7ecaf5a7237db8e31931d801c8b639d3110868517e6515d806f2791c"
+          },
+          "rotation": 0
+        }
+      ],
+      "pdf_metadata": {
+        "author": "",
+        "creationDate": "",
+        "creator": "",
+        "encryption": null,
+        "format": "PDF 1.2",
+        "keywords": "",
+        "modDate": "",
+        "producer": " ",
+        "subject": "",
+        "title": "",
+        "trapped": ""
+      }
+    },
+    {
+      "asset_id": "AST-0012",
+      "input": {
+        "access_limit": "Private owner/selected-reviewer research; no public publication",
+        "alias": "primary_evidence",
+        "relative_path": "AST-0012/muckrock-release-letter.pdf"
+      },
+      "input_sha256": "8c3c6819455674a63fd1af2371d263c1b5cd23f984596eb6d94b49fb833b9f72",
+      "page_count": 5,
+      "pages": [
+        {
+          "embedded_text_characters": 2849,
+          "embedded_text_hash": {
+            "byte_count": 2913,
+            "sha256": "3fa2b4916b2297c68d1b6280e66bb309643ff095886c8edf1557328227b73fa4"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-1-embedded-text.txt",
+          "images": [
+            {
+              "extension": "png",
+              "height": 193,
+              "image_bytes_sha256": "114ef2e4c03b71a9108456e3e0ed6c63e5857a2ba96ec5eaeb28f1b13643c0b3",
+              "width": 191,
+              "xref": 13
+            },
+            {
+              "extension": "png",
+              "height": 16,
+              "image_bytes_sha256": "94b12b345a15c58308830dfd241bfacc243020c27c5a477b98abc3d0c623d76f",
+              "width": 16,
+              "xref": 16
+            },
+            {
+              "extension": "png",
+              "height": 16,
+              "image_bytes_sha256": "f2b7b9c4ed3721a62beb88ff2f4c50d2136bb025c4faf51c73a81cdcc1a49d24",
+              "width": 16,
+              "xref": 19
+            }
+          ],
+          "number": 1,
+          "pixel_sha256": "baf6f2b785ae549f1e8c6d31d410525a3c6a105ce2f86445e00ec954273336d3",
+          "pixel_size": [
+            1360,
+            1760
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-1.png",
+          "render_hash": {
+            "byte_count": 341972,
+            "sha256": "719b95174e424815c44f870ba92d44c0a31a357e9a785d1d1a8bd7841c6c7685"
+          },
+          "rotation": 0
+        },
+        {
+          "embedded_text_characters": 3684,
+          "embedded_text_hash": {
+            "byte_count": 3785,
+            "sha256": "08b502f8c79a9645ea92cdf684ae2781f42c88f79cbe6fa1273356d01e9b3704"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-2-embedded-text.txt",
+          "images": [
+            {
+              "extension": "png",
+              "height": 16,
+              "image_bytes_sha256": "f2b7b9c4ed3721a62beb88ff2f4c50d2136bb025c4faf51c73a81cdcc1a49d24",
+              "width": 16,
+              "xref": 19
+            }
+          ],
+          "number": 2,
+          "pixel_sha256": "73c3cb2dc50ab34eebb523c25bb99f865c869d0ae25458f8c437eacfb76ab0a8",
+          "pixel_size": [
+            1360,
+            1760
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-2.png",
+          "render_hash": {
+            "byte_count": 333681,
+            "sha256": "66c4de4487a98c3bc49ddeedb8bed37c3db1e864502f8dcc1a31034e9befbb4e"
+          },
+          "rotation": 0
+        },
+        {
+          "embedded_text_characters": 853,
+          "embedded_text_hash": {
+            "byte_count": 891,
+            "sha256": "1a2d2dc9348b061ac43abd99cfe7199d7e45dadf9ab335c999a1190aa32ccef0"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-3-embedded-text.txt",
+          "images": [
+            {
+              "extension": "jpeg",
+              "height": 78,
+              "image_bytes_sha256": "646565ed293bf86c49d69fc75c775b259af1b5b08617caabe450e075f0465e78",
+              "width": 411,
+              "xref": 41
+            }
+          ],
+          "number": 3,
+          "pixel_sha256": "1e131ee92d73c72f79c27726b08647a1e5703d598049a801efe3c500c72b8414",
+          "pixel_size": [
+            1360,
+            1760
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-3.png",
+          "render_hash": {
+            "byte_count": 110209,
+            "sha256": "36353fb48a44fbb85b0ebe3a08b9be9564dc88ace8aec4ab31cf5527f8776dcf"
+          },
+          "rotation": 0
+        },
+        {
+          "embedded_text_characters": 6156,
+          "embedded_text_hash": {
+            "byte_count": 6262,
+            "sha256": "86556bfcdf16266ebf0507faff8e0ed0c09630217c1b3ad9cbf867d14ddcfe33"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-4-embedded-text.txt",
+          "images": [],
+          "number": 4,
+          "pixel_sha256": "a271a9a61ea5e4ce6e049ca98359860ad719152635726915a94e20053f91cf1f",
+          "pixel_size": [
+            1360,
+            1760
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-4.png",
+          "render_hash": {
+            "byte_count": 513453,
+            "sha256": "b722fbe6116672e054b99e7adb74bc313fda5fa68325cf10aa3ff5379b11d03c"
+          },
+          "rotation": 0
+        },
+        {
+          "embedded_text_characters": 4785,
+          "embedded_text_hash": {
+            "byte_count": 4870,
+            "sha256": "2913e5845891f1e7908d2629033f18347707539a8e18a4cc1e0ad334dbab00ae"
+          },
+          "embedded_text_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-5-embedded-text.txt",
+          "images": [],
+          "number": 5,
+          "pixel_sha256": "2b839511dde18c520d0f5426a22cb20fd367a903876f3141fc7a1aee61cf8eeb",
+          "pixel_size": [
+            1360,
+            1760
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "render": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-5.png",
+          "render_hash": {
+            "byte_count": 358370,
+            "sha256": "b2661c0cb7a2276ace2d00139e8c2b9108e928c00037eef8412d3362cbb50365"
+          },
+          "rotation": 0
+        }
+      ],
+      "pdf_metadata": {
+        "author": "",
+        "creationDate": "D:20231213083711-05'00'",
+        "creator": "",
+        "encryption": null,
+        "format": "PDF 1.5",
+        "keywords": "",
+        "modDate": "D:20231213083711-05'00'",
+        "producer": "",
+        "subject": "",
+        "title": "",
+        "trapped": ""
+      }
+    }
+  ],
+  "method": "Mechanical render of every PDF page, 160dpi RGB alpha=False; unchanged originals; no enhancement or OCR",
+  "pymupdf": "2.1",
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "renderer_selection": "Poppler pdftoppm unavailable on PATH; existing local PyMuPDF dependency used"
+}

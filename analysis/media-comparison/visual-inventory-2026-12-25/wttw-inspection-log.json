@@ -1,0 +1,407 @@
+{
+  "author": "/root/wttw_still_analysis",
+  "tool_version": "not exposed",
+  "scope": "Each canonical PNG direct view; timestamps from actual API-call dispatch/return, not duration of visual reasoning",
+  "entries": [
+    {
+      "frame": 1,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0001.png",
+      "started_at": "2026-12-25T14:40:24.146Z",
+      "finished_at": "2026-12-25T14:40:24.574Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 2,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0002.png",
+      "started_at": "2026-12-25T14:40:24.146Z",
+      "finished_at": "2026-12-25T14:40:25.029Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 3,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0003.png",
+      "started_at": "2026-12-25T14:40:24.146Z",
+      "finished_at": "2026-12-25T14:40:25.048Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 4,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0004.png",
+      "started_at": "2026-12-25T14:40:24.146Z",
+      "finished_at": "2026-12-25T14:40:25.050Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 5,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0005.png",
+      "started_at": "2026-12-25T14:40:40.469Z",
+      "finished_at": "2026-12-25T14:40:40.607Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 6,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0006.png",
+      "started_at": "2026-12-25T14:40:40.469Z",
+      "finished_at": "2026-12-25T14:40:40.575Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 7,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0007.png",
+      "started_at": "2026-12-25T14:40:40.470Z",
+      "finished_at": "2026-12-25T14:40:40.585Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 8,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0008.png",
+      "started_at": "2026-12-25T14:40:40.470Z",
+      "finished_at": "2026-12-25T14:40:40.600Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 9,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0009.png",
+      "started_at": "2026-12-25T14:41:17.488Z",
+      "finished_at": "2026-12-25T14:41:17.541Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 10,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0010.png",
+      "started_at": "2026-12-25T14:41:17.488Z",
+      "finished_at": "2026-12-25T14:41:17.610Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 11,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0011.png",
+      "started_at": "2026-12-25T14:41:17.488Z",
+      "finished_at": "2026-12-25T14:41:17.605Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 12,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0012.png",
+      "started_at": "2026-12-25T14:41:17.488Z",
+      "finished_at": "2026-12-25T14:41:17.619Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 13,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0013.png",
+      "started_at": "2026-12-25T14:41:27.571Z",
+      "finished_at": "2026-12-25T14:41:27.647Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 14,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0014.png",
+      "started_at": "2026-12-25T14:41:27.571Z",
+      "finished_at": "2026-12-25T14:41:27.733Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 15,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0015.png",
+      "started_at": "2026-12-25T14:41:27.571Z",
+      "finished_at": "2026-12-25T14:41:27.723Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 16,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0016.png",
+      "started_at": "2026-12-25T14:41:27.571Z",
+      "finished_at": "2026-12-25T14:41:27.728Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 17,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0017.png",
+      "started_at": "2026-12-25T14:42:07.043Z",
+      "finished_at": "2026-12-25T14:42:07.205Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 18,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0018.png",
+      "started_at": "2026-12-25T14:42:07.043Z",
+      "finished_at": "2026-12-25T14:42:07.199Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 19,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0019.png",
+      "started_at": "2026-12-25T14:42:07.043Z",
+      "finished_at": "2026-12-25T14:42:07.118Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 20,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0020.png",
+      "started_at": "2026-12-25T14:42:07.043Z",
+      "finished_at": "2026-12-25T14:42:07.209Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 21,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0021.png",
+      "started_at": "2026-12-25T14:42:29.742Z",
+      "finished_at": "2026-12-25T14:42:29.798Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 22,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0022.png",
+      "started_at": "2026-12-25T14:42:29.743Z",
+      "finished_at": "2026-12-25T14:42:29.880Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 23,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0023.png",
+      "started_at": "2026-12-25T14:42:29.743Z",
+      "finished_at": "2026-12-25T14:42:29.885Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 24,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0024.png",
+      "started_at": "2026-12-25T14:42:29.743Z",
+      "finished_at": "2026-12-25T14:42:29.869Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 25,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0025.png",
+      "started_at": "2026-12-25T14:42:40.036Z",
+      "finished_at": "2026-12-25T14:42:40.175Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 26,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0026.png",
+      "started_at": "2026-12-25T14:42:40.037Z",
+      "finished_at": "2026-12-25T14:42:40.123Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 27,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0027.png",
+      "started_at": "2026-12-25T14:42:40.037Z",
+      "finished_at": "2026-12-25T14:42:40.194Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 28,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0028.png",
+      "started_at": "2026-12-25T14:42:40.037Z",
+      "finished_at": "2026-12-25T14:42:40.189Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 29,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0029.png",
+      "started_at": "2026-12-25T14:44:56.227Z",
+      "finished_at": "2026-12-25T14:44:56.302Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 30,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0030.png",
+      "started_at": "2026-12-25T14:44:56.228Z",
+      "finished_at": "2026-12-25T14:44:56.410Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 31,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0031.png",
+      "started_at": "2026-12-25T14:44:56.228Z",
+      "finished_at": "2026-12-25T14:44:56.397Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 32,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0032.png",
+      "started_at": "2026-12-25T14:44:56.228Z",
+      "finished_at": "2026-12-25T14:44:56.407Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 33,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0033.png",
+      "started_at": "2026-12-25T14:45:06.308Z",
+      "finished_at": "2026-12-25T14:45:06.455Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 34,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0034.png",
+      "started_at": "2026-12-25T14:45:06.309Z",
+      "finished_at": "2026-12-25T14:45:06.434Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 35,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0035.png",
+      "started_at": "2026-12-25T14:45:06.309Z",
+      "finished_at": "2026-12-25T14:45:06.439Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 36,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0036.png",
+      "started_at": "2026-12-25T14:45:06.309Z",
+      "finished_at": "2026-12-25T14:45:06.449Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 37,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0037.png",
+      "started_at": "2026-12-25T14:45:16.688Z",
+      "finished_at": "2026-12-25T14:45:16.837Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 38,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0038.png",
+      "started_at": "2026-12-25T14:45:16.688Z",
+      "finished_at": "2026-12-25T14:45:16.841Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 39,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0039.png",
+      "started_at": "2026-12-25T14:45:16.688Z",
+      "finished_at": "2026-12-25T14:45:16.785Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 40,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0040.png",
+      "started_at": "2026-12-25T14:45:16.688Z",
+      "finished_at": "2026-12-25T14:45:16.843Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 41,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0041.png",
+      "started_at": "2026-12-25T14:45:30.286Z",
+      "finished_at": "2026-12-25T14:45:30.421Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 42,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0042.png",
+      "started_at": "2026-12-25T14:45:30.286Z",
+      "finished_at": "2026-12-25T14:45:30.415Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 43,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0043.png",
+      "started_at": "2026-12-25T14:45:30.286Z",
+      "finished_at": "2026-12-25T14:45:30.425Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 44,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0044.png",
+      "started_at": "2026-12-25T14:45:30.286Z",
+      "finished_at": "2026-12-25T14:45:30.428Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 45,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0045.png",
+      "started_at": "2026-12-25T14:46:46.172Z",
+      "finished_at": "2026-12-25T14:46:46.304Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 46,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0046.png",
+      "started_at": "2026-12-25T14:46:46.172Z",
+      "finished_at": "2026-12-25T14:46:46.309Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 47,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0047.png",
+      "started_at": "2026-12-25T14:46:46.172Z",
+      "finished_at": "2026-12-25T14:46:46.287Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 48,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0048.png",
+      "started_at": "2026-12-25T14:46:46.172Z",
+      "finished_at": "2026-12-25T14:46:46.287Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 49,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0049.png",
+      "started_at": "2026-12-25T14:46:57.712Z",
+      "finished_at": "2026-12-25T14:46:57.763Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    },
+    {
+      "frame": 50,
+      "path": "C:/dev/max-headroom-project/derived/frames/visual-inventory-2026-12-25/wttw/frame-0050.png",
+      "started_at": "2026-12-25T14:46:57.712Z",
+      "finished_at": "2026-12-25T14:46:57.743Z",
+      "tool": "functions.tools.view_image",
+      "status": "success"
+    }
+  ]
+}

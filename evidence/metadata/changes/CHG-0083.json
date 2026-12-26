@@ -1,0 +1,156 @@
+{
+  "actor": "research_assistant",
+  "created_at": "2026-12-26T16:45:10.672207+00:00",
+  "id": "CHG-0083",
+  "intended_final_file_manifest": {
+    "evidence/metadata/assets/AST-0114.json": {
+      "byte_count": 1480,
+      "sha256": "40fb42bb5ac2c5cf51a9792fd1ae17a34ddf3b1d8f091a49d85ae2de8275bafa"
+    },
+    "registers/sources.csv": {
+      "byte_count": 63230,
+      "sha256": "7c2c25cb2549eb37c11c6151b1ec4522fb9646970e308761d785d236724fe72c"
+    }
+  },
+  "operations": [
+    {
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:10.572120+00:00",
+        "actor": "research_assistant",
+        "byte_count": 4123689,
+        "capture_date": null,
+        "completeness": null,
+        "created_at": "2026-12-26T16:45:10.572173+00:00",
+        "digitization_history": "Unchanged PDF response bytes; no processing before protection",
+        "id": "AST-0114",
+        "input_asset_ids": [],
+        "input_locators": [],
+        "kind": "acquired_original",
+        "known_edits": [],
+        "original_media_history": "Downloaded directly from the official FBI Vault HTTPS endpoint; earlier scan/custody history not established",
+        "processing": null,
+        "provenance_limits": "Official-host download; completeness and relation to retained copies await page inspection",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers; no external publication",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "4536541929f6e486b6858cdeacd92486376c6de6272c4ede69acad16726b99a2",
+        "source_id": "SRC-0031",
+        "storage": {
+          "access_limit": "Owner and selected reviewers; no external publication",
+          "alias": "primary_evidence",
+          "relative_path": "AST-0114/fbi-vault-max-headroom.pdf"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "completeness": "Not yet established; do not infer.",
+          "processing": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-12-26",
+        "account_status_json": {
+          "firsthand": "mixed",
+          "limits": "Agency document copy; historical record content not yet inspected in this comparison",
+          "retrospective": "mixed"
+        },
+        "asset_ids_json": [],
+        "completeness": "unknown",
+        "creator": "Federal Bureau of Investigation, FBI Vault",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Catalog subject date; records may have later administrative dates",
+            "precision": "day"
+          },
+          "publication_date": {
+            "basis": "Vault posting date not established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "1987-11-22",
+        "id": "SRC-0031",
+        "inspection_json": {
+          "limits": "Catalog previously reports six pages; must verify after protected acquisition",
+          "linked_media": "Not applicable; no linked recording inspected",
+          "text": "Previous public discovery saw catalog/indexed excerpts, not complete pages",
+          "underlying_records": "Uninspected PDF pages; Q1 and prints unavailable"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Official-host provenance to be documented; release history, completeness and relationship to retained MuckRock copy require comparison. Prior discovery exposed report identifiers and indexed excerpts; not blind.",
+        "publication_date": "unknown",
+        "restrictions": "Owner and selected reviewers; no external publication",
+        "retired": false,
+        "retrieval_status": "not_attempted",
+        "revision": 1,
+        "source_locator": "https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+        "source_type": "Agency-hosted released records PDF",
+        "title": "Max Headroom Incident on November 22, 1987 — official Vault PDF",
+        "unknowns_json": {
+          "completeness": "Not established for this bounded comparison.",
+          "publication_date": "Not established for this bounded comparison."
+        }
+      },
+      "proposed": {
+        "access_date": "2026-12-26",
+        "account_status_json": {
+          "firsthand": "mixed",
+          "limits": "Agency document copy; historical record content not yet inspected in this comparison",
+          "retrospective": "mixed"
+        },
+        "asset_ids_json": [
+          "AST-0114"
+        ],
+        "completeness": "unknown",
+        "creator": "Federal Bureau of Investigation, FBI Vault",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Catalog subject date; records may have later administrative dates",
+            "precision": "day"
+          },
+          "publication_date": {
+            "basis": "Vault posting date not established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "1987-11-22",
+        "id": "SRC-0031",
+        "inspection_json": {
+          "limits": "Catalog previously reports six pages; must verify after protected acquisition",
+          "linked_media": "Not applicable; no linked recording inspected",
+          "text": "Previous public discovery saw catalog/indexed excerpts, not complete pages",
+          "underlying_records": "Uninspected PDF pages; Q1 and prints unavailable"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Official-host provenance to be documented; release history, completeness and relationship to retained MuckRock copy require comparison. Prior discovery exposed report identifiers and indexed excerpts; not blind.",
+        "publication_date": "unknown",
+        "restrictions": "Owner and selected reviewers; no external publication",
+        "retired": false,
+        "retrieval_status": "not_attempted",
+        "revision": 2,
+        "source_locator": "https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+        "source_type": "Agency-hosted released records PDF",
+        "title": "Max Headroom Incident on November 22, 1987 — official Vault PDF",
+        "unknowns_json": {
+          "completeness": "Not established for this bounded comparison.",
+          "publication_date": "Not established for this bounded comparison."
+        }
+      }
+    }
+  ],
+  "reason": "Register unchanged supplied acquisition",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

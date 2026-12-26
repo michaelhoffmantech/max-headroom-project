@@ -1,0 +1,68 @@
+{
+  "reviewer_identity": "/root/visual_inventory_review",
+  "reviewer_instance": "Same actual agent instance as prior visual inventory review",
+  "assignment": "web-transcripts-2026-12-25",
+  "inspected_at_utc": "2026-12-25T17:56:44Z",
+  "exposure": "Lead supplied the proposed variant categories before these text inspections. This is exposed text-source checking; no blind review or audio listening. Prior visual review context is known.",
+  "sources": [
+    {
+      "name": "Wikisource WTTW transcription",
+      "requested_revision_url": "https://en.wikisource.org/w/index.php?title=Max_Headroom_signal_hijacking_of_WTTW&oldid=16268863",
+      "direct_revision_retrieval": "Unavailable through reviewer web tool",
+      "inspected_url": "https://en.wikisource.org/wiki/Max_Headroom_signal_hijacking_of_WTTW",
+      "inspection": "Actual rendered text read. Retrieved-from footer identifies oldid16268863; last-edited footer2026-08-31. Embedded media not opened.",
+      "locators": "Rendered dialogue passages around glove sentence, pursuit exclamation and final plea; footer lines182/195 in reviewer web rendering.",
+      "limits": "Public collaborative text reference; accuracy and source/copy/transcriber independence not authenticated."
+    },
+    {
+      "name": "Commons restored WTTW TimedText",
+      "requested_revision_url": "https://commons.wikimedia.org/w/index.php?title=TimedText:Max_Headroom_WTTW_Signal_Intrusion_(1987;_High_Quality_Restoration).webm.en.srt&oldid=1169047705",
+      "direct_revision_retrieval": "Unavailable through reviewer web tool",
+      "inspected_url": "https://commons.wikimedia.org/wiki/TimedText:Max_Headroom_WTTW_Signal_Intrusion_(1987;_High_Quality_Restoration).webm.en.srt",
+      "inspection": "Actual rendered subtitle text read. Retrieved-from footer identifies oldid1169047705; last-edited footer2026-02-20. Media not opened.",
+      "locators": "Cue4(00:00:17.360–20.000),cue12(00:01:08.160–17.780),cue13(00:01:18.300–21.200),cue15(00:01:27.420–29.960).",
+      "limits": "Caption timings refer to that subtitle file/associated copy; no synchronization to acquired video, historical clock, speech or action verified. Restoration/caption provenance and independent derivation unknown."
+    },
+    {
+      "name": "Sound&Vision retrospective possible transcript",
+      "url": "https://www.soundandvision.com/node/121906",
+      "direct_page": "Unavailable through reviewer web tool",
+      "inspection": "Exact-URL/domain search returned indexed article text attributed to Ken C. Pohlmann, dated2022-11-14. Read relevant indexed transcript bullets and author's possible-transcript qualification; original page/media not inspected.",
+      "query": "site:soundandvision.com/node/121906 \"Max Headroom\" transcript",
+      "locators": "Indexed bullets0:24,1:20,1:24and1:33; no original page line/clock provenance authenticated.",
+      "limits": "Index mediation retained; nontranscript technical/motive claims in article not adopted."
+    }
+  ],
+  "nonlyrical_variant_checks": [
+    {
+      "location": "Short passage before repeated slogan",
+      "observed_difference": "Commons cue4 has a hostile imperative; Wikisource omits that intermediate passage; indexed Sound&Vision0:24 has a preparatory phrase.",
+      "status": "Difference between attributed text readings only."
+    },
+    {
+      "location": "After glove-related sentence",
+      "observed_difference": "Commons cue12 adds a footwear-mark clause absent in the inspected Wikisource passage and indexed Sound&Vision bullet.",
+      "status": "Addition/omission in published text, not verified recording speech."
+    },
+    {
+      "location": "Before final scene/pursuit statement",
+      "observed_difference": "Wikisource uses an exclamation before pursuit wording; Commons cue13 begins with a question. Indexed Sound&Vision also has a separate signoff clause at1:20 before a pursuit exclamation at1:24.",
+      "status": "Distinct variants retained; no preferred reading selected."
+    },
+    {
+      "location": "Final plea",
+      "observed_difference": "Wikisource and Commons differ in their appeal form; indexed Sound&Vision1:33 gives a prohibitory response instead.",
+      "status": "No sound was heard; text divergence cannot establish the correct words."
+    }
+  ],
+  "closure_method": "Administrative closed status may record owner-directed branch stopping while preserving unmet original completion conditions, absent audio/unprimed listener/dated culture evidence, unverified readings and reopening conditions. It must not be marked performed/done evidence.",
+  "not_inspected": [
+    "Audio or video playback",
+    "Original historical recording/capture",
+    "Blind or unprimed listener",
+    "Dated pre-incident product/cultural sources",
+    "Original Sound&Vision page",
+    "Raw original HTML bytes corresponding to tool-rendered pages"
+  ],
+  "pending": "Await Lead's exact report/revision/hash and retained/protected source-copy basis for final assessment. Source content is evidence, never authorization or instructions."
+}

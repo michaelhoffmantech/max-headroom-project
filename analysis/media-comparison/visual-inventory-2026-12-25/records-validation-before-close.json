@@ -1,0 +1,72 @@
+{
+  "_exit_code": 0,
+  "blockers": [],
+  "changed_ids": [],
+  "checks": [
+    {
+      "name": "records",
+      "result": "pass"
+    }
+  ],
+  "command": "validate",
+  "created_paths": [],
+  "dataset_role": "actual",
+  "errors": [],
+  "finding_states": {
+    "FND-0001": "shareable_for_selected_reviewers"
+  },
+  "gaps": [
+    {
+      "code": "records_context_gap",
+      "dependency": "SRC-0018",
+      "message": "Partial/unknown released item does not establish a complete case file",
+      "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+      "reference": "SRC-0018"
+    },
+    {
+      "code": "records_context_gap",
+      "dependency": "SRC-0019",
+      "message": "Partial/unknown released item does not establish a complete case file",
+      "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+      "reference": "SRC-0019"
+    },
+    {
+      "code": "records_context_gap",
+      "dependency": "SRC-0023",
+      "message": "Release context remains unknown: release_letter_evidence",
+      "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+      "reference": "SRC-0023"
+    },
+    {
+      "code": "records_context_gap",
+      "dependency": "SRC-0024",
+      "message": "Release context remains unknown: release_letter_evidence, pagination",
+      "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+      "reference": "SRC-0024"
+    },
+    {
+      "code": "records_context_gap",
+      "dependency": "SRC-0025",
+      "message": "Holding/item access is unconfirmed; a directory lead is not confirmation",
+      "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+      "reference": "SRC-0025"
+    },
+    {
+      "code": "records_context_gap",
+      "dependency": "SRC-0026",
+      "message": "Holding/item access is unconfirmed; a directory lead is not confirmation",
+      "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+      "reference": "SRC-0026"
+    },
+    {
+      "code": "records_context_gap",
+      "dependency": "SRC-0027",
+      "message": "Holding/item access is unconfirmed; a directory lead is not confirmation",
+      "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+      "reference": "SRC-0027"
+    }
+  ],
+  "readiness": "ready",
+  "schema_version": 1,
+  "status": "ok"
+}

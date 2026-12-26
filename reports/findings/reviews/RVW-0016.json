@@ -1,0 +1,463 @@
+{
+  "actor": "/root",
+  "author_identity": "/root",
+  "author_type": "AI Lead Investigator",
+  "created_at": "2026-12-26T16:52:31.624430+00:00",
+  "decision": "accepted_with_limits",
+  "evidence_inspected": [
+    {
+      "asset": "AST-0114",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 1,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-1.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "sha256": "2f229ecdd2103eda0d6d28f6974c8fa76574feaa48de8c8d77063717dcdd62e2"
+    },
+    {
+      "asset": "AST-0114",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 2,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-2.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "sha256": "1429bde86854be49a67fe9404b8b2bc80344b6f2b0142f782ce82d9d56f8ce3e"
+    },
+    {
+      "asset": "AST-0114",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 3,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-3.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "sha256": "6923f173583bd603540a0c8cd5a4988b045dce76adf88f9c9989aa36750eeb27"
+    },
+    {
+      "asset": "AST-0114",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 4,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-4.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "sha256": "10d38156528923a8f6f336c38d49471dfcbede41655c41291ecb415c36cb0b46"
+    },
+    {
+      "asset": "AST-0114",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 5,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-5.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        792.0,
+        612.0
+      ],
+      "pixel_size": [
+        1760,
+        1360
+      ],
+      "sha256": "9dfefda0cbc7daf8fdc621b6710a0ba6c634516745baa35517cc1bdd2928306b"
+    },
+    {
+      "asset": "AST-0114",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 6,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-6.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        792.0,
+        612.0
+      ],
+      "pixel_size": [
+        1760,
+        1360
+      ],
+      "sha256": "704a3545abf21ff2e3462475a04c8c214c5bda99f956d8b46c767ac2c76a5bb4"
+    },
+    {
+      "asset": "AST-0011",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 1,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-1.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        614.0,
+        797.0
+      ],
+      "pixel_size": [
+        1365,
+        1772
+      ],
+      "sha256": "e2647604c3285008f61702d779317de6728297a764ec8b2ed57fc128f264a15d"
+    },
+    {
+      "asset": "AST-0011",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 2,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-2.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        614.0,
+        798.0
+      ],
+      "pixel_size": [
+        1365,
+        1774
+      ],
+      "sha256": "1565fb013601fd8380a0a2903dbe7e157410c2ed5bb7625c635b9bbec6420ca9"
+    },
+    {
+      "asset": "AST-0011",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 3,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-3.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        613.0,
+        403.0
+      ],
+      "pixel_size": [
+        1363,
+        896
+      ],
+      "sha256": "3fae691e9a1f5ab808b85f08175896048c40fcdc60970307759e1dde7036775d"
+    },
+    {
+      "asset": "AST-0011",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 4,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-4.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        613.0,
+        403.0
+      ],
+      "pixel_size": [
+        1363,
+        896
+      ],
+      "sha256": "2ca728985c5f8f89f4ff723d4952f6ab7ac1346229d3c0fc67b1a528c049c7a4"
+    },
+    {
+      "asset": "AST-0011",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 5,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-5.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        614.0,
+        793.0
+      ],
+      "pixel_size": [
+        1365,
+        1763
+      ],
+      "sha256": "8d4b591e7ecaf5a7237db8e31931d801c8b639d3110868517e6515d806f2791c"
+    },
+    {
+      "asset": "AST-0012",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 1,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-1.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "sha256": "719b95174e424815c44f870ba92d44c0a31a357e9a785d1d1a8bd7841c6c7685"
+    },
+    {
+      "asset": "AST-0012",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 2,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-2.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "sha256": "66c4de4487a98c3bc49ddeedb8bed37c3db1e864502f8dcc1a31034e9befbb4e"
+    },
+    {
+      "asset": "AST-0012",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 3,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-3.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "sha256": "36353fb48a44fbb85b0ebe3a08b9be9564dc88ace8aec4ab31cf5527f8776dcf"
+    },
+    {
+      "asset": "AST-0012",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 4,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-4.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "sha256": "b722fbe6116672e054b99e7adb74bc313fda5fa68325cf10aa3ff5379b11d03c"
+    },
+    {
+      "asset": "AST-0012",
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "manifest_match": true,
+      "page": 5,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-5.png",
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "sha256": "b2661c0cb7a2276ace2d00139e8c2b9108e928c00037eef8412d3362cbb50365"
+    },
+    {
+      "byte_count": 1617,
+      "inspection": "Read local metadata or computational output; no independent endpoint fetch, backup object readback or pixel-comparison rerun",
+      "path": "analysis/records/fbi-release-comparison-2026-12-26/acquisition.json",
+      "sha256": "353712e06246030cfd2a79510ce5604cbbce7469a86000392b128ac20ad0dbd8"
+    },
+    {
+      "byte_count": 2324,
+      "inspection": "Read local metadata or computational output; no independent endpoint fetch, backup object readback or pixel-comparison rerun",
+      "path": "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+      "sha256": "8ef6b58229f19bfdd6ff0d37ba5c780ee9599ee2f78319880da1e7b45818a174"
+    },
+    {
+      "byte_count": 4305,
+      "inspection": "Read local metadata or computational output; no independent endpoint fetch, backup object readback or pixel-comparison rerun",
+      "path": "analysis/records/fbi-release-comparison-2026-12-26/embedded-raster-comparison.json",
+      "sha256": "901a327e71a4f87197813d69ccecadc4e342c69ca64e73fa5ab068b021b215a3"
+    },
+    {
+      "byte_count": 26776,
+      "inspection": "Read local metadata or computational output; no independent endpoint fetch, backup object readback or pixel-comparison rerun",
+      "path": "analysis/records/fbi-release-comparison-2026-12-26/analysis-start-result.json",
+      "sha256": "511c86bb836fe9569d0fd09be754d4f35caedfb31d29ce7ff835e92200f15ca4"
+    },
+    {
+      "byte_count": 6202,
+      "inspection": "Read local metadata or computational output; no independent endpoint fetch, backup object readback or pixel-comparison rerun",
+      "path": "analysis/cycles/CYC-0004.json",
+      "sha256": "1524d217a2d1bea9293dff1364ee17fa331f401e36bb46d1d1ac0ed01a65464f"
+    },
+    {
+      "byte_count": 1447,
+      "inspection": "Read local metadata or computational output; no independent endpoint fetch, backup object readback or pixel-comparison rerun",
+      "path": "evidence/metadata/backups/BAK-0017.json",
+      "sha256": "c3bef6a7837f499d9b127dd05bc7b478086884f2cd201c0fde70c3abe1e83c4d"
+    },
+    {
+      "byte_count": 1453,
+      "inspection": "Read local metadata or computational output; no independent endpoint fetch, backup object readback or pixel-comparison rerun",
+      "path": "evidence/metadata/backups/BAK-0006.json",
+      "sha256": "d7d0a372df0d11ca33d351f17234c39903057988cbda5f3b7868c2932bb32523"
+    },
+    {
+      "byte_count": 1457,
+      "inspection": "Read local metadata or computational output; no independent endpoint fetch, backup object readback or pixel-comparison rerun",
+      "path": "evidence/metadata/backups/BAK-0007.json",
+      "sha256": "8d58ce38adfc6416cb0c9ea8ffdd2f1204c827ca70cb66ff3d1187fccf9df8c6"
+    },
+    {
+      "byte_count": 27809,
+      "inspection": "Read local metadata or computational output; no independent endpoint fetch, backup object readback or pixel-comparison rerun",
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/manifest.json",
+      "sha256": "9bede796f66aa060dabb5381acc739e7f63bd93680930c02d643634b63d8c760"
+    },
+    {
+      "byte_count": 9216,
+      "inspection": "Full narrative read against images and fixed record targets",
+      "path": "reports/records/fbi-release-comparison-2026-12-26.md",
+      "sha256": "d454c0ef3e53061c9e6e77b5f8145c7c6c6c272bf13ca0eb8963ffc24ddccf43"
+    },
+    {
+      "byte_count": 18031,
+      "path": "analysis/records/fbi-release-comparison-2026-12-26/reviewer-packet/assessment.json",
+      "sha256": "3d19f1df54624280c7377bdac629ec5a272fbd1dc5088ac6d69521c0fcd6826a"
+    }
+  ],
+  "exposure_rationale": "Actual separate instance independently displayed all16 page images and froze observations before reading Lead draft. Later saw full report/claims and requested scope/basis corrections, verified refreshed targets. Not blind to assignment or prior dossier; no factual corroboration or specialist credentials implied.",
+  "findings": {
+    "corrections": [
+      {
+        "effect": "Source inspection scope made consistent; relied-on letter added. No narrative change necessary.",
+        "original_targets": [
+          "SRC-0031r4",
+          "FND-0002r1"
+        ],
+        "scope": "metadata/basis",
+        "status": "corrected and checked"
+      }
+    ],
+    "decision_reason": "The bounded comparison follows the inspected images and independently frozen crosswalk. It distinguishes administrative extra page from historical records, crop from changed content, processing numbers from incident identifiers, and document claims from tape/engineering evidence. Moderate overall confidence and missing-record/lineage limits are supported. Corrected source scope and added release-letter basis verified in refreshed targets.",
+    "packet": "analysis/records/fbi-release-comparison-2026-12-26/reviewer-packet/assessment.json",
+    "remaining_uncertainty": [
+      "Full historical investigation/release completeness",
+      "Deleted document identity/content and referral destination",
+      "Prior scan/custody/copy lineage",
+      "Handwritten ambiguous details outside needed comparison",
+      "External release/acquisition chronology independent of local record claims"
+    ]
+  },
+  "id": "RVW-0016",
+  "preferred_theory_exposure": "independent observations before Lead draft; then not_blind fixed-target review",
+  "review_type": "finding",
+  "reviewed_at": "2026-12-26T16:51:11.142607+00:00",
+  "reviewed_basis": [
+    {
+      "id": "AST-0011",
+      "revision": 1,
+      "sha256": "6537d9d5c4ed7f82efea32b1609e87a2d0f6ec972028cf917b569bd9f03f01bf"
+    },
+    {
+      "id": "AST-0012",
+      "revision": 1,
+      "sha256": "93f57233ce3b273abce00b27a3b86c517d5b82385366273bca110707ac1bd670"
+    },
+    {
+      "id": "AST-0114",
+      "revision": 1,
+      "sha256": "40fb42bb5ac2c5cf51a9792fd1ae17a34ddf3b1d8f091a49d85ae2de8275bafa"
+    },
+    {
+      "id": "CLM-0026",
+      "revision": 2,
+      "sha256": "39b7c30d295e57949c77da706677b729753f3a8751b2318c62464cb1e53f2583"
+    },
+    {
+      "id": "CLM-0027",
+      "revision": 2,
+      "sha256": "61b0282cd355db6ebbaf6f150c80dce1d9b54de6b4b622d8a2fc482f5644120f"
+    },
+    {
+      "id": "CLM-0028",
+      "revision": 2,
+      "sha256": "6bb916a7da3772542359756d23eb9dfa0562c4e840bdae2d9ed9aff8565519bb"
+    },
+    {
+      "id": "CYC-0004",
+      "revision": 4,
+      "sha256": "bafe98c1537e107a7bc841da7541285b3d3153bc959d76f6134cb03096c2826a"
+    },
+    {
+      "id": "FND-0002",
+      "revision": 2,
+      "sha256": "ef7868181a6def3f4ea8665fcefbeb2f6a7fb8b5b91c8aaa143de8ddbff6fb34"
+    },
+    {
+      "id": "SRC-0018",
+      "revision": 3,
+      "sha256": "268032aca1ada86cfc339b96f27e1dd2c270f91076bf8465feea062d56e4a2af"
+    },
+    {
+      "id": "SRC-0019",
+      "revision": 3,
+      "sha256": "d5edacc3e077c33e6c9c202de33fc280ea83947760169827c4132f8ec5eb3af7"
+    },
+    {
+      "id": "SRC-0031",
+      "revision": 5,
+      "sha256": "79830e22727aa7b71758f4927d868f7bda50d5cefa6585d8bf83d5391b195e2b"
+    }
+  ],
+  "reviewer_identity": "/root/fbi_release_review",
+  "reviewer_instance": "/root/fbi_release_review",
+  "reviewer_type": "separate AI generalist Reviewing Investigator",
+  "revision": 1,
+  "schema_version": 1,
+  "superseded_review_id": null,
+  "target": {
+    "id": "FND-0002",
+    "kind": "record",
+    "revision": 2
+  },
+  "unknowns": {
+    "superseded_review_id": "Not yet established; do not infer."
+  },
+  "unresolved_specialist_questions": [
+    "None for bounded document comparison. Archival/release specialist or agency records needed for completeness/custody conclusions; historical broadcast specialist needed for mechanism claims."
+  ]
+}

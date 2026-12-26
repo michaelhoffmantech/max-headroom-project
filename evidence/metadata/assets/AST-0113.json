@@ -1,0 +1,525 @@
+{
+  "acquired_at": "2026-12-25T17:39:33.383693+00:00",
+  "actor": "research_assistant",
+  "byte_count": 466447,
+  "capture_date": null,
+  "completeness": "All78 selected stills; not all frames of either video",
+  "created_at": "2026-12-25T17:39:33.385445+00:00",
+  "digitization_history": "Structured AI-authored visual annotations of individually inspected selected stills",
+  "id": "AST-0113",
+  "input_asset_ids": [
+    "AST-0035",
+    "AST-0036",
+    "AST-0037",
+    "AST-0038",
+    "AST-0039",
+    "AST-0040",
+    "AST-0041",
+    "AST-0042",
+    "AST-0043",
+    "AST-0044",
+    "AST-0045",
+    "AST-0046",
+    "AST-0047",
+    "AST-0048",
+    "AST-0049",
+    "AST-0050",
+    "AST-0051",
+    "AST-0052",
+    "AST-0053",
+    "AST-0054",
+    "AST-0055",
+    "AST-0056",
+    "AST-0057",
+    "AST-0058",
+    "AST-0059",
+    "AST-0060",
+    "AST-0061",
+    "AST-0062",
+    "AST-0063",
+    "AST-0064",
+    "AST-0065",
+    "AST-0066",
+    "AST-0067",
+    "AST-0068",
+    "AST-0069",
+    "AST-0070",
+    "AST-0071",
+    "AST-0072",
+    "AST-0073",
+    "AST-0074",
+    "AST-0075",
+    "AST-0076",
+    "AST-0077",
+    "AST-0078",
+    "AST-0079",
+    "AST-0080",
+    "AST-0081",
+    "AST-0082",
+    "AST-0083",
+    "AST-0084",
+    "AST-0085",
+    "AST-0086",
+    "AST-0087",
+    "AST-0088",
+    "AST-0089",
+    "AST-0090",
+    "AST-0091",
+    "AST-0092",
+    "AST-0093",
+    "AST-0094",
+    "AST-0095",
+    "AST-0096",
+    "AST-0097",
+    "AST-0098",
+    "AST-0099",
+    "AST-0100",
+    "AST-0101",
+    "AST-0102",
+    "AST-0103",
+    "AST-0104",
+    "AST-0105",
+    "AST-0106",
+    "AST-0107",
+    "AST-0108",
+    "AST-0109",
+    "AST-0110",
+    "AST-0111",
+    "AST-0112"
+  ],
+  "input_locators": [
+    {
+      "asset_id": "AST-0035",
+      "file_seconds": 30.03,
+      "frame_id": "WGN-001"
+    },
+    {
+      "asset_id": "AST-0036",
+      "file_seconds": 31.031,
+      "frame_id": "WGN-002"
+    },
+    {
+      "asset_id": "AST-0037",
+      "file_seconds": 32.032,
+      "frame_id": "WGN-003"
+    },
+    {
+      "asset_id": "AST-0038",
+      "file_seconds": 33.033,
+      "frame_id": "WGN-004"
+    },
+    {
+      "asset_id": "AST-0039",
+      "file_seconds": 34.034,
+      "frame_id": "WGN-005"
+    },
+    {
+      "asset_id": "AST-0040",
+      "file_seconds": 35.035,
+      "frame_id": "WGN-006"
+    },
+    {
+      "asset_id": "AST-0041",
+      "file_seconds": 36.036,
+      "frame_id": "WGN-007"
+    },
+    {
+      "asset_id": "AST-0042",
+      "file_seconds": 37.037,
+      "frame_id": "WGN-008"
+    },
+    {
+      "asset_id": "AST-0043",
+      "file_seconds": 38.038,
+      "frame_id": "WGN-009"
+    },
+    {
+      "asset_id": "AST-0044",
+      "file_seconds": 39.039,
+      "frame_id": "WGN-010"
+    },
+    {
+      "asset_id": "AST-0045",
+      "file_seconds": 40.04,
+      "frame_id": "WGN-011"
+    },
+    {
+      "asset_id": "AST-0046",
+      "file_seconds": 41.041,
+      "frame_id": "WGN-012"
+    },
+    {
+      "asset_id": "AST-0047",
+      "file_seconds": 42.042,
+      "frame_id": "WGN-013"
+    },
+    {
+      "asset_id": "AST-0048",
+      "file_seconds": 43.043,
+      "frame_id": "WGN-014"
+    },
+    {
+      "asset_id": "AST-0049",
+      "file_seconds": 44.044,
+      "frame_id": "WGN-015"
+    },
+    {
+      "asset_id": "AST-0050",
+      "file_seconds": 45.045,
+      "frame_id": "WGN-016"
+    },
+    {
+      "asset_id": "AST-0051",
+      "file_seconds": 46.046,
+      "frame_id": "WGN-017"
+    },
+    {
+      "asset_id": "AST-0052",
+      "file_seconds": 47.047,
+      "frame_id": "WGN-018"
+    },
+    {
+      "asset_id": "AST-0053",
+      "file_seconds": 48.048,
+      "frame_id": "WGN-019"
+    },
+    {
+      "asset_id": "AST-0054",
+      "file_seconds": 49.049,
+      "frame_id": "WGN-020"
+    },
+    {
+      "asset_id": "AST-0055",
+      "file_seconds": 50.05,
+      "frame_id": "WGN-021"
+    },
+    {
+      "asset_id": "AST-0056",
+      "file_seconds": 51.051,
+      "frame_id": "WGN-022"
+    },
+    {
+      "asset_id": "AST-0057",
+      "file_seconds": 52.052,
+      "frame_id": "WGN-023"
+    },
+    {
+      "asset_id": "AST-0058",
+      "file_seconds": 53.053,
+      "frame_id": "WGN-024"
+    },
+    {
+      "asset_id": "AST-0059",
+      "file_seconds": 54.054,
+      "frame_id": "WGN-025"
+    },
+    {
+      "asset_id": "AST-0060",
+      "file_seconds": 55.055,
+      "frame_id": "WGN-026"
+    },
+    {
+      "asset_id": "AST-0061",
+      "file_seconds": 56.056,
+      "frame_id": "WGN-027"
+    },
+    {
+      "asset_id": "AST-0062",
+      "file_seconds": 56.990267,
+      "frame_id": "WGN-028"
+    },
+    {
+      "asset_id": "AST-0063",
+      "file_seconds": 0.0,
+      "frame_id": "WTTW-001"
+    },
+    {
+      "asset_id": "AST-0064",
+      "file_seconds": 2.002,
+      "frame_id": "WTTW-002"
+    },
+    {
+      "asset_id": "AST-0065",
+      "file_seconds": 4.004,
+      "frame_id": "WTTW-003"
+    },
+    {
+      "asset_id": "AST-0066",
+      "file_seconds": 6.006,
+      "frame_id": "WTTW-004"
+    },
+    {
+      "asset_id": "AST-0067",
+      "file_seconds": 8.008,
+      "frame_id": "WTTW-005"
+    },
+    {
+      "asset_id": "AST-0068",
+      "file_seconds": 10.01,
+      "frame_id": "WTTW-006"
+    },
+    {
+      "asset_id": "AST-0069",
+      "file_seconds": 12.012,
+      "frame_id": "WTTW-007"
+    },
+    {
+      "asset_id": "AST-0070",
+      "file_seconds": 14.014,
+      "frame_id": "WTTW-008"
+    },
+    {
+      "asset_id": "AST-0071",
+      "file_seconds": 16.016,
+      "frame_id": "WTTW-009"
+    },
+    {
+      "asset_id": "AST-0072",
+      "file_seconds": 18.018,
+      "frame_id": "WTTW-010"
+    },
+    {
+      "asset_id": "AST-0073",
+      "file_seconds": 20.02,
+      "frame_id": "WTTW-011"
+    },
+    {
+      "asset_id": "AST-0074",
+      "file_seconds": 22.022,
+      "frame_id": "WTTW-012"
+    },
+    {
+      "asset_id": "AST-0075",
+      "file_seconds": 24.024,
+      "frame_id": "WTTW-013"
+    },
+    {
+      "asset_id": "AST-0076",
+      "file_seconds": 26.026,
+      "frame_id": "WTTW-014"
+    },
+    {
+      "asset_id": "AST-0077",
+      "file_seconds": 28.028,
+      "frame_id": "WTTW-015"
+    },
+    {
+      "asset_id": "AST-0078",
+      "file_seconds": 30.03,
+      "frame_id": "WTTW-016"
+    },
+    {
+      "asset_id": "AST-0079",
+      "file_seconds": 32.032,
+      "frame_id": "WTTW-017"
+    },
+    {
+      "asset_id": "AST-0080",
+      "file_seconds": 34.034,
+      "frame_id": "WTTW-018"
+    },
+    {
+      "asset_id": "AST-0081",
+      "file_seconds": 36.036,
+      "frame_id": "WTTW-019"
+    },
+    {
+      "asset_id": "AST-0082",
+      "file_seconds": 38.038,
+      "frame_id": "WTTW-020"
+    },
+    {
+      "asset_id": "AST-0083",
+      "file_seconds": 40.04,
+      "frame_id": "WTTW-021"
+    },
+    {
+      "asset_id": "AST-0084",
+      "file_seconds": 42.042,
+      "frame_id": "WTTW-022"
+    },
+    {
+      "asset_id": "AST-0085",
+      "file_seconds": 44.044,
+      "frame_id": "WTTW-023"
+    },
+    {
+      "asset_id": "AST-0086",
+      "file_seconds": 46.046,
+      "frame_id": "WTTW-024"
+    },
+    {
+      "asset_id": "AST-0087",
+      "file_seconds": 48.048,
+      "frame_id": "WTTW-025"
+    },
+    {
+      "asset_id": "AST-0088",
+      "file_seconds": 50.05,
+      "frame_id": "WTTW-026"
+    },
+    {
+      "asset_id": "AST-0089",
+      "file_seconds": 52.052,
+      "frame_id": "WTTW-027"
+    },
+    {
+      "asset_id": "AST-0090",
+      "file_seconds": 54.054,
+      "frame_id": "WTTW-028"
+    },
+    {
+      "asset_id": "AST-0091",
+      "file_seconds": 56.056,
+      "frame_id": "WTTW-029"
+    },
+    {
+      "asset_id": "AST-0092",
+      "file_seconds": 58.058,
+      "frame_id": "WTTW-030"
+    },
+    {
+      "asset_id": "AST-0093",
+      "file_seconds": 60.06,
+      "frame_id": "WTTW-031"
+    },
+    {
+      "asset_id": "AST-0094",
+      "file_seconds": 62.062,
+      "frame_id": "WTTW-032"
+    },
+    {
+      "asset_id": "AST-0095",
+      "file_seconds": 64.064,
+      "frame_id": "WTTW-033"
+    },
+    {
+      "asset_id": "AST-0096",
+      "file_seconds": 66.066,
+      "frame_id": "WTTW-034"
+    },
+    {
+      "asset_id": "AST-0097",
+      "file_seconds": 68.068,
+      "frame_id": "WTTW-035"
+    },
+    {
+      "asset_id": "AST-0098",
+      "file_seconds": 70.07,
+      "frame_id": "WTTW-036"
+    },
+    {
+      "asset_id": "AST-0099",
+      "file_seconds": 72.072,
+      "frame_id": "WTTW-037"
+    },
+    {
+      "asset_id": "AST-0100",
+      "file_seconds": 74.074,
+      "frame_id": "WTTW-038"
+    },
+    {
+      "asset_id": "AST-0101",
+      "file_seconds": 76.076,
+      "frame_id": "WTTW-039"
+    },
+    {
+      "asset_id": "AST-0102",
+      "file_seconds": 78.078,
+      "frame_id": "WTTW-040"
+    },
+    {
+      "asset_id": "AST-0103",
+      "file_seconds": 80.08,
+      "frame_id": "WTTW-041"
+    },
+    {
+      "asset_id": "AST-0104",
+      "file_seconds": 82.082,
+      "frame_id": "WTTW-042"
+    },
+    {
+      "asset_id": "AST-0105",
+      "file_seconds": 84.084,
+      "frame_id": "WTTW-043"
+    },
+    {
+      "asset_id": "AST-0106",
+      "file_seconds": 86.086,
+      "frame_id": "WTTW-044"
+    },
+    {
+      "asset_id": "AST-0107",
+      "file_seconds": 88.088,
+      "frame_id": "WTTW-045"
+    },
+    {
+      "asset_id": "AST-0108",
+      "file_seconds": 90.09,
+      "frame_id": "WTTW-046"
+    },
+    {
+      "asset_id": "AST-0109",
+      "file_seconds": 92.092,
+      "frame_id": "WTTW-047"
+    },
+    {
+      "asset_id": "AST-0110",
+      "file_seconds": 94.094,
+      "frame_id": "WTTW-048"
+    },
+    {
+      "asset_id": "AST-0111",
+      "file_seconds": 96.096,
+      "frame_id": "WTTW-049"
+    },
+    {
+      "asset_id": "AST-0112",
+      "file_seconds": 98.098,
+      "frame_id": "WTTW-050"
+    }
+  ],
+  "kind": "derivative",
+  "known_edits": [],
+  "original_media_history": null,
+  "processing": {
+    "arguments": [
+      "python",
+      "work/visual_inventory_session.py",
+      "assemble"
+    ],
+    "claimed_as_recovered_evidence": false,
+    "executable": "Python standard library / separate visual agent inspection",
+    "generative": false,
+    "method": "Merge individually authored per-frame visual inspection packets, preserving original submissions and applying separately requested wording corrections",
+    "output_sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed",
+    "settings": {
+      "ai_authored_annotations": true,
+      "frames": 78,
+      "pixel_processing": "none in this annotation operation"
+    },
+    "stream_notes": "Visual/text observations only; no source audio or generated image enhancement",
+    "time_base": "Exact selected PNG locators in frame-index; file-relative decoded seconds",
+    "tool_version": "Python 3.13.12; actual analyst/reviewer identities in preserved packets"
+  },
+  "provenance_limits": "Raw descriptive extraction, not physical source authentication or independent historical corroboration; speech absent",
+  "receiver_feed": null,
+  "restrictions": "Owner and selected reviewers; no publication authorization",
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed",
+  "source_id": null,
+  "storage": {
+    "access_limit": "Owner and selected reviewers; source restrictions remain",
+    "alias": "project",
+    "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json"
+  },
+  "tape_generation": null,
+  "unknowns": {
+    "capture_date": "Not yet established; do not infer.",
+    "original_media_history": "Not yet established; do not infer.",
+    "receiver_feed": "Not yet established; do not infer.",
+    "source_id": "Not applicable: multi-input derivative; source lineage comes from all78 frame inputs",
+    "tape_generation": "Not yet established; do not infer."
+  }
+}

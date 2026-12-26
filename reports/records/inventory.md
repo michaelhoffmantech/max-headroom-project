@@ -55,3 +55,7 @@ unmasked-identity inference or instructions embedded in sources are adopted.
 ## Canonical inspection checkpoint
 
 SRC-0018/SRC-0019 r3 record the actual protected-page inspection. Acquisition revisions r2 remain historical. Additional source leads: archived_request=SRC-0021, fbi_instructions=SRC-0022, fbi_log=SRC-0023, fcc_log=SRC-0024, wmaq_listing=SRC-0025, wfld_listing=SRC-0026, wls_listing=SRC-0027. No unconfirmed physical holding was upgraded to confirmed access.
+
+## 2026-12-26 official-release comparison
+
+[The complete comparison](fbi-release-comparison-2026-12-26.md) adds directly downloaded/protected SRC-0031 / AST-0114 (BAK-0017). Official PDFp1 is a deleted-page information sheet for FOI/PA1759592-000, total1, Page3 labeled Referral/Direct. PDFp2–6 correspond to retained AST-0011p1/2/5/4/3. This is administrative context, not an additional substantive report or an identification of the excluded page. It must not be conflated with the2023 letter's FOIPA1612675-000 or current PDFp3. Official landscape pages5/6 clip content retained in old pages4/3; preserve both. No changed legible overlapping wording/redaction coverage identified, with clipped margins and handwriting limits. July20 letter, Q1/prints, complete agency file and online-capture linkage remain unavailable. FND-0002/CLM0026–28 carry fixed evidence and separate review readiness; final session protection remains independently checked.

@@ -1,0 +1,137 @@
+{
+  "actor": "research_assistant",
+  "alternatives": [
+    "Same five substantive records plus administrative or blank page",
+    "Substantive added or omitted records, changed wording/redactions or other document differences",
+    "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+  ],
+  "analysis_input_manifest": [
+    {
+      "id": "AST-0114",
+      "revision": 1,
+      "sha256": "4536541929f6e486b6858cdeacd92486376c6de6272c4ede69acad16726b99a2"
+    },
+    {
+      "id": "AST-0011",
+      "revision": 1,
+      "sha256": "5a38af2d759f2a2f927de8fbef71f3ce049f7c4a372f065da21e00f59e919e69"
+    },
+    {
+      "id": "AST-0012",
+      "revision": 1,
+      "sha256": "8c3c6819455674a63fd1af2371d263c1b5cd23f984596eb6d94b49fb833b9f72"
+    }
+  ],
+  "analysis_started_at": "2026-12-26T16:45:31.398133+00:00",
+  "analysis_tool_manifest": [],
+  "created_at": "2026-12-26T16:45:29.125663+00:00",
+  "dependencies": [
+    {
+      "id": "TASK-0009",
+      "note": "Existing records inventory is available; TASK-0013 tracks the outcome and is not a prerequisite"
+    }
+  ],
+  "evidence_needs": [
+    "Agency-hosted PDF and acquisition headers",
+    "AST-0011 five-page lab package and AST-0012 five-page release letter",
+    "Existing source/release context"
+  ],
+  "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+  "finding_ids": [
+    "FND-0002"
+  ],
+  "frozen_at": "2026-12-26T16:45:29.678162+00:00",
+  "frozen_plan_sha256": "cbd9615d5d5723614a5e639de302816eb89c5802ee0247531281bc49b385bca8",
+  "hidden_assumptions": [
+    "Equal content is not equal scan bytes or a full custody chain"
+  ],
+  "hypothesis_changes": [],
+  "id": "CYC-0004",
+  "input_assets": [
+    {
+      "id": "AST-0114",
+      "revision": 1
+    },
+    {
+      "id": "AST-0011",
+      "revision": 1
+    },
+    {
+      "id": "AST-0012",
+      "revision": 1
+    }
+  ],
+  "input_claims": [],
+  "limitations": [
+    "Prior indexed excerpts and existing dossier exposed; no blind novelty claim",
+    "Official host does not establish complete case file",
+    "Do not infer missing records destroyed or that Q1 matches online videos",
+    "CYC-0003 was frozen before retrieval but preflight blocked because its dependency mistakenly named its own unfinished output task. No PDF content was inspected. This replacement plan retains alternatives after acquisition, before any content test; retrieval remains logged under CYC-0003."
+  ],
+  "method": {
+    "actual_inspection": "Lead all16 pages; separate Analyst and Reviewer independently inspect all16; exact scope in packets",
+    "completed_at": "2026-12-26T16:49:26.196009+00:00",
+    "render_manifest": "derived/frames/fbi-release-comparison-2026-12-26/manifest.json",
+    "report": "reports/records/fbi-release-comparison-2026-12-26.md"
+  },
+  "necessary_conditions": [
+    "Exact downloaded and retained originals unchanged and protected",
+    "Complete visual page inspection rather than OCR-only comparison"
+  ],
+  "plan": {
+    "alternatives": [
+      "Same five substantive records plus administrative or blank page",
+      "Substantive added or omitted records, changed wording/redactions or other document differences",
+      "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+    ],
+    "dependencies": [
+      {
+        "id": "TASK-0009",
+        "note": "Existing records inventory is available; TASK-0013 tracks the outcome and is not a prerequisite"
+      }
+    ],
+    "evidence_needs": [
+      "Agency-hosted PDF and acquisition headers",
+      "AST-0011 five-page lab package and AST-0012 five-page release letter",
+      "Existing source/release context"
+    ],
+    "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+    "necessary_conditions": [
+      "Exact downloaded and retained originals unchanged and protected",
+      "Complete visual page inspection rather than OCR-only comparison"
+    ],
+    "predictions": [
+      "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+      "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+      "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+    ],
+    "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+    "timebox": "One session; stop with named access/legibility limits if unresolved"
+  },
+  "planned_by": "/root",
+  "predictions": [
+    "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+    "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+    "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+  ],
+  "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+  "reopening_condition": "Additional or clearer records",
+  "result": "Same five identifiable lab records, reordered, plus administrative deleted-page information sheet; official landscape pages omit visible side content retained in existing copy. No additional substantive lab report or changed legible overlapping wording identified. Full case completeness and excluded-page identity unresolved.",
+  "reversal_evidence": [
+    "An unmatched substantive page or legible discrepancy"
+  ],
+  "revision": 4,
+  "schema_version": 1,
+  "search_ids": [
+    "SRCH-0086"
+  ],
+  "source_dependence": "Potential copies of same released documents, not independent historical corroboration",
+  "state": "reviewed",
+  "stopping_condition": "Every page crosswalked or specifically unresolved",
+  "strongest_alternative": "Any extra page may be administrative; any apparent text difference may be scanning",
+  "test_performed": true,
+  "timebox": "One session; stop with named access/legibility limits if unresolved",
+  "unknowns": {
+    "result": "Not yet established; do not infer."
+  }
+}

@@ -57,3 +57,7 @@ Source T04 can be assessed against this bounded inventory by the root writer. Th
 ## 2026-11-08 acquired-file checkpoint (supersedes initial metadata-only readiness)
 
 SRC-0012 now includes AST-0013; a concrete Archive lead SRC-0020 includes AST-0014. Both unchanged downloads were backed up (BAK-0008/9) before analysis. Capture date/feed/generation/digitization/independence remain unknown. Commons has a visible watermark and33.23scontainer; Archive97.55s includes before/after program material. See comparison-report.md and CYC-0001 for actual observations. These are bounded selected candidates, not proof that the best surviving masters have been located; full-context/higher-generation WTTW and physical tapes remain leads. Initial metadata-only rows above are historical discovery scope.
+
+## 2026-12-25 — Formal selected-still intake
+
+Exact YouTube WGN dKnwhokvgxE stream is now AST-0033/SRC-0014, video-only960x720 with BAK-0013. Restored WTTW V01Dv_TcxTI stream is AST-0034/SRC-0017, video-only1440x1080 with BAK-0014. Acquired original means unchanged encoded download, not original1987 master. Original capture/feed/tape/digitization and capture independence remain unknown; WTTW restoration/upscaling methods are unverified. The78 native PNG derivatives AST-0035–0112 and their file-time/hash index are in visual-inventory-2026-12-25/. Source revisions retain earlier metadata-only/blocked scope and record the current sampled-image inspection without pretending full audiovisual playback. No new capture family/independence or best-master ranking follows.

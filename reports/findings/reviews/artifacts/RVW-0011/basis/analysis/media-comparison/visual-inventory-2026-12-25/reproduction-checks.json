@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-12-25T14:42:29.013891+00:00",
+  "checks": [
+    {
+      "actual": {
+        "byte_count": 474968,
+        "sha256": "3dbceffcd8e69dd34723f64728335c2b59f66635f1f94ac979e9f66d237e528c"
+      },
+      "byte_identical": true,
+      "command": [
+        "python",
+        "analysis/media-comparison/reproduce_still.py",
+        "--frame",
+        "WGN-008",
+        "--output",
+        "NEW.png"
+      ],
+      "derived_asset_id": "AST-0042",
+      "expected": {
+        "byte_count": 474968,
+        "sha256": "3dbceffcd8e69dd34723f64728335c2b59f66635f1f94ac979e9f66d237e528c"
+      },
+      "frame_id": "WGN-008",
+      "input_asset_id": "AST-0033",
+      "timestamp_seconds": 37.037
+    },
+    {
+      "actual": {
+        "byte_count": 1078076,
+        "sha256": "3fbcaa5a78cd994d804aa2b29b2e3d8eb05be9703bb9793fec09471eb4bfce98"
+      },
+      "byte_identical": true,
+      "command": [
+        "python",
+        "analysis/media-comparison/reproduce_still.py",
+        "--frame",
+        "WTTW-003",
+        "--output",
+        "NEW.png"
+      ],
+      "derived_asset_id": "AST-0065",
+      "expected": {
+        "byte_count": 1078076,
+        "sha256": "3fbcaa5a78cd994d804aa2b29b2e3d8eb05be9703bb9793fec09471eb4bfce98"
+      },
+      "frame_id": "WTTW-003",
+      "input_asset_id": "AST-0034",
+      "timestamp_seconds": 4.004
+    }
+  ],
+  "scope": "Two actual reproduction checks, not a claim all78 were re-decoded; all78 copied PNGs separately hash-checked"
+}

@@ -1,0 +1,259 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-25T17:55:21.458600+00:00",
+  "id": "CHG-0078",
+  "intended_final_file_manifest": {
+    "evidence/metadata/sessions/SES-0007.json": {
+      "byte_count": 2729,
+      "sha256": "d6c27f30fd49e49d54710c8d27fef6a60b93ede7ab6230863d7e5a7433dcd5e0"
+    },
+    "registers/sources.csv": {
+      "byte_count": 61721,
+      "sha256": "47c20f15a8ac961eb26ab41789868bb1a44db2908a3e204dbe5c499f71602d35"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "sessions",
+      "previous": null,
+      "proposed": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": null,
+        "completed_task_outputs": [],
+        "created_at": "2026-12-25T17:55:17.701268+00:00",
+        "current_milestone": "Owner-directed transcript-reference substitution and branch closure",
+        "current_question": "Which documented web transcript references and variants can support future leads without claiming audio or period-reference verification?",
+        "deferred_branches": [
+          "RF mechanism/site/power pending dated architecture and qualified review"
+        ],
+        "disagreements": [],
+        "final_handoff": null,
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Qualified selected-file program-return context observation",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Silent inputs cannot support speech transcription",
+          "Restoration/capture history unverified",
+          "Sparse samples omit intermediate frames"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0007",
+        "intended_completion_at": null,
+        "intended_state": "active",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected suitable inputs",
+              "New bounded prospective question"
+            ],
+            "output": "Compare mask/eyewear/backdrop features with less-processed WTTW and denser selected frames",
+            "owner": "AI Lead and separate reviewer"
+          },
+          {
+            "dependencies": [
+              "Audio-bearing suitable sources",
+              "Preferred words withheld",
+              "TASK-0007"
+            ],
+            "output": "Actual time-coded speech and blind second transcription if words are used",
+            "owner": "Owner with unprimed listener and AI assistance"
+          },
+          {
+            "dependencies": [
+              "Verified diagnostic visual features",
+              "TASK-0012"
+            ],
+            "output": "Bounded mask/product availability check against dated primary catalogs/ads/packaging",
+            "owner": "AI Lead and analyst"
+          }
+        ],
+        "reopening_condition": "Audio, less-processed WTTW copy, denser samples or product primary evidence may refine the inventory",
+        "reserved_receipt_id": null,
+        "revision": 1,
+        "schema_version": 1,
+        "started_at": "2026-12-25T17:55:17.701286+00:00",
+        "stopping_condition": "Review all78 selected stills; publish traceable observations with separate checking; close exact final backup",
+        "unknowns": {
+          "closure_snapshot_id": "Pending actual session closure",
+          "final_handoff": "Pending actual session closure",
+          "intended_completion_at": "Pending actual session closure",
+          "reserved_receipt_id": "Pending actual session closure"
+        },
+        "waits": [
+          "T067 actual audio and unprimed listener",
+          "T068 completedT07 and dated primary reference evidence",
+          "Optional owner-only unsent records request"
+        ]
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": null,
+      "proposed": {
+        "access_date": "2026-12-25",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "Reported reading; no independent audio check",
+          "retrospective": "yes"
+        },
+        "asset_ids_json": [],
+        "completeness": "unknown",
+        "creator": "Community contributors",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Represented incident, not capture date",
+            "precision": "day"
+          },
+          "publication_date": {
+            "basis": "Not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "1987-11-22",
+        "id": "SRC-0028",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root",
+          "limits": "Community transcription page text inspected; no audio inspected; community validation/public-domain labels are site assertions, not independent authentication.",
+          "linked_media": "uninspected",
+          "text": "Community transcription page text inspected; no audio inspected; community validation/public-domain labels are site assertions, not independent authentication.",
+          "underlying_records": "unverified"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Community transcription page text inspected; no audio inspected; community validation/public-domain labels are site assertions, not independent authentication. Shared underlying recording or transcript dependence possible; agreement is not independent corroboration.",
+        "publication_date": "unknown",
+        "restrictions": "Reference links and limited quotations only; underlying rights not independently adjudicated",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 1,
+        "source_locator": "URL: https://en.wikisource.org/w/index.php?title=Max_Headroom_signal_hijacking_of_WTTW&oldid=16268863",
+        "source_type": "Published transcript reference",
+        "title": "Wikisource community transcription",
+        "unknowns_json": {
+          "completeness": "Full historical transcript accuracy/completeness unverified",
+          "publication_date": "Not verified"
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": null,
+      "proposed": {
+        "access_date": "2026-12-25",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "Reported reading; no independent audio check",
+          "retrospective": "yes"
+        },
+        "asset_ids_json": [],
+        "completeness": "unknown",
+        "creator": "Community contributors",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Represented incident, not capture date",
+            "precision": "day"
+          },
+          "publication_date": {
+            "basis": "Not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "1987-11-22",
+        "id": "SRC-0029",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root",
+          "limits": "Timed caption text inspected; associated restored-copy lineage; cue timing not aligned to our PNGs and no audio verification.",
+          "linked_media": "uninspected",
+          "text": "Timed caption text inspected; associated restored-copy lineage; cue timing not aligned to our PNGs and no audio verification.",
+          "underlying_records": "unverified"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [
+          "SRC-0017"
+        ],
+        "provenance_limits": "Timed caption text inspected; associated restored-copy lineage; cue timing not aligned to our PNGs and no audio verification. Shared underlying recording or transcript dependence possible; agreement is not independent corroboration.",
+        "publication_date": "unknown",
+        "restrictions": "Reference links and limited quotations only; underlying rights not independently adjudicated",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 1,
+        "source_locator": "URL: https://commons.wikimedia.org/w/index.php?title=TimedText:Max_Headroom_WTTW_Signal_Intrusion_(1987;_High_Quality_Restoration).webm.en.srt&oldid=1169047705",
+        "source_type": "Published transcript reference",
+        "title": "Commons English timed captions for restored WTTW",
+        "unknowns_json": {
+          "completeness": "Full historical transcript accuracy/completeness unverified",
+          "publication_date": "Not verified"
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": null,
+      "proposed": {
+        "access_date": "2026-12-25",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "Reported reading; no independent audio check",
+          "retrospective": "yes"
+        },
+        "asset_ids_json": [],
+        "completeness": "partial",
+        "creator": "Sound & Vision",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Represented incident, not capture date",
+            "precision": "day"
+          },
+          "publication_date": {
+            "basis": "Not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "1987-11-22",
+        "id": "SRC-0030",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root",
+          "limits": "Search-rendered transcript list inspected; direct page retrieval failed. Timed reported readings are excerpt evidence only.",
+          "linked_media": "uninspected",
+          "text": "Search-rendered transcript list inspected; direct page retrieval failed. Timed reported readings are excerpt evidence only.",
+          "underlying_records": "unverified"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Search-rendered transcript list inspected; direct page retrieval failed. Timed reported readings are excerpt evidence only. Shared underlying recording or transcript dependence possible; agreement is not independent corroboration.",
+        "publication_date": "unknown",
+        "restrictions": "Reference links and limited quotations only; underlying rights not independently adjudicated",
+        "retired": false,
+        "retrieval_status": "excerpt_only",
+        "revision": 1,
+        "source_locator": "URL: https://www.soundandvision.com/node/121906",
+        "source_type": "Published transcript reference",
+        "title": "Sound & Vision transcript list",
+        "unknowns_json": {
+          "completeness": "Full historical transcript accuracy/completeness unverified",
+          "publication_date": "Not verified"
+        }
+      }
+    }
+  ],
+  "reason": "Register inspected web transcript references and open owner-directed closure session; no listening or cultural verification claimed",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

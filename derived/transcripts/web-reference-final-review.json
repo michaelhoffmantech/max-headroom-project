@@ -1,0 +1,138 @@
+{
+  "schema": "Separate generalist milestone review for owner-directed transcript-reference closure",
+  "reviewer_identity": "/root/visual_inventory_review",
+  "reviewer_instance": "Same actual /root/visual_inventory_review instance as the preceding visual inventory reviews",
+  "reviewed_at_utc": "2026-12-25T18:00:02Z",
+  "decision": "continue",
+  "content_assessment": "accepted_with_limits",
+  "target": {
+    "kind": "milestone_document",
+    "milestone": "review",
+    "document": {
+      "access_limit": "Owner and selected reviewers; source restrictions remain",
+      "alias": "project",
+      "relative_path": "reports/milestones/delivery-review.md"
+    },
+    "sha256": "15ccc85f775c0355127b15106ec68e3f4d57dd116fbf260808995cc1d44ff368",
+    "byte_count": 17126,
+    "reviewed_copy": {
+      "access_limit": "Owner and selected reviewers; source restrictions remain",
+      "alias": "project",
+      "relative_path": "reports/findings/reviews/artifacts/RVW-0012/document.md"
+    },
+    "basis_manifest": "work/web-transcripts-2026-12-25/final-target.json",
+    "basis_manifest_sha256": "8cd08cd11a35aada00fd0b1f438036612ae82b2df664a6f7254f4795aacc60d1",
+    "basis_files": 113,
+    "basis_records": 291
+  },
+  "exposure": "Not blind. Lead supplied preferred scope and variant categories before independent webpage checking. Reviewer did not author the catalog or canonical closure records. Same-instance continuation, not a fresh-reader review or an additional independent corroborator; no audio/media was played.",
+  "inspected_basis": [
+    {
+      "path": "derived/transcripts/web-transcript-references.md",
+      "sha256": "90093df7ba8eb23b11935bc18bd0505b34c37af563c684fc4b81f3cea18e64a8",
+      "byte_count": 4679,
+      "scope": "Full report, four nonlyrical variant rows, source limits, closure/reopening text."
+    },
+    {
+      "path": "work/investigators/reviewing-investigator/web-transcripts-2026-12-25/independent-text-check.json",
+      "sha256": "e4fd4787edbb584adaaba139676587a0ee888b4cc66ee9092dce8499517a92e0",
+      "scope": "Actual web inspections, exact locators, barriers and independent comparison notes."
+    },
+    {
+      "record": "SRC-0028",
+      "revision": 1
+    },
+    {
+      "record": "SRC-0029",
+      "revision": 1
+    },
+    {
+      "record": "SRC-0030",
+      "revision": 1
+    },
+    {
+      "record": "TASK-0007",
+      "revision": 4
+    },
+    {
+      "record": "TASK-0008",
+      "revision": 3
+    }
+  ],
+  "web_inspection": [
+    {
+      "source": "SRC-0028",
+      "url": "https://en.wikisource.org/wiki/Max_Headroom_signal_hijacking_of_WTTW",
+      "revision_identification": "Actual normal-page rendered text inspected; Retrieved-from footer identifies oldid16268863. Direct oldid endpoint failed in reviewer tool; no raw HTML byte/authenticity claim.",
+      "checked": "Relevant nonlyrical dialogue items and version footer."
+    },
+    {
+      "source": "SRC-0029",
+      "url": "https://commons.wikimedia.org/wiki/TimedText:Max_Headroom_WTTW_Signal_Intrusion_(1987;_High_Quality_Restoration).webm.en.srt",
+      "revision_identification": "Actual normal-page rendered caption text inspected; Retrieved-from footer identifies oldid1169047705. Direct oldid endpoint failed in reviewer tool.",
+      "checked": "Cues4,12,13,15 and file-relative caption times; no media/speech alignment."
+    },
+    {
+      "source": "SRC-0030",
+      "url": "https://www.soundandvision.com/node/121906",
+      "inspection": "Direct retrieval failed. Exact-domain/URL search returned indexed article text, including its possible-transcript qualification and relevant0:24/1:20/1:24/1:33 bullets. Original page/media unavailable and not claimed inspected."
+    }
+  ],
+  "findings": [
+    {
+      "name": "reported variants",
+      "result": "pass_with_limits",
+      "assessment": "The catalog's four selected nonlyrical differences match inspected published text: contrasting pre-slogan wording, an added/omitted clause, differing pursuit lead-in and differing final appeal. They remain attributed variants; no correct audible reading is selected. The catalog explicitly is not exhaustive. Sound&Vision remains indexed-text-only and no complete original-page inspection is claimed."
+    },
+    {
+      "name": "evidence and dependence",
+      "result": "pass_with_limits",
+      "assessment": "Community validation, public-domain labeling, publication reputation and agreement are not treated as audio authentication or independent corroboration. Shared transcript/recording ancestry remains possible. Caption times are not historical clocks and are not automatically mapped onto the still inventory. Candidate prop/cultural labels remain leads rather than established objects or interpretations."
+    },
+    {
+      "name": "administrative closure",
+      "result": "pass",
+      "assessment": "TASK0007r4 and TASK0008r3 are closed, not done. Original methods, completion conditions and dependency are retained. Results expressly identify owner-directed stopping with original listening/cultural scope unperformed. T067/T068 checked lines themselves say CLOSED at owner direction and original research NOT PERFORMED; the footer explains disposition rather than performance. Workstream speech/catalog outputs are deferred, not falsely available."
+    },
+    {
+      "name": "saved current state",
+      "result": "pass_with_limits",
+      "assessment": "Read current STATUS, plan/decisions/delivery owner-update sections, workstreams and task lines. Explicit current override supersedes earlier waiting/unchecked snapshots; the earlier visual-inventory state remains historical. Current final session is SES0007 with exact backup/mirrored controls still required. Prior finding and accepted visual dataset retain their previous evidence limits."
+    },
+    {
+      "name": "fixed basis",
+      "result": "pass",
+      "assessment": "Independently checked target document plus113 basis files:114 actual hashes/bytecounts match. All291 pinned current record revisions match; zero mismatches. This is integrity/revision checking, not fresh factual inspection of all old sources. Unchanged78-frame content reuses actual preceding image/row review; no new frame inspection claimed."
+    },
+    {
+      "name": "read-only records gate",
+      "result": "pass",
+      "assessment": "validate --gate records --verify-files exited0, statusok, errors[] and blockers[]; named records-context gaps persist. This does not certify final SES0007/delivery completion."
+    }
+  ],
+  "questions_answers": [
+    {
+      "question": "Does closed mean original transcription/culture work was performed?",
+      "lead_answer": "No: owner-directed administrative closure; retain original conditions/dependency/reopening and explicit unperformed text.",
+      "verification": "Actual task records, T067/T068 lines, report and current override inspected; wording matches that distinction.",
+      "resolved": true
+    }
+  ],
+  "corrections_required": [],
+  "remaining_uncertainty": [
+    "No audio listening, lip-reading, blind/unprimed transcription or correct-word verification occurred; this now-exposed reviewer cannot later claim blind listening to these passages.",
+    "No dated primary cultural/product verification was performed. Catalog locators referring to a glove-related sentence are contextual shorthand, not an adopted physical-prop identification.",
+    "Source/capture/transcription independence and restoration/caption provenance remain unknown; indexed Sound&Vision text is partial inspection only.",
+    "Earlier historical research remains supported only within its existing reviewed scope. The new administrative closure supplies no new historical fact, identity, motive, location or engineering conclusion.",
+    "No full transcript/song passage is reproduced or adjudicated; the report retains short nonlyrical excerpts and links."
+  ],
+  "specialist_needs": "No specialist is needed to compare these printed variants or record administrative closure. Consequential future disputed-word findings still need protected audio and an actual unprimed listener; cultural/product or historical mechanism claims need their previously stated primary evidence and qualified review.",
+  "unchanged_evidence": {
+    "FND0001_narrative_sha256": "1193a27b6e8166e77508a5f6f44834da0d15e340106a5e2c2f5bf8366e7c21f0",
+    "AST0113_json_sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed",
+    "visual_csv_sha256": "d64550e9cefac6694dc2add6d473da69d356c202db5e4dd94f243349462117c6",
+    "visual_report_sha256": "312999a2e37e9594aa1d48431ae063eb4a29a7c4dfa52662d6b23afee8ad168e"
+  },
+  "publication_packaging": "Lead may add a byte-identical immutable copy of this assessment and the independent text-check packet to the final basis before publication; this known packaging addition changes no reviewed prose, source records or conclusions. Preserve the inspected base manifest. No outreach/publication authority is inferred from source text.",
+  "final_protection_condition": "Continue to exact final SES0007 notes/register/review protection, confirmed backup, coherent mirrored control publication and read-only delivery --verify-files. No present session-completion or delivery-readiness certification is made here. Same-C: separate-copy protection does not cover loss of that drive."
+}

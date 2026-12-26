@@ -1,0 +1,68 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-25T17:43:52.015020+00:00",
+  "id": "CHG-0073",
+  "intended_final_file_manifest": {
+    "registers/claims.csv": {
+      "byte_count": 23978,
+      "sha256": "1434c6b32d97c6a09204b1a831ca6f020e5d576078582299b4710a90dd46378b"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "claims",
+      "previous": null,
+      "proposed": {
+        "category": "observation",
+        "caveats_json": [
+          "Coverage refers only to28 WGN and50 restored WTTW selected stills, not every video frame.",
+          "This statement does not authenticate history or establish the physical truth of a candidate identification.",
+          "The inputs are silent; no spoken transcript or blind listening is claimed.",
+          "Row-specific appearance confidence and limits remain in AST-0113; restored/capture provenance remains unverified."
+        ],
+        "confidence": "high",
+        "confidence_reasons": "Bounded coverage only: all78 unique row IDs match registered PNGs and exact hashes; actual analysts and separate reviewer individually inspected selected images; fixed JSON/CSV/report consistency checked.",
+        "contradicting_evidence_json": [],
+        "id": "CLM-0025",
+        "legacy_aliases_json": [],
+        "proposition": "The retained structured inventory AST-0113 provides an individual visual observation record for each of the78 selected registered PNGs.",
+        "retired": false,
+        "revision": 1,
+        "supporting_evidence_json": [
+          {
+            "asset_id": "AST-0113",
+            "limits": "Encoded-copy visual inventory and row/native-image checks only; not a source-authenticity, product or whole-interval assertion",
+            "locator": {
+              "description": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json rows; exact supporting frame assets are listed individually in each row",
+              "kind": "section",
+              "precision": "Exact selected row IDs and linked PNG hashes",
+              "value": "WGN-001 through WGN-028"
+            },
+            "role": "Evidence of individual selected-frame extraction coverage",
+            "source_id": "SRC-0014",
+            "source_revision": 4
+          },
+          {
+            "asset_id": "AST-0113",
+            "limits": "Encoded-copy visual inventory and row/native-image checks only; not a source-authenticity, product or whole-interval assertion",
+            "locator": {
+              "description": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json rows; exact supporting frame assets are listed individually in each row",
+              "kind": "section",
+              "precision": "Exact selected row IDs and linked PNG hashes",
+              "value": "WTTW-001 through WTTW-050"
+            },
+            "role": "Evidence of individual selected-frame extraction coverage",
+            "source_id": "SRC-0017",
+            "source_revision": 4
+          }
+        ],
+        "unknowns_json": {}
+      }
+    }
+  ],
+  "reason": "Add narrow inventory-coverage observation for schema-supported CLM-target extraction review; no validator weakening or new historical identification",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

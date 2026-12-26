@@ -1,0 +1,36 @@
+{
+  "acquired_at": "2026-12-26T16:45:10.572120+00:00",
+  "actor": "research_assistant",
+  "byte_count": 4123689,
+  "capture_date": null,
+  "completeness": null,
+  "created_at": "2026-12-26T16:45:10.572173+00:00",
+  "digitization_history": "Unchanged PDF response bytes; no processing before protection",
+  "id": "AST-0114",
+  "input_asset_ids": [],
+  "input_locators": [],
+  "kind": "acquired_original",
+  "known_edits": [],
+  "original_media_history": "Downloaded directly from the official FBI Vault HTTPS endpoint; earlier scan/custody history not established",
+  "processing": null,
+  "provenance_limits": "Official-host download; completeness and relation to retained copies await page inspection",
+  "receiver_feed": null,
+  "restrictions": "Owner and selected reviewers; no external publication",
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "4536541929f6e486b6858cdeacd92486376c6de6272c4ede69acad16726b99a2",
+  "source_id": "SRC-0031",
+  "storage": {
+    "access_limit": "Owner and selected reviewers; no external publication",
+    "alias": "primary_evidence",
+    "relative_path": "AST-0114/fbi-vault-max-headroom.pdf"
+  },
+  "tape_generation": null,
+  "unknowns": {
+    "capture_date": "Not yet established; do not infer.",
+    "completeness": "Not yet established; do not infer.",
+    "processing": "Not yet established; do not infer.",
+    "receiver_feed": "Not yet established; do not infer.",
+    "tape_generation": "Not yet established; do not infer."
+  }
+}

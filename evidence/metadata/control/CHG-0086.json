@@ -1,0 +1,34 @@
+{
+  "change_integrity": {
+    "byte_count": 17403,
+    "sha256": "b5a612c6db1dc6e3ffdcd6aa3d8dcb2035d3d7a5c36f9dc476b6e91cd44bfd66"
+  },
+  "closure": null,
+  "id": "CHG-0086",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 5031,
+        "sha256": "582cdaad51a0d6e0ed1053b2cf89e00cfaa4199d14586e9f919663a64911a55f"
+      },
+      "path": "analysis/cycles/CYC-0003.json",
+      "previous": {
+        "byte_count": 4498,
+        "sha256": "e4383b01a59449b68b427ddc546af7213339b509d7db2da0b634c49ae878210d"
+      },
+      "staged": "analysis/cycles/.CYC-0003.json.CHG-0086.stage"
+    },
+    {
+      "new": {
+        "byte_count": 5016,
+        "sha256": "d337a301c622b83069b61afbfcc1015783907c45d7dcc4212d0885ff01b2e71e"
+      },
+      "path": "analysis/cycles/CYC-0004.json",
+      "previous": null,
+      "staged": "analysis/cycles/.CYC-0004.json.CHG-0086.stage"
+    }
+  ],
+  "prepared_at": "2026-12-26T16:45:30.341851+00:00",
+  "published_at": "2026-12-26T16:45:30.365113+00:00",
+  "state": "published"
+}

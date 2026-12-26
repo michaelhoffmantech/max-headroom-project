@@ -1,0 +1,249 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-25T17:41:23.086057+00:00",
+  "id": "CHG-0072",
+  "intended_final_file_manifest": {
+    "registers/sources.csv": {
+      "byte_count": 57229,
+      "sha256": "5f93fb0fab397936a8555ca9a755f2a00295ec92d575044a5b47273608967550"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-12-25",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [
+          "AST-0033"
+        ],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0014",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root plus actual separate analysts and /root/visual_inventory_review",
+          "limits": "Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.",
+          "linked_media": "28 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening",
+          "text": "Preserved YouTube title/format/uploader metadata plus retained prior metadata scope",
+          "underlying_records": "Physical capture, original tape, historical feed and restoration provenance unverified",
+          "visual_inventory": "reports/media/visual-inventory-2026-12-25.md"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Museum attribution comes from the Commons description. Direct uploader metadata, upload date, playback and surrounding material remain unverified. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "partial",
+        "revision": 3,
+        "source_locator": "URL: https://www.youtube.com/watch?v=dKnwhokvgxE",
+        "source_type": "Recording/player listing lead",
+        "title": "WGN Channel9 - The Nine O'Clock News - The1st Max Headroom Incident (1987)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      },
+      "proposed": {
+        "access_date": "2026-12-25",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [
+          "AST-0033"
+        ],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0014",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root plus actual separate analysts and /root/visual_inventory_review",
+          "limits": "Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.",
+          "linked_media": "28 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening",
+          "text": "Preserved YouTube title/format/uploader metadata plus retained prior metadata scope",
+          "underlying_records": "Physical capture, original tape, historical feed and restoration provenance unverified",
+          "visual_inventory": "reports/media/visual-inventory-2026-12-25.md"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Current2026-12-25 scope: protected video-only acquired input AST-0033, confirmed receipt BAK-0013, and28 selected native PNGs individually inspected by assigned analyst and separate reviewer. No audio listening, physical-source authenticity or independent-capture conclusion. The following is retained historical2026-11-08 discovery scope; its no-acquired/no-inspection wording is superseded only for this later selected-frame acquisition/review: Museum attribution comes from the Commons description. Direct uploader metadata, upload date, playback and surrounding material remain unverified. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "partial",
+        "revision": 4,
+        "source_locator": "URL: https://www.youtube.com/watch?v=dKnwhokvgxE",
+        "source_type": "Recording/player listing lead",
+        "title": "WGN Channel9 - The Nine O'Clock News - The1st Max Headroom Incident (1987)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-12-25",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [
+          "AST-0034"
+        ],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0017",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root plus actual separate analysts and /root/visual_inventory_review",
+          "limits": "Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.",
+          "linked_media": "50 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening",
+          "text": "Preserved YouTube title/format/uploader metadata plus retained prior metadata scope",
+          "underlying_records": "Physical capture, original tape, historical feed and restoration provenance unverified",
+          "visual_inventory": "reports/media/visual-inventory-2026-12-25.md"
+        },
+        "known_edits_json": [
+          "Repository label reports restoration, upscaling and closed captions; method/settings/input history unverified"
+        ],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "partial",
+        "revision": 3,
+        "source_locator": "URL: https://www.youtube.com/watch?v=V01Dv_TcxTI",
+        "source_type": "Recording/player listing lead",
+        "title": "Max Headroom Incident2nd Broadcast - RESTORED BY NOTELU (CC) (Upscaled)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      },
+      "proposed": {
+        "access_date": "2026-12-25",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [
+          "AST-0034"
+        ],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0017",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root plus actual separate analysts and /root/visual_inventory_review",
+          "limits": "Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.",
+          "linked_media": "50 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening",
+          "text": "Preserved YouTube title/format/uploader metadata plus retained prior metadata scope",
+          "underlying_records": "Physical capture, original tape, historical feed and restoration provenance unverified",
+          "visual_inventory": "reports/media/visual-inventory-2026-12-25.md"
+        },
+        "known_edits_json": [
+          "Repository label reports restoration, upscaling and closed captions; method/settings/input history unverified"
+        ],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Current2026-12-25 scope: protected video-only acquired input AST-0034, confirmed receipt BAK-0014, and50 selected native PNGs individually inspected by assigned analyst and separate reviewer. No audio listening, physical-source authenticity or independent-capture conclusion. The following is retained historical2026-11-08 discovery scope; its no-acquired/no-inspection wording is superseded only for this later selected-frame acquisition/review: Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "partial",
+        "revision": 4,
+        "source_locator": "URL: https://www.youtube.com/watch?v=V01Dv_TcxTI",
+        "source_type": "Recording/player listing lead",
+        "title": "Max Headroom Incident2nd Broadcast - RESTORED BY NOTELU (CC) (Upscaled)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      }
+    }
+  ],
+  "reason": "Explicitly distinguish historical metadata-only provenance text from current protected selected-frame inspection",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

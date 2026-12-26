@@ -1,0 +1,176 @@
+{
+  "actor": "research_assistant",
+  "created_at": "2026-12-25T14:39:41.333475+00:00",
+  "id": "CHG-0064",
+  "intended_final_file_manifest": {
+    "evidence/metadata/assets/AST-0034.json": {
+      "byte_count": 1821,
+      "sha256": "a64998a75138edb32ec08a6c0d53f7abb602972407b601ccb6418568eeea1692"
+    },
+    "registers/sources.csv": {
+      "byte_count": 55970,
+      "sha256": "a90b8c5279dc0c625393f62a49cdb0b96f657500e22792304f789c88d7a72c8f"
+    }
+  },
+  "operations": [
+    {
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-25T14:39:41.256200+00:00",
+        "actor": "research_assistant",
+        "byte_count": 50903938,
+        "capture_date": null,
+        "completeness": "complete selected video-only stream; no audio; historical capture completeness unknown",
+        "created_at": "2026-12-25T14:39:41.256259+00:00",
+        "digitization_history": "Previously retrieved video-only YouTube stream 399; first trial retrieval 2026-12-25T14:28:16.577136+00:00; copied and formally registered now, not a new historical capture",
+        "id": "AST-0034",
+        "input_asset_ids": [],
+        "input_locators": [],
+        "kind": "acquired_original",
+        "known_edits": [
+          "YouTube encoding; earlier processing unknown",
+          "Uploader title labels restoration/upscale/CC; methods unverified"
+        ],
+        "original_media_history": "Unknown physical capture and tape lineage; existing uploader/repository account only",
+        "processing": null,
+        "provenance_limits": "Unchanged acquired digital copy, not an authenticated1987 original. No audio stream; apparent detail/colour may reflect processing.",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers; no republishing authorization or licensing conclusion",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+        "source_id": "SRC-0017",
+        "storage": {
+          "access_limit": "Owner and selected reviewers; no republishing authorization or licensing conclusion",
+          "alias": "primary_evidence",
+          "relative_path": "AST-0034/V01Dv_TcxTI-video-only.mp4"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "processing": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-11-08",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0017",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root/resume_review",
+          "limits": "Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+          "linked_media": "uninspected",
+          "text": "Commons metadata link/title only; direct fetch failed",
+          "underlying_records": "unverified"
+        },
+        "known_edits_json": [
+          "Repository label reports restoration, upscaling and closed captions; method/settings/input history unverified"
+        ],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "blocked",
+        "revision": 1,
+        "source_locator": "URL: https://www.youtube.com/watch?v=V01Dv_TcxTI",
+        "source_type": "Recording/player listing lead",
+        "title": "Max Headroom Incident2nd Broadcast - RESTORED BY NOTELU (CC) (Upscaled)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      },
+      "proposed": {
+        "access_date": "2026-11-08",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [
+          "AST-0034"
+        ],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0017",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root/resume_review",
+          "limits": "Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+          "linked_media": "uninspected",
+          "text": "Commons metadata link/title only; direct fetch failed",
+          "underlying_records": "unverified"
+        },
+        "known_edits_json": [
+          "Repository label reports restoration, upscaling and closed captions; method/settings/input history unverified"
+        ],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "blocked",
+        "revision": 2,
+        "source_locator": "URL: https://www.youtube.com/watch?v=V01Dv_TcxTI",
+        "source_type": "Recording/player listing lead",
+        "title": "Max Headroom Incident2nd Broadcast - RESTORED BY NOTELU (CC) (Upscaled)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      }
+    }
+  ],
+  "reason": "Register unchanged supplied acquisition",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

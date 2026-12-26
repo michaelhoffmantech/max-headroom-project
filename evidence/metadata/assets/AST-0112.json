@@ -1,0 +1,78 @@
+{
+  "acquired_at": "2026-12-25T14:39:44.611494+00:00",
+  "actor": "research_assistant",
+  "byte_count": 423920,
+  "capture_date": null,
+  "completeness": "single sampled decoded frame",
+  "created_at": "2026-12-25T14:39:44.611569+00:00",
+  "digitization_history": "Mechanical PNG extraction from selected encoded stream",
+  "id": "AST-0112",
+  "input_asset_ids": [
+    "AST-0034"
+  ],
+  "input_locators": [
+    {
+      "asset_id": "AST-0034",
+      "file_seconds": 98.098
+    }
+  ],
+  "kind": "derivative",
+  "known_edits": [],
+  "original_media_history": null,
+  "processing": {
+    "arguments": [
+      "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-nostdin",
+      "-n",
+      "-i",
+      "C:\\dev\\max-headroom-project\\work\\wttw-youtube-stills-trial\\V01Dv_TcxTI-video-only.mp4",
+      "-map",
+      "0:v:0",
+      "-an",
+      "-vf",
+      "select='if(isnan(prev_selected_t),1,gte(t-prev_selected_t,2))',showinfo",
+      "-fps_mode",
+      "vfr",
+      "C:\\dev\\max-headroom-project\\work\\wttw-youtube-stills-trial\\frames-every-2s\\frame-%04d.png"
+    ],
+    "claimed_as_recovered_evidence": false,
+    "executable": "FFmpeg",
+    "generative": false,
+    "limits": "Existing extraction predates this formal per-frame analysis; hashes and old manifests retained; original inputs now protected",
+    "method": "Preserved pre-existing mechanical PNG extraction; no new image enhancement",
+    "output_sha256": "21e8f3280267765950fde430340561a3ed6c5a90dd3c5ccbb385eadea1559299",
+    "script_preserved_copy": "analysis/media-comparison/visual-inventory-2026-12-25/wttw-extract.py",
+    "settings": {
+      "selection_filter": "select='if(isnan(prev_selected_t),1,gte(t-prev_selected_t,2))'",
+      "source_dimensions": [
+        1440,
+        1080
+      ],
+      "youtube_seconds": 98.098
+    },
+    "stream_notes": "Silent video input; retain offered decoded dimensions; upstream processing not undone",
+    "time_base": "File-relative decoded PTS seconds; not broadcast clock",
+    "tool_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "provenance_limits": "Appearance only; capture authenticity/independence unverified; WTTW is restored",
+  "receiver_feed": null,
+  "restrictions": "Owner and selected reviewers",
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "21e8f3280267765950fde430340561a3ed6c5a90dd3c5ccbb385eadea1559299",
+  "source_id": null,
+  "storage": {
+    "access_limit": "Owner and selected reviewers; source restrictions remain",
+    "alias": "project",
+    "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0050.png"
+  },
+  "tape_generation": null,
+  "unknowns": {
+    "capture_date": "Not yet established; do not infer.",
+    "original_media_history": "Not yet established; do not infer.",
+    "receiver_feed": "Not yet established; do not infer.",
+    "source_id": "Not yet established; do not infer.",
+    "tape_generation": "Not yet established; do not infer."
+  }
+}

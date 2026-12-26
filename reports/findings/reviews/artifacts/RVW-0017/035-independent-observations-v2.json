@@ -1,0 +1,338 @@
+{
+  "reviewer_identity": "/root/fbi_release_review",
+  "role": "separate Reviewing Investigator generalist; no specialist credentials",
+  "created_at": "2026-12-26T16:47:57.916010+00:00",
+  "target": "Independent pre-draft observations of AST-0114 r1, AST-0011 r1, AST-0012 r1; exact Lead report/claim revision pending",
+  "exposure": "Assignment and expected difference categories shown; relevant dossier descriptions seen; no Lead preferred result or narrative shown before these observations. Not a blind historical/audio review. No audio inspected.",
+  "input_hashes": {
+    "AST-0114": "4536541929f6e486b6858cdeacd92486376c6de6272c4ede69acad16726b99a2",
+    "AST-0011": "5a38af2d759f2a2f927de8fbef71f3ce049f7c4a372f065da21e00f59e919e69",
+    "AST-0012": "8c3c6819455674a63fd1af2371d263c1b5cd23f984596eb6d94b49fb833b9f72"
+  },
+  "manifest_sha256": "9bede796f66aa060dabb5381acc739e7f63bd93680930c02d643634b63d8c760",
+  "inspected_images": [
+    {
+      "asset": "AST-0114",
+      "page": 1,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-1.png",
+      "sha256": "2f229ecdd2103eda0d6d28f6974c8fa76574feaa48de8c8d77063717dcdd62e2",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "asset": "AST-0114",
+      "page": 2,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-2.png",
+      "sha256": "1429bde86854be49a67fe9404b8b2bc80344b6f2b0142f782ce82d9d56f8ce3e",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "asset": "AST-0114",
+      "page": 3,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-3.png",
+      "sha256": "6923f173583bd603540a0c8cd5a4988b045dce76adf88f9c9989aa36750eeb27",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "asset": "AST-0114",
+      "page": 4,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-4.png",
+      "sha256": "10d38156528923a8f6f336c38d49471dfcbede41655c41291ecb415c36cb0b46",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "asset": "AST-0114",
+      "page": 5,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-5.png",
+      "sha256": "9dfefda0cbc7daf8fdc621b6710a0ba6c634516745baa35517cc1bdd2928306b",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1760,
+        1360
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        792.0,
+        612.0
+      ]
+    },
+    {
+      "asset": "AST-0114",
+      "page": 6,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-6.png",
+      "sha256": "704a3545abf21ff2e3462475a04c8c214c5bda99f956d8b46c767ac2c76a5bb4",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1760,
+        1360
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        792.0,
+        612.0
+      ]
+    },
+    {
+      "asset": "AST-0011",
+      "page": 1,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-1.png",
+      "sha256": "e2647604c3285008f61702d779317de6728297a764ec8b2ed57fc128f264a15d",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1365,
+        1772
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        614.0,
+        797.0
+      ]
+    },
+    {
+      "asset": "AST-0011",
+      "page": 2,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-2.png",
+      "sha256": "1565fb013601fd8380a0a2903dbe7e157410c2ed5bb7625c635b9bbec6420ca9",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1365,
+        1774
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        614.0,
+        798.0
+      ]
+    },
+    {
+      "asset": "AST-0011",
+      "page": 3,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-3.png",
+      "sha256": "3fae691e9a1f5ab808b85f08175896048c40fcdc60970307759e1dde7036775d",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1363,
+        896
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        613.0,
+        403.0
+      ]
+    },
+    {
+      "asset": "AST-0011",
+      "page": 4,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-4.png",
+      "sha256": "2ca728985c5f8f89f4ff723d4952f6ab7ac1346229d3c0fc67b1a528c049c7a4",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1363,
+        896
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        613.0,
+        403.0
+      ]
+    },
+    {
+      "asset": "AST-0011",
+      "page": 5,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-5.png",
+      "sha256": "8d4b591e7ecaf5a7237db8e31931d801c8b639d3110868517e6515d806f2791c",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1365,
+        1763
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        614.0,
+        793.0
+      ]
+    },
+    {
+      "asset": "AST-0012",
+      "page": 1,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-1.png",
+      "sha256": "719b95174e424815c44f870ba92d44c0a31a357e9a785d1d1a8bd7841c6c7685",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "asset": "AST-0012",
+      "page": 2,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-2.png",
+      "sha256": "66c4de4487a98c3bc49ddeedb8bed37c3db1e864502f8dcc1a31034e9befbb4e",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "asset": "AST-0012",
+      "page": 3,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-3.png",
+      "sha256": "36353fb48a44fbb85b0ebe3a08b9be9564dc88ace8aec4ab31cf5527f8776dcf",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "asset": "AST-0012",
+      "page": 4,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-4.png",
+      "sha256": "b722fbe6116672e054b99e7adb74bc313fda5fa68325cf10aa3ff5379b11d03c",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "asset": "AST-0012",
+      "page": 5,
+      "path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-5.png",
+      "sha256": "b2661c0cb7a2276ace2d00139e8c2b9108e928c00037eef8412d3362cbb50365",
+      "manifest_match": true,
+      "inspection": "Actual full native PNG displayed with view_image; visually inspected",
+      "pixel_size": [
+        1360,
+        1760
+      ],
+      "pdf_rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    }
+  ],
+  "page_mapping_official_to_retained_lab": {
+    "2": 1,
+    "3": 2,
+    "4": 5,
+    "5": 4,
+    "6": 3
+  },
+  "observations": [
+    "Official p1 has no retained lab counterpart: FBI FOI/PA deleted page information sheet, FOI/PA#1759592-000; Total Deleted Page(s)=1; Page3 ~ Referral/Direct. Do not identify absent historical document or equate sheet Page3 with PDF page3.",
+    "Official p2 / retained lab p1 display Work Sheet, handwritten FBI file95-284429; Lab80810015 E QE; Your No1130A; reference July20,1988 letter; specimens received8/11/88; recorded8/15/88. Recipient/attention/re/examiner fields show redactions.",
+    "Official p3 / retained lab p2 display Video Worksheet dated8/30/88, same FBI/lab identifiers, Q1, U-Matic circle, handwritten Maxell P34120min and part-marking2/17/88, setup diagram, second-generation note, poor-resolution note, six6x8prints note. These are document statements, not direct inspection of tape/hardware.",
+    "Official p4 / retained lab p5 display Dec7,1988 Technical Services Division report with same identifiers. Text reports personal delivery Aug10,1988; one Maxell P3413/4inch U-Matic tape marked in part Max Headroom2/17/88; six6x8dry silver prints; negative enhancement efforts; at least second generation; forwarded Nov29,1988 by registered mail. Receipt-date difference8/11worksheet versus8/10report remains separate field statements.",
+    "Official p5 / retained lab p4 display evidence acknowledgment dated8/10/88 and a handwritten time (not needed for comparison), one tape and Max Headroom Incident; official enlarged landscape image clips left/right text compared with fuller retained version.",
+    "Official p6 / retained lab p3 display invoice of contents, handwritten date amendment, same file/lab identifiers, Q1tape and six prints; official enlarged landscape image clips left/right context compared with retained full page. Do not force ambiguous date/stamp readings.",
+    "Retained release-letter AST-0012 pages1-3: Dec13,2023, request1612675-000, Max Headroom Incident(Nov22,1987), five enclosed pages previously processed/released. Selected p1 paragraph relies on previous results and says additional responsive records potentially may exist. Unchecked alternatives are not selected case findings. Pages4-5 are general addendum/exemptions. None of these letter pages appears in six-page official PDF.",
+    "No changed wording or redaction coverage identified in legible overlapping content. Geometry/cropping and partly unclear handwriting prevent a global assertion of exact equivalence. Similar blemishes/handwriting/redaction placement fit shared underlying documents; they do not establish direct copy chain, complete file, independent historical corroboration or authentication."
+  ],
+  "questions_to_lead": [
+    {
+      "question": "How will planned redaction wording account for clipped landscape margins, especially officialp6/retainedp3 room/initials box?",
+      "answer": "Lead accepts limited wording: no changes identified in legible overlap, clipped margins prevent full comparison; retained landscape preserves more context.",
+      "assessment": "Acceptable limitation; verify final draft."
+    }
+  ],
+  "decision": "continue; pre-draft observations frozen; final target review pending",
+  "remaining_uncertainty": [
+    "Full historical investigation/release completeness",
+    "Deleted document identity/content and referral destination",
+    "Prior scan/custody/copy lineage",
+    "Handwritten ambiguous details outside needed comparison",
+    "External release/acquisition chronology independent of local record claims"
+  ],
+  "specialist_needs": "None for bounded document comparison. Archival/release specialist or agency records needed for completeness/custody conclusions; historical broadcast specialist needed for mechanism claims.",
+  "revision_note": "v2 fixes scratch verifier comparison against manifest render_hash.sha256 rather than whole hash object. Observations unchanged; previous scratch retained.",
+  "protection_basis": "Read BAK-0017 r1 confirmed2026-12-26T16:45:11Z before CYC-0004 analysis_started2026-12-26T16:45:31Z; BAK-0006/0007 r1 cover old originals. Did not independently read backup object bytes."
+}

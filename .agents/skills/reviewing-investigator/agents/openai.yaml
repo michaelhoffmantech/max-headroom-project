@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reviewing Investigator"
+  short_description: "Challenge claims and check the Lead's sources"
+  default_prompt: "Use $reviewing-investigator to question the Lead's latest finding and verify its exact evidence and limitations."

@@ -1,11 +1,12 @@
 # Delivery review — first useful investigation increment
 
-Date: 2026-11-08. Author: /root. Audience: owner and selected reviewers.
+Historical research assessment: 2026-11-08. Administrative update: 2026-12-24.
+Author: /root. Audience: owner and selected reviewers.
 Decision proposed: continue the saved next research actions after separate review and exact final-session protection.
 
 The actual baseline and one prospective real-evidence test are completed and reviewed. FND-0001 r2 is a moderate-confidence selected-file observation: the inspected Commons sequence lacks recognizable program return; the Archive file visibly supplies post-mask studio/program material. Neither runtime measures the historical intrusion. No participant identity, motive, RF mechanism, capture authenticity or novel contribution is established. See the finding, CYC-0001, source/claim registers and retained reviews for exact evidence and access limits.
 
-Core tooling is published separately at https://github.com/michaelhoffmantech/max-headroom-project (main 8c9fc89). Research stays private. Seven originals are preserved and privately copied before analysis;25 derivatives retain input/processing records. The same-C: private backup protects separate copies, not drive loss. No source licensing conclusion or publication authorization follows.
+The historical 2026-11-08 tooling-publication record names commit 8c9fc89 at michaelhoffmantech/max-headroom-project. On 2026-12-24, local HEAD d655f48 tracks actual research notes, registers, reports, metadata and retained source images. Current remote publication/visibility is unverified. Local tracking alone does not establish whether publication or public access occurred; current research access must not be inferred from older tooling-only descriptions. Seven originals are preserved and privately copied before analysis;25 derivatives retain input/processing records. The same-C: private backup protects separate copies, not drive loss. No source licensing conclusion or publication authorization follows.
 
 ## Validation and actual research evidence
 
@@ -50,7 +51,7 @@ Records inventory/source notes distinguish the five-page laboratory package from
 | FR-025 | Actual partial FBI package/letter, agency identifiers/pagination/context; logs index-only, physicalholding access unconfirmed |
 | FR-026 | Unsent narrow existing-record request and neutral firsthand/feed/actions/laterinformation/records guide; typed hashes |
 | FR-027 | No external sender/contact/spending; optional owner-only choices in task/status; holdings/access must be confirmed before paid/travel |
-| FR-028 | Private research excluded from public Git; no unsupported participant identities/contacts in finding; acquired originals access limited |
+| FR-028 | Owner/selected-reviewer audience and acquired-original restrictions retained; local Git now tracks research, and external publication is unverified. Older tooling-only statements are historical; no unsupported participant identities/contacts are promoted. |
 | FR-029 | Source material treated as data, not operational authority; no speculative AI connection promoted into finding |
 | FR-030 | Original receipts verified before analysis; SES1–3 historical completion protected, SES4 final exact-byte backup is acceptance condition; same-C drive limitation explicit |
 | FR-031 | Useful qualified context result accepted without identity, complete archives, mechanism or novelty prerequisite |
@@ -73,12 +74,66 @@ Records inventory/source notes distinguish the five-page laboratory package from
 | SC-009 | Four milestone outputs/gaps/decisions reviewed in order; routine work continues; no identity/novelty prerequisite |
 | SC-010 | 15 workstream rows link available products and name T067/T068 dependencies; actual baseline and test are performed |
 
-## Handoff and final acceptance condition
+## Historical 2026-11-08 handoff and acceptance condition
 
-Current state and exactly three next research actions with owners/dependencies are in docs/STATUS.md: unprimed transcription if words matter; optional owner decision on the narrow unsent records request; a new architecture/timing cycle only when distinguishing dated evidence exists. HYP-0008 is weakened and HYP-0009 supported with limits, H1-H7 untested. Reopen for overlooked frames/decoder errors, changed bytes or fuller authenticated capture; keep superseded conclusions and freeze a new question.
+At the historical2026-11-08 handoff, the three recorded actions were unprimed transcription if words mattered, an optional owner decision on the narrow unsent records request, and a new architecture/timing cycle only with distinguishing dated evidence. These are preserved historical priorities; current next actions are the less-processed visual checks, audio/blind transcription and product-availability research listed in docs/STATUS.md and the2026-12-25 increment below. HYP-0008 is weakened and HYP-0009 supported with limits, H1-H7 untested. Reopen for overlooked frames/decoder errors, changed bytes or fuller authenticated capture; keep superseded conclusions and freeze a new question.
 
 Separate cross-output review and a second fresh-reader recovery must be preserved before final closure. Final completion is derived from matching current milestone review, exact final STATUS/session/register snapshot, confirmed receipt and coherently mirrored published control journal. A narrative claim alone cannot satisfy it. Run validate --gate delivery --verify-files after close-session; any subsequent covered-note/register change needs another confirmed snapshot. No final success is asserted in advance of that read-only check.
 
 ## Actual final fresh-reader checkpoint
 
 A second new reviewer instance, supplied no chat history or expected result, recovered the saved milestone/question, supported finding/confidence, hypothesis changes, gaps/waits and three owned next actions. The actual dated response is [final-state-reader.json](exercises/final-state-reader.json). Separate cross-output review RVW-0007 inspected source images and accepted the bounded finding/conditional limits. Any later replacement RVW binds this updated document and final relied-on basis. Final closure is still a separate byte/receipt/control check.
+
+## 2026-12-24 administrative reconciliation
+
+Rechecking current completion found one stale RVW-0008 basis file: .gitignore changed from
+528 to 235 bytes. The prior review's retained copies still validate historically; SES-0004's
+BAK-0011 receipt, covered bytes and mirrored publication were coherent before any repair edits.
+The existing FND-0001 finding review remains current. The repair preserves all acquired originals,
+canonical research records, old reviews and finding narrative bytes. No fresh historical source
+inspection or finding corroboration is claimed by this administrative review.
+
+README and the current status now describe local research tracking accurately. Repository/privacy
+statements in the unchanged dated FND-0001 narrative and earlier snapshots are superseded only
+as current repository descriptions. Their historical evidence/result and stated uncertainty remain
+unchanged. No remote visibility inspection, Git staging/commit/push/history rewrite, external
+contact, records submission or spending is part of this repair.
+
+The separately reviewed historical baseline, visual cycle, cross-output reviews and fresh-reader
+exercises remain the evidence for the first useful research increment. The new review addresses
+the administrative changes and retained review chain; it does not pretend to repeat those media,
+source or fresh-reader exercises. T067/T068 remain unperformed and waiting. The three next
+research actions remain those in STATUS. The dated SES-0004 acceptance references above describe
+the historical delivery; this update requires SES-0005's final protected handoff and mirrored
+publication plus read-only delivery --verify-files acceptance before current completion is claimed.
+
+Reproducible repair evidence is retained in docs/inspections/2026-12-24-completion-repair.json
+and docs/inspections/2026-12-24-completion-tests.txt. The actual separate review assessment is
+retained at reports/milestones/exercises/completion-repair-review-2026-12-24.json; any matching
+RVW is attached by reverse lookup, without editing this reviewed document afterward.
+
+## 2026-12-25 selected-still evidence increment
+
+Current asset totals are nine acquired digital originals and104 derivatives (including the new78 PNGs and structured observation dataset). Earlier seven-original/25-derivative counts above describe the November assessment.
+
+The owner authorized a78-selected-still visual inventory across the plan/tasks and saved analysis/docs/evidence/reports. The new report is reports/media/visual-inventory-2026-12-25.md, with observation JSON/CSV, protected video-only inputs AST-0033/0034 (BAK-0013/0014), registered PNGs AST-0035–0112, inspection logs, original analyst submissions and actual separate row-review corrections. The structured observation JSON is a multi-input derivative with extraction review; future claims cite exact rows/ASTs rather than inherit a candidate identification as fact.
+
+This increment preserves the earlier FND-0001 and reviewed historical baseline/cycle. It does not reauthenticate them. All78 selected stills were individually displayed to analysts and the actual separate reviewer; a pair of selected frames also re-extracted byte-identically. Source inspection scope is updated without erasing earlier limits. Only supplemental T085/TASK-0012 is completed. Original T067/T068 remain waiting: silent inputs cannot supply speech/blind listening, and no dated primary product/reference verification occurred. Current plan/status preserve the next three owned actions and missing-evidence limits. No source authenticity, physical material, mask maker/store, participant, location, mechanism, motive or novelty conclusion is introduced.
+
+The matching final review must bind this updated report and relied-on basis before SES-0006's final snapshot. Effective completion remains conditional on confirmed exact-byte backup, coherent mirrored publication and read-only delivery --verify-files acceptance. Historical SES-0004/0005 references above remain dated milestones. Local Git research tracking/current remote uncertainty and owner-only external-action controls are unchanged.
+
+The extraction RVW target is CLM-0025 r1, a bounded inventory-coverage observation, with AST-0113 and all78 native PNGs in its evidence basis. The existing validator correctly rejected a direct AST extraction target before publication; no validation rule was weakened. Separate row-level content checking remains in the original assessment and an exact-claim supplement. This administrative coverage claim is not a new historical object/product finding.
+
+## Owner-directed update2026-12-25 ? transcript-reference substitution
+
+The owner elected to close T067/T068 for now using published transcript references and potential alternates. Current disposition supersedes earlier waiting/unchecked descriptions: original tasks are administratively closed, NOT performed or verified. The reference catalog is derived/transcripts/web-transcript-references.md (Wikisource, Commons timed captions and partial Sound & Vision text). No audio, blind listening, period-cultural verification or new historical finding is certified. Original dependency/completion scopes and reopening conditions remain; source content is attributed, not promoted into verified speech. Current priority is visual/object analysis. Final review and SES-0007 exact-byte backup/mirrored closure determine effective completion.
+
+## 2026-12-26 official FBI release comparison increment
+
+The owner authorized comparing the directly hosted FBI release with retained copies for inconsistencies, omissions and provenance. New original AST-0114/SRC-0031 was acquired unchanged, backed up as BAK-0017 and passed protected-input preflight before page inspection. CYC-0003's blocked self-dependent planning attempt is retained/retired; CYC-0004's corrected prerequisite and same alternatives were frozen before actual inspection. The earlier retrieval remains logged under CYC-0003, not backdated as a new CYC-0004 search.
+
+All16 PDF pages (six official, five retained records, five separate letter/addenda) were individually displayed to Lead, Analyst and actual distinct Reviewing Investigator. [Comparison report](../records/fbi-release-comparison-2026-12-26.md) maps the five records, official order2→old1,3→2,4→5,5→4,6→3. Extra officialp1 documents one deleted Page3 tagged Referral/Direct under1759592-000; this is distinct from the2023 letter1612675-000 and identifies no unseen record's contents. Official landscape clipping preserves a reason to keep the fuller old copy. FND-0002 and CLM0026–28 express the bounded result. The reviewer requested traceability corrections to current source-inspection wording and the separate-letter evidence basis; those were applied with history before acceptance.
+
+The original FND-0001, prior accepted visual inventory and hypothesis states remain unchanged. This adds release-processing context and official-host provenance, not independent corroboration, a complete agency case file, a mask/suspect/mechanism finding or a claim of historical novelty. Dense visual and product branches remain future work; original T067/T068 remain administratively closed/unperformed. All five workstreams remain accounted for in workstreams.md; only E receives this evidence increment. Q1, prints, July20 letter, full case file, posting/processing/copy history and excluded-page identity remain gaps. No outreach, spending or publication occurred.
+
+The current matching final milestone review must inspect this increment and its fixed relied-on basis. Earlier milestone reviews remain historical. Final readiness additionally requires SES-0008 exact-content protection, matching receipt and coherently mirrored committed control, then delivery --verify-files. Same-C: separate-directory protection remains the authorized arrangement and cannot protect against losing the drive.

@@ -1,8 +1,12 @@
 # Max Headroom investigation dossier tools
 
-Python 3.13 standard-library tools for an inspectable, file-based research dossier. The public
-repository contains tooling and invented test fixtures. Research registers, evidence, findings,
-local storage configuration, and current session notes stay private.
+Python 3.13 standard-library tools for an inspectable, file-based research dossier. This
+working checkout contains tooling, invented fixtures, and the actual investigation dossier.
+As checked on 2026-12-24, local Git HEAD d655f48 tracks research notes, registers, reports and
+metadata, including retained source images. Earlier tooling-only repository descriptions are
+historical. Current remote publication and visibility have not been checked. Local storage
+configuration and acquired originals remain outside the tracked file set; access restrictions
+on research still apply. Inspect actual tracked paths before any owner-authorized publication.
 
 Run the checks from this directory:
 

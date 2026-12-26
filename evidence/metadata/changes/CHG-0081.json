@@ -1,0 +1,189 @@
+{
+  "actor": "research_assistant",
+  "created_at": "2026-12-25T18:01:14.951631+00:00",
+  "id": "CHG-0081",
+  "intended_final_file_manifest": {
+    "docs/STATUS.md": {
+      "byte_count": 5573,
+      "sha256": "77eef0dd2a3a8a35609a34ee04fc6ba5972da2abffa90468122218f2426b99bc"
+    },
+    "evidence/metadata/sessions/SES-0007.json": {
+      "byte_count": 2896,
+      "sha256": "e3e591db92041159a683fe773a46d8b5f93d8f257a4558a89ac5f43b210cb7ad"
+    }
+  },
+  "operations": [
+    {
+      "entity_type": "sessions",
+      "previous": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": null,
+        "completed_task_outputs": [
+          {
+            "output_refs": [
+              "derived/transcripts/web-transcript-references.md"
+            ],
+            "result": "Three published transcript references cataloged with scoped nonlyrical alternate readings; source/audio limits retained"
+          },
+          {
+            "output_refs": [
+              "specs/001-investigation-dossier/tasks.md"
+            ],
+            "result": "Owner-directed closure of original T067/T068 branches; no claim their original research was performed"
+          }
+        ],
+        "created_at": "2026-12-25T17:55:17.701268+00:00",
+        "current_milestone": "Owner-directed transcript-reference substitution and branch closure",
+        "current_question": "Which documented web transcript references and variants can support future leads without claiming audio or period-reference verification?",
+        "deferred_branches": [
+          "RF mechanism/site/power pending dated architecture and qualified review"
+        ],
+        "disagreements": [],
+        "final_handoff": null,
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Qualified selected-file program-return context observation",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Silent inputs cannot support speech transcription",
+          "Restoration/capture history unverified",
+          "Sparse samples omit intermediate frames"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0007",
+        "intended_completion_at": null,
+        "intended_state": "active",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected suitable inputs",
+              "Bounded question"
+            ],
+            "output": "Continue less-processed mask/eyewear/background comparison",
+            "owner": "AI Lead and reviewer"
+          },
+          {
+            "dependencies": [
+              "Verified diagnostic visual features"
+            ],
+            "output": "Check selected product features against dated primary catalogs or packaging",
+            "owner": "AI Lead and analyst"
+          },
+          {
+            "dependencies": [
+              "Protected audio and unprimed listener if disputed wording supports findings"
+            ],
+            "output": "Reopen only consequential transcript discrepancies if needed",
+            "owner": "AI Lead and reviewer"
+          }
+        ],
+        "reopening_condition": "Consequential disputed wording or specific period-product claim requires original evidence",
+        "reserved_receipt_id": null,
+        "revision": 2,
+        "schema_version": 1,
+        "started_at": "2026-12-25T17:55:17.701286+00:00",
+        "stopping_condition": "Preserve reviewed reference catalog and truthful branch closure with matching final review and confirmed session backup",
+        "unknowns": {
+          "closure_snapshot_id": "Pending actual session closure",
+          "final_handoff": "Pending actual session closure",
+          "intended_completion_at": "Pending actual session closure",
+          "reserved_receipt_id": "Pending actual session closure"
+        },
+        "waits": [
+          "Independent audio/cultural verification deferred; reopen if analytically consequential"
+        ]
+      },
+      "proposed": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": "BAK-0016",
+        "completed_task_outputs": [
+          {
+            "output_refs": [
+              "derived/transcripts/web-transcript-references.md"
+            ],
+            "result": "Three published transcript references cataloged with scoped nonlyrical alternate readings; source/audio limits retained"
+          },
+          {
+            "output_refs": [
+              "specs/001-investigation-dossier/tasks.md"
+            ],
+            "result": "Owner-directed closure of original T067/T068 branches; no claim their original research was performed"
+          }
+        ],
+        "created_at": "2026-12-25T17:55:17.701268+00:00",
+        "current_milestone": "Owner-directed transcript-reference substitution and branch closure",
+        "current_question": "Which documented web transcript references and variants can support future leads without claiming audio or period-reference verification?",
+        "deferred_branches": [
+          "RF mechanism/site/power pending dated architecture and qualified review"
+        ],
+        "disagreements": [],
+        "final_handoff": {
+          "access_limit": "Private research state",
+          "alias": "project",
+          "relative_path": "docs/STATUS.md"
+        },
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Qualified selected-file program-return context observation",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Silent inputs cannot support speech transcription",
+          "Restoration/capture history unverified",
+          "Sparse samples omit intermediate frames"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0007",
+        "intended_completion_at": "2026-12-25T18:01:14.873425+00:00",
+        "intended_state": "complete",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected suitable inputs",
+              "Bounded question"
+            ],
+            "output": "Continue less-processed mask/eyewear/background comparison",
+            "owner": "AI Lead and reviewer"
+          },
+          {
+            "dependencies": [
+              "Verified diagnostic visual features"
+            ],
+            "output": "Check selected product features against dated primary catalogs or packaging",
+            "owner": "AI Lead and analyst"
+          },
+          {
+            "dependencies": [
+              "Protected audio and unprimed listener if disputed wording supports findings"
+            ],
+            "output": "Reopen only consequential transcript discrepancies if needed",
+            "owner": "AI Lead and reviewer"
+          }
+        ],
+        "reopening_condition": "Consequential disputed wording or specific period-product claim requires original evidence",
+        "reserved_receipt_id": "BAK-0016",
+        "revision": 3,
+        "schema_version": 1,
+        "started_at": "2026-12-25T17:55:17.701286+00:00",
+        "stopping_condition": "Preserve reviewed reference catalog and truthful branch closure with matching final review and confirmed session backup",
+        "unknowns": {},
+        "waits": [
+          "Independent audio/cultural verification deferred; reopen if analytically consequential"
+        ]
+      }
+    }
+  ],
+  "reason": "Protect exact final session bytes before completion",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

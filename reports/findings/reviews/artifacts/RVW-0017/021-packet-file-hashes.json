@@ -1,0 +1,32 @@
+﻿[
+    {
+        "path":  "basis-manifest.json",
+        "bytes":  3186,
+        "sha256":  "6f7af3d22b10f375f66c973a9e2b4c79874773fc3bcd69494d80b9beba66dced"
+    },
+    {
+        "path":  "inspection-log.json",
+        "bytes":  12630,
+        "sha256":  "c1c3ea93b13af40142b95a5ef7ccc398a29f1b677aaf0399684e5789d3747eab"
+    },
+    {
+        "path":  "method.md",
+        "bytes":  7317,
+        "sha256":  "2806fe69915698428f91b10baebb38ef25e4a3a88d8f83c02a25fe3c2d82908b"
+    },
+    {
+        "path":  "packet.md",
+        "bytes":  12647,
+        "sha256":  "972cbc3cdda2d1a94fe667d8769097e27dfbe78eb4d0938d25cbd367cae0ea6d"
+    },
+    {
+        "path":  "page-crosswalk.csv",
+        "bytes":  1637,
+        "sha256":  "94bfad451b49e4e5dddc412400d8400a615eef9497b87aa76b18f4ffcf339ec5"
+    },
+    {
+        "path":  "preparation-timestamp.txt",
+        "bytes":  33,
+        "sha256":  "72b5207d5da812745f9aeb89e24f6f1b4046d88ed7d894e7cddff70b53493ea3"
+    }
+]

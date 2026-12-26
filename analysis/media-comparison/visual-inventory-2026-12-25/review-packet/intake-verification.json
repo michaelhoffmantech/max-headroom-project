@@ -1,0 +1,64 @@
+{
+  "reviewer_identity": "/root/visual_inventory_review",
+  "checked_at_utc": "2026-12-25 14:48:48 UTC",
+  "checks": [
+    {
+      "kind": "integrity_only",
+      "count": 78,
+      "compared": [
+        "actual PNG SHA256 and byte_count against frame-index",
+        "asset sidecar SHA256 and storage path",
+        "input_asset_ids[0] and file_seconds against frame-index"
+      ],
+      "mismatches": []
+    },
+    {
+      "kind": "original_and_backup_integrity_only",
+      "inputs": [
+        {
+          "asset": "AST-0033",
+          "sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "backup": "BAK-0013",
+          "confirmed_at": "2026-12-25T14:39:23.307301+00:00"
+        },
+        {
+          "asset": "AST-0034",
+          "sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "backup": "BAK-0014",
+          "confirmed_at": "2026-12-25T14:39:41.857156+00:00"
+        }
+      ],
+      "actual_original_and_backup_hashes_matched": true
+    },
+    {
+      "kind": "analysis_gate_record",
+      "cycle_id": "CYC-0002",
+      "cycle_revision_inspected": 2,
+      "frozen_at": "2026-12-25T14:39:42.337818+00:00",
+      "frozen_plan_sha256": "7c76f4f0c089a97c93242bd99ae991259b62ab23f03fd8f814750e3e4f498f9c",
+      "analysis_started_at": "2026-12-25T14:39:43.308493+00:00",
+      "limits": "Prior trial extraction predates this formal new review. No retrospective prospective-plan claim. Analysis tool manifest empty because existing stills inspected without launching decoder."
+    },
+    {
+      "kind": "endpoint_processing_record",
+      "asset_id": "AST-0062",
+      "revision": 2,
+      "inspected": "Full sidecar arguments/settings explicitly use select between t56.98 and57 and retained wgn-refine-endpoint.py; file timestamp56.990267; actual PNG hash unchanged."
+    }
+  ],
+  "source_copies": [
+    {
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/frame-index.json",
+      "sha256": "7c46512fe4d1fbf983775dda3f2a31ce9d83e988af7848e1489d459b59b91fb6"
+    },
+    {
+      "path": "work/investigators/reviewing-investigator/visual-inventory-2026-12-25/independent-observations.json",
+      "sha256": "f4502730acc86229da453a60abf7ce23194e79a61c38a2b6df56684c092b4a72"
+    }
+  ],
+  "limits": [
+    "Hash matching does not authenticate origin, original historical detail, capture independence, or reception path.",
+    "Backup root is separate directory on same C: volume; no drive-loss resilience claimed.",
+    "Actual image observations separately recorded for all78; metadata integrity checks are not substituted for viewing."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "change_integrity": {
+    "byte_count": 3297,
+    "sha256": "08f96d230dc576c1fe1b23f4e3d8f6c4417a6214c57420ec257f74e5cfda8e6f"
+  },
+  "closure": null,
+  "id": "CHG-0073",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 23978,
+        "sha256": "1434c6b32d97c6a09204b1a831ca6f020e5d576078582299b4710a90dd46378b"
+      },
+      "path": "registers/claims.csv",
+      "previous": {
+        "byte_count": 21961,
+        "sha256": "54e2ddee08167c22010eefdaf1324562c4a1a072b578c67ea8b8794bfd1af31d"
+      },
+      "staged": "registers/.claims.csv.CHG-0073.stage"
+    }
+  ],
+  "prepared_at": "2026-12-25T17:43:52.016470+00:00",
+  "published_at": "2026-12-25T17:43:52.045939+00:00",
+  "state": "published"
+}

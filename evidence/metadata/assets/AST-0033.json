@@ -1,0 +1,38 @@
+{
+  "acquired_at": "2026-12-25T14:39:22.819161+00:00",
+  "actor": "research_assistant",
+  "byte_count": 10362651,
+  "capture_date": null,
+  "completeness": "complete selected video-only stream; no audio; historical capture completeness unknown",
+  "created_at": "2026-12-25T14:39:22.819216+00:00",
+  "digitization_history": "Previously retrieved video-only YouTube stream 398; first trial retrieval 2026-12-25T14:19:59.137832+00:00; copied and formally registered now, not a new historical capture",
+  "id": "AST-0033",
+  "input_asset_ids": [],
+  "input_locators": [],
+  "kind": "acquired_original",
+  "known_edits": [
+    "YouTube encoding; earlier processing unknown",
+    "Visible uploader watermark"
+  ],
+  "original_media_history": "Unknown physical capture and tape lineage; existing uploader/repository account only",
+  "processing": null,
+  "provenance_limits": "Unchanged acquired digital copy, not an authenticated1987 original. No audio stream; apparent detail/colour may reflect processing.",
+  "receiver_feed": null,
+  "restrictions": "Owner and selected reviewers; no republishing authorization or licensing conclusion",
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+  "source_id": "SRC-0014",
+  "storage": {
+    "access_limit": "Owner and selected reviewers; no republishing authorization or licensing conclusion",
+    "alias": "primary_evidence",
+    "relative_path": "AST-0033/dKnwhokvgxE-video-only.mp4"
+  },
+  "tape_generation": null,
+  "unknowns": {
+    "capture_date": "Not yet established; do not infer.",
+    "processing": "Not yet established; do not infer.",
+    "receiver_feed": "Not yet established; do not infer.",
+    "tape_generation": "Not yet established; do not infer."
+  }
+}

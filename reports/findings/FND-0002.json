@@ -1,0 +1,132 @@
+{
+  "access_limits": "Private local research for owner and selected reviewers; no external publication",
+  "actor": "/root",
+  "alternatives": [
+    "Unseen clipped margin may contain a difference; no global redaction equivalence asserted",
+    "Administrative sheet describes processing, not contents or present availability of a named missing record"
+  ],
+  "audience": "owner_and_selected_reviewers",
+  "claims": [
+    {
+      "id": "CLM-0026",
+      "revision": 2
+    },
+    {
+      "id": "CLM-0027",
+      "revision": 2
+    },
+    {
+      "id": "CLM-0028",
+      "revision": 2
+    }
+  ],
+  "confidence": "moderate",
+  "confidence_reasons": "High confidence in legible sheet fields, record mapping and visible clipping; overall differences assessment limited by scan/crop/handwriting and unknown release processing.",
+  "created_at": "2026-12-26T16:49:26.106148+00:00",
+  "cycle_id": "CYC-0004",
+  "evidence": [
+    {
+      "asset_id": "AST-0114",
+      "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+      "locator": {
+        "description": "Administrative deletion-sheet fields",
+        "kind": "page",
+        "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+        "value": "1"
+      },
+      "role": "Administrative deletion-sheet fields",
+      "source_id": "SRC-0031",
+      "source_revision": 5
+    },
+    {
+      "asset_id": "AST-0114",
+      "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+      "locator": {
+        "description": "Official five historical record pages",
+        "kind": "page",
+        "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+        "value": "2–6"
+      },
+      "role": "Official five historical record pages",
+      "source_id": "SRC-0031",
+      "source_revision": 5
+    },
+    {
+      "asset_id": "AST-0011",
+      "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+      "locator": {
+        "description": "Retained five historical record pages",
+        "kind": "page",
+        "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+        "value": "1–5"
+      },
+      "role": "Retained five historical record pages",
+      "source_id": "SRC-0018",
+      "source_revision": 3
+    },
+    {
+      "asset_id": "AST-0114",
+      "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+      "locator": {
+        "description": "Visible clipping in official landscape pages",
+        "kind": "page",
+        "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+        "value": "5–6"
+      },
+      "role": "Visible clipping in official landscape pages",
+      "source_id": "SRC-0031",
+      "source_revision": 5
+    },
+    {
+      "asset_id": "AST-0011",
+      "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+      "locator": {
+        "description": "Fuller retained landscape form margins",
+        "kind": "page",
+        "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+        "value": "4 and 3 respectively"
+      },
+      "role": "Fuller retained landscape form margins",
+      "source_id": "SRC-0018",
+      "source_revision": 3
+    },
+    {
+      "asset_id": "AST-0012",
+      "limits": "Third-party letter copy; no basis to assign official sheet to this request or treat generic/unselected clauses as determinations",
+      "locator": {
+        "description": "December13,2023 letter for1612675-000 and separate release/checkbox context",
+        "kind": "page",
+        "precision": "Physical PDF page numbers; complete160dpi page inspection",
+        "value": "1–5; particularly p1 request number/date and checked first prior-release paragraph; p1–2 unchecked alternatives"
+      },
+      "role": "Supports distinction between official deletion-sheet processing request and retained2023 response; qualified possible additional records only",
+      "source_id": "SRC-0019",
+      "source_revision": 3
+    }
+  ],
+  "id": "FND-0002",
+  "limitations": [
+    "No complete case file, Q1 cassette or prints inspected",
+    "No complete redaction/wording equivalence; processing/copy direction unknown",
+    "No suspect, mechanism or historical novelty inference",
+    "Prior catalog/index exposure and original dependency preflight correction disclosed"
+  ],
+  "method": "Complete protected16-page visual comparison; five-record crosswalk; scan geometry and limited decoded-pixel checks; original release letter treated separately",
+  "narrative": {
+    "access_limit": "Owner and selected reviewers",
+    "alias": "project",
+    "byte_count": 9216,
+    "relative_path": "reports/records/fbi-release-comparison-2026-12-26.md",
+    "sha256": "d454c0ef3e53061c9e6e77b5f8145c7c6c6c272bf13ca0eb8963ffc24ddccf43"
+  },
+  "next_action": "Retain both copies; check public request-number references, then owner may choose targeted processing/disposition inquiry",
+  "novelty_category": "new_to_project",
+  "novelty_search_ids": [
+    "SRCH-0086"
+  ],
+  "question": "What does the official FBI release add or change relative to the retained copies?",
+  "result": "Same five identifiable lab records, reordered, plus administrative deleted-page information sheet; official landscape pages omit visible side content retained in existing copy. No additional substantive lab report or changed legible overlapping wording identified. Full case completeness and excluded-page identity unresolved.",
+  "revision": 2,
+  "schema_version": 1,
+  "unknowns": {}
+}

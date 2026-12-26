@@ -1,0 +1,177 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-25T14:40:53.892040+00:00",
+  "id": "CHG-0069",
+  "intended_final_file_manifest": {
+    "evidence/metadata/assets/AST-0062.json": {
+      "byte_count": 2957,
+      "sha256": "30fec4e44fc6236b315e014b61cfd1dab29e2dafc30cc212880b334942cc99f4"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": {
+        "acquired_at": "2026-12-25T14:39:43.848361+00:00",
+        "actor": "research_assistant",
+        "byte_count": 42646,
+        "capture_date": null,
+        "completeness": "single sampled decoded frame",
+        "created_at": "2026-12-25T14:39:43.848466+00:00",
+        "digitization_history": "Mechanical PNG extraction from selected encoded stream",
+        "id": "AST-0062",
+        "input_asset_ids": [
+          "AST-0033"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0033",
+            "file_seconds": 56.990267
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [],
+        "original_media_history": null,
+        "processing": {
+          "arguments": [
+            "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+            "-hide_banner",
+            "-nostdin",
+            "-n",
+            "-i",
+            "C:\\dev\\max-headroom-project\\work\\youtube-stills-trial\\dKnwhokvgxE-video-only.mp4",
+            "-map",
+            "0:v:0",
+            "-an",
+            "-vf",
+            "select='between(t,30,57)*if(isnan(prev_selected_t),1,gte(t-prev_selected_t,1))',showinfo",
+            "-fps_mode",
+            "vfr",
+            "C:\\dev\\max-headroom-project\\work\\youtube-stills-trial\\frames-030-057\\frame-%04d.png"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "FFmpeg",
+          "generative": false,
+          "limits": "Existing extraction predates this formal per-frame analysis; hashes and old manifests retained; original inputs now protected",
+          "method": "Preserved pre-existing mechanical PNG extraction; no new image enhancement",
+          "output_sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6",
+          "script_preserved_copy": "analysis/media-comparison/visual-inventory-2026-12-25/wgn-extract.py",
+          "settings": {
+            "selection_filter": "select='between(t,30,57)*if(isnan(prev_selected_t),1,gte(t-prev_selected_t,1))'",
+            "source_dimensions": [
+              960,
+              720
+            ],
+            "youtube_seconds": 56.990267
+          },
+          "stream_notes": "Silent video input; retain offered decoded dimensions; upstream processing not undone",
+          "time_base": "File-relative decoded PTS seconds; not broadcast clock",
+          "tool_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+        },
+        "provenance_limits": "Appearance only; capture authenticity/independence unverified; WTTW is restored",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers; source restrictions remain",
+          "alias": "project",
+          "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.990s.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "original_media_history": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      },
+      "proposed": {
+        "acquired_at": "2026-12-25T14:39:43.848361+00:00",
+        "actor": "research_assistant",
+        "byte_count": 42646,
+        "capture_date": null,
+        "completeness": "single sampled decoded frame",
+        "created_at": "2026-12-25T14:39:43.848466+00:00",
+        "digitization_history": "Mechanical PNG extraction from selected encoded stream",
+        "id": "AST-0062",
+        "input_asset_ids": [
+          "AST-0033"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0033",
+            "file_seconds": 56.990267
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [],
+        "original_media_history": null,
+        "processing": {
+          "arguments": [
+            "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+            "-hide_banner",
+            "-nostdin",
+            "-n",
+            "-i",
+            "C:\\dev\\max-headroom-project\\work\\youtube-stills-trial\\dKnwhokvgxE-video-only.mp4",
+            "-map",
+            "0:v:0",
+            "-an",
+            "-vf",
+            "select='between(t,56.98,57)',showinfo",
+            "-frames:v",
+            "1",
+            "C:\\dev\\max-headroom-project\\work\\youtube-stills-trial\\frames-030-057\\endpoint.png"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "FFmpeg",
+          "generative": false,
+          "limits": "Existing extraction predates this formal per-frame analysis; hashes and old manifests retained; original inputs now protected",
+          "method": "Preserved pre-existing mechanical PNG extraction; no new image enhancement",
+          "output_sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6",
+          "script_preserved_copy": "analysis/media-comparison/visual-inventory-2026-12-25/wgn-refine-endpoint.py",
+          "settings": {
+            "selection_filter": "select='between(t,56.98,57)'",
+            "source_dimensions": [
+              960,
+              720
+            ],
+            "youtube_seconds": 56.990267
+          },
+          "stream_notes": "Silent video input; retain offered decoded dimensions; upstream processing not undone",
+          "time_base": "File-relative decoded PTS seconds; not broadcast clock",
+          "tool_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+        },
+        "provenance_limits": "Appearance only; capture authenticity/independence unverified; WTTW is restored",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 2,
+        "schema_version": 1,
+        "sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers; source restrictions remain",
+          "alias": "project",
+          "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.990s.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "original_media_history": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    }
+  ],
+  "reason": "Correct explicit endpoint-producing command; frame identity/bytes and lineage unchanged",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

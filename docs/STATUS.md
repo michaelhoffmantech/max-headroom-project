@@ -1,49 +1,41 @@
 # Investigation status
 
-Last updated: 2026-11-08
-Current milestone: First-delivery research/reviews complete; SES-0004 final protection and read-only verification
-Current bounded question: What can the acquired candidate files support about visible program-return context, and what remains necessary for the next research question?
+Last updated: 2026-12-26
+Current milestone: Official FBI release comparison; SES-0008 protected handoff
+Current bounded question: What does the official FBI release add or change relative to the retained records and separate release letter?
 
-## Supported finding and confidence
+## Supported results
 
-[FND-0001](../reports/findings/FND-0001.md) r2 is moderate-confidence, new-to-project only: Commons AST-0013 shows no recognizable return in inspected sampled/terminal imagery; Archive AST-0014 visibly includes post-mask studio/program context. CLM-0021/22, actual CYC-0001 and separate RVW-0003/4/5 retain exact evidence. Container lengths33.23/97.55s are not historical intrusion durations. No source authenticity, independent capture, mechanism, location, identity or motive conclusion follows. AI review adds no factual corroboration.
+- FND-0002 r2, moderate overall confidence: [official-release comparison](../reports/records/fbi-release-comparison-2026-12-26.md). Five identifiable laboratory records recur in reordered form; the additional official page is an administrative deleted-page information sheet. CLM-0026/27/28 r2 preserve exact statement, mapping and clipping observations with high confidence in those visible details. Current accepted review readiness is determined by matching RVW records, not this note alone.
+- Official sheet FOI/PA1759592-000 states one deleted Page3, tagged Referral/Direct. This is not current PDFp3, a recovered deleted page, or an identified July20 letter. Retained2023 response belongs to FOIPA1612675-000. Keep their processing contexts distinct.
+- Official landscape pages5/6 clip content preserved in retained AST-0011p4/3. Keep both copies; no global text/redaction equivalence or direct scan lineage is claimed.
+- FND-0001 r2 remains unchanged: bounded, moderate-confidence selected WGN file-return-context result. No historical intrusion duration, capture authentication or mechanism follows.
+- The [78-still inventory](../reports/media/visual-inventory-2026-12-25.md), AST-0113 and prior native-page/frame reviews remain supporting evidence within their recorded source/processing/sampling limits. This session did not reperform video analysis.
 
-## Disagreements and missing evidence
+## Completed work and preservation
 
-- Historical25/28/30s and88/about90s reports remain attributed, with unknown clocks/phases and qualified distribution effects.
-- Capture date/feed/generation/digitization/edit chain and independence remain unknown; samples can miss brief intermediate imagery.
-- No disputed audio words are supported; genuine blind transcription is unperformed.
-- The inspected FBI five-page package and separate release letter are partial third-party copies. Q1 is not linked to online files. The cited FCC letter, tape/prints and complete custody/feed history are absent. Log processing status is not incident disposition.
-- Dated as-built receivers, antennas, monitoring/control and alternate-feed details remain missing.
+TASK-0013 records the comparison output and actual separate review. New original AST-0114/SRC-0031 was downloaded directly from FBI Vault; BAK-0017 protected it before CYC-0004 analysis. Sixteen page renders AST-0115–0130 link all3 originals and actual methods/hashes. Retained originals/receipts were checked before use. Analyst and distinct reviewer displayed all16 individual page images; identity/exposure and scope are saved with the comparison. They are not independent historical corroborators.
 
-## Completed outputs
+CYC-0003 froze the initial plan before retrieval but preflight blocked its mistaken self-dependency on TASK-0013. No content test occurred. That plan is retained/retired. CYC-0004 froze the same alternatives with completed prior inventory prerequisite before all rendering/inspection; prior indexed excerpts and earlier acquisition exposure are disclosed. Reviewer requested two traceability corrections; revised source/claim/finding records retain the earlier versions. No HYP status changed.
 
-- Four real-source baseline groups: source map, recording inventory, chronology/contradictions, and dated reported signal paths with explicit unknowns; RVW-0002.
-- Prospectively frozen CYC-0001 performed on protected unchanged originals; reproducible comparison and FND-0001; analytical milestone RVW-0006.
-- Existing-release/holding survey, actual10-page image inspection, source-linked inventory, unsent narrow records draft and neutral interview guide.
-- Core92tests pass in an isolated public package; CLI backup/clean-target recovery verified. US5/US6 fictional exercises passed11/12checks. Fixtures are not historical evidence.
-- Public tooling main commit8c9fc89 (initial implementationdae05ca) at michaelhoffmantech/max-headroom-project; research, sources, reports and local configuration excluded.
+SES-0008 requires matching final review, exact-byte session backup and mirrored publication. Effective completion is derived from those records and read-only delivery --verify-files. No advance claim of closure is made here. Owner-selected backup is a separate C: directory: separate copies, not protection against drive loss.
 
-## Hypothesis changes
+## Missing evidence and limits
 
-HYP-0008 untested→weakened; HYP-0009 untested→supported, file-specific with sampling limits. No ruled-out hypothesis. Original H1-H7 remain untested; their scopes/conditions and old revisions remain intact.
+Deleted-page identity/destination/disposition; specific response letter for1759592-000; complete agency file; cited July20,1988 letter; Q1 and six prints; scan/custody history and link between Q1 and online recordings remain unresolved. The two copies preserve the existing8/11 receipt versus8/10 delivery/acknowledgment statements without resolving them. A tape label is not a demonstrated capture date. Unknown/absent records are not evidence of destruction or any mechanism exclusion.
+
+No new historical novelty, perpetrator profile, material/product/store identification, location, motive or RF verdict is established. Local Git tracks research; remote visibility is unverified. Nothing was staged, committed, pushed or externally published. Existing request and interview drafts remain UNSENT; no outreach, fees or travel occurred.
+
+## Task dispositions
+
+T067/T068 and TASK-0007/0008 remain CLOSED at owner direction, with original listening/blind transcription/period-cultural research UNPERFORMED. [Published transcript references](../derived/transcripts/web-transcript-references.md) are attributed leads only. TASK-0012 selected-still inventory remains complete within its selected-frame scope. Neither branch is silently upgraded by this document comparison.
 
 ## Next three owned actions
 
-1. Owner with an unprimed listener — obtain an actual time-coded and blind second transcription if wording will be used — depends on protected inputs and preferred words withheld.
-2. Owner — decide whether to authorize the narrow UNSENT FBI records request — depends on private contact/fee choice and rechecked agency instructions. No submission is assumed.
-3. AI and a qualified historical broadcast reviewer — frame a new architecture/timing cycle — depends on dated equipment/monitoring records or fuller capture evidence; freeze new predictions first.
+1. AI Lead and analyst: check existing public release references for FOI/PA1759592-000/Page3 processing context; depends on a bounded search and identifiable public records. Do not infer the missing page's identity in advance.
+2. AI Lead and reviewer: compare mask/eyewear/backdrop diagnostic features in less-processed or denser sequences; depends on protected suitable video-only inputs and a frozen question.
+3. AI Lead and analyst: test a specific mask/product availability candidate against dated packaging/catalogs/advertisements; depends on stable diagnostic features. Owner decides any restricted access, outreach or spending.
 
-## Waits and owner-only decisions
+## Stopping and reopening
 
-TASK-0007/T067: actual annotated transcript and unprimed second listener, preferred wording withheld. TASK-0008/T068: completed T07 and dated pre1987-11-22 primary reference evidence. These conditional branches remain unperformed and unchecked. No disputed wording or cultural inference is needed for this visual result. Optional future request requires owner private contact/fee decision and current instruction check; no submission, contact, paid visit or spending occurred. Physical holdings/access must be confirmed before travel or paid work.
-
-## Stopping and reopening conditions
-
-The bounded file-context test is complete. Reopen with overlooked return/decoder evidence, different bytes or fuller authenticated captures; freeze a new cycle rather than change predictions. RF mechanism/site/power work is deferred until dated architecture and qualified specialist review. Culture/motive remains deferred until verified content and dated availability. Current limited finding needs no RF specialist; that does not qualify a later mechanism conclusion.
-
-The owner-selected private backup C:\dev\max-headroom-project-backup is on C: and protects separate copies, not loss of the drive. Session completion is effective only with the matching confirmed receipt and coherently mirrored published control journal. Separate cross-output review and both fresh-reader recoveries are preserved. Effective session completion and delivery readiness are derived from the current matching milestone review, confirmed final receipt and mirrored control journal; run the delivery gate with file verification to inspect them.
-
-## Final handoff checkpoint
-
-The owner/reviewer report and all34FR/10SC evidence assessments are in reports/milestones/delivery-review.md. The current requirement scope includes a real baseline and performed reviewed test; it does not claim completed blind transcription/cultural interpretation. T067/T068 remain waiting for their named dependencies. Public main is8c9fc89 and all92isolated tests pass. The saved next three research actions above remain the continuation plan.
+Stop this comparison after complete page accounting, separately reviewed bounded findings and protected handoff. Reopen for a clearer/full-edge scan, additional release pages, a concrete mismatch or processing/disposition evidence identifying the excluded page. Preserve both copies and prior revisions. Disputed speech reopens only if consequential to a future finding and its required evidence/listener is available.

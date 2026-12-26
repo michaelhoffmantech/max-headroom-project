@@ -1,0 +1,16 @@
+# Register the project roles for clients that require explicit declarations.
+# Models, reasoning effort, permissions and account settings remain inherited.
+[agents]
+enabled = true
+
+[agents.lead_investigator]
+description = "Own the Max Headroom investigation and canonical dossier updates; integrate analyst research and separate source checking."
+config_file = "agents/lead_investigator.toml"
+
+[agents.reviewing_investigator]
+description = "Generalist Reviewing Investigator: question the Lead, verify exact sources and correct obvious errors without claiming case expertise."
+config_file = "agents/reviewing_investigator.toml"
+
+[agents.research_analyst]
+description = "Research Analyst and Coordinator: analyze evidence, track queries/dependencies and provide research packets to the Lead."
+config_file = "agents/research_analyst.toml"

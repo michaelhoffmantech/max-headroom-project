@@ -1,0 +1,1836 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-26T16:49:33.845669+00:00",
+  "id": "CHG-0088",
+  "intended_final_file_manifest": {
+    "analysis/cycles/CYC-0004.json": {
+      "byte_count": 6202,
+      "sha256": "1524d217a2d1bea9293dff1364ee17fa331f401e36bb46d1d1ac0ed01a65464f"
+    },
+    "evidence/metadata/assets/AST-0115.json": {
+      "byte_count": 2143,
+      "sha256": "9f171076956201ed68581bb03f05fffe7817a76a1017ca866ef4e3bafd7fb13d"
+    },
+    "evidence/metadata/assets/AST-0116.json": {
+      "byte_count": 2144,
+      "sha256": "310fcda688decf403294452118888bc9d57f6da2c2b88e7e5b552f2394f0d106"
+    },
+    "evidence/metadata/assets/AST-0117.json": {
+      "byte_count": 2144,
+      "sha256": "ab214b4037b5dfeab4d9a6bd61ec4e605c0e0c38ada5a12d341cd5894dd9487b"
+    },
+    "evidence/metadata/assets/AST-0118.json": {
+      "byte_count": 2144,
+      "sha256": "52aaa288fcd1dac363ded23c7e60e626cf72f2712ee2621c265ee9304b6d5d70"
+    },
+    "evidence/metadata/assets/AST-0119.json": {
+      "byte_count": 2144,
+      "sha256": "b42ba72c1438e5932436b388fcc9364e0ae6348ea188f5f4e3d33effee62324e"
+    },
+    "evidence/metadata/assets/AST-0120.json": {
+      "byte_count": 2144,
+      "sha256": "95fdc3f07dfc819b5b26a1d20bbb172043aa14f147e22a55510403d8797d4da7"
+    },
+    "evidence/metadata/assets/AST-0121.json": {
+      "byte_count": 2144,
+      "sha256": "ff41c00a2d69e4366b30352a71cde958fd7e799e6ae433b39123a7bb7d924cc9"
+    },
+    "evidence/metadata/assets/AST-0122.json": {
+      "byte_count": 2144,
+      "sha256": "f55981e556cfd53ea62bc0886dbe533ed9bd063325c96021f9280b560bdc1ec1"
+    },
+    "evidence/metadata/assets/AST-0123.json": {
+      "byte_count": 2144,
+      "sha256": "1079039d6b96f6dc038a94934ae33da6b99e6e6c854d9c8a8b25a16793d4a797"
+    },
+    "evidence/metadata/assets/AST-0124.json": {
+      "byte_count": 2144,
+      "sha256": "4130859937588264f897d125a5c8923fa67aaf0c459e1fffc67c3229f91676e8"
+    },
+    "evidence/metadata/assets/AST-0125.json": {
+      "byte_count": 2144,
+      "sha256": "7f84622ab8ebe51db6641ebe1c5b71c7273c5ac1c4a01cd6c5a1a89928365034"
+    },
+    "evidence/metadata/assets/AST-0126.json": {
+      "byte_count": 2144,
+      "sha256": "f1be1f1b3817f9bfa50b9f31c66fa937afc36daa803cbb5eeff3ec63501692ff"
+    },
+    "evidence/metadata/assets/AST-0127.json": {
+      "byte_count": 2144,
+      "sha256": "1358edc66597d20c9a97372fbdb8bf2e3c0a415e0fa0a749191f4fc432f427f9"
+    },
+    "evidence/metadata/assets/AST-0128.json": {
+      "byte_count": 2144,
+      "sha256": "0ea56f598ed72ebbf7dcff79d30b3ad47b054fc3c3124d9204e063f40c800f31"
+    },
+    "evidence/metadata/assets/AST-0129.json": {
+      "byte_count": 2144,
+      "sha256": "e853747da95efe85d314de86c1f37b029f3ff8d9e4f687ad6ae578fc9ff729b5"
+    },
+    "evidence/metadata/assets/AST-0130.json": {
+      "byte_count": 2144,
+      "sha256": "a479112d9b4b779a0ac049374ec9c75ed581c2639aa3d22e206aba7381d9cdf8"
+    },
+    "registers/claims.csv": {
+      "byte_count": 27741,
+      "sha256": "815ae9ed4bbcec7a6dc9f443d69acccecaf66d734fd19749ea47eef179811681"
+    },
+    "registers/searches.csv": {
+      "byte_count": 51276,
+      "sha256": "e51f8821ad03669771953c63f2fa64f77e4cac55b45efe9afb83b18dcd579c89"
+    },
+    "registers/sources.csv": {
+      "byte_count": 64319,
+      "sha256": "3ee72af81cd3d17dce75ffba6f4be21a72959d967b88c54c23a4f35c4283146d"
+    },
+    "reports/findings/FND-0002.json": {
+      "byte_count": 5014,
+      "sha256": "8e5a2f9d76080fa55b8f24075d3b8bb641fb9358b7ee43bc41a891aacffc5d8b"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "searches",
+      "previous": null,
+      "proposed": {
+        "access_barriers_json": [],
+        "coverage": "Named existing text paths; newly drafted comparison self-match excluded from prior-coverage interpretation. No OCR scan corpus or external historical literature search; new-to-project label only.",
+        "cycle_id": "CYC-0004",
+        "exact_query": "rg -n -i 1759592|deleted.page.information reports docs registers analysis/chronology analysis/engineering analysis/culture derived/transcripts",
+        "executed_at": "2026-12-26T16:49:21.372129+00:00",
+        "filters_json": {},
+        "id": "SRCH-0086",
+        "legacy_aliases_json": [],
+        "question": "Is the specific deleted-page request context already present in prior dossier notes?",
+        "repository": "Local dossier text index",
+        "retired": false,
+        "revision": 1,
+        "unknowns_json": {},
+        "unsuccessful_results_json": [
+          "No earlier note for the specific1759592-000 deleted-page sheet found in this scoped text search; scanned content requires separate visual inspection"
+        ],
+        "useful_source_ids_json": [
+          "SRC-0031"
+        ]
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-12-26",
+        "account_status_json": {
+          "firsthand": "mixed",
+          "limits": "Agency document copy; historical record content not yet inspected in this comparison",
+          "retrospective": "mixed"
+        },
+        "asset_ids_json": [
+          "AST-0114"
+        ],
+        "completeness": "unknown",
+        "creator": "Federal Bureau of Investigation, FBI Vault",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Catalog subject date; records may have later administrative dates",
+            "precision": "day"
+          },
+          "publication_date": {
+            "basis": "Vault posting date not established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "1987-11-22",
+        "id": "SRC-0031",
+        "inspection_json": {
+          "limits": "Catalog previously reports six pages; must verify after protected acquisition",
+          "linked_media": "Not applicable; no linked recording inspected",
+          "text": "Previous public discovery saw catalog/indexed excerpts, not complete pages",
+          "underlying_records": "Uninspected PDF pages; Q1 and prints unavailable"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Official-host provenance to be documented; release history, completeness and relationship to retained MuckRock copy require comparison. Prior discovery exposed report identifiers and indexed excerpts; not blind.",
+        "publication_date": "unknown",
+        "restrictions": "Owner and selected reviewers; no external publication",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 3,
+        "source_locator": "https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+        "source_type": "Agency-hosted released records PDF",
+        "title": "Max Headroom Incident on November 22, 1987 — official Vault PDF",
+        "unknowns_json": {
+          "completeness": "Not established for this bounded comparison.",
+          "publication_date": "Not established for this bounded comparison."
+        }
+      },
+      "proposed": {
+        "access_date": "2026-12-26",
+        "account_status_json": {
+          "firsthand": "mixed",
+          "limits": "Agency document copy; historical record content not yet inspected in this comparison",
+          "retrospective": "mixed"
+        },
+        "asset_ids_json": [
+          "AST-0114"
+        ],
+        "completeness": "partial",
+        "creator": "Federal Bureau of Investigation, FBI Vault",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Catalog subject date; records may have later administrative dates",
+            "precision": "day"
+          },
+          "publication_date": {
+            "basis": "Vault posting date not established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "1987-11-22",
+        "id": "SRC-0031",
+        "inspection_json": {
+          "limits": "Landscape officialp5/6 clip side content; uncertain handwriting not newly resolved. Source-host provenance does not establish full file/custody. Independent review pending.",
+          "linked_media": "No tape, prints or audiovisual recording acquired from this release",
+          "records_context": {
+            "agency_identifiers": [
+              "FOI/PA1759592-000 on deleted-page sheet",
+              "FBI95-284429",
+              "Lab80810015 E QE",
+              "Ref1130A"
+            ],
+            "authentication_limits": "Direct official-host acquisition confirmed; release posting date and full processing/custody chain unknown. Retained SRC19 letter belongs to different FOIPA1612675-000 and is not asserted to cover this Vault processing.",
+            "kind": "agency_release",
+            "pagination": "Physical PDF1 deleted-page information sheet; PDF2/3/4/5/6 correspond to retained AST11p1/2/5/4/3. Sheet Page3 label not mapped to current PDFpage.",
+            "release_letter_evidence": [],
+            "unknowns": {
+              "release_letter_evidence": "No release letter specific to FOI/PA1759592-000 is included; deletion information sheet is not a response letter."
+            }
+          },
+          "text": "All six PDF pages rendered and visually inspected by Lead after protection; officialp1 administrative sheet and five corresponding historical records",
+          "underlying_records": "Scanned released document copies only; original historical paper/Q1/prints uninspected"
+        },
+        "known_edits_json": [
+          "Redacted scan copy; official landscape pages clip side content"
+        ],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Official-host acquisition and actual six-page inspection; one deletion-sheet processing entry, five corresponding lab records. Complete case file/scan lineage unknown; retain fuller third-party landscape pages.",
+        "publication_date": "unknown",
+        "restrictions": "Owner and selected reviewers; no external publication",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 4,
+        "source_locator": "https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+        "source_type": "Agency-hosted released records PDF",
+        "title": "Max Headroom Incident on November 22, 1987 — official Vault PDF",
+        "unknowns_json": {
+          "completeness": "Not established for this bounded comparison.",
+          "publication_date": "Not established for this bounded comparison."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "claims",
+      "previous": null,
+      "proposed": {
+        "category": "reported_claim",
+        "caveats_json": [
+          "Page3 is release-sheet terminology; no demonstrated mapping to current PDFp3 or to a named absent record.",
+          "Different request number from the retained2023 letter; no complete-case claim."
+        ],
+        "confidence": "high",
+        "confidence_reasons": "Direct clear visual reading of the protected official-host scan. This confidence concerns its administrative statement, not unseen content.",
+        "contradicting_evidence_json": [],
+        "id": "CLM-0026",
+        "legacy_aliases_json": [],
+        "proposition": "Official AST-0114 PDF page1 states that one page designated Page3 was deleted as Referral/Direct under FOI/PA1759592-000.",
+        "retired": false,
+        "revision": 1,
+        "supporting_evidence_json": [
+          {
+            "asset_id": "AST-0114",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Administrative deletion-sheet fields",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "1"
+            },
+            "role": "Administrative deletion-sheet fields",
+            "source_id": "SRC-0031",
+            "source_revision": 4
+          }
+        ],
+        "unknowns_json": {}
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "claims",
+      "previous": null,
+      "proposed": {
+        "category": "observation",
+        "caveats_json": [
+          "Corresponding records, not byte identity, exact scan lineage or complete wording/redaction equivalence.",
+          "Official landscape pages clip margins; uncertain handwriting remains unresolved."
+        ],
+        "confidence": "high",
+        "confidence_reasons": "All pages visually inspected; matching forms, handwriting, stamps, identifiers and legible overlapping content.",
+        "contradicting_evidence_json": [],
+        "id": "CLM-0027",
+        "legacy_aliases_json": [],
+        "proposition": "The five historical record pages in official AST-0114 correspond to the five records in retained AST-0011 in the page order2→1,3→2,4→5,5→4,6→3.",
+        "retired": false,
+        "revision": 1,
+        "supporting_evidence_json": [
+          {
+            "asset_id": "AST-0114",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Official five historical record pages",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "2–6"
+            },
+            "role": "Official five historical record pages",
+            "source_id": "SRC-0031",
+            "source_revision": 4
+          },
+          {
+            "asset_id": "AST-0011",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Retained five historical record pages",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "1–5"
+            },
+            "role": "Retained five historical record pages",
+            "source_id": "SRC-0018",
+            "source_revision": 3
+          }
+        ],
+        "unknowns_json": {}
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "claims",
+      "previous": null,
+      "proposed": {
+        "category": "observation",
+        "caveats_json": [
+          "Clipped margins prevent full redaction comparison.",
+          "Processing cause and timing not established; no recovered or inferred redacted text."
+        ],
+        "confidence": "high",
+        "confidence_reasons": "Direct complete-page image comparison shows form text and right-side content absent from the official presentation.",
+        "contradicting_evidence_json": [],
+        "id": "CLM-0028",
+        "legacy_aliases_json": [],
+        "proposition": "Official AST-0114 landscape pages5/6 clip side content visible in retained AST-0011 pages4/3 respectively.",
+        "retired": false,
+        "revision": 1,
+        "supporting_evidence_json": [
+          {
+            "asset_id": "AST-0114",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Visible clipping in official landscape pages",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "5–6"
+            },
+            "role": "Visible clipping in official landscape pages",
+            "source_id": "SRC-0031",
+            "source_revision": 4
+          },
+          {
+            "asset_id": "AST-0011",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Fuller retained landscape form margins",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "4 and 3 respectively"
+            },
+            "role": "Fuller retained landscape form margins",
+            "source_id": "SRC-0018",
+            "source_revision": 3
+          }
+        ],
+        "unknowns_json": {}
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 63674,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.990976+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0115",
+        "input_asset_ids": [
+          "AST-0114"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0114",
+            "page": 1
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "2f229ecdd2103eda0d6d28f6974c8fa76574feaa48de8c8d77063717dcdd62e2",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "2f229ecdd2103eda0d6d28f6974c8fa76574feaa48de8c8d77063717dcdd62e2",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-1.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 205125,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991000+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0116",
+        "input_asset_ids": [
+          "AST-0114"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0114",
+            "page": 2
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "1429bde86854be49a67fe9404b8b2bc80344b6f2b0142f782ce82d9d56f8ce3e",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "1429bde86854be49a67fe9404b8b2bc80344b6f2b0142f782ce82d9d56f8ce3e",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-2.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 577915,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991011+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0117",
+        "input_asset_ids": [
+          "AST-0114"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0114",
+            "page": 3
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "6923f173583bd603540a0c8cd5a4988b045dce76adf88f9c9989aa36750eeb27",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "6923f173583bd603540a0c8cd5a4988b045dce76adf88f9c9989aa36750eeb27",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-3.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 647818,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991019+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0118",
+        "input_asset_ids": [
+          "AST-0114"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0114",
+            "page": 4
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "10d38156528923a8f6f336c38d49471dfcbede41655c41291ecb415c36cb0b46",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "10d38156528923a8f6f336c38d49471dfcbede41655c41291ecb415c36cb0b46",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-4.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 591707,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991027+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0119",
+        "input_asset_ids": [
+          "AST-0114"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0114",
+            "page": 5
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "9dfefda0cbc7daf8fdc621b6710a0ba6c634516745baa35517cc1bdd2928306b",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "9dfefda0cbc7daf8fdc621b6710a0ba6c634516745baa35517cc1bdd2928306b",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-5.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 748732,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991035+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0120",
+        "input_asset_ids": [
+          "AST-0114"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0114",
+            "page": 6
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "704a3545abf21ff2e3462475a04c8c214c5bda99f956d8b46c767ac2c76a5bb4",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "704a3545abf21ff2e3462475a04c8c214c5bda99f956d8b46c767ac2c76a5bb4",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0114-page-6.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 148462,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991043+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0121",
+        "input_asset_ids": [
+          "AST-0011"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0011",
+            "page": 1
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "e2647604c3285008f61702d779317de6728297a764ec8b2ed57fc128f264a15d",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "e2647604c3285008f61702d779317de6728297a764ec8b2ed57fc128f264a15d",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-1.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 413741,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991050+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0122",
+        "input_asset_ids": [
+          "AST-0011"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0011",
+            "page": 2
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "1565fb013601fd8380a0a2903dbe7e157410c2ed5bb7625c635b9bbec6420ca9",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "1565fb013601fd8380a0a2903dbe7e157410c2ed5bb7625c635b9bbec6420ca9",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-2.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 307504,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991057+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0123",
+        "input_asset_ids": [
+          "AST-0011"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0011",
+            "page": 3
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "3fae691e9a1f5ab808b85f08175896048c40fcdc60970307759e1dde7036775d",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "3fae691e9a1f5ab808b85f08175896048c40fcdc60970307759e1dde7036775d",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-3.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 232629,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991064+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0124",
+        "input_asset_ids": [
+          "AST-0011"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0011",
+            "page": 4
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "2ca728985c5f8f89f4ff723d4952f6ab7ac1346229d3c0fc67b1a528c049c7a4",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "2ca728985c5f8f89f4ff723d4952f6ab7ac1346229d3c0fc67b1a528c049c7a4",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-4.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 478993,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991070+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0125",
+        "input_asset_ids": [
+          "AST-0011"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0011",
+            "page": 5
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "8d4b591e7ecaf5a7237db8e31931d801c8b639d3110868517e6515d806f2791c",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "8d4b591e7ecaf5a7237db8e31931d801c8b639d3110868517e6515d806f2791c",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0011-page-5.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 341972,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991078+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0126",
+        "input_asset_ids": [
+          "AST-0012"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0012",
+            "page": 1
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "719b95174e424815c44f870ba92d44c0a31a357e9a785d1d1a8bd7841c6c7685",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "719b95174e424815c44f870ba92d44c0a31a357e9a785d1d1a8bd7841c6c7685",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-1.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 333681,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991085+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0127",
+        "input_asset_ids": [
+          "AST-0012"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0012",
+            "page": 2
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "66c4de4487a98c3bc49ddeedb8bed37c3db1e864502f8dcc1a31034e9befbb4e",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "66c4de4487a98c3bc49ddeedb8bed37c3db1e864502f8dcc1a31034e9befbb4e",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-2.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 110209,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991092+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0128",
+        "input_asset_ids": [
+          "AST-0012"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0012",
+            "page": 3
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "36353fb48a44fbb85b0ebe3a08b9be9564dc88ace8aec4ab31cf5527f8776dcf",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "36353fb48a44fbb85b0ebe3a08b9be9564dc88ace8aec4ab31cf5527f8776dcf",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-3.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 513453,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991098+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0129",
+        "input_asset_ids": [
+          "AST-0012"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0012",
+            "page": 4
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "b722fbe6116672e054b99e7adb74bc313fda5fa68325cf10aa3ff5379b11d03c",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "b722fbe6116672e054b99e7adb74bc313fda5fa68325cf10aa3ff5379b11d03c",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-4.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-26T16:45:54.981682+00:00",
+        "actor": "/root",
+        "byte_count": 358370,
+        "capture_date": null,
+        "completeness": "One full rendered PDF page; source clipping remains",
+        "created_at": "2026-12-26T16:49:25.991104+00:00",
+        "digitization_history": "Mechanical PyMuPDF2.1 RGB160dpi render; no enhancement or OCR",
+        "id": "AST-0130",
+        "input_asset_ids": [
+          "AST-0012"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0012",
+            "page": 5
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [
+          "Rasterized at160dpi"
+        ],
+        "original_media_history": "Viewing derivative of specified protected PDF; paper/scan history remains unknown",
+        "processing": {
+          "arguments": [
+            "analysis/records/fbi-release-comparison-2026-12-26/render_compare.py",
+            "--output",
+            "derived/frames/fbi-release-comparison-2026-12-26"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "python / PyMuPDF",
+          "generative": false,
+          "method": "Render PDF page with get_pixmap(dpi=160,alpha=False)",
+          "output_sha256": "b2661c0cb7a2276ace2d00139e8c2b9108e928c00037eef8412d3362cbb50365",
+          "settings": {
+            "alpha": false,
+            "dpi": 160
+          },
+          "stream_notes": "No audiovisual content; original PDF unchanged",
+          "time_base": "Not applicable to still document pages",
+          "tool_version": "2.1"
+        },
+        "provenance_limits": "Rendering cannot restore clipped source content or authenticate records",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "b2661c0cb7a2276ace2d00139e8c2b9108e928c00037eef8412d3362cbb50365",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "relative_path": "derived/frames/fbi-release-comparison-2026-12-26/AST-0012-page-5.png"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "findings",
+      "previous": null,
+      "proposed": {
+        "access_limits": "Private local research for owner and selected reviewers; no external publication",
+        "actor": "/root",
+        "alternatives": [
+          "Unseen clipped margin may contain a difference; no global redaction equivalence asserted",
+          "Administrative sheet describes processing, not contents or present availability of a named missing record"
+        ],
+        "audience": "owner_and_selected_reviewers",
+        "claims": [
+          {
+            "id": "CLM-0026",
+            "revision": 1
+          },
+          {
+            "id": "CLM-0027",
+            "revision": 1
+          },
+          {
+            "id": "CLM-0028",
+            "revision": 1
+          }
+        ],
+        "confidence": "moderate",
+        "confidence_reasons": "High confidence in legible sheet fields, record mapping and visible clipping; overall differences assessment limited by scan/crop/handwriting and unknown release processing.",
+        "created_at": "2026-12-26T16:49:26.106148+00:00",
+        "cycle_id": "CYC-0004",
+        "evidence": [
+          {
+            "asset_id": "AST-0114",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Administrative deletion-sheet fields",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "1"
+            },
+            "role": "Administrative deletion-sheet fields",
+            "source_id": "SRC-0031",
+            "source_revision": 4
+          },
+          {
+            "asset_id": "AST-0114",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Official five historical record pages",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "2–6"
+            },
+            "role": "Official five historical record pages",
+            "source_id": "SRC-0031",
+            "source_revision": 4
+          },
+          {
+            "asset_id": "AST-0011",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Retained five historical record pages",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "1–5"
+            },
+            "role": "Retained five historical record pages",
+            "source_id": "SRC-0018",
+            "source_revision": 3
+          },
+          {
+            "asset_id": "AST-0114",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Visible clipping in official landscape pages",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "5–6"
+            },
+            "role": "Visible clipping in official landscape pages",
+            "source_id": "SRC-0031",
+            "source_revision": 4
+          },
+          {
+            "asset_id": "AST-0011",
+            "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+            "locator": {
+              "description": "Fuller retained landscape form margins",
+              "kind": "page",
+              "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+              "value": "4 and 3 respectively"
+            },
+            "role": "Fuller retained landscape form margins",
+            "source_id": "SRC-0018",
+            "source_revision": 3
+          }
+        ],
+        "id": "FND-0002",
+        "limitations": [
+          "No complete case file, Q1 cassette or prints inspected",
+          "No complete redaction/wording equivalence; processing/copy direction unknown",
+          "No suspect, mechanism or historical novelty inference",
+          "Prior catalog/index exposure and original dependency preflight correction disclosed"
+        ],
+        "method": "Complete protected16-page visual comparison; five-record crosswalk; scan geometry and limited decoded-pixel checks; original release letter treated separately",
+        "narrative": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "project",
+          "byte_count": 9216,
+          "relative_path": "reports/records/fbi-release-comparison-2026-12-26.md",
+          "sha256": "d454c0ef3e53061c9e6e77b5f8145c7c6c6c272bf13ca0eb8963ffc24ddccf43"
+        },
+        "next_action": "Retain both copies; check public request-number references, then owner may choose targeted processing/disposition inquiry",
+        "novelty_category": "new_to_project",
+        "novelty_search_ids": [
+          "SRCH-0086"
+        ],
+        "question": "What does the official FBI release add or change relative to the retained copies?",
+        "result": "Same five identifiable lab records, reordered, plus administrative deleted-page information sheet; official landscape pages omit visible side content retained in existing copy. No additional substantive lab report or changed legible overlapping wording identified. Full case completeness and excluded-page identity unresolved.",
+        "revision": 1,
+        "schema_version": 1,
+        "unknowns": {}
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "cycles",
+      "previous": {
+        "actor": "research_assistant",
+        "alternatives": [
+          "Same five substantive records plus administrative or blank page",
+          "Substantive added or omitted records, changed wording/redactions or other document differences",
+          "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+        ],
+        "analysis_input_manifest": [
+          {
+            "id": "AST-0114",
+            "revision": 1,
+            "sha256": "4536541929f6e486b6858cdeacd92486376c6de6272c4ede69acad16726b99a2"
+          },
+          {
+            "id": "AST-0011",
+            "revision": 1,
+            "sha256": "5a38af2d759f2a2f927de8fbef71f3ce049f7c4a372f065da21e00f59e919e69"
+          },
+          {
+            "id": "AST-0012",
+            "revision": 1,
+            "sha256": "8c3c6819455674a63fd1af2371d263c1b5cd23f984596eb6d94b49fb833b9f72"
+          }
+        ],
+        "analysis_started_at": "2026-12-26T16:45:31.398133+00:00",
+        "analysis_tool_manifest": [],
+        "created_at": "2026-12-26T16:45:29.125663+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0009",
+            "note": "Existing records inventory is available; TASK-0013 tracks the outcome and is not a prerequisite"
+          }
+        ],
+        "evidence_needs": [
+          "Agency-hosted PDF and acquisition headers",
+          "AST-0011 five-page lab package and AST-0012 five-page release letter",
+          "Existing source/release context"
+        ],
+        "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+        "finding_ids": [],
+        "frozen_at": "2026-12-26T16:45:29.678162+00:00",
+        "frozen_plan_sha256": "cbd9615d5d5723614a5e639de302816eb89c5802ee0247531281bc49b385bca8",
+        "hidden_assumptions": [
+          "Equal content is not equal scan bytes or a full custody chain"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0004",
+        "input_assets": [
+          {
+            "id": "AST-0114",
+            "revision": 1
+          },
+          {
+            "id": "AST-0011",
+            "revision": 1
+          },
+          {
+            "id": "AST-0012",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior indexed excerpts and existing dossier exposed; no blind novelty claim",
+          "Official host does not establish complete case file",
+          "Do not infer missing records destroyed or that Q1 matches online videos",
+          "CYC-0003 was frozen before retrieval but preflight blocked because its dependency mistakenly named its own unfinished output task. No PDF content was inspected. This replacement plan retains alternatives after acquisition, before any content test; retrieval remains logged under CYC-0003."
+        ],
+        "method": {},
+        "necessary_conditions": [
+          "Exact downloaded and retained originals unchanged and protected",
+          "Complete visual page inspection rather than OCR-only comparison"
+        ],
+        "plan": {
+          "alternatives": [
+            "Same five substantive records plus administrative or blank page",
+            "Substantive added or omitted records, changed wording/redactions or other document differences",
+            "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0009",
+              "note": "Existing records inventory is available; TASK-0013 tracks the outcome and is not a prerequisite"
+            }
+          ],
+          "evidence_needs": [
+            "Agency-hosted PDF and acquisition headers",
+            "AST-0011 five-page lab package and AST-0012 five-page release letter",
+            "Existing source/release context"
+          ],
+          "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+          "necessary_conditions": [
+            "Exact downloaded and retained originals unchanged and protected",
+            "Complete visual page inspection rather than OCR-only comparison"
+          ],
+          "predictions": [
+            "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+            "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+            "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+          ],
+          "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+          "timebox": "One session; stop with named access/legibility limits if unresolved"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+          "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+          "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+        ],
+        "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+        "reopening_condition": "Additional or clearer records",
+        "result": null,
+        "reversal_evidence": [
+          "An unmatched substantive page or legible discrepancy"
+        ],
+        "revision": 2,
+        "schema_version": 1,
+        "search_ids": [],
+        "source_dependence": "Potential copies of same released documents, not independent historical corroboration",
+        "state": "active",
+        "stopping_condition": "Every page crosswalked or specifically unresolved",
+        "strongest_alternative": "Any extra page may be administrative; any apparent text difference may be scanning",
+        "timebox": "One session; stop with named access/legibility limits if unresolved",
+        "unknowns": {
+          "result": "Not yet established; do not infer."
+        }
+      },
+      "proposed": {
+        "actor": "research_assistant",
+        "alternatives": [
+          "Same five substantive records plus administrative or blank page",
+          "Substantive added or omitted records, changed wording/redactions or other document differences",
+          "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+        ],
+        "analysis_input_manifest": [
+          {
+            "id": "AST-0114",
+            "revision": 1,
+            "sha256": "4536541929f6e486b6858cdeacd92486376c6de6272c4ede69acad16726b99a2"
+          },
+          {
+            "id": "AST-0011",
+            "revision": 1,
+            "sha256": "5a38af2d759f2a2f927de8fbef71f3ce049f7c4a372f065da21e00f59e919e69"
+          },
+          {
+            "id": "AST-0012",
+            "revision": 1,
+            "sha256": "8c3c6819455674a63fd1af2371d263c1b5cd23f984596eb6d94b49fb833b9f72"
+          }
+        ],
+        "analysis_started_at": "2026-12-26T16:45:31.398133+00:00",
+        "analysis_tool_manifest": [],
+        "created_at": "2026-12-26T16:45:29.125663+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0009",
+            "note": "Existing records inventory is available; TASK-0013 tracks the outcome and is not a prerequisite"
+          }
+        ],
+        "evidence_needs": [
+          "Agency-hosted PDF and acquisition headers",
+          "AST-0011 five-page lab package and AST-0012 five-page release letter",
+          "Existing source/release context"
+        ],
+        "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+        "finding_ids": [
+          "FND-0002"
+        ],
+        "frozen_at": "2026-12-26T16:45:29.678162+00:00",
+        "frozen_plan_sha256": "cbd9615d5d5723614a5e639de302816eb89c5802ee0247531281bc49b385bca8",
+        "hidden_assumptions": [
+          "Equal content is not equal scan bytes or a full custody chain"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0004",
+        "input_assets": [
+          {
+            "id": "AST-0114",
+            "revision": 1
+          },
+          {
+            "id": "AST-0011",
+            "revision": 1
+          },
+          {
+            "id": "AST-0012",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior indexed excerpts and existing dossier exposed; no blind novelty claim",
+          "Official host does not establish complete case file",
+          "Do not infer missing records destroyed or that Q1 matches online videos",
+          "CYC-0003 was frozen before retrieval but preflight blocked because its dependency mistakenly named its own unfinished output task. No PDF content was inspected. This replacement plan retains alternatives after acquisition, before any content test; retrieval remains logged under CYC-0003."
+        ],
+        "method": {
+          "actual_inspection": "Lead all16 pages; separate Analyst and Reviewer independently inspect all16; exact scope in packets",
+          "completed_at": "2026-12-26T16:49:26.196009+00:00",
+          "render_manifest": "derived/frames/fbi-release-comparison-2026-12-26/manifest.json",
+          "report": "reports/records/fbi-release-comparison-2026-12-26.md"
+        },
+        "necessary_conditions": [
+          "Exact downloaded and retained originals unchanged and protected",
+          "Complete visual page inspection rather than OCR-only comparison"
+        ],
+        "plan": {
+          "alternatives": [
+            "Same five substantive records plus administrative or blank page",
+            "Substantive added or omitted records, changed wording/redactions or other document differences",
+            "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0009",
+              "note": "Existing records inventory is available; TASK-0013 tracks the outcome and is not a prerequisite"
+            }
+          ],
+          "evidence_needs": [
+            "Agency-hosted PDF and acquisition headers",
+            "AST-0011 five-page lab package and AST-0012 five-page release letter",
+            "Existing source/release context"
+          ],
+          "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+          "necessary_conditions": [
+            "Exact downloaded and retained originals unchanged and protected",
+            "Complete visual page inspection rather than OCR-only comparison"
+          ],
+          "predictions": [
+            "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+            "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+            "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+          ],
+          "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+          "timebox": "One session; stop with named access/legibility limits if unresolved"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+          "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+          "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+        ],
+        "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+        "reopening_condition": "Additional or clearer records",
+        "result": "Same five identifiable lab records, reordered, plus administrative deleted-page information sheet; official landscape pages omit visible side content retained in existing copy. No additional substantive lab report or changed legible overlapping wording identified. Full case completeness and excluded-page identity unresolved.",
+        "reversal_evidence": [
+          "An unmatched substantive page or legible discrepancy"
+        ],
+        "revision": 3,
+        "schema_version": 1,
+        "search_ids": [
+          "SRCH-0086"
+        ],
+        "source_dependence": "Potential copies of same released documents, not independent historical corroboration",
+        "state": "tested",
+        "stopping_condition": "Every page crosswalked or specifically unresolved",
+        "strongest_alternative": "Any extra page may be administrative; any apparent text difference may be scanning",
+        "test_performed": true,
+        "timebox": "One session; stop with named access/legibility limits if unresolved",
+        "unknowns": {
+          "result": "Not yet established; do not infer."
+        }
+      }
+    }
+  ],
+  "reason": "Register complete page-comparison observations, protected-page derivatives and bounded finding for separate review",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

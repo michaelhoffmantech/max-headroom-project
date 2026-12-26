@@ -1,0 +1,89 @@
+{
+  "actor": "/root",
+  "closed_branches": [
+    "TASK-0013 comparison complete within supplied three-PDF scope; reopen for clearer/full-edge or additional records"
+  ],
+  "closure_snapshot_id": "BAK-0018",
+  "completed_task_outputs": [
+    {
+      "output_refs": [
+        "reports/records/fbi-release-comparison-2026-12-26.md"
+      ],
+      "result": "Protected official PDF and complete16-page crosswalk; actual separate extraction/reasoning review",
+      "task_id": "TASK-0013"
+    }
+  ],
+  "created_at": "2026-12-26T16:44:41.978452+00:00",
+  "current_milestone": "Official FBI release comparison",
+  "current_question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+  "deferred_branches": [
+    "Suspect attribution and RF mechanism require other evidence"
+  ],
+  "disagreements": [
+    "Reviewer identified stale current source account scope and omitted separate-letter finding basis; both corrected and checked"
+  ],
+  "final_handoff": {
+    "access_limit": "Private research state",
+    "alias": "project",
+    "relative_path": "docs/STATUS.md"
+  },
+  "findings": [
+    {
+      "confidence": "moderate",
+      "id": "FND-0001",
+      "result": "Unchanged bounded WGN selected-file return-context result",
+      "revision": 2
+    },
+    {
+      "confidence": "moderate",
+      "id": "FND-0002",
+      "result": "Same five identifiable lab records, reordered, plus administrative deleted-page information sheet; official landscape pages omit visible side content retained in existing copy. No additional substantive lab report or changed legible overlapping wording identified. Full case completeness and excluded-page identity unresolved.",
+      "revision": 2
+    }
+  ],
+  "gaps": [
+    "Excluded Page3 identity/referral destination/disposition unknown",
+    "Specific response letter for1759592-000 absent; do not equate2023 letter request",
+    "Q1, six prints, July20 letter and complete case file absent",
+    "Official landscape clipping and unknown scan/custody/capture lineage"
+  ],
+  "hypothesis_changes": [],
+  "id": "SES-0008",
+  "intended_completion_at": "2026-12-26T16:56:27.647254+00:00",
+  "intended_state": "complete",
+  "next_actions": [
+    {
+      "dependencies": [
+        "Bounded search; identifiable public records"
+      ],
+      "output": "Check public release references for1759592-000/Page3 processing context",
+      "owner": "AI Lead and analyst"
+    },
+    {
+      "dependencies": [
+        "Protected suitable inputs",
+        "Frozen question"
+      ],
+      "output": "Compare mask/eyewear/background features in less-processed or denser sequences",
+      "owner": "AI Lead and reviewer"
+    },
+    {
+      "dependencies": [
+        "Stable diagnostic features",
+        "Owner decides any restricted access/outreach/spending"
+      ],
+      "output": "Test specific mask/product candidate against dated primary availability evidence",
+      "owner": "AI Lead and analyst"
+    }
+  ],
+  "reopening_condition": "New agency pages, clearer scans or discrepancy evidence",
+  "reserved_receipt_id": "BAK-0018",
+  "revision": 3,
+  "schema_version": 1,
+  "started_at": "2026-12-26T16:44:41.978435+00:00",
+  "stopping_condition": "All pages crosswalked with independent review and protected handoff",
+  "unknowns": {},
+  "waits": [
+    "Unseen release-page contents and physical agency evidence remain unavailable"
+  ]
+}

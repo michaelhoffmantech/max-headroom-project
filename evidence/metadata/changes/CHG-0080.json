@@ -1,0 +1,3367 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-25T18:01:14.204290+00:00",
+  "id": "CHG-0080",
+  "intended_final_file_manifest": {
+    "reports/findings/reviews/RVW-0012.json": {
+      "byte_count": 100916,
+      "sha256": "c4518f315438de7263593d3505512b0eb320b96cab50ef6d5c09500118b398ff"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/.gitignore": {
+      "byte_count": 235,
+      "sha256": "4281650cab2a1b6f91bd9f009386d4549ef1c98198abb333990ca27731fbb412"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/.specify/memory/constitution.md": {
+      "byte_count": 15407,
+      "sha256": "297f3a04b2dba16189cef2bd6bc5c8e1496767c8b71dcb3cd08f9e722d49c69b"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/INVESTIGATION_PLAN.md": {
+      "byte_count": 34125,
+      "sha256": "e19ce461e1bd2bda6b4b1f5a2e420659776e1d8de5ea5904ff72382dda0c7498"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/README.md": {
+      "byte_count": 1810,
+      "sha256": "bccca431a761e5483bb23914e71fd4f2161508cfda5ed61e4f7c1aa96e1e9dbb"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/comparison-report.md": {
+      "byte_count": 3264,
+      "sha256": "630260da7cc62a6ed866a1f31711e687dbc4059f22ae9de979facc8e17eb6573"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/recording-inventory.md": {
+      "byte_count": 9342,
+      "sha256": "e032b7854c5e64397a60b26e1efa622b9586dc9ce5bf1aa2171d5e4a9dfa9c9c"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/reproduce_still.py": {
+      "byte_count": 1967,
+      "sha256": "dad84145ffc9dd74cc397e29876189276cc9a0897ec97fb9ae6b18959e54c0f9"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/context-before-review.json": {
+      "byte_count": 28760,
+      "sha256": "90ddfa3b1c22273ba46de48b2885ec96a5cdddbac2ba51928416758642eada5d"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/coverage-claim-review.json": {
+      "byte_count": 4574,
+      "sha256": "b15cf5b72d4e88f957512604c560b78e008afeb8aa5c4b81adde7bedf228d0fe"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/coverage-claim.json": {
+      "byte_count": 2385,
+      "sha256": "9378489fa2c989a81d636cd51373ef84a7bd9e51ef07b27d9e9c98e848044b9a"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/frame-index.json": {
+      "byte_count": 28587,
+      "sha256": "7c46512fe4d1fbf983775dda3f2a31ce9d83e988af7848e1489d459b59b91fb6"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/observations.csv": {
+      "byte_count": 629920,
+      "sha256": "d64550e9cefac6694dc2add6d473da69d356c202db5e4dd94f243349462117c6"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/observations.json": {
+      "byte_count": 466447,
+      "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/reproduction-checks.json": {
+      "byte_count": 1487,
+      "sha256": "54184810ca09a7cf5a027d5d8ada6a3eda0729aa9e01d95b8992999bb0ca2aae"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/row-review.json": {
+      "byte_count": 39560,
+      "sha256": "4b792961a2f08af4fd4ba21f94fee682fb3f0e36c68ec7aaaa71f1dd43fa7fef"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-30.030s.png": {
+      "byte_count": 31234,
+      "sha256": "dced1f808f4f5ab888a912893e911759cbf2555548e102e7d5ad6f772a1da792"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-31.031s.png": {
+      "byte_count": 31167,
+      "sha256": "c6c4e59942d39cb4934770fb6fb501b2e32ec08e6e9da6b12429747a90cbf9bc"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-32.032s.png": {
+      "byte_count": 31812,
+      "sha256": "1567ee9eec9803f566cc40bb37da573ecaef0c7baed3939f7c67aa83334dbe4d"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-33.033s.png": {
+      "byte_count": 31181,
+      "sha256": "ef3763434cdd2afdcfafcd8af2d0f48b89de318853679404d2785cd241f1b2f6"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-34.034s.png": {
+      "byte_count": 31699,
+      "sha256": "10c2d278a334014595d335b52641935005365520d24774969701a6ab88a4cfe2"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-35.035s.png": {
+      "byte_count": 681952,
+      "sha256": "0c6e439411f8d2e1661111dab8b5008287790ed8524170406ab5709e8ac8b1a7"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-36.036s.png": {
+      "byte_count": 780018,
+      "sha256": "921956deff595c17467f1fd493a7385775ff40368290a883411358e9154acd74"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-37.037s.png": {
+      "byte_count": 474968,
+      "sha256": "3dbceffcd8e69dd34723f64728335c2b59f66635f1f94ac979e9f66d237e528c"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-38.038s.png": {
+      "byte_count": 747932,
+      "sha256": "4c5a15a6f1cc8244d078c67e281c1845fab00e8f75077de88fad55374dd83e8d"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-39.039s.png": {
+      "byte_count": 663834,
+      "sha256": "3ed90d78c4925432c7f81c5b83549ef037465b6ea39133503ffdc680e05abea9"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-40.040s.png": {
+      "byte_count": 753778,
+      "sha256": "b6813493b02656209db5024c6bf48833ed2f14c6873f4356fad35f5088ce8949"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-41.041s.png": {
+      "byte_count": 642623,
+      "sha256": "c5b8dde802fc49a938fda1f0f38e4d1980798a67351dd883347c49d073d0a47f"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-42.042s.png": {
+      "byte_count": 578607,
+      "sha256": "6e0dbca7354c6d7773289b207e9d77a4b0b669e570a4d409d6b25732fa098da8"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-43.043s.png": {
+      "byte_count": 762019,
+      "sha256": "28dd7a1a566ae47cda2f75bfad69ce7178bee8b6d731342cde0981a17d08cf67"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-44.044s.png": {
+      "byte_count": 715036,
+      "sha256": "1b43720c0b95493db3a2120bb23cf75f39e5e277f96ae55d400c8d45ed3d4ec2"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-45.045s.png": {
+      "byte_count": 769541,
+      "sha256": "f944ce1e77b4aef93231c3250409c9badd56b8f5caafd39c3c4102e00623439f"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-46.046s.png": {
+      "byte_count": 637211,
+      "sha256": "6ef6be2b1646729749f16db458f4808894fd4676bfed3de0dbe01d307c3fab68"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-47.047s.png": {
+      "byte_count": 674289,
+      "sha256": "c787b38db4e109668b94845b60b21c0a964f4cc9c54e6cd64c563fb7f7830dbd"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-48.048s.png": {
+      "byte_count": 759074,
+      "sha256": "10d18d38634f40107080f0b075a8c5bbe40117d84fbe23687a10b835b9de919f"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-49.049s.png": {
+      "byte_count": 751366,
+      "sha256": "547744740aa50229c8f45c617f48180b9a0d0e6dd4bc6e8df9f30875b73a5d97"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-50.050s.png": {
+      "byte_count": 686991,
+      "sha256": "1a588e93c13a2e01a7fed8460031fd5c3dcd5f38a5d52b3382babe55ab392f47"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-51.051s.png": {
+      "byte_count": 38482,
+      "sha256": "dbd0046815bba440a6a5dda7cec966005ec4f2830aa2a47c34f5de5235b5f534"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-52.052s.png": {
+      "byte_count": 37795,
+      "sha256": "1ae2f427c364364e797c8e31b5c4f943d4cffe49d729a160f405b67de486d244"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-53.053s.png": {
+      "byte_count": 50811,
+      "sha256": "f0dc27e6f978e3fd63adc2e1954e09f91469fd948f2e55910afdee7e987e79f3"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-54.054s.png": {
+      "byte_count": 45075,
+      "sha256": "16bedc2137daa08f0051bf8f3e74ef831e4d04f44ec31c0c2d517caa3345d8be"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-55.055s.png": {
+      "byte_count": 47496,
+      "sha256": "821181c75354bff727b9a0dff06b5b64b564454007ab4c5a6da09f7f5fe62f17"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.056s.png": {
+      "byte_count": 41839,
+      "sha256": "74d63413aef62bf9feee0704beba6f86df1855ba38126e0211f40fbf061c8672"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.990s.png": {
+      "byte_count": 42646,
+      "sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0001.png": {
+      "byte_count": 304006,
+      "sha256": "b8b17d2424d57db136c4cdd35b9e6e5ee1e0e1331917fa73be5004eeef272e76"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0002.png": {
+      "byte_count": 212512,
+      "sha256": "ded40548b2db9178cda7ba07ecdba767999feb5496e289129e80a5d4069bc31e"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0003.png": {
+      "byte_count": 1078076,
+      "sha256": "3fbcaa5a78cd994d804aa2b29b2e3d8eb05be9703bb9793fec09471eb4bfce98"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0004.png": {
+      "byte_count": 1382396,
+      "sha256": "2d1fcdb1c99073761490bd92df950787d9dfb61c261e7402201dc2e6367d3fc5"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0005.png": {
+      "byte_count": 1393186,
+      "sha256": "f650fe56c70bd4c0db5451a0317b75b322e8437f62d808935b532784837d76d4"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0006.png": {
+      "byte_count": 1252463,
+      "sha256": "337b986b2ae7d86c4fc0b2960a5930317e348cdd3c6646131478de605b92c4c9"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0007.png": {
+      "byte_count": 1285991,
+      "sha256": "dd8849b53ad4061743c3db7cb5943de355e5fde37fc5bf253789d28bfe6c2ad5"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0008.png": {
+      "byte_count": 1351455,
+      "sha256": "214d5600fb4580658d0f9410bc95d288af9c86efc7c74d7997d6bc60b1563839"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0009.png": {
+      "byte_count": 1172611,
+      "sha256": "f02d878f315d7d23e34c8cac3669d258186160cc4661acc2688a6bc875dcda9b"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0010.png": {
+      "byte_count": 1122173,
+      "sha256": "6dc1eacebf59d68a51d0df40ec34189ff8297c5af7a395facc1512190e306f2c"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0011.png": {
+      "byte_count": 1190988,
+      "sha256": "91020cae9c5cff7f34c8aa99590b1edda63455a688c6f1a55738d301a69308a9"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0012.png": {
+      "byte_count": 1172978,
+      "sha256": "98c9372182f11d36f7cc3c0dda8497d3ddbb8a34c8da3efb7505228059938e0d"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0013.png": {
+      "byte_count": 1274379,
+      "sha256": "f02dc8bea67e258ea50d0329d6749f2d6571778babe1c16935355132dc41c006"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0014.png": {
+      "byte_count": 1295168,
+      "sha256": "e0d109eb244e69b43d6e6396d8f000650cfd6a699f2ee0ddb49c934b30806019"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0015.png": {
+      "byte_count": 1091691,
+      "sha256": "5c9177dd8e495f14030e1c252754dcc445ebc5b835e43493f4730e4374825ff0"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0016.png": {
+      "byte_count": 1130431,
+      "sha256": "a6f43cc02bfed6fb6a2e1bc5b5a66e45bb1b97959be7886baffef4f4bbe4b1f9"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0017.png": {
+      "byte_count": 1118901,
+      "sha256": "4ee4534bcf48af0eed11dceb05c119427eaa51a36cc02cf0f9069fec3d39945d"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0018.png": {
+      "byte_count": 1161182,
+      "sha256": "e8cdeeb9dbc95f30b603789b52b7e0ea7ba7d277b45796d337113c33bb75a582"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0019.png": {
+      "byte_count": 1007431,
+      "sha256": "179e41bbf970cba0c29e39d10b7c1130880a0f4217aa4fc3adf54e4c12f0001f"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0020.png": {
+      "byte_count": 1321297,
+      "sha256": "176f131905a5fc15f32c8948fc5321b0c8ea944004907e306c2a40afd4a9a044"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0021.png": {
+      "byte_count": 967500,
+      "sha256": "a273966343a66cb413feb8a7d7c342194ed18bf0014741200a14d73d24a26f5e"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0022.png": {
+      "byte_count": 1319086,
+      "sha256": "887ab2d74a82c6d717a265cd65b5c3adcac2a225c85e200d17215285cccb5f5e"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0023.png": {
+      "byte_count": 1141589,
+      "sha256": "1757282236fb6f31d432c3200543dab82a94146a9efb10b6e93271e32f3e67ef"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0024.png": {
+      "byte_count": 1010000,
+      "sha256": "3980d4391301264113a75d547ab218da179f9dd0b8719d286cf7159409b61339"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0025.png": {
+      "byte_count": 1032051,
+      "sha256": "28bac9b2842765dfafd01e09964ba975d32ceb6dd149402aa5d7d828b13b1c0e"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0026.png": {
+      "byte_count": 1267828,
+      "sha256": "c53106dd27fc33c08a45723de9c6af039f8b0ca5a3536e6a8e4435ba0c12cb6e"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0027.png": {
+      "byte_count": 1286290,
+      "sha256": "fb2c32867aada125defb169dd8115e1f93801fd8ec217849e13a721d42f66c69"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0028.png": {
+      "byte_count": 1476187,
+      "sha256": "02436d6c5e7f6161a63546edb0429ea0e309a2024b1b1bc96a20c0c7e9edce8d"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0029.png": {
+      "byte_count": 1150582,
+      "sha256": "e01006f75db1af959feec05f5c83995e65a426f6c54b070296c1dcb46f482317"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0030.png": {
+      "byte_count": 1308524,
+      "sha256": "207be945146f8276295fa22af867112f292fcb0d6b958e6efd79322544f56e58"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0031.png": {
+      "byte_count": 1226631,
+      "sha256": "e157c30c3d30d7217985ee2d62dcb191a78eec98de3949676e8c84a5cb1ecb0b"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0032.png": {
+      "byte_count": 1396572,
+      "sha256": "3b5bcd8cb7a414c6f5baf32edbdc4e310e5a7be58dde4ca86a0a0dd5f7414b85"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0033.png": {
+      "byte_count": 1134456,
+      "sha256": "2e6881fbd53395385b469675f1bfdeb6ce7ae2efedab34104e5f765a6346a0c8"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0034.png": {
+      "byte_count": 1217687,
+      "sha256": "ebace59451e7a3b1f636547a23727a7749562cdf478841a2f1af8167a64c5c4e"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0035.png": {
+      "byte_count": 1154888,
+      "sha256": "660f8d24d388bb01bb7eb2305d9972d145615a8907f2fd5c355b18c460fd0f23"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0036.png": {
+      "byte_count": 1356374,
+      "sha256": "b14c92c5a1fe82be2cb0e2e563f9af976704753f3c39fe19cc136784fdb36341"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0037.png": {
+      "byte_count": 1453184,
+      "sha256": "5e2f871ed88cad86d0652893f56d92d6b6eea4f7531ec3214768340f7a8717fe"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0038.png": {
+      "byte_count": 1424776,
+      "sha256": "ee2a10ce938a7f2157ec8a16fc4987358fc357285af2694acc51b7a750cb57ac"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0039.png": {
+      "byte_count": 1356081,
+      "sha256": "fd7cb09c2f3f155075eab0fe47d030a20012c4a81b5d954997e189314566572a"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0040.png": {
+      "byte_count": 1337816,
+      "sha256": "21a30a2c6c68991bdec5adfc507fe5ac8b1a65bbb731f9face66235edb5c24c1"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0041.png": {
+      "byte_count": 1065986,
+      "sha256": "1e4fe0db816ec6bb24e0efb1d58bf6b91ac5cddf47993815eaf9e8ed584a3eff"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0042.png": {
+      "byte_count": 1055364,
+      "sha256": "df6b1ebefa2107d9a2f1922bd95272d0e415e9eaf893372883f0d470f489d572"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0043.png": {
+      "byte_count": 1025950,
+      "sha256": "74fcdef1e807232a8f8ad463909ab99f62b87ee6a1f3c8c559701ca1fd742f65"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0044.png": {
+      "byte_count": 1267610,
+      "sha256": "52f8a559fc895cac9cc026153bae059a4a0b3534c6c8de7184dff5ee40b318ff"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0045.png": {
+      "byte_count": 1086919,
+      "sha256": "ef4dbf42e5a4cba15e7fa24b4013dc728c1aea056ace7dccb216518f50462013"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0046.png": {
+      "byte_count": 1118482,
+      "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0047.png": {
+      "byte_count": 17317,
+      "sha256": "16fd8a106e80fb96e33f5c604894d4632f81b35f6a696f09fcf64c34a59a743d"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0048.png": {
+      "byte_count": 19054,
+      "sha256": "b7c4d8db023611e2d7bf513019acf07167d3c9ee029e0d49f2ff9945a31aac09"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0049.png": {
+      "byte_count": 1338958,
+      "sha256": "7bd9468b49ed6cb8bb6d7ec722c587df81f25cfae9cfc12dfd0954c7c958326d"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0050.png": {
+      "byte_count": 423920,
+      "sha256": "21e8f3280267765950fde430340561a3ed6c5a90dd3c5ccbb385eadea1559299"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/visual-annotation-support.md": {
+      "byte_count": 632,
+      "sha256": "76bbaa70e2625e24035774961b5027fe08079e1236f451ef82799fa593b55a10"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/web-reference-final-review.json": {
+      "byte_count": 9336,
+      "sha256": "b9df7fa9818611cca30b50fbe0882f1c8260cfab1a475d481a8cdba44ba73c62"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/web-reference-independent-check.json": {
+      "byte_count": 5073,
+      "sha256": "e4fd4787edbb584adaaba139676587a0ee888b4cc66ee9092dce8499517a92e0"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/web-reference-review-base.json": {
+      "byte_count": 87889,
+      "sha256": "8cd08cd11a35aada00fd0b1f438036612ae82b2df664a6f7254f4795aacc60d1"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/web-transcript-references.md": {
+      "byte_count": 4679,
+      "sha256": "90093df7ba8eb23b11935bc18bd0505b34c37af563c684fc4b81f3cea18e64a8"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/docs/DECISIONS.md": {
+      "byte_count": 12133,
+      "sha256": "b5ec6e62e5d39470292f95e0876a4c598f353dd84521d74206556065f5f3a5bc"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/docs/METHODS.md": {
+      "byte_count": 15128,
+      "sha256": "4a693f68ab7e1e7be25c9d44219d5506c4201b2ba3e5efe1114ef09855849d96"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/docs/STATUS.md": {
+      "byte_count": 5573,
+      "sha256": "77eef0dd2a3a8a35609a34ee04fc6ba5972da2abffa90468122218f2426b99bc"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0001.json": {
+      "byte_count": 20550,
+      "sha256": "9a1098454a3d1a2b0715b5c767b0cfee90368e3ece089b00d6e3d65a495c83d2"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0002.json": {
+      "byte_count": 28857,
+      "sha256": "7ab56d16af57462e70a1836e76e9ce4e959f0d2cb6ad16505c444ba46e587ad2"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0003.json": {
+      "byte_count": 10416,
+      "sha256": "36119cad4dd75f3c96e8ed6b887152b0b976d075aabe5c08d86d33876482eb67"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0004.json": {
+      "byte_count": 9855,
+      "sha256": "e39bef171981aa9177b781709dd6529a7add4be0c8ca487d1e6ad24adf2fd874"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0005.json": {
+      "byte_count": 9855,
+      "sha256": "2a0dcf90939cad63cdb08ed5bdab1c4e69856588670ea69ae52051f66457bb8a"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0006.json": {
+      "byte_count": 26062,
+      "sha256": "06be5bed79cccb15d49a97aff175c6ebb0eb06fca8b6d96e1d1a209fb2a7d562"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0007.json": {
+      "byte_count": 60360,
+      "sha256": "f8bdca9d09c61c64e9ce74613a0fad30f5a1761acb1c49798cb2dfeac4b0bdc4"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0008.json": {
+      "byte_count": 62805,
+      "sha256": "de650bcc4fe643cdad86d2ae9125af1481db80a64084cdac604f274e731c135c"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0009.json": {
+      "byte_count": 67086,
+      "sha256": "9a32969e5e20032cec09c6e716fe688d25be34879e06ed350853bfd3a65aed4c"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0010.json": {
+      "byte_count": 39018,
+      "sha256": "4a47dcb16de36ae7f64aaa6a7715bfeb34a9290c2f542877ba930c61bfda1234"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0011.json": {
+      "byte_count": 100578,
+      "sha256": "bd5281dd4d4ca70035d5b561b5dc839b9c2072fedc952eea9330bc8dfc963153"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/media/visual-inventory-2026-12-25.md": {
+      "byte_count": 280811,
+      "sha256": "312999a2e37e9594aa1d48431ae063eb4a29a7c4dfa52662d6b23afee8ad168e"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/reports/milestones/workstreams.md": {
+      "byte_count": 4568,
+      "sha256": "8b547f02733652b125942272917c873ebf9a8aa3648b9ada0f8fad74fd038408"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/specs/001-investigation-dossier/spec.md": {
+      "byte_count": 43826,
+      "sha256": "dd23eac3e16d8945c0fe82c413c324b88ccf61be452ddc4e4ac6e10f5ddb16c4"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/basis/specs/001-investigation-dossier/tasks.md": {
+      "byte_count": 65444,
+      "sha256": "b0ca711453d08de4b68219b743798f0583b3762b869220ace45695a271a6cd5f"
+    },
+    "reports/findings/reviews/artifacts/RVW-0012/document.md": {
+      "byte_count": 17126,
+      "sha256": "15ccc85f775c0355127b15106ec68e3f4d57dd116fbf260808995cc1d44ff368"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "reviews",
+      "previous": null,
+      "proposed": {
+        "actor": "research_assistant",
+        "author_identity": "/root",
+        "author_type": "AI Lead Investigator",
+        "created_at": "2026-12-25T18:01:10.589661+00:00",
+        "decision": "continue",
+        "evidence_inspected": [
+          {
+            "byte_count": 4679,
+            "path": "derived/transcripts/web-transcript-references.md",
+            "scope": "Full report, four nonlyrical variant rows, source limits, closure/reopening text.",
+            "sha256": "90093df7ba8eb23b11935bc18bd0505b34c37af563c684fc4b81f3cea18e64a8"
+          },
+          {
+            "path": "work/investigators/reviewing-investigator/web-transcripts-2026-12-25/independent-text-check.json",
+            "scope": "Actual web inspections, exact locators, barriers and independent comparison notes.",
+            "sha256": "e4fd4787edbb584adaaba139676587a0ee888b4cc66ee9092dce8499517a92e0"
+          },
+          {
+            "record": "SRC-0028",
+            "revision": 1
+          },
+          {
+            "record": "SRC-0029",
+            "revision": 1
+          },
+          {
+            "record": "SRC-0030",
+            "revision": 1
+          },
+          {
+            "record": "TASK-0007",
+            "revision": 4
+          },
+          {
+            "record": "TASK-0008",
+            "revision": 3
+          }
+        ],
+        "exposure_rationale": "Not blind. Lead supplied preferred scope and variant categories before independent webpage checking. Reviewer did not author the catalog or canonical closure records. Same-instance continuation, not a fresh-reader review or an additional independent corroborator; no audio/media was played.",
+        "findings": [
+          "The catalog's four selected nonlyrical differences match inspected published text: contrasting pre-slogan wording, an added/omitted clause, differing pursuit lead-in and differing final appeal. They remain attributed variants; no correct audible reading is selected. The catalog explicitly is not exhaustive. Sound&Vision remains indexed-text-only and no complete original-page inspection is claimed.",
+          "Community validation, public-domain labeling, publication reputation and agreement are not treated as audio authentication or independent corroboration. Shared transcript/recording ancestry remains possible. Caption times are not historical clocks and are not automatically mapped onto the still inventory. Candidate prop/cultural labels remain leads rather than established objects or interpretations.",
+          "TASK0007r4 and TASK0008r3 are closed, not done. Original methods, completion conditions and dependency are retained. Results expressly identify owner-directed stopping with original listening/cultural scope unperformed. T067/T068 checked lines themselves say CLOSED at owner direction and original research NOT PERFORMED; the footer explains disposition rather than performance. Workstream speech/catalog outputs are deferred, not falsely available.",
+          "Read current STATUS, plan/decisions/delivery owner-update sections, workstreams and task lines. Explicit current override supersedes earlier waiting/unchecked snapshots; the earlier visual-inventory state remains historical. Current final session is SES0007 with exact backup/mirrored controls still required. Prior finding and accepted visual dataset retain their previous evidence limits.",
+          "Independently checked target document plus113 basis files:114 actual hashes/bytecounts match. All291 pinned current record revisions match; zero mismatches. This is integrity/revision checking, not fresh factual inspection of all old sources. Unchanged78-frame content reuses actual preceding image/row review; no new frame inspection claimed.",
+          "validate --gate records --verify-files exited0, statusok, errors[] and blockers[]; named records-context gaps persist. This does not certify final SES0007/delivery completion."
+        ],
+        "id": "RVW-0012",
+        "preferred_theory_exposure": "not_blind",
+        "review_type": "milestone",
+        "reviewed_at": "2026-12-25T18:00:02Z",
+        "reviewer_identity": "/root/visual_inventory_review",
+        "reviewer_instance": "Same actual /root/visual_inventory_review instance as the preceding visual inventory reviews",
+        "reviewer_type": "Actual separate AI generalist reviewer; same disclosed instance continued",
+        "revision": 1,
+        "schema_version": 1,
+        "superseded_review_id": "RVW-0011",
+        "target": {
+          "basis_files": [
+            {
+              "byte_count": 1810,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "README.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/README.md"
+              },
+              "sha256": "bccca431a761e5483bb23914e71fd4f2161508cfda5ed61e4f7c1aa96e1e9dbb"
+            },
+            {
+              "byte_count": 235,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": ".gitignore"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/.gitignore"
+              },
+              "sha256": "4281650cab2a1b6f91bd9f009386d4549ef1c98198abb333990ca27731fbb412"
+            },
+            {
+              "byte_count": 34125,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "INVESTIGATION_PLAN.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/INVESTIGATION_PLAN.md"
+              },
+              "sha256": "e19ce461e1bd2bda6b4b1f5a2e420659776e1d8de5ea5904ff72382dda0c7498"
+            },
+            {
+              "byte_count": 5573,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "docs/STATUS.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/docs/STATUS.md"
+              },
+              "sha256": "77eef0dd2a3a8a35609a34ee04fc6ba5972da2abffa90468122218f2426b99bc"
+            },
+            {
+              "byte_count": 15128,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "docs/METHODS.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/docs/METHODS.md"
+              },
+              "sha256": "4a693f68ab7e1e7be25c9d44219d5506c4201b2ba3e5efe1114ef09855849d96"
+            },
+            {
+              "byte_count": 12133,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "docs/DECISIONS.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/docs/DECISIONS.md"
+              },
+              "sha256": "b5ec6e62e5d39470292f95e0876a4c598f353dd84521d74206556065f5f3a5bc"
+            },
+            {
+              "byte_count": 65444,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "specs/001-investigation-dossier/tasks.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/specs/001-investigation-dossier/tasks.md"
+              },
+              "sha256": "b0ca711453d08de4b68219b743798f0583b3762b869220ace45695a271a6cd5f"
+            },
+            {
+              "byte_count": 43826,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "specs/001-investigation-dossier/spec.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/specs/001-investigation-dossier/spec.md"
+              },
+              "sha256": "dd23eac3e16d8945c0fe82c413c324b88ccf61be452ddc4e4ac6e10f5ddb16c4"
+            },
+            {
+              "byte_count": 15407,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": ".specify/memory/constitution.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/.specify/memory/constitution.md"
+              },
+              "sha256": "297f3a04b2dba16189cef2bd6bc5c8e1496767c8b71dcb3cd08f9e722d49c69b"
+            },
+            {
+              "byte_count": 4568,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/milestones/workstreams.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/milestones/workstreams.md"
+              },
+              "sha256": "8b547f02733652b125942272917c873ebf9a8aa3648b9ada0f8fad74fd038408"
+            },
+            {
+              "byte_count": 280811,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/media/visual-inventory-2026-12-25.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/media/visual-inventory-2026-12-25.md"
+              },
+              "sha256": "312999a2e37e9594aa1d48431ae063eb4a29a7c4dfa52662d6b23afee8ad168e"
+            },
+            {
+              "byte_count": 9342,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/recording-inventory.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/recording-inventory.md"
+              },
+              "sha256": "e032b7854c5e64397a60b26e1efa622b9586dc9ce5bf1aa2171d5e4a9dfa9c9c"
+            },
+            {
+              "byte_count": 3264,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/comparison-report.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/comparison-report.md"
+              },
+              "sha256": "630260da7cc62a6ed866a1f31711e687dbc4059f22ae9de979facc8e17eb6573"
+            },
+            {
+              "byte_count": 1967,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/reproduce_still.py"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/reproduce_still.py"
+              },
+              "sha256": "dad84145ffc9dd74cc397e29876189276cc9a0897ec97fb9ae6b18959e54c0f9"
+            },
+            {
+              "byte_count": 632,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/transcripts/visual-annotation-support.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/visual-annotation-support.md"
+              },
+              "sha256": "76bbaa70e2625e24035774961b5027fe08079e1236f451ef82799fa593b55a10"
+            },
+            {
+              "byte_count": 466447,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/observations.json"
+              },
+              "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed"
+            },
+            {
+              "byte_count": 629920,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.csv"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/observations.csv"
+              },
+              "sha256": "d64550e9cefac6694dc2add6d473da69d356c202db5e4dd94f243349462117c6"
+            },
+            {
+              "byte_count": 28587,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/frame-index.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/frame-index.json"
+              },
+              "sha256": "7c46512fe4d1fbf983775dda3f2a31ce9d83e988af7848e1489d459b59b91fb6"
+            },
+            {
+              "byte_count": 39560,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/row-review.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/row-review.json"
+              },
+              "sha256": "4b792961a2f08af4fd4ba21f94fee682fb3f0e36c68ec7aaaa71f1dd43fa7fef"
+            },
+            {
+              "byte_count": 4574,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/coverage-claim-review.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/coverage-claim-review.json"
+              },
+              "sha256": "b15cf5b72d4e88f957512604c560b78e008afeb8aa5c4b81adde7bedf228d0fe"
+            },
+            {
+              "byte_count": 2385,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/coverage-claim.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/coverage-claim.json"
+              },
+              "sha256": "9378489fa2c989a81d636cd51373ef84a7bd9e51ef07b27d9e9c98e848044b9a"
+            },
+            {
+              "byte_count": 28760,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/context-before-review.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/context-before-review.json"
+              },
+              "sha256": "90ddfa3b1c22273ba46de48b2885ec96a5cdddbac2ba51928416758642eada5d"
+            },
+            {
+              "byte_count": 1487,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/reproduction-checks.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/analysis/media-comparison/visual-inventory-2026-12-25/reproduction-checks.json"
+              },
+              "sha256": "54184810ca09a7cf5a027d5d8ada6a3eda0729aa9e01d95b8992999bb0ca2aae"
+            },
+            {
+              "byte_count": 20550,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0001.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0001.json"
+              },
+              "sha256": "9a1098454a3d1a2b0715b5c767b0cfee90368e3ece089b00d6e3d65a495c83d2"
+            },
+            {
+              "byte_count": 28857,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0002.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0002.json"
+              },
+              "sha256": "7ab56d16af57462e70a1836e76e9ce4e959f0d2cb6ad16505c444ba46e587ad2"
+            },
+            {
+              "byte_count": 10416,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0003.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0003.json"
+              },
+              "sha256": "36119cad4dd75f3c96e8ed6b887152b0b976d075aabe5c08d86d33876482eb67"
+            },
+            {
+              "byte_count": 9855,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0004.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0004.json"
+              },
+              "sha256": "e39bef171981aa9177b781709dd6529a7add4be0c8ca487d1e6ad24adf2fd874"
+            },
+            {
+              "byte_count": 9855,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0005.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0005.json"
+              },
+              "sha256": "2a0dcf90939cad63cdb08ed5bdab1c4e69856588670ea69ae52051f66457bb8a"
+            },
+            {
+              "byte_count": 26062,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0006.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0006.json"
+              },
+              "sha256": "06be5bed79cccb15d49a97aff175c6ebb0eb06fca8b6d96e1d1a209fb2a7d562"
+            },
+            {
+              "byte_count": 60360,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0007.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0007.json"
+              },
+              "sha256": "f8bdca9d09c61c64e9ce74613a0fad30f5a1761acb1c49798cb2dfeac4b0bdc4"
+            },
+            {
+              "byte_count": 62805,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0008.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0008.json"
+              },
+              "sha256": "de650bcc4fe643cdad86d2ae9125af1481db80a64084cdac604f274e731c135c"
+            },
+            {
+              "byte_count": 67086,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0009.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0009.json"
+              },
+              "sha256": "9a32969e5e20032cec09c6e716fe688d25be34879e06ed350853bfd3a65aed4c"
+            },
+            {
+              "byte_count": 39018,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0010.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0010.json"
+              },
+              "sha256": "4a47dcb16de36ae7f64aaa6a7715bfeb34a9290c2f542877ba930c61bfda1234"
+            },
+            {
+              "byte_count": 100578,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/RVW-0011.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/reports/findings/reviews/RVW-0011.json"
+              },
+              "sha256": "bd5281dd4d4ca70035d5b561b5dc839b9c2072fedc952eea9330bc8dfc963153"
+            },
+            {
+              "byte_count": 31234,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-30.030s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-30.030s.png"
+              },
+              "sha256": "dced1f808f4f5ab888a912893e911759cbf2555548e102e7d5ad6f772a1da792"
+            },
+            {
+              "byte_count": 31167,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-31.031s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-31.031s.png"
+              },
+              "sha256": "c6c4e59942d39cb4934770fb6fb501b2e32ec08e6e9da6b12429747a90cbf9bc"
+            },
+            {
+              "byte_count": 31812,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-32.032s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-32.032s.png"
+              },
+              "sha256": "1567ee9eec9803f566cc40bb37da573ecaef0c7baed3939f7c67aa83334dbe4d"
+            },
+            {
+              "byte_count": 31181,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-33.033s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-33.033s.png"
+              },
+              "sha256": "ef3763434cdd2afdcfafcd8af2d0f48b89de318853679404d2785cd241f1b2f6"
+            },
+            {
+              "byte_count": 31699,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-34.034s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-34.034s.png"
+              },
+              "sha256": "10c2d278a334014595d335b52641935005365520d24774969701a6ab88a4cfe2"
+            },
+            {
+              "byte_count": 681952,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-35.035s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-35.035s.png"
+              },
+              "sha256": "0c6e439411f8d2e1661111dab8b5008287790ed8524170406ab5709e8ac8b1a7"
+            },
+            {
+              "byte_count": 780018,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-36.036s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-36.036s.png"
+              },
+              "sha256": "921956deff595c17467f1fd493a7385775ff40368290a883411358e9154acd74"
+            },
+            {
+              "byte_count": 474968,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-37.037s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-37.037s.png"
+              },
+              "sha256": "3dbceffcd8e69dd34723f64728335c2b59f66635f1f94ac979e9f66d237e528c"
+            },
+            {
+              "byte_count": 747932,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-38.038s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-38.038s.png"
+              },
+              "sha256": "4c5a15a6f1cc8244d078c67e281c1845fab00e8f75077de88fad55374dd83e8d"
+            },
+            {
+              "byte_count": 663834,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-39.039s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-39.039s.png"
+              },
+              "sha256": "3ed90d78c4925432c7f81c5b83549ef037465b6ea39133503ffdc680e05abea9"
+            },
+            {
+              "byte_count": 753778,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-40.040s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-40.040s.png"
+              },
+              "sha256": "b6813493b02656209db5024c6bf48833ed2f14c6873f4356fad35f5088ce8949"
+            },
+            {
+              "byte_count": 642623,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-41.041s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-41.041s.png"
+              },
+              "sha256": "c5b8dde802fc49a938fda1f0f38e4d1980798a67351dd883347c49d073d0a47f"
+            },
+            {
+              "byte_count": 578607,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-42.042s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-42.042s.png"
+              },
+              "sha256": "6e0dbca7354c6d7773289b207e9d77a4b0b669e570a4d409d6b25732fa098da8"
+            },
+            {
+              "byte_count": 762019,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-43.043s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-43.043s.png"
+              },
+              "sha256": "28dd7a1a566ae47cda2f75bfad69ce7178bee8b6d731342cde0981a17d08cf67"
+            },
+            {
+              "byte_count": 715036,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-44.044s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-44.044s.png"
+              },
+              "sha256": "1b43720c0b95493db3a2120bb23cf75f39e5e277f96ae55d400c8d45ed3d4ec2"
+            },
+            {
+              "byte_count": 769541,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-45.045s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-45.045s.png"
+              },
+              "sha256": "f944ce1e77b4aef93231c3250409c9badd56b8f5caafd39c3c4102e00623439f"
+            },
+            {
+              "byte_count": 637211,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-46.046s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-46.046s.png"
+              },
+              "sha256": "6ef6be2b1646729749f16db458f4808894fd4676bfed3de0dbe01d307c3fab68"
+            },
+            {
+              "byte_count": 674289,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-47.047s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-47.047s.png"
+              },
+              "sha256": "c787b38db4e109668b94845b60b21c0a964f4cc9c54e6cd64c563fb7f7830dbd"
+            },
+            {
+              "byte_count": 759074,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-48.048s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-48.048s.png"
+              },
+              "sha256": "10d18d38634f40107080f0b075a8c5bbe40117d84fbe23687a10b835b9de919f"
+            },
+            {
+              "byte_count": 751366,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-49.049s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-49.049s.png"
+              },
+              "sha256": "547744740aa50229c8f45c617f48180b9a0d0e6dd4bc6e8df9f30875b73a5d97"
+            },
+            {
+              "byte_count": 686991,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-50.050s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-50.050s.png"
+              },
+              "sha256": "1a588e93c13a2e01a7fed8460031fd5c3dcd5f38a5d52b3382babe55ab392f47"
+            },
+            {
+              "byte_count": 38482,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-51.051s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-51.051s.png"
+              },
+              "sha256": "dbd0046815bba440a6a5dda7cec966005ec4f2830aa2a47c34f5de5235b5f534"
+            },
+            {
+              "byte_count": 37795,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-52.052s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-52.052s.png"
+              },
+              "sha256": "1ae2f427c364364e797c8e31b5c4f943d4cffe49d729a160f405b67de486d244"
+            },
+            {
+              "byte_count": 50811,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-53.053s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-53.053s.png"
+              },
+              "sha256": "f0dc27e6f978e3fd63adc2e1954e09f91469fd948f2e55910afdee7e987e79f3"
+            },
+            {
+              "byte_count": 45075,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-54.054s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-54.054s.png"
+              },
+              "sha256": "16bedc2137daa08f0051bf8f3e74ef831e4d04f44ec31c0c2d517caa3345d8be"
+            },
+            {
+              "byte_count": 47496,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-55.055s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-55.055s.png"
+              },
+              "sha256": "821181c75354bff727b9a0dff06b5b64b564454007ab4c5a6da09f7f5fe62f17"
+            },
+            {
+              "byte_count": 41839,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.056s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.056s.png"
+              },
+              "sha256": "74d63413aef62bf9feee0704beba6f86df1855ba38126e0211f40fbf061c8672"
+            },
+            {
+              "byte_count": 42646,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.990s.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.990s.png"
+              },
+              "sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6"
+            },
+            {
+              "byte_count": 304006,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0001.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0001.png"
+              },
+              "sha256": "b8b17d2424d57db136c4cdd35b9e6e5ee1e0e1331917fa73be5004eeef272e76"
+            },
+            {
+              "byte_count": 212512,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0002.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0002.png"
+              },
+              "sha256": "ded40548b2db9178cda7ba07ecdba767999feb5496e289129e80a5d4069bc31e"
+            },
+            {
+              "byte_count": 1078076,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0003.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0003.png"
+              },
+              "sha256": "3fbcaa5a78cd994d804aa2b29b2e3d8eb05be9703bb9793fec09471eb4bfce98"
+            },
+            {
+              "byte_count": 1382396,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0004.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0004.png"
+              },
+              "sha256": "2d1fcdb1c99073761490bd92df950787d9dfb61c261e7402201dc2e6367d3fc5"
+            },
+            {
+              "byte_count": 1393186,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0005.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0005.png"
+              },
+              "sha256": "f650fe56c70bd4c0db5451a0317b75b322e8437f62d808935b532784837d76d4"
+            },
+            {
+              "byte_count": 1252463,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0006.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0006.png"
+              },
+              "sha256": "337b986b2ae7d86c4fc0b2960a5930317e348cdd3c6646131478de605b92c4c9"
+            },
+            {
+              "byte_count": 1285991,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0007.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0007.png"
+              },
+              "sha256": "dd8849b53ad4061743c3db7cb5943de355e5fde37fc5bf253789d28bfe6c2ad5"
+            },
+            {
+              "byte_count": 1351455,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0008.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0008.png"
+              },
+              "sha256": "214d5600fb4580658d0f9410bc95d288af9c86efc7c74d7997d6bc60b1563839"
+            },
+            {
+              "byte_count": 1172611,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0009.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0009.png"
+              },
+              "sha256": "f02d878f315d7d23e34c8cac3669d258186160cc4661acc2688a6bc875dcda9b"
+            },
+            {
+              "byte_count": 1122173,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0010.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0010.png"
+              },
+              "sha256": "6dc1eacebf59d68a51d0df40ec34189ff8297c5af7a395facc1512190e306f2c"
+            },
+            {
+              "byte_count": 1190988,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0011.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0011.png"
+              },
+              "sha256": "91020cae9c5cff7f34c8aa99590b1edda63455a688c6f1a55738d301a69308a9"
+            },
+            {
+              "byte_count": 1172978,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0012.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0012.png"
+              },
+              "sha256": "98c9372182f11d36f7cc3c0dda8497d3ddbb8a34c8da3efb7505228059938e0d"
+            },
+            {
+              "byte_count": 1274379,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0013.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0013.png"
+              },
+              "sha256": "f02dc8bea67e258ea50d0329d6749f2d6571778babe1c16935355132dc41c006"
+            },
+            {
+              "byte_count": 1295168,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0014.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0014.png"
+              },
+              "sha256": "e0d109eb244e69b43d6e6396d8f000650cfd6a699f2ee0ddb49c934b30806019"
+            },
+            {
+              "byte_count": 1091691,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0015.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0015.png"
+              },
+              "sha256": "5c9177dd8e495f14030e1c252754dcc445ebc5b835e43493f4730e4374825ff0"
+            },
+            {
+              "byte_count": 1130431,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0016.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0016.png"
+              },
+              "sha256": "a6f43cc02bfed6fb6a2e1bc5b5a66e45bb1b97959be7886baffef4f4bbe4b1f9"
+            },
+            {
+              "byte_count": 1118901,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0017.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0017.png"
+              },
+              "sha256": "4ee4534bcf48af0eed11dceb05c119427eaa51a36cc02cf0f9069fec3d39945d"
+            },
+            {
+              "byte_count": 1161182,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0018.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0018.png"
+              },
+              "sha256": "e8cdeeb9dbc95f30b603789b52b7e0ea7ba7d277b45796d337113c33bb75a582"
+            },
+            {
+              "byte_count": 1007431,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0019.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0019.png"
+              },
+              "sha256": "179e41bbf970cba0c29e39d10b7c1130880a0f4217aa4fc3adf54e4c12f0001f"
+            },
+            {
+              "byte_count": 1321297,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0020.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0020.png"
+              },
+              "sha256": "176f131905a5fc15f32c8948fc5321b0c8ea944004907e306c2a40afd4a9a044"
+            },
+            {
+              "byte_count": 967500,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0021.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0021.png"
+              },
+              "sha256": "a273966343a66cb413feb8a7d7c342194ed18bf0014741200a14d73d24a26f5e"
+            },
+            {
+              "byte_count": 1319086,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0022.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0022.png"
+              },
+              "sha256": "887ab2d74a82c6d717a265cd65b5c3adcac2a225c85e200d17215285cccb5f5e"
+            },
+            {
+              "byte_count": 1141589,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0023.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0023.png"
+              },
+              "sha256": "1757282236fb6f31d432c3200543dab82a94146a9efb10b6e93271e32f3e67ef"
+            },
+            {
+              "byte_count": 1010000,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0024.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0024.png"
+              },
+              "sha256": "3980d4391301264113a75d547ab218da179f9dd0b8719d286cf7159409b61339"
+            },
+            {
+              "byte_count": 1032051,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0025.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0025.png"
+              },
+              "sha256": "28bac9b2842765dfafd01e09964ba975d32ceb6dd149402aa5d7d828b13b1c0e"
+            },
+            {
+              "byte_count": 1267828,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0026.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0026.png"
+              },
+              "sha256": "c53106dd27fc33c08a45723de9c6af039f8b0ca5a3536e6a8e4435ba0c12cb6e"
+            },
+            {
+              "byte_count": 1286290,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0027.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0027.png"
+              },
+              "sha256": "fb2c32867aada125defb169dd8115e1f93801fd8ec217849e13a721d42f66c69"
+            },
+            {
+              "byte_count": 1476187,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0028.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0028.png"
+              },
+              "sha256": "02436d6c5e7f6161a63546edb0429ea0e309a2024b1b1bc96a20c0c7e9edce8d"
+            },
+            {
+              "byte_count": 1150582,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0029.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0029.png"
+              },
+              "sha256": "e01006f75db1af959feec05f5c83995e65a426f6c54b070296c1dcb46f482317"
+            },
+            {
+              "byte_count": 1308524,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0030.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0030.png"
+              },
+              "sha256": "207be945146f8276295fa22af867112f292fcb0d6b958e6efd79322544f56e58"
+            },
+            {
+              "byte_count": 1226631,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0031.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0031.png"
+              },
+              "sha256": "e157c30c3d30d7217985ee2d62dcb191a78eec98de3949676e8c84a5cb1ecb0b"
+            },
+            {
+              "byte_count": 1396572,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0032.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0032.png"
+              },
+              "sha256": "3b5bcd8cb7a414c6f5baf32edbdc4e310e5a7be58dde4ca86a0a0dd5f7414b85"
+            },
+            {
+              "byte_count": 1134456,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0033.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0033.png"
+              },
+              "sha256": "2e6881fbd53395385b469675f1bfdeb6ce7ae2efedab34104e5f765a6346a0c8"
+            },
+            {
+              "byte_count": 1217687,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0034.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0034.png"
+              },
+              "sha256": "ebace59451e7a3b1f636547a23727a7749562cdf478841a2f1af8167a64c5c4e"
+            },
+            {
+              "byte_count": 1154888,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0035.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0035.png"
+              },
+              "sha256": "660f8d24d388bb01bb7eb2305d9972d145615a8907f2fd5c355b18c460fd0f23"
+            },
+            {
+              "byte_count": 1356374,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0036.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0036.png"
+              },
+              "sha256": "b14c92c5a1fe82be2cb0e2e563f9af976704753f3c39fe19cc136784fdb36341"
+            },
+            {
+              "byte_count": 1453184,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0037.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0037.png"
+              },
+              "sha256": "5e2f871ed88cad86d0652893f56d92d6b6eea4f7531ec3214768340f7a8717fe"
+            },
+            {
+              "byte_count": 1424776,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0038.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0038.png"
+              },
+              "sha256": "ee2a10ce938a7f2157ec8a16fc4987358fc357285af2694acc51b7a750cb57ac"
+            },
+            {
+              "byte_count": 1356081,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0039.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0039.png"
+              },
+              "sha256": "fd7cb09c2f3f155075eab0fe47d030a20012c4a81b5d954997e189314566572a"
+            },
+            {
+              "byte_count": 1337816,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0040.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0040.png"
+              },
+              "sha256": "21a30a2c6c68991bdec5adfc507fe5ac8b1a65bbb731f9face66235edb5c24c1"
+            },
+            {
+              "byte_count": 1065986,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0041.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0041.png"
+              },
+              "sha256": "1e4fe0db816ec6bb24e0efb1d58bf6b91ac5cddf47993815eaf9e8ed584a3eff"
+            },
+            {
+              "byte_count": 1055364,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0042.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0042.png"
+              },
+              "sha256": "df6b1ebefa2107d9a2f1922bd95272d0e415e9eaf893372883f0d470f489d572"
+            },
+            {
+              "byte_count": 1025950,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0043.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0043.png"
+              },
+              "sha256": "74fcdef1e807232a8f8ad463909ab99f62b87ee6a1f3c8c559701ca1fd742f65"
+            },
+            {
+              "byte_count": 1267610,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0044.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0044.png"
+              },
+              "sha256": "52f8a559fc895cac9cc026153bae059a4a0b3534c6c8de7184dff5ee40b318ff"
+            },
+            {
+              "byte_count": 1086919,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0045.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0045.png"
+              },
+              "sha256": "ef4dbf42e5a4cba15e7fa24b4013dc728c1aea056ace7dccb216518f50462013"
+            },
+            {
+              "byte_count": 1118482,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0046.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0046.png"
+              },
+              "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115"
+            },
+            {
+              "byte_count": 17317,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0047.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0047.png"
+              },
+              "sha256": "16fd8a106e80fb96e33f5c604894d4632f81b35f6a696f09fcf64c34a59a743d"
+            },
+            {
+              "byte_count": 19054,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0048.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0048.png"
+              },
+              "sha256": "b7c4d8db023611e2d7bf513019acf07167d3c9ee029e0d49f2ff9945a31aac09"
+            },
+            {
+              "byte_count": 1338958,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0049.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0049.png"
+              },
+              "sha256": "7bd9468b49ed6cb8bb6d7ec722c587df81f25cfae9cfc12dfd0954c7c958326d"
+            },
+            {
+              "byte_count": 423920,
+              "file": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "derived/frames/visual-inventory-2026-12-25/wttw/frame-0050.png"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers; source restrictions remain",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/frames/visual-inventory-2026-12-25/wttw/frame-0050.png"
+              },
+              "sha256": "21e8f3280267765950fde430340561a3ed6c5a90dd3c5ccbb385eadea1559299"
+            },
+            {
+              "byte_count": 4679,
+              "file": {
+                "access_limit": "Owner and selected reviewers",
+                "alias": "project",
+                "relative_path": "derived/transcripts/web-transcript-references.md"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/web-transcript-references.md"
+              },
+              "sha256": "90093df7ba8eb23b11935bc18bd0505b34c37af563c684fc4b81f3cea18e64a8"
+            },
+            {
+              "byte_count": 9336,
+              "file": {
+                "access_limit": "Owner and selected reviewers",
+                "alias": "project",
+                "relative_path": "derived/transcripts/web-reference-final-review.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/web-reference-final-review.json"
+              },
+              "sha256": "b9df7fa9818611cca30b50fbe0882f1c8260cfab1a475d481a8cdba44ba73c62"
+            },
+            {
+              "byte_count": 87889,
+              "file": {
+                "access_limit": "Owner and selected reviewers",
+                "alias": "project",
+                "relative_path": "derived/transcripts/web-reference-review-base.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/web-reference-review-base.json"
+              },
+              "sha256": "8cd08cd11a35aada00fd0b1f438036612ae82b2df664a6f7254f4795aacc60d1"
+            },
+            {
+              "byte_count": 5073,
+              "file": {
+                "access_limit": "Owner and selected reviewers",
+                "alias": "project",
+                "relative_path": "derived/transcripts/web-reference-independent-check.json"
+              },
+              "reviewed_copy": {
+                "access_limit": "Owner and selected reviewers",
+                "alias": "project",
+                "relative_path": "reports/findings/reviews/artifacts/RVW-0012/basis/derived/transcripts/web-reference-independent-check.json"
+              },
+              "sha256": "e4fd4787edbb584adaaba139676587a0ee888b4cc66ee9092dce8499517a92e0"
+            }
+          ],
+          "basis_records": [
+            {
+              "id": "SRC-0001",
+              "revision": 2
+            },
+            {
+              "id": "SRC-0002",
+              "revision": 2
+            },
+            {
+              "id": "SRC-0003",
+              "revision": 3
+            },
+            {
+              "id": "SRC-0004",
+              "revision": 2
+            },
+            {
+              "id": "SRC-0005",
+              "revision": 2
+            },
+            {
+              "id": "SRC-0006",
+              "revision": 2
+            },
+            {
+              "id": "SRC-0007",
+              "revision": 2
+            },
+            {
+              "id": "SRC-0008",
+              "revision": 4
+            },
+            {
+              "id": "SRC-0009",
+              "revision": 4
+            },
+            {
+              "id": "SRC-0010",
+              "revision": 3
+            },
+            {
+              "id": "SRC-0011",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0012",
+              "revision": 3
+            },
+            {
+              "id": "SRC-0013",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0014",
+              "revision": 4
+            },
+            {
+              "id": "SRC-0015",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0016",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0017",
+              "revision": 4
+            },
+            {
+              "id": "SRC-0018",
+              "revision": 3
+            },
+            {
+              "id": "SRC-0019",
+              "revision": 3
+            },
+            {
+              "id": "SRC-0020",
+              "revision": 3
+            },
+            {
+              "id": "SRC-0021",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0022",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0023",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0024",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0025",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0026",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0027",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0028",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0029",
+              "revision": 1
+            },
+            {
+              "id": "SRC-0030",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0001",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0002",
+              "revision": 2
+            },
+            {
+              "id": "CLM-0003",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0004",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0005",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0006",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0007",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0008",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0009",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0010",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0011",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0012",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0013",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0014",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0015",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0016",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0017",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0018",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0019",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0020",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0021",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0022",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0023",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0024",
+              "revision": 1
+            },
+            {
+              "id": "CLM-0025",
+              "revision": 1
+            },
+            {
+              "id": "EVT-0001",
+              "revision": 2
+            },
+            {
+              "id": "EVT-0002",
+              "revision": 1
+            },
+            {
+              "id": "EVT-0003",
+              "revision": 1
+            },
+            {
+              "id": "EVT-0004",
+              "revision": 1
+            },
+            {
+              "id": "HYP-0001",
+              "revision": 1
+            },
+            {
+              "id": "HYP-0002",
+              "revision": 1
+            },
+            {
+              "id": "HYP-0003",
+              "revision": 1
+            },
+            {
+              "id": "HYP-0004",
+              "revision": 1
+            },
+            {
+              "id": "HYP-0005",
+              "revision": 1
+            },
+            {
+              "id": "HYP-0006",
+              "revision": 1
+            },
+            {
+              "id": "HYP-0007",
+              "revision": 1
+            },
+            {
+              "id": "HYP-0008",
+              "revision": 2
+            },
+            {
+              "id": "HYP-0009",
+              "revision": 2
+            },
+            {
+              "id": "TASK-0001",
+              "revision": 3
+            },
+            {
+              "id": "TASK-0002",
+              "revision": 4
+            },
+            {
+              "id": "TASK-0003",
+              "revision": 3
+            },
+            {
+              "id": "TASK-0004",
+              "revision": 3
+            },
+            {
+              "id": "TASK-0005",
+              "revision": 3
+            },
+            {
+              "id": "TASK-0006",
+              "revision": 3
+            },
+            {
+              "id": "TASK-0007",
+              "revision": 4
+            },
+            {
+              "id": "TASK-0008",
+              "revision": 3
+            },
+            {
+              "id": "TASK-0009",
+              "revision": 3
+            },
+            {
+              "id": "TASK-0010",
+              "revision": 3
+            },
+            {
+              "id": "TASK-0011",
+              "revision": 4
+            },
+            {
+              "id": "TASK-0012",
+              "revision": 2
+            },
+            {
+              "id": "SRCH-0001",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0002",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0003",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0004",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0005",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0006",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0007",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0008",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0009",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0010",
+              "revision": 2
+            },
+            {
+              "id": "SRCH-0011",
+              "revision": 2
+            },
+            {
+              "id": "SRCH-0012",
+              "revision": 2
+            },
+            {
+              "id": "SRCH-0013",
+              "revision": 2
+            },
+            {
+              "id": "SRCH-0014",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0015",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0016",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0017",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0018",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0019",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0020",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0021",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0022",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0023",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0024",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0025",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0026",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0027",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0028",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0029",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0030",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0031",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0032",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0033",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0034",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0035",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0036",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0037",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0038",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0039",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0040",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0041",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0042",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0043",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0044",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0045",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0046",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0047",
+              "revision": 2
+            },
+            {
+              "id": "SRCH-0048",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0049",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0050",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0051",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0052",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0053",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0054",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0055",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0056",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0057",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0058",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0059",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0060",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0061",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0062",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0063",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0064",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0065",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0066",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0067",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0068",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0069",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0070",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0071",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0072",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0073",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0074",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0075",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0076",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0077",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0078",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0079",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0080",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0081",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0082",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0083",
+              "revision": 1
+            },
+            {
+              "id": "SRCH-0084",
+              "revision": 1
+            },
+            {
+              "id": "AST-0001",
+              "revision": 1
+            },
+            {
+              "id": "AST-0002",
+              "revision": 1
+            },
+            {
+              "id": "AST-0003",
+              "revision": 1
+            },
+            {
+              "id": "AST-0004",
+              "revision": 1
+            },
+            {
+              "id": "AST-0005",
+              "revision": 1
+            },
+            {
+              "id": "AST-0006",
+              "revision": 1
+            },
+            {
+              "id": "AST-0007",
+              "revision": 1
+            },
+            {
+              "id": "AST-0008",
+              "revision": 1
+            },
+            {
+              "id": "AST-0009",
+              "revision": 1
+            },
+            {
+              "id": "AST-0010",
+              "revision": 1
+            },
+            {
+              "id": "AST-0011",
+              "revision": 1
+            },
+            {
+              "id": "AST-0012",
+              "revision": 1
+            },
+            {
+              "id": "AST-0013",
+              "revision": 1
+            },
+            {
+              "id": "AST-0014",
+              "revision": 1
+            },
+            {
+              "id": "AST-0015",
+              "revision": 1
+            },
+            {
+              "id": "AST-0016",
+              "revision": 1
+            },
+            {
+              "id": "AST-0017",
+              "revision": 1
+            },
+            {
+              "id": "AST-0018",
+              "revision": 1
+            },
+            {
+              "id": "AST-0019",
+              "revision": 1
+            },
+            {
+              "id": "AST-0020",
+              "revision": 1
+            },
+            {
+              "id": "AST-0021",
+              "revision": 1
+            },
+            {
+              "id": "AST-0022",
+              "revision": 1
+            },
+            {
+              "id": "AST-0023",
+              "revision": 2
+            },
+            {
+              "id": "AST-0024",
+              "revision": 2
+            },
+            {
+              "id": "AST-0025",
+              "revision": 2
+            },
+            {
+              "id": "AST-0026",
+              "revision": 2
+            },
+            {
+              "id": "AST-0027",
+              "revision": 2
+            },
+            {
+              "id": "AST-0028",
+              "revision": 2
+            },
+            {
+              "id": "AST-0029",
+              "revision": 2
+            },
+            {
+              "id": "AST-0030",
+              "revision": 2
+            },
+            {
+              "id": "AST-0031",
+              "revision": 2
+            },
+            {
+              "id": "AST-0032",
+              "revision": 2
+            },
+            {
+              "id": "AST-0033",
+              "revision": 1
+            },
+            {
+              "id": "AST-0034",
+              "revision": 1
+            },
+            {
+              "id": "AST-0035",
+              "revision": 1
+            },
+            {
+              "id": "AST-0036",
+              "revision": 1
+            },
+            {
+              "id": "AST-0037",
+              "revision": 1
+            },
+            {
+              "id": "AST-0038",
+              "revision": 1
+            },
+            {
+              "id": "AST-0039",
+              "revision": 1
+            },
+            {
+              "id": "AST-0040",
+              "revision": 1
+            },
+            {
+              "id": "AST-0041",
+              "revision": 1
+            },
+            {
+              "id": "AST-0042",
+              "revision": 1
+            },
+            {
+              "id": "AST-0043",
+              "revision": 1
+            },
+            {
+              "id": "AST-0044",
+              "revision": 1
+            },
+            {
+              "id": "AST-0045",
+              "revision": 1
+            },
+            {
+              "id": "AST-0046",
+              "revision": 1
+            },
+            {
+              "id": "AST-0047",
+              "revision": 1
+            },
+            {
+              "id": "AST-0048",
+              "revision": 1
+            },
+            {
+              "id": "AST-0049",
+              "revision": 1
+            },
+            {
+              "id": "AST-0050",
+              "revision": 1
+            },
+            {
+              "id": "AST-0051",
+              "revision": 1
+            },
+            {
+              "id": "AST-0052",
+              "revision": 1
+            },
+            {
+              "id": "AST-0053",
+              "revision": 1
+            },
+            {
+              "id": "AST-0054",
+              "revision": 1
+            },
+            {
+              "id": "AST-0055",
+              "revision": 1
+            },
+            {
+              "id": "AST-0056",
+              "revision": 1
+            },
+            {
+              "id": "AST-0057",
+              "revision": 1
+            },
+            {
+              "id": "AST-0058",
+              "revision": 1
+            },
+            {
+              "id": "AST-0059",
+              "revision": 1
+            },
+            {
+              "id": "AST-0060",
+              "revision": 1
+            },
+            {
+              "id": "AST-0061",
+              "revision": 1
+            },
+            {
+              "id": "AST-0062",
+              "revision": 2
+            },
+            {
+              "id": "AST-0063",
+              "revision": 1
+            },
+            {
+              "id": "AST-0064",
+              "revision": 1
+            },
+            {
+              "id": "AST-0065",
+              "revision": 1
+            },
+            {
+              "id": "AST-0066",
+              "revision": 1
+            },
+            {
+              "id": "AST-0067",
+              "revision": 1
+            },
+            {
+              "id": "AST-0068",
+              "revision": 1
+            },
+            {
+              "id": "AST-0069",
+              "revision": 1
+            },
+            {
+              "id": "AST-0070",
+              "revision": 1
+            },
+            {
+              "id": "AST-0071",
+              "revision": 1
+            },
+            {
+              "id": "AST-0072",
+              "revision": 1
+            },
+            {
+              "id": "AST-0073",
+              "revision": 1
+            },
+            {
+              "id": "AST-0074",
+              "revision": 1
+            },
+            {
+              "id": "AST-0075",
+              "revision": 1
+            },
+            {
+              "id": "AST-0076",
+              "revision": 1
+            },
+            {
+              "id": "AST-0077",
+              "revision": 1
+            },
+            {
+              "id": "AST-0078",
+              "revision": 1
+            },
+            {
+              "id": "AST-0079",
+              "revision": 1
+            },
+            {
+              "id": "AST-0080",
+              "revision": 1
+            },
+            {
+              "id": "AST-0081",
+              "revision": 1
+            },
+            {
+              "id": "AST-0082",
+              "revision": 1
+            },
+            {
+              "id": "AST-0083",
+              "revision": 1
+            },
+            {
+              "id": "AST-0084",
+              "revision": 1
+            },
+            {
+              "id": "AST-0085",
+              "revision": 1
+            },
+            {
+              "id": "AST-0086",
+              "revision": 1
+            },
+            {
+              "id": "AST-0087",
+              "revision": 1
+            },
+            {
+              "id": "AST-0088",
+              "revision": 1
+            },
+            {
+              "id": "AST-0089",
+              "revision": 1
+            },
+            {
+              "id": "AST-0090",
+              "revision": 1
+            },
+            {
+              "id": "AST-0091",
+              "revision": 1
+            },
+            {
+              "id": "AST-0092",
+              "revision": 1
+            },
+            {
+              "id": "AST-0093",
+              "revision": 1
+            },
+            {
+              "id": "AST-0094",
+              "revision": 1
+            },
+            {
+              "id": "AST-0095",
+              "revision": 1
+            },
+            {
+              "id": "AST-0096",
+              "revision": 1
+            },
+            {
+              "id": "AST-0097",
+              "revision": 1
+            },
+            {
+              "id": "AST-0098",
+              "revision": 1
+            },
+            {
+              "id": "AST-0099",
+              "revision": 1
+            },
+            {
+              "id": "AST-0100",
+              "revision": 1
+            },
+            {
+              "id": "AST-0101",
+              "revision": 1
+            },
+            {
+              "id": "AST-0102",
+              "revision": 1
+            },
+            {
+              "id": "AST-0103",
+              "revision": 1
+            },
+            {
+              "id": "AST-0104",
+              "revision": 1
+            },
+            {
+              "id": "AST-0105",
+              "revision": 1
+            },
+            {
+              "id": "AST-0106",
+              "revision": 1
+            },
+            {
+              "id": "AST-0107",
+              "revision": 1
+            },
+            {
+              "id": "AST-0108",
+              "revision": 1
+            },
+            {
+              "id": "AST-0109",
+              "revision": 1
+            },
+            {
+              "id": "AST-0110",
+              "revision": 1
+            },
+            {
+              "id": "AST-0111",
+              "revision": 1
+            },
+            {
+              "id": "AST-0112",
+              "revision": 1
+            },
+            {
+              "id": "AST-0113",
+              "revision": 1
+            },
+            {
+              "id": "CYC-0001",
+              "revision": 6
+            },
+            {
+              "id": "CYC-0002",
+              "revision": 5
+            },
+            {
+              "id": "FND-0001",
+              "revision": 2
+            },
+            {
+              "id": "RVW-0001",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0002",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0003",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0004",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0005",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0006",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0007",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0008",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0009",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0010",
+              "revision": 1
+            },
+            {
+              "id": "RVW-0011",
+              "revision": 1
+            }
+          ],
+          "byte_count": 17126,
+          "document": {
+            "access_limit": "Owner and selected reviewers; source restrictions remain",
+            "alias": "project",
+            "relative_path": "reports/milestones/delivery-review.md"
+          },
+          "kind": "milestone_document",
+          "milestone": "review",
+          "reviewed_copy": {
+            "access_limit": "Owner and selected reviewers; source restrictions remain",
+            "alias": "project",
+            "relative_path": "reports/findings/reviews/artifacts/RVW-0012/document.md"
+          },
+          "sha256": "15ccc85f775c0355127b15106ec68e3f4d57dd116fbf260808995cc1d44ff368"
+        },
+        "unknowns": {},
+        "unresolved_specialist_questions": [
+          "No audio listening, lip-reading, blind/unprimed transcription or correct-word verification occurred; this now-exposed reviewer cannot later claim blind listening to these passages.",
+          "No dated primary cultural/product verification was performed. Catalog locators referring to a glove-related sentence are contextual shorthand, not an adopted physical-prop identification.",
+          "Source/capture/transcription independence and restoration/caption provenance remain unknown; indexed Sound&Vision text is partial inspection only.",
+          "Earlier historical research remains supported only within its existing reviewed scope. The new administrative closure supplies no new historical fact, identity, motive, location or engineering conclusion.",
+          "No full transcript/song passage is reproduced or adjudicated; the report retains short nonlyrical excerpts and links.",
+          "No specialist is needed to compare these printed variants or record administrative closure. Consequential future disputed-word findings still need protected audio and an actual unprimed listener; cultural/product or historical mechanism claims need their previously stated primary evidence and qualified review.",
+          "Continue to exact final SES0007 notes/register/review protection, confirmed backup, coherent mirrored control publication and read-only delivery --verify-files. No present session-completion or delivery-readiness certification is made here. Same-C: separate-copy protection does not cover loss of that drive."
+        ]
+      }
+    }
+  ],
+  "reason": "Publish actual separate review of attributed web transcript references and truthful owner-directed branch closure",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

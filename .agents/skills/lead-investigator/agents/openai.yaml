@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lead Investigator"
+  short_description: "Own evidence-led research and dossier updates"
+  default_prompt: "Use $lead-investigator to brief me from the saved dossier and lead the next bounded investigation task."

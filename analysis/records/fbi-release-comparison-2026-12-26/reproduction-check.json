@@ -1,0 +1,87 @@
+{
+  "all_passed": true,
+  "checked_at": "2026-12-26T16:53:45.046497+00:00",
+  "checks": [
+    {
+      "asset": "AST-0114",
+      "page": 1,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0114",
+      "page": 2,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0114",
+      "page": 3,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0114",
+      "page": 4,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0114",
+      "page": 5,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0114",
+      "page": 6,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0011",
+      "page": 1,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0011",
+      "page": 2,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0011",
+      "page": 3,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0011",
+      "page": 4,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0011",
+      "page": 5,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0012",
+      "page": 1,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0012",
+      "page": 2,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0012",
+      "page": 3,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0012",
+      "page": 4,
+      "render_and_text_byte_identical": true
+    },
+    {
+      "asset": "AST-0012",
+      "page": 5,
+      "render_and_text_byte_identical": true
+    }
+  ],
+  "method": "Re-render all16 original PDF pages into a new work directory using the retained script, compare SHA256/bytecounts for all PNGs and auxiliary embedded-text files"
+}

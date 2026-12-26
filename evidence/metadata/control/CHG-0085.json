@@ -1,0 +1,49 @@
+{
+  "change_integrity": {
+    "byte_count": 16470,
+    "sha256": "1ffe22a0ba5f8004a9deea3cd3c83b4cd296fe4372efc6a0a249bc957a21d4e5"
+  },
+  "closure": null,
+  "id": "CHG-0085",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 63226,
+        "sha256": "7299dc032e4ee6666c801f97a32d4d460b4eaf3cfd45ed2b1c94b9a80b0d405a"
+      },
+      "path": "registers/sources.csv",
+      "previous": {
+        "byte_count": 63230,
+        "sha256": "7c2c25cb2549eb37c11c6151b1ec4522fb9646970e308761d785d236724fe72c"
+      },
+      "staged": "registers/.sources.csv.CHG-0085.stage"
+    },
+    {
+      "new": {
+        "byte_count": 4498,
+        "sha256": "e4383b01a59449b68b427ddc546af7213339b509d7db2da0b634c49ae878210d"
+      },
+      "path": "analysis/cycles/CYC-0003.json",
+      "previous": {
+        "byte_count": 4306,
+        "sha256": "bdf1456d246ca09943f6a2c5056d634af1221b1d51101668a33b456a910d8979"
+      },
+      "staged": "analysis/cycles/.CYC-0003.json.CHG-0085.stage"
+    },
+    {
+      "new": {
+        "byte_count": 50581,
+        "sha256": "392d2accfdaaa178939e36755e7c216339cf210eb82d0f841169a64f05d5ff61"
+      },
+      "path": "registers/searches.csv",
+      "previous": {
+        "byte_count": 50185,
+        "sha256": "731d5d907153fb4775daf3c4600e3e3cbdf63a2c4032fc62dcdf25c64f0c942f"
+      },
+      "staged": "registers/.searches.csv.CHG-0085.stage"
+    }
+  ],
+  "prepared_at": "2026-12-26T16:45:13.765598+00:00",
+  "published_at": "2026-12-26T16:45:13.802713+00:00",
+  "state": "published"
+}

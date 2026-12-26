@@ -1,0 +1,354 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-26T16:45:13.764652+00:00",
+  "id": "CHG-0085",
+  "intended_final_file_manifest": {
+    "analysis/cycles/CYC-0003.json": {
+      "byte_count": 4498,
+      "sha256": "e4383b01a59449b68b427ddc546af7213339b509d7db2da0b634c49ae878210d"
+    },
+    "registers/searches.csv": {
+      "byte_count": 50581,
+      "sha256": "392d2accfdaaa178939e36755e7c216339cf210eb82d0f841169a64f05d5ff61"
+    },
+    "registers/sources.csv": {
+      "byte_count": 63226,
+      "sha256": "7299dc032e4ee6666c801f97a32d4d460b4eaf3cfd45ed2b1c94b9a80b0d405a"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "searches",
+      "previous": null,
+      "proposed": {
+        "access_barriers_json": [],
+        "coverage": "Exact previously discovered PDF endpoint only; unchanged response acquired; no wider repository search",
+        "cycle_id": "CYC-0003",
+        "exact_query": "GET https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+        "executed_at": "2026-12-26T16:45:09.418564+00:00",
+        "filters_json": {},
+        "id": "SRCH-0085",
+        "legacy_aliases_json": [],
+        "question": "Retrieve the official PDF for a protected page comparison",
+        "repository": "FBI Vault",
+        "retired": false,
+        "revision": 1,
+        "unknowns_json": {},
+        "unsuccessful_results_json": [],
+        "useful_source_ids_json": [
+          "SRC-0031"
+        ]
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-12-26",
+        "account_status_json": {
+          "firsthand": "mixed",
+          "limits": "Agency document copy; historical record content not yet inspected in this comparison",
+          "retrospective": "mixed"
+        },
+        "asset_ids_json": [
+          "AST-0114"
+        ],
+        "completeness": "unknown",
+        "creator": "Federal Bureau of Investigation, FBI Vault",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Catalog subject date; records may have later administrative dates",
+            "precision": "day"
+          },
+          "publication_date": {
+            "basis": "Vault posting date not established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "1987-11-22",
+        "id": "SRC-0031",
+        "inspection_json": {
+          "limits": "Catalog previously reports six pages; must verify after protected acquisition",
+          "linked_media": "Not applicable; no linked recording inspected",
+          "text": "Previous public discovery saw catalog/indexed excerpts, not complete pages",
+          "underlying_records": "Uninspected PDF pages; Q1 and prints unavailable"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Official-host provenance to be documented; release history, completeness and relationship to retained MuckRock copy require comparison. Prior discovery exposed report identifiers and indexed excerpts; not blind.",
+        "publication_date": "unknown",
+        "restrictions": "Owner and selected reviewers; no external publication",
+        "retired": false,
+        "retrieval_status": "not_attempted",
+        "revision": 2,
+        "source_locator": "https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+        "source_type": "Agency-hosted released records PDF",
+        "title": "Max Headroom Incident on November 22, 1987 — official Vault PDF",
+        "unknowns_json": {
+          "completeness": "Not established for this bounded comparison.",
+          "publication_date": "Not established for this bounded comparison."
+        }
+      },
+      "proposed": {
+        "access_date": "2026-12-26",
+        "account_status_json": {
+          "firsthand": "mixed",
+          "limits": "Agency document copy; historical record content not yet inspected in this comparison",
+          "retrospective": "mixed"
+        },
+        "asset_ids_json": [
+          "AST-0114"
+        ],
+        "completeness": "unknown",
+        "creator": "Federal Bureau of Investigation, FBI Vault",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Catalog subject date; records may have later administrative dates",
+            "precision": "day"
+          },
+          "publication_date": {
+            "basis": "Vault posting date not established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "1987-11-22",
+        "id": "SRC-0031",
+        "inspection_json": {
+          "limits": "Catalog previously reports six pages; must verify after protected acquisition",
+          "linked_media": "Not applicable; no linked recording inspected",
+          "text": "Previous public discovery saw catalog/indexed excerpts, not complete pages",
+          "underlying_records": "Uninspected PDF pages; Q1 and prints unavailable"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Official-host provenance to be documented; release history, completeness and relationship to retained MuckRock copy require comparison. Prior discovery exposed report identifiers and indexed excerpts; not blind.",
+        "publication_date": "unknown",
+        "restrictions": "Owner and selected reviewers; no external publication",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 3,
+        "source_locator": "https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+        "source_type": "Agency-hosted released records PDF",
+        "title": "Max Headroom Incident on November 22, 1987 — official Vault PDF",
+        "unknowns_json": {
+          "completeness": "Not established for this bounded comparison.",
+          "publication_date": "Not established for this bounded comparison."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "cycles",
+      "previous": {
+        "actor": "/root",
+        "alternatives": [
+          "Same five substantive records plus administrative or blank page",
+          "Substantive added or omitted records, changed wording/redactions or other document differences",
+          "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+        ],
+        "analysis_started_at": null,
+        "created_at": "2026-12-26T16:44:41.978498+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0013"
+          }
+        ],
+        "evidence_needs": [
+          "Agency-hosted PDF and acquisition headers",
+          "AST-0011 five-page lab package and AST-0012 five-page release letter",
+          "Existing source/release context"
+        ],
+        "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+        "finding_ids": [],
+        "frozen_at": "2026-12-26T16:44:45.156489+00:00",
+        "frozen_plan_sha256": "68ffad941eae8b22b5f8b3cf11c7680535789b7485ccb9ade4d3fb6ba72c613e",
+        "hidden_assumptions": [
+          "Equal content is not equal scan bytes or a full custody chain"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0003",
+        "input_assets": [],
+        "input_claims": [],
+        "limitations": [
+          "Prior indexed excerpts and existing dossier exposed; no blind novelty claim",
+          "Official host does not establish complete case file",
+          "Do not infer missing records destroyed or that Q1 matches online videos"
+        ],
+        "method": {},
+        "necessary_conditions": [
+          "Exact downloaded and retained originals unchanged and protected",
+          "Complete visual page inspection rather than OCR-only comparison"
+        ],
+        "plan": {
+          "alternatives": [
+            "Same five substantive records plus administrative or blank page",
+            "Substantive added or omitted records, changed wording/redactions or other document differences",
+            "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0013"
+            }
+          ],
+          "evidence_needs": [
+            "Agency-hosted PDF and acquisition headers",
+            "AST-0011 five-page lab package and AST-0012 five-page release letter",
+            "Existing source/release context"
+          ],
+          "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+          "necessary_conditions": [
+            "Exact downloaded and retained originals unchanged and protected",
+            "Complete visual page inspection rather than OCR-only comparison"
+          ],
+          "predictions": [
+            "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+            "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+            "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+          ],
+          "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+          "timebox": "One session; stop with named access/legibility limits if unresolved"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+          "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+          "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+        ],
+        "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+        "reopening_condition": "Additional or clearer records",
+        "result": null,
+        "reversal_evidence": [
+          "An unmatched substantive page or legible discrepancy"
+        ],
+        "revision": 1,
+        "schema_version": 1,
+        "search_ids": [],
+        "source_dependence": "Potential copies of same released documents, not independent historical corroboration",
+        "state": "planned",
+        "stopping_condition": "Every page crosswalked or specifically unresolved",
+        "strongest_alternative": "Any extra page may be administrative; any apparent text difference may be scanning",
+        "timebox": "One session; stop with named access/legibility limits if unresolved",
+        "unknowns": {
+          "analysis_started_at": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      },
+      "proposed": {
+        "actor": "/root",
+        "alternatives": [
+          "Same five substantive records plus administrative or blank page",
+          "Substantive added or omitted records, changed wording/redactions or other document differences",
+          "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+        ],
+        "analysis_started_at": null,
+        "created_at": "2026-12-26T16:44:41.978498+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0013"
+          }
+        ],
+        "evidence_needs": [
+          "Agency-hosted PDF and acquisition headers",
+          "AST-0011 five-page lab package and AST-0012 five-page release letter",
+          "Existing source/release context"
+        ],
+        "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+        "finding_ids": [],
+        "frozen_at": "2026-12-26T16:44:45.156489+00:00",
+        "frozen_plan_sha256": "68ffad941eae8b22b5f8b3cf11c7680535789b7485ccb9ade4d3fb6ba72c613e",
+        "hidden_assumptions": [
+          "Equal content is not equal scan bytes or a full custody chain"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0003",
+        "input_assets": [
+          {
+            "id": "AST-0114",
+            "revision": 1
+          },
+          {
+            "id": "AST-0011",
+            "revision": 1
+          },
+          {
+            "id": "AST-0012",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior indexed excerpts and existing dossier exposed; no blind novelty claim",
+          "Official host does not establish complete case file",
+          "Do not infer missing records destroyed or that Q1 matches online videos"
+        ],
+        "method": {},
+        "necessary_conditions": [
+          "Exact downloaded and retained originals unchanged and protected",
+          "Complete visual page inspection rather than OCR-only comparison"
+        ],
+        "plan": {
+          "alternatives": [
+            "Same five substantive records plus administrative or blank page",
+            "Substantive added or omitted records, changed wording/redactions or other document differences",
+            "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0013"
+            }
+          ],
+          "evidence_needs": [
+            "Agency-hosted PDF and acquisition headers",
+            "AST-0011 five-page lab package and AST-0012 five-page release letter",
+            "Existing source/release context"
+          ],
+          "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+          "necessary_conditions": [
+            "Exact downloaded and retained originals unchanged and protected",
+            "Complete visual page inspection rather than OCR-only comparison"
+          ],
+          "predictions": [
+            "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+            "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+            "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+          ],
+          "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+          "timebox": "One session; stop with named access/legibility limits if unresolved"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+          "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+          "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+        ],
+        "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+        "reopening_condition": "Additional or clearer records",
+        "result": null,
+        "reversal_evidence": [
+          "An unmatched substantive page or legible discrepancy"
+        ],
+        "revision": 2,
+        "schema_version": 1,
+        "search_ids": [
+          "SRCH-0085"
+        ],
+        "source_dependence": "Potential copies of same released documents, not independent historical corroboration",
+        "state": "planned",
+        "stopping_condition": "Every page crosswalked or specifically unresolved",
+        "strongest_alternative": "Any extra page may be administrative; any apparent text difference may be scanning",
+        "timebox": "One session; stop with named access/legibility limits if unresolved",
+        "unknowns": {
+          "analysis_started_at": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      }
+    }
+  ],
+  "reason": "Register actual direct retrieval and protected comparison inputs",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

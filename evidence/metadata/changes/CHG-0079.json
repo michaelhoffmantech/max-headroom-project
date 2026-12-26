@@ -1,0 +1,322 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-25T17:56:30.466555+00:00",
+  "id": "CHG-0079",
+  "intended_final_file_manifest": {
+    "evidence/metadata/sessions/SES-0007.json": {
+      "byte_count": 2986,
+      "sha256": "983450d971392d6e3919d00e64953ea0ab8d540a2a084dc7cdcf040d0079c7ac"
+    },
+    "registers/tasks.csv": {
+      "byte_count": 17483,
+      "sha256": "8706118772b3be335a92e55ffc3fcfe282ea038060b93cbff74be6229d78bda5"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "tasks",
+      "previous": {
+        "completion_condition": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+        "dependencies_json": [
+          {
+            "id": "TASK-0004",
+            "note": "Required: original T04"
+          }
+        ],
+        "effort_timebox": "unknown",
+        "expected_output": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+        "external_wait": "Unprimed second listener and actual time-coded transcription, if disputed words are to be used",
+        "id": "TASK-0007",
+        "legacy_aliases_json": [
+          "T07"
+        ],
+        "method": "Create reproducible derivatives, uncertainty annotations, and blind second transcription for disputed passages.",
+        "next_action": "Obtain audio-bearing suitable inputs and unprimed listener before adopting disputed words; visible text/appearance inventory is not spoken transcription",
+        "output_refs_json": [
+          "analysis/media-comparison/comparison-report.md",
+          "analysis/media-comparison/recording-inventory.md",
+          "reports/media/visual-inventory-2026-12-25.md"
+        ],
+        "owner": "AI + user as independent listener",
+        "priority": "P2",
+        "question": "Transcribe and compare recordings",
+        "reopening_condition": "Named actual listener with preferred words withheld and preserved inputs permits T067 completion",
+        "result": "Protected prior comparison plus78-frame visual inventory performed; actual full spoken transcription and unprimed second listening remain unperformed",
+        "retired": false,
+        "revision": 3,
+        "status": "waiting",
+        "unknowns_json": {
+          "effort_timebox": "The initial backlog supplies no numerical effort/timebox for this task; define a bounded reassessment timebox before activating its research."
+        }
+      },
+      "proposed": {
+        "completion_condition": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+        "dependencies_json": [
+          {
+            "id": "TASK-0004",
+            "note": "Required: original T04"
+          }
+        ],
+        "effort_timebox": "unknown",
+        "expected_output": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+        "external_wait": "Unprimed second listener and actual time-coded transcription, if disputed words are to be used",
+        "id": "TASK-0007",
+        "legacy_aliases_json": [
+          "T07"
+        ],
+        "method": "Create reproducible derivatives, uncertainty annotations, and blind second transcription for disputed passages.",
+        "next_action": "Use attributed web readings only as leads; reopen for a consequential verified-content question.",
+        "output_refs_json": [
+          "analysis/media-comparison/comparison-report.md",
+          "analysis/media-comparison/recording-inventory.md",
+          "reports/media/visual-inventory-2026-12-25.md",
+          "derived/transcripts/web-transcript-references.md"
+        ],
+        "owner": "AI + user as independent listener",
+        "priority": "P2",
+        "question": "Transcribe and compare recordings",
+        "reopening_condition": "Protected audio and unprimed listener for T067; verified relevant content and dated primary period evidence for T068, retaining original dependencies.",
+        "result": "Owner-directed stopping decision2026-12-25: use published transcript references/alternates for current leads; original listening/cultural-verification scope unperformed, not certified complete.",
+        "retired": false,
+        "revision": 4,
+        "status": "closed",
+        "unknowns_json": {
+          "effort_timebox": "The initial backlog supplies no numerical effort/timebox for this task; define a bounded reassessment timebox before activating its research."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "tasks",
+      "previous": {
+        "completion_condition": "Each examined reference has an interpretation, pre-incident source or unresolved status, and distinctiveness assessment",
+        "dependencies_json": [
+          {
+            "id": "TASK-0007",
+            "note": "Required: original T07. Preliminary public-availability work uses a separate TASK and cannot complete T08."
+          }
+        ],
+        "effort_timebox": "unknown",
+        "expected_output": "Each examined reference has an interpretation, pre-incident source or unresolved status, and distinctiveness assessment",
+        "external_wait": "TASK-0007 verified transcription/comparison and required blind review",
+        "id": "TASK-0008",
+        "legacy_aliases_json": [
+          "T08"
+        ],
+        "method": "Assess verified words/images against dated pre-incident material or unresolved status and explain public availability/distinctiveness.",
+        "next_action": "After T07 complete, verify words/images against dated pre1987-11-22 primary material",
+        "output_refs_json": [],
+        "owner": "AI + user",
+        "priority": "P2",
+        "question": "Build period-reference catalog",
+        "reopening_condition": "Completed T07 and dated material that can assess public availability/distinctiveness",
+        "result": "Preliminary catalog conventions exist; actual cultural-reference interpretation unperformed and sourceT07 notcomplete",
+        "retired": false,
+        "revision": 2,
+        "status": "waiting",
+        "unknowns_json": {
+          "effort_timebox": "The initial backlog supplies no numerical effort/timebox for this task; define a bounded reassessment timebox before activating its research."
+        }
+      },
+      "proposed": {
+        "completion_condition": "Each examined reference has an interpretation, pre-incident source or unresolved status, and distinctiveness assessment",
+        "dependencies_json": [
+          {
+            "id": "TASK-0007",
+            "note": "Required: original T07. Preliminary public-availability work uses a separate TASK and cannot complete T08."
+          }
+        ],
+        "effort_timebox": "unknown",
+        "expected_output": "Each examined reference has an interpretation, pre-incident source or unresolved status, and distinctiveness assessment",
+        "external_wait": "TASK-0007 verified transcription/comparison and required blind review",
+        "id": "TASK-0008",
+        "legacy_aliases_json": [
+          "T08"
+        ],
+        "method": "Assess verified words/images against dated pre-incident material or unresolved status and explain public availability/distinctiveness.",
+        "next_action": "Use attributed web readings only as leads; reopen for a consequential verified-content question.",
+        "output_refs_json": [
+          "derived/transcripts/web-transcript-references.md"
+        ],
+        "owner": "AI + user",
+        "priority": "P2",
+        "question": "Build period-reference catalog",
+        "reopening_condition": "Protected audio and unprimed listener for T067; verified relevant content and dated primary period evidence for T068, retaining original dependencies.",
+        "result": "Owner-directed stopping decision2026-12-25: use published transcript references/alternates for current leads; original listening/cultural-verification scope unperformed, not certified complete.",
+        "retired": false,
+        "revision": 3,
+        "status": "closed",
+        "unknowns_json": {
+          "effort_timebox": "The initial backlog supplies no numerical effort/timebox for this task; define a bounded reassessment timebox before activating its research."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sessions",
+      "previous": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": null,
+        "completed_task_outputs": [],
+        "created_at": "2026-12-25T17:55:17.701268+00:00",
+        "current_milestone": "Owner-directed transcript-reference substitution and branch closure",
+        "current_question": "Which documented web transcript references and variants can support future leads without claiming audio or period-reference verification?",
+        "deferred_branches": [
+          "RF mechanism/site/power pending dated architecture and qualified review"
+        ],
+        "disagreements": [],
+        "final_handoff": null,
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Qualified selected-file program-return context observation",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Silent inputs cannot support speech transcription",
+          "Restoration/capture history unverified",
+          "Sparse samples omit intermediate frames"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0007",
+        "intended_completion_at": null,
+        "intended_state": "active",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected suitable inputs",
+              "New bounded prospective question"
+            ],
+            "output": "Compare mask/eyewear/backdrop features with less-processed WTTW and denser selected frames",
+            "owner": "AI Lead and separate reviewer"
+          },
+          {
+            "dependencies": [
+              "Audio-bearing suitable sources",
+              "Preferred words withheld",
+              "TASK-0007"
+            ],
+            "output": "Actual time-coded speech and blind second transcription if words are used",
+            "owner": "Owner with unprimed listener and AI assistance"
+          },
+          {
+            "dependencies": [
+              "Verified diagnostic visual features",
+              "TASK-0012"
+            ],
+            "output": "Bounded mask/product availability check against dated primary catalogs/ads/packaging",
+            "owner": "AI Lead and analyst"
+          }
+        ],
+        "reopening_condition": "Audio, less-processed WTTW copy, denser samples or product primary evidence may refine the inventory",
+        "reserved_receipt_id": null,
+        "revision": 1,
+        "schema_version": 1,
+        "started_at": "2026-12-25T17:55:17.701286+00:00",
+        "stopping_condition": "Review all78 selected stills; publish traceable observations with separate checking; close exact final backup",
+        "unknowns": {
+          "closure_snapshot_id": "Pending actual session closure",
+          "final_handoff": "Pending actual session closure",
+          "intended_completion_at": "Pending actual session closure",
+          "reserved_receipt_id": "Pending actual session closure"
+        },
+        "waits": [
+          "T067 actual audio and unprimed listener",
+          "T068 completedT07 and dated primary reference evidence",
+          "Optional owner-only unsent records request"
+        ]
+      },
+      "proposed": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": null,
+        "completed_task_outputs": [
+          {
+            "output_refs": [
+              "derived/transcripts/web-transcript-references.md"
+            ],
+            "result": "Three published transcript references cataloged with scoped nonlyrical alternate readings; source/audio limits retained"
+          },
+          {
+            "output_refs": [
+              "specs/001-investigation-dossier/tasks.md"
+            ],
+            "result": "Owner-directed closure of original T067/T068 branches; no claim their original research was performed"
+          }
+        ],
+        "created_at": "2026-12-25T17:55:17.701268+00:00",
+        "current_milestone": "Owner-directed transcript-reference substitution and branch closure",
+        "current_question": "Which documented web transcript references and variants can support future leads without claiming audio or period-reference verification?",
+        "deferred_branches": [
+          "RF mechanism/site/power pending dated architecture and qualified review"
+        ],
+        "disagreements": [],
+        "final_handoff": null,
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Qualified selected-file program-return context observation",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Silent inputs cannot support speech transcription",
+          "Restoration/capture history unverified",
+          "Sparse samples omit intermediate frames"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0007",
+        "intended_completion_at": null,
+        "intended_state": "active",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected suitable inputs",
+              "Bounded question"
+            ],
+            "output": "Continue less-processed mask/eyewear/background comparison",
+            "owner": "AI Lead and reviewer"
+          },
+          {
+            "dependencies": [
+              "Verified diagnostic visual features"
+            ],
+            "output": "Check selected product features against dated primary catalogs or packaging",
+            "owner": "AI Lead and analyst"
+          },
+          {
+            "dependencies": [
+              "Protected audio and unprimed listener if disputed wording supports findings"
+            ],
+            "output": "Reopen only consequential transcript discrepancies if needed",
+            "owner": "AI Lead and reviewer"
+          }
+        ],
+        "reopening_condition": "Consequential disputed wording or specific period-product claim requires original evidence",
+        "reserved_receipt_id": null,
+        "revision": 2,
+        "schema_version": 1,
+        "started_at": "2026-12-25T17:55:17.701286+00:00",
+        "stopping_condition": "Preserve reviewed reference catalog and truthful branch closure with matching final review and confirmed session backup",
+        "unknowns": {
+          "closure_snapshot_id": "Pending actual session closure",
+          "final_handoff": "Pending actual session closure",
+          "intended_completion_at": "Pending actual session closure",
+          "reserved_receipt_id": "Pending actual session closure"
+        },
+        "waits": [
+          "Independent audio/cultural verification deferred; reopen if analytically consequential"
+        ]
+      }
+    }
+  ],
+  "reason": "Implement explicit owner-directed branch closure with published-reference substitute, preserving unperformed original requirements",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

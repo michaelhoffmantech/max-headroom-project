@@ -202,3 +202,7 @@ Missing tools, recordings, or incomplete listener tasks block dependent analysis
 metadata-only validation launches no media tool. Records/holding metadata and unsent request/guide
 outputs have typed context checks. File verification checks draft bytes while human review still
 assesses the prose, privacy, authenticity limits, and analytical value.
+
+## 2026-12-25 — Per-still visual evidence inventory
+
+Use the78-row report and JSON/CSV under analysis/media-comparison/visual-inventory-2026-12-25/. Each chosen native still has its own frame ID, registered AST and input lineage, actual file-relative timestamp, PNG hash, image-specific observations, visible-text status, candidate interpretations and uncertainty. Actual analysts and a distinct reviewer inspect each selected image. A source URL or hash check alone is not content inspection. Keep raw analyst submissions and review corrections. Audio-free images do not supply a spoken transcript; no lip-reading or caption import counts as blind listening. Do not infer interval continuity from samples or authenticate restored detail. Future findings cite exact row/AST/source locations and use the canonical CLM/FND/review workflow. `analysis/media-comparison/reproduce_still.py` checks protected inputs and reconstructs one chosen frame into a new file.

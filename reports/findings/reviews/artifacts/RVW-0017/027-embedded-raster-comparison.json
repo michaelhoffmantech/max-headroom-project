@@ -1,0 +1,157 @@
+{
+  "method": "Decode embedded image strips with PyMuPDF Pixmap; concatenate in PDF image order; test four right-angle rotations for equal dimensions and exact decoded channel values. No resizing/OCR/inpainting. This is software pixel equality, not authenticity.",
+  "numpy": "2.5.4",
+  "pairs": [
+    {
+      "official_decoded_sha256": "7352112c1720092fdd01a41671f9ebbbda476f7e8029bbc4dcc6578d99434774",
+      "official_page": 2,
+      "official_shape": [
+        2556,
+        3320,
+        3
+      ],
+      "retained_decoded_sha256": "c3288e5412507f0b2cb8125c1ffee06048eaa7a93d99c222b4b700865abcb0a6",
+      "retained_page": 1,
+      "retained_shape": [
+        3320,
+        2556,
+        3
+      ],
+      "trials": [
+        {
+          "different_channel_values": 1515678,
+          "identical": false,
+          "rotation_ccw_degrees": 90,
+          "total_channel_values": 25457760
+        },
+        {
+          "different_channel_values": 974067,
+          "identical": false,
+          "rotation_ccw_degrees": 270,
+          "total_channel_values": 25457760
+        }
+      ]
+    },
+    {
+      "official_decoded_sha256": "379d6955f50a2b1b0efb7541caac0a51dbeaf7f6ae66b27b8dbacace8c4bc6c1",
+      "official_page": 3,
+      "official_shape": [
+        2556,
+        3324,
+        3
+      ],
+      "retained_decoded_sha256": "1e9658be038fcdabb3ebb67dc2c277e215edb841a31e9826f17cc82ae131fa39",
+      "retained_page": 2,
+      "retained_shape": [
+        3324,
+        2556,
+        3
+      ],
+      "trials": [
+        {
+          "different_channel_values": 3922134,
+          "identical": false,
+          "rotation_ccw_degrees": 90,
+          "total_channel_values": 25488432
+        },
+        {
+          "different_channel_values": 2830020,
+          "identical": false,
+          "rotation_ccw_degrees": 270,
+          "total_channel_values": 25488432
+        }
+      ]
+    },
+    {
+      "official_decoded_sha256": "e6078519071156ae9cf789cf4c78b7c475efda153634612963b8a0e17d34da4d",
+      "official_page": 4,
+      "official_shape": [
+        2555,
+        3304,
+        3
+      ],
+      "retained_decoded_sha256": "8a6261bd9b48987cc7e2eff270dec4d987bbc1dafad2b08069f0ba2e85576878",
+      "retained_page": 5,
+      "retained_shape": [
+        3304,
+        2555,
+        3
+      ],
+      "trials": [
+        {
+          "different_channel_values": 4705608,
+          "identical": false,
+          "rotation_ccw_degrees": 90,
+          "total_channel_values": 25325160
+        },
+        {
+          "different_channel_values": 2561868,
+          "identical": false,
+          "rotation_ccw_degrees": 270,
+          "total_channel_values": 25325160
+        }
+      ]
+    },
+    {
+      "official_decoded_sha256": "69f2878c12c53ff5d58292a265c9494181c63f4d353713ad4b43d09af8e8e48f",
+      "official_page": 5,
+      "official_shape": [
+        1677,
+        2551,
+        3
+      ],
+      "retained_decoded_sha256": "673ac6a3ab86756e624968d93012dbefc38bfa452d6cdcb10a3a1dfe177c4ff7",
+      "retained_page": 4,
+      "retained_shape": [
+        1677,
+        2551,
+        3
+      ],
+      "trials": [
+        {
+          "different_channel_values": 2211597,
+          "identical": false,
+          "rotation_ccw_degrees": 0,
+          "total_channel_values": 12834081
+        },
+        {
+          "different_channel_values": 2751633,
+          "identical": false,
+          "rotation_ccw_degrees": 180,
+          "total_channel_values": 12834081
+        }
+      ]
+    },
+    {
+      "official_decoded_sha256": "10041d1707d0a2fe58f9342080ac5d8836fc98ffc52cb0af6685ac5d069322bd",
+      "official_page": 6,
+      "official_shape": [
+        1679,
+        2552,
+        3
+      ],
+      "retained_decoded_sha256": "3104be32e7690189fa844233dc9f3025dc4af28c7c6b683c6bc50a14cea01a25",
+      "retained_page": 3,
+      "retained_shape": [
+        1679,
+        2552,
+        3
+      ],
+      "trials": [
+        {
+          "different_channel_values": 2601087,
+          "identical": false,
+          "rotation_ccw_degrees": 0,
+          "total_channel_values": 12854424
+        },
+        {
+          "different_channel_values": 3143616,
+          "identical": false,
+          "rotation_ccw_degrees": 180,
+          "total_channel_values": 12854424
+        }
+      ]
+    }
+  ],
+  "pymupdf": "2.1"
+}

@@ -1,4 +1,10 @@
-> **Current operational checkpoint — 2026-11-08:** This project is at `C:\dev\max-headroom-project`. The real baseline and CYC-0001 are performed and separately reviewed; first-delivery reviews and the saved handoff are available; the file-verifying delivery gate reports effective completion. See [current status](docs/STATUS.md), [reviewed finding](reports/findings/FND-0001.md), [workstreams](reports/milestones/workstreams.md) and the dated operational checkpoints below. The original November6 ideation text, including its proposed project home and initial-discovery limitations, is retained below as the foundation; it is not the current completion state.
+> **Current checkpoint — 2026-12-26:** Official FBI release comparison adds a specific deleted-page processing entry and shows fuller landscape context in the retained copy. See [comparison](reports/records/fbi-release-comparison-2026-12-26.md) and [current status](docs/STATUS.md). It establishes no unseen-page contents, complete case file or suspect/mechanism conclusion. Earlier checkpoints remain historical; T067/T068 retain their owner-directed closed/unperformed disposition. SES-0008 final review/protection is checked separately.
+
+> **Current checkpoint — 2026-12-25:** A78-selected-still WGN/WTTW visual evidence inventory now links exact native images, source/input/derivative IDs, file-relative timestamps, visible observations/text and separate review. Speech is unavailable in the video-only inputs; T067/T068 remain waiting. See [visual report](reports/media/visual-inventory-2026-12-25.md) and [current status](docs/STATUS.md). Effective session completion requires the matching review, SES-0006 final receipt/mirrored control and file-verifying delivery gate.
+
+> **Historical checkpoint — 2026-12-24:** Administrative completion-check repair is in progress after the current .gitignore stopped matching the final review basis. The prior protected handoff remains intact. Current local Git tracks research; current remote publication/visibility is unverified. Historical findings and T067/T068 waits are unchanged. Effective completion is determined by the replacement review, SES-0005 protected handoff and read-only file-verifying delivery gate; see [current status](docs/STATUS.md).
+
+> **Historical operational checkpoint — 2026-11-08:** This project is at `C:\dev\max-headroom-project`. The real baseline and CYC-0001 are performed and separately reviewed; first-delivery reviews and the saved handoff are available; the file-verifying delivery gate reports effective completion. See [current status](docs/STATUS.md), [reviewed finding](reports/findings/FND-0001.md), [workstreams](reports/milestones/workstreams.md) and the dated operational checkpoints below. The original November6 ideation text, including its proposed project home and initial-discovery limitations, is retained below as the foundation; it is not the current completion state.
 
 # Max Headroom Incident: Investigation and Project Plan
 
@@ -305,3 +311,32 @@ CYC-0001 prospectively froze selected-file context alternatives, acquired/protec
 ### 2026-11-08 — First-delivery handoff
 
 All34functional requirements and10success outcomes were assessed against actual outputs and explicit conditional states. A separate cross-output source/reasoning/privacy review and two fresh-instance saved-file recoveries are preserved. The actual reviewed file-context finding is useful within its limits; no identity, RF mechanism, original-capture authenticity or novel contribution is claimed. T067blindtranscription/T068culture remain unperformed and waiting, sourceT07/T08notdone. Next: the three owned/dependent research actions in STATUS. Final completion is effective only after the matching current review, exact final snapshot/receipt and mirrored control publish; read-only delivery validation reports that state.
+
+### 2026-12-24 — Completion-check repair
+
+Current-content rechecking identified only .gitignore as changed from RVW-0008's basis.
+Its historical retained copies and the prior session backup were intact. Reconcile current
+repository descriptions with local HEAD d655f48, which tracks research; do not infer current
+remote visibility or erase owner-controlled Git changes. Preserve historical finding/review
+bytes and limits, obtain an actual separate administrative replacement review, then protect
+SES-0005's final notes and verify delivery. No new historical finding, media listening or
+hypothesis change is performed. T067/T068 and the three saved next research actions remain.
+
+### 2026-12-25 — Selected-still visual evidence inventory
+
+The owner authorized an analysis of each selected still in context of the plan, tasks, analysis,
+docs, evidence and reports. Formal video-only acquisitions AST-0033/0034 and confirmed original
+backups precede CYC-0002's new systematic review. Earlier trial extraction/exposure is disclosed,
+not retroactively made prospective. All78 selected PNGs have registered lineage and actual
+analyst/separate-reviewer inspection. Report/JSON/CSV preserve visible text, object features,
+interpretations, confidence and limits with exact file-time/hash references. The review narrowed
+unsupported overlay-insertion and cropped-clothing wording. No audio, product/store/material,
+location, mechanism, identity, motive or novelty conclusion follows. Original T067/T068 remain
+unchecked; supplemental T085/TASK-0012 accounts for this separate completed visual branch.
+Next: less-processed/dense feature checks, actual audio/blind listening where needed, and bounded
+dated primary product-availability research. Preserve final notes through SES-0006 closure;
+read-only file verification determines current completion.
+
+## Owner-directed update2026-12-25 ? transcript-reference substitution
+
+The owner elected to close T067/T068 for now using published transcript references and potential alternates. Current disposition supersedes earlier waiting/unchecked descriptions: original tasks are administratively closed, NOT performed or verified. The reference catalog is derived/transcripts/web-transcript-references.md (Wikisource, Commons timed captions and partial Sound & Vision text). No audio, blind listening, period-cultural verification or new historical finding is certified. Original dependency/completion scopes and reopening conditions remain; source content is attributed, not promoted into verified speech. Current priority is visual/object analysis. Final review and SES-0007 exact-byte backup/mirrored closure determine effective completion.

@@ -1,0 +1,715 @@
+{
+  "change_integrity": {
+    "byte_count": 295109,
+    "sha256": "3ccfc65f83f6ef759a9bcab3a609c04af0c20a33f6d993239a5f1b0df81d8bfb"
+  },
+  "closure": null,
+  "id": "CHG-0068",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 3047,
+        "sha256": "6322e51e43f37bd9b165cf96ba88ffdd26daed92413fec30f770d9623a66686e"
+      },
+      "path": "evidence/metadata/assets/AST-0035.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0035.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "8f0c6bc898ed89f4e6d306bacfa388a37ddc391089e767720550ece1d48a23eb"
+      },
+      "path": "evidence/metadata/assets/AST-0036.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0036.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "312970e65ce2df98d77eed7a9c4528cf32bb77f7b61ed98e2e056f90ace8a77a"
+      },
+      "path": "evidence/metadata/assets/AST-0037.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0037.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "e575fd8f30b7a04dec958ec24d56dfa95b00647d438733ebd9283ad3503aac16"
+      },
+      "path": "evidence/metadata/assets/AST-0038.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0038.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "3bee0f3292d7ff83c87faaf1cfdf327ce07fd72a82da4cf65714e73434cd35b9"
+      },
+      "path": "evidence/metadata/assets/AST-0039.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0039.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "deb9f11e5946e4ddafcf149ab3b520cf7237202966bdc324cc9afded8ec30432"
+      },
+      "path": "evidence/metadata/assets/AST-0040.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0040.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "1a580a4d65f39c231b276b5f418389828f619771b71aeb312ca50ae8492e3f64"
+      },
+      "path": "evidence/metadata/assets/AST-0041.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0041.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "2701b927a2e7c7d605efd80e6fb65c41df09930bfde56b6b1e8bf3a799caf19c"
+      },
+      "path": "evidence/metadata/assets/AST-0042.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0042.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "d46dd663b94652d9907f4f3210059aee788e1cb51186d9bf496e46b518f21f63"
+      },
+      "path": "evidence/metadata/assets/AST-0043.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0043.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "019ff1604d1c8332377f01fa036c5861a31c508c108c17103dce3c20e677fc1b"
+      },
+      "path": "evidence/metadata/assets/AST-0044.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0044.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3048,
+        "sha256": "67d6cf9ef4affec8e89f57ab684d39c984e93fa169d4b95a6380454f570a7d53"
+      },
+      "path": "evidence/metadata/assets/AST-0045.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0045.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "9c0e3c58dc30666b4f573ec7d2edec2f11052e03cd14660f0015fc174f3e3bf3"
+      },
+      "path": "evidence/metadata/assets/AST-0046.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0046.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "88695cc5bea0db41632e737e51239c01c483804077c7166615191916b3de1eae"
+      },
+      "path": "evidence/metadata/assets/AST-0047.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0047.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "e19f51d9d11b4a90a9e13e95b03a5a47ef7b7c8001a09feee2eb15dc7d2df803"
+      },
+      "path": "evidence/metadata/assets/AST-0048.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0048.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "04920bf95a308359b4155cf4fecfafa69efc35aec4157ee719e61d6ebb64de8b"
+      },
+      "path": "evidence/metadata/assets/AST-0049.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0049.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "6563bbb7c47b05c43e909f75c328d88a3b60de82a522229fcc637cc3a7428550"
+      },
+      "path": "evidence/metadata/assets/AST-0050.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0050.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "c9c76bd9cea1cf169995e9e215184a573883a36894c62abb4fefa6ad0d4477dd"
+      },
+      "path": "evidence/metadata/assets/AST-0051.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0051.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "ed26a977f59b6f2183b4203c2f3f9734248fe6224b618d06869edcf0cde904d3"
+      },
+      "path": "evidence/metadata/assets/AST-0052.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0052.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "4c646cd4471d4e6ccdce78c02f5f4b7b3e6200294e4fd5e628a3252c006803fa"
+      },
+      "path": "evidence/metadata/assets/AST-0053.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0053.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3050,
+        "sha256": "152d53a4a066fc9ad0e6de0696f4be8a6a51fdf45650f09a751873898a53447c"
+      },
+      "path": "evidence/metadata/assets/AST-0054.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0054.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3048,
+        "sha256": "f6bda3be26e45e3d935c8930e63839ada6cff530799c1afdc1b389243099054e"
+      },
+      "path": "evidence/metadata/assets/AST-0055.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0055.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "ca50c72e2bcf349321c191ae0fe8310ee3ae7e77ba1ace709f8725f804a7c8fd"
+      },
+      "path": "evidence/metadata/assets/AST-0056.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0056.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "164225da7bdc9855dc536d14c9d9812cc3ff30de240217b08f0de5e7f2e85f6d"
+      },
+      "path": "evidence/metadata/assets/AST-0057.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0057.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "e04b52b4319c81f2f21218f547ab41182a543c64336ddfd24ef8702aa172a5bf"
+      },
+      "path": "evidence/metadata/assets/AST-0058.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0058.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "4e8d7401e39cd848158fa0493b4e047baeecc05d9bef2af0558701b69f7fd6f4"
+      },
+      "path": "evidence/metadata/assets/AST-0059.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0059.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "9e78ef18b3cc7f25cfa7a60e45b925eb4d4ea6d9abd4a8b5ccb8dd55fc5a113c"
+      },
+      "path": "evidence/metadata/assets/AST-0060.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0060.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3049,
+        "sha256": "a61241c6de3dd89b94d9dd4c6e48c9f6fb0c0cfaa5474024c7de83eb910efb82"
+      },
+      "path": "evidence/metadata/assets/AST-0061.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0061.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3055,
+        "sha256": "c6687223d36668787fe35cb08483bfe06069a564c8e0d8a8feb4d3248879e2a8"
+      },
+      "path": "evidence/metadata/assets/AST-0062.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0062.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3024,
+        "sha256": "c42630a884deaa1fe182fe24e7835dd77736909b968067f86141c53319fd08eb"
+      },
+      "path": "evidence/metadata/assets/AST-0063.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0063.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3028,
+        "sha256": "2fef716f5bbf4c82ccfd19bb8d262ca90ae00fc3913bfc574cf53e40923914b2"
+      },
+      "path": "evidence/metadata/assets/AST-0064.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0064.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "e9060eb0e68209994ff7a642e315712d3ea81c4231b49d34ecf718a1999c98ad"
+      },
+      "path": "evidence/metadata/assets/AST-0065.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0065.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "74f42b4ea69e9a1cca1d72cf4070f2d2e7adb0046a97d7579fa2d7fca1e3764f"
+      },
+      "path": "evidence/metadata/assets/AST-0066.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0066.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "f3f2ee2022b9729f1b4f5d01d29ed0826a1e8bdf684996c8ab0c3a4d60ddfc69"
+      },
+      "path": "evidence/metadata/assets/AST-0067.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0067.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "dd3bcef1a69b4a4cb3938c99d3e8eac16a3c7bd8e11172d7034b6838a28bb419"
+      },
+      "path": "evidence/metadata/assets/AST-0068.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0068.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "ae0404d1642fcdab37e37eda89656fc2190cbb51cd07f46289fd0520e9100a13"
+      },
+      "path": "evidence/metadata/assets/AST-0069.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0069.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "84bec78a2fe44485b0aec18ff78e41b0542ef85214706d5964274f8a6a4e1a3b"
+      },
+      "path": "evidence/metadata/assets/AST-0070.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0070.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "020f634349cb2c981cd49910cc8c846ca8ff52bd709e5c9974c011394803396b"
+      },
+      "path": "evidence/metadata/assets/AST-0071.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0071.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "7fd30d2726d52e6f562a3f1900fb6b05fca536cd684a91d34fa6544616c6775a"
+      },
+      "path": "evidence/metadata/assets/AST-0072.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0072.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "f1042233fb6800735e107dd3597fac1f6b500c54cbc4587227ff7f18b2ff0d93"
+      },
+      "path": "evidence/metadata/assets/AST-0073.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0073.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "bfbe228c63c15363d7d6f7344f5232afdd8a1e89e402c14d9056736022163b8f"
+      },
+      "path": "evidence/metadata/assets/AST-0074.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0074.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "6e5f17e48ea036006b63411b68a668f5dee738b332da5b6792edbdafd94bbe0d"
+      },
+      "path": "evidence/metadata/assets/AST-0075.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0075.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "c2e6d6f7327f15cd021bb3d3bea1a095d63ba2b52688b1a3c6704e8ad6a93ba6"
+      },
+      "path": "evidence/metadata/assets/AST-0076.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0076.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "b474c9ee08fb104824523ef8a1c901b5c0c267c0f2ec8f7cc6b09848c7125359"
+      },
+      "path": "evidence/metadata/assets/AST-0077.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0077.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "20d4719bfa5b8135113739f07bb78a3aefcf6e00b852d8ee16ce1acf67841dc6"
+      },
+      "path": "evidence/metadata/assets/AST-0078.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0078.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "bbbb0274607dfb5614317b2fc700810a8cad5936ee95e6d11f1d9e90b26faacd"
+      },
+      "path": "evidence/metadata/assets/AST-0079.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0079.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "0817a650490d449216090d683ed3007b25c2323ee233c119535e5705fe9b4f8b"
+      },
+      "path": "evidence/metadata/assets/AST-0080.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0080.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "4fdd233c50441edb4d24c51526db3f9c6a1dd9dce8045c7fb78b4e5057a2a3d5"
+      },
+      "path": "evidence/metadata/assets/AST-0081.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0081.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "4bdc0be01f7eabf43f4dd331331f45bb06f5cde73155e798b6972667f79c02a9"
+      },
+      "path": "evidence/metadata/assets/AST-0082.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0082.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3028,
+        "sha256": "ca549e0f74bde5aa3e0e8d2f1d456ac583fa2d8415edddaeff0ec7640b9fc4b3"
+      },
+      "path": "evidence/metadata/assets/AST-0083.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0083.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "b965e362190ec50b09cc608c315876f6cc227384204a592865b78dd35e02e4c6"
+      },
+      "path": "evidence/metadata/assets/AST-0084.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0084.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "ae7c8a47fb7a59ee1a5cc91aa1e6d00034b9b22e68628423b5e441ab2014b92a"
+      },
+      "path": "evidence/metadata/assets/AST-0085.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0085.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "0339367048f15170c339ece781869b09b4d30304447fd2f513717bb3c134e0e3"
+      },
+      "path": "evidence/metadata/assets/AST-0086.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0086.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "01ee1687c86cc78beb3ca51357a4b94a661435d40a2830e1ca1153c87826366e"
+      },
+      "path": "evidence/metadata/assets/AST-0087.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0087.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "5306f135927a2f6a5fcddc85af166ef39dff411d4ed4c4331c768ea4b67fed42"
+      },
+      "path": "evidence/metadata/assets/AST-0088.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0088.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "f3ad0c628c4ed7c2c5f3e6d0f069c07a00bf88acd748aeb0b031f6aacdf71351"
+      },
+      "path": "evidence/metadata/assets/AST-0089.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0089.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "570ac6a0382516ad07fa3afa70edc4bcba22d8323b2a6c121f889e1f07bd2c02"
+      },
+      "path": "evidence/metadata/assets/AST-0090.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0090.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "e90d72e8f2262abfeb8d61e6a72b289751b0092db7257aba25fb0c7086004afc"
+      },
+      "path": "evidence/metadata/assets/AST-0091.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0091.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "cb3982f434a89d3ba21819f588585566f971881fc5656b2f2e6d309e5e49680b"
+      },
+      "path": "evidence/metadata/assets/AST-0092.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0092.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "0e4b45101b0a263f3451d6122d30adc9c501bb2948f8439b3fff821ab1a712c1"
+      },
+      "path": "evidence/metadata/assets/AST-0093.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0093.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "82c467ee9ed3d0c11d996909e87f22398ba369387131c784172dc6681f17f8a0"
+      },
+      "path": "evidence/metadata/assets/AST-0094.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0094.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "46ccd7d42160f342ac9987981cc13cbd3e91c067d61eff8e2dffc96dfb125708"
+      },
+      "path": "evidence/metadata/assets/AST-0095.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0095.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "e07f476729a47a2488b2e2818786db944347f5ea616bd9818e35de98c995c3ea"
+      },
+      "path": "evidence/metadata/assets/AST-0096.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0096.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "3e63e5560e8334748e681f272fb04ed313077bc698c302628988428d44895693"
+      },
+      "path": "evidence/metadata/assets/AST-0097.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0097.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "3640633923c4cdc9f2eb0d5888dab30900947042e5fff68384cbcbc0bbb408d3"
+      },
+      "path": "evidence/metadata/assets/AST-0098.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0098.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "eb8004e256e33fa1633207c02d8e0fc973d559b8b28e4db4bc9c3e4c3dd3070c"
+      },
+      "path": "evidence/metadata/assets/AST-0099.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0099.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "2749419e3ef0be25cc6138594fd08af6aca47126e719e27b960243004758f0d0"
+      },
+      "path": "evidence/metadata/assets/AST-0100.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0100.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "6e54a79f0d03c7c48a129dc7824a5f05533928cb1dcdab8b78d24d31f5de9848"
+      },
+      "path": "evidence/metadata/assets/AST-0101.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0101.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "5b5fb88f3fa6221866fac0f84acfd21f908f960b36508fc4fe8d3eafca7fea5e"
+      },
+      "path": "evidence/metadata/assets/AST-0102.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0102.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "91b6334d3b90044becfa8241ab3a97de6f81eb69762e9bfa97c61c93df4f62be"
+      },
+      "path": "evidence/metadata/assets/AST-0103.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0103.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "98ebaa49ca3969c8f0cb7c80c92ce6d5bc5155254a763aabb88ab89c4b2bc027"
+      },
+      "path": "evidence/metadata/assets/AST-0104.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0104.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "86b17d7fec389b90e6ee7a2f15a26f0f688cf259d3e99bb81115dd2a6481be61"
+      },
+      "path": "evidence/metadata/assets/AST-0105.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0105.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "1f6df86913d859fcb9ac3ca6e7f28e1ecba63dc30a9efbd0a5dbb512a2860405"
+      },
+      "path": "evidence/metadata/assets/AST-0106.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0106.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "6feffecf4dc49555df1153ab95553ebd6b8e37a7b07ac70bb1ea06438e5c6868"
+      },
+      "path": "evidence/metadata/assets/AST-0107.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0107.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "608ce5efcc7abcfa8e09e685849ea736a6b8df20d76ba04112278326177a52e4"
+      },
+      "path": "evidence/metadata/assets/AST-0108.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0108.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "42a69275bcc7e0712828b11ff66ca583db86a48b64bf2110254986210d715a48"
+      },
+      "path": "evidence/metadata/assets/AST-0109.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0109.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3029,
+        "sha256": "a52ce4bd2a7392547519575ee9ff86c535586bf75cacdd32d16006cbf1d51810"
+      },
+      "path": "evidence/metadata/assets/AST-0110.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0110.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3031,
+        "sha256": "75c1e4c792f026e204eda21717c848bca00dea12ac7968c935c21a226ad02990"
+      },
+      "path": "evidence/metadata/assets/AST-0111.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0111.json.CHG-0068.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3030,
+        "sha256": "e5c9c9331c5a2a66686f06782067f055447aca9913fb17c318494996139d98ee"
+      },
+      "path": "evidence/metadata/assets/AST-0112.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0112.json.CHG-0068.stage"
+    }
+  ],
+  "prepared_at": "2026-12-25T14:39:49.813346+00:00",
+  "published_at": "2026-12-25T14:39:49.922021+00:00",
+  "state": "published"
+}

@@ -1,0 +1,38 @@
+{
+  "asset": "AST-0114",
+  "blocked_cycle": "CYC-0003",
+  "claims": [
+    "CLM-0026",
+    "CLM-0027",
+    "CLM-0028"
+  ],
+  "cycles": "CYC-0004",
+  "derivative_assets": [
+    "AST-0115",
+    "AST-0116",
+    "AST-0117",
+    "AST-0118",
+    "AST-0119",
+    "AST-0120",
+    "AST-0121",
+    "AST-0122",
+    "AST-0123",
+    "AST-0124",
+    "AST-0125",
+    "AST-0126",
+    "AST-0127",
+    "AST-0128",
+    "AST-0129",
+    "AST-0130"
+  ],
+  "finding": "FND-0002",
+  "reviews": [
+    "RVW-0013",
+    "RVW-0014",
+    "RVW-0015",
+    "RVW-0016"
+  ],
+  "sessions": "SES-0008",
+  "sources": "SRC-0031",
+  "tasks": "TASK-0013"
+}

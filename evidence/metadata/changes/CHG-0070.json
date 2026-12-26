@@ -1,0 +1,1160 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-25T17:39:37.333423+00:00",
+  "id": "CHG-0070",
+  "intended_final_file_manifest": {
+    "analysis/cycles/CYC-0002.json": {
+      "byte_count": 5662,
+      "sha256": "c948a5628e9608f1d2f17c69d3a45334016beb1414b7ec7a128c833567f6d12b"
+    },
+    "evidence/metadata/assets/AST-0113.json": {
+      "byte_count": 11661,
+      "sha256": "7a8b8350a03f7d26e7aff83c48965be9173ce25e7c1adcd3dcf34c1b08a86888"
+    },
+    "registers/sources.csv": {
+      "byte_count": 56335,
+      "sha256": "9b773673f177fe396391c2e391ab29945afdb1dbcab8e48bfb2fe677a8041e70"
+    },
+    "registers/tasks.csv": {
+      "byte_count": 17175,
+      "sha256": "8fd1e4e76aec31124b9758e1603888b694c32def4f537d6c6bdf33bcf83883e0"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-25T17:39:33.383693+00:00",
+        "actor": "research_assistant",
+        "byte_count": 466447,
+        "capture_date": null,
+        "completeness": "All78 selected stills; not all frames of either video",
+        "created_at": "2026-12-25T17:39:33.385445+00:00",
+        "digitization_history": "Structured AI-authored visual annotations of individually inspected selected stills",
+        "id": "AST-0113",
+        "input_asset_ids": [
+          "AST-0035",
+          "AST-0036",
+          "AST-0037",
+          "AST-0038",
+          "AST-0039",
+          "AST-0040",
+          "AST-0041",
+          "AST-0042",
+          "AST-0043",
+          "AST-0044",
+          "AST-0045",
+          "AST-0046",
+          "AST-0047",
+          "AST-0048",
+          "AST-0049",
+          "AST-0050",
+          "AST-0051",
+          "AST-0052",
+          "AST-0053",
+          "AST-0054",
+          "AST-0055",
+          "AST-0056",
+          "AST-0057",
+          "AST-0058",
+          "AST-0059",
+          "AST-0060",
+          "AST-0061",
+          "AST-0062",
+          "AST-0063",
+          "AST-0064",
+          "AST-0065",
+          "AST-0066",
+          "AST-0067",
+          "AST-0068",
+          "AST-0069",
+          "AST-0070",
+          "AST-0071",
+          "AST-0072",
+          "AST-0073",
+          "AST-0074",
+          "AST-0075",
+          "AST-0076",
+          "AST-0077",
+          "AST-0078",
+          "AST-0079",
+          "AST-0080",
+          "AST-0081",
+          "AST-0082",
+          "AST-0083",
+          "AST-0084",
+          "AST-0085",
+          "AST-0086",
+          "AST-0087",
+          "AST-0088",
+          "AST-0089",
+          "AST-0090",
+          "AST-0091",
+          "AST-0092",
+          "AST-0093",
+          "AST-0094",
+          "AST-0095",
+          "AST-0096",
+          "AST-0097",
+          "AST-0098",
+          "AST-0099",
+          "AST-0100",
+          "AST-0101",
+          "AST-0102",
+          "AST-0103",
+          "AST-0104",
+          "AST-0105",
+          "AST-0106",
+          "AST-0107",
+          "AST-0108",
+          "AST-0109",
+          "AST-0110",
+          "AST-0111",
+          "AST-0112"
+        ],
+        "input_locators": [
+          {
+            "asset_id": "AST-0035",
+            "file_seconds": 30.03,
+            "frame_id": "WGN-001"
+          },
+          {
+            "asset_id": "AST-0036",
+            "file_seconds": 31.031,
+            "frame_id": "WGN-002"
+          },
+          {
+            "asset_id": "AST-0037",
+            "file_seconds": 32.032,
+            "frame_id": "WGN-003"
+          },
+          {
+            "asset_id": "AST-0038",
+            "file_seconds": 33.033,
+            "frame_id": "WGN-004"
+          },
+          {
+            "asset_id": "AST-0039",
+            "file_seconds": 34.034,
+            "frame_id": "WGN-005"
+          },
+          {
+            "asset_id": "AST-0040",
+            "file_seconds": 35.035,
+            "frame_id": "WGN-006"
+          },
+          {
+            "asset_id": "AST-0041",
+            "file_seconds": 36.036,
+            "frame_id": "WGN-007"
+          },
+          {
+            "asset_id": "AST-0042",
+            "file_seconds": 37.037,
+            "frame_id": "WGN-008"
+          },
+          {
+            "asset_id": "AST-0043",
+            "file_seconds": 38.038,
+            "frame_id": "WGN-009"
+          },
+          {
+            "asset_id": "AST-0044",
+            "file_seconds": 39.039,
+            "frame_id": "WGN-010"
+          },
+          {
+            "asset_id": "AST-0045",
+            "file_seconds": 40.04,
+            "frame_id": "WGN-011"
+          },
+          {
+            "asset_id": "AST-0046",
+            "file_seconds": 41.041,
+            "frame_id": "WGN-012"
+          },
+          {
+            "asset_id": "AST-0047",
+            "file_seconds": 42.042,
+            "frame_id": "WGN-013"
+          },
+          {
+            "asset_id": "AST-0048",
+            "file_seconds": 43.043,
+            "frame_id": "WGN-014"
+          },
+          {
+            "asset_id": "AST-0049",
+            "file_seconds": 44.044,
+            "frame_id": "WGN-015"
+          },
+          {
+            "asset_id": "AST-0050",
+            "file_seconds": 45.045,
+            "frame_id": "WGN-016"
+          },
+          {
+            "asset_id": "AST-0051",
+            "file_seconds": 46.046,
+            "frame_id": "WGN-017"
+          },
+          {
+            "asset_id": "AST-0052",
+            "file_seconds": 47.047,
+            "frame_id": "WGN-018"
+          },
+          {
+            "asset_id": "AST-0053",
+            "file_seconds": 48.048,
+            "frame_id": "WGN-019"
+          },
+          {
+            "asset_id": "AST-0054",
+            "file_seconds": 49.049,
+            "frame_id": "WGN-020"
+          },
+          {
+            "asset_id": "AST-0055",
+            "file_seconds": 50.05,
+            "frame_id": "WGN-021"
+          },
+          {
+            "asset_id": "AST-0056",
+            "file_seconds": 51.051,
+            "frame_id": "WGN-022"
+          },
+          {
+            "asset_id": "AST-0057",
+            "file_seconds": 52.052,
+            "frame_id": "WGN-023"
+          },
+          {
+            "asset_id": "AST-0058",
+            "file_seconds": 53.053,
+            "frame_id": "WGN-024"
+          },
+          {
+            "asset_id": "AST-0059",
+            "file_seconds": 54.054,
+            "frame_id": "WGN-025"
+          },
+          {
+            "asset_id": "AST-0060",
+            "file_seconds": 55.055,
+            "frame_id": "WGN-026"
+          },
+          {
+            "asset_id": "AST-0061",
+            "file_seconds": 56.056,
+            "frame_id": "WGN-027"
+          },
+          {
+            "asset_id": "AST-0062",
+            "file_seconds": 56.990267,
+            "frame_id": "WGN-028"
+          },
+          {
+            "asset_id": "AST-0063",
+            "file_seconds": 0.0,
+            "frame_id": "WTTW-001"
+          },
+          {
+            "asset_id": "AST-0064",
+            "file_seconds": 2.002,
+            "frame_id": "WTTW-002"
+          },
+          {
+            "asset_id": "AST-0065",
+            "file_seconds": 4.004,
+            "frame_id": "WTTW-003"
+          },
+          {
+            "asset_id": "AST-0066",
+            "file_seconds": 6.006,
+            "frame_id": "WTTW-004"
+          },
+          {
+            "asset_id": "AST-0067",
+            "file_seconds": 8.008,
+            "frame_id": "WTTW-005"
+          },
+          {
+            "asset_id": "AST-0068",
+            "file_seconds": 10.01,
+            "frame_id": "WTTW-006"
+          },
+          {
+            "asset_id": "AST-0069",
+            "file_seconds": 12.012,
+            "frame_id": "WTTW-007"
+          },
+          {
+            "asset_id": "AST-0070",
+            "file_seconds": 14.014,
+            "frame_id": "WTTW-008"
+          },
+          {
+            "asset_id": "AST-0071",
+            "file_seconds": 16.016,
+            "frame_id": "WTTW-009"
+          },
+          {
+            "asset_id": "AST-0072",
+            "file_seconds": 18.018,
+            "frame_id": "WTTW-010"
+          },
+          {
+            "asset_id": "AST-0073",
+            "file_seconds": 20.02,
+            "frame_id": "WTTW-011"
+          },
+          {
+            "asset_id": "AST-0074",
+            "file_seconds": 22.022,
+            "frame_id": "WTTW-012"
+          },
+          {
+            "asset_id": "AST-0075",
+            "file_seconds": 24.024,
+            "frame_id": "WTTW-013"
+          },
+          {
+            "asset_id": "AST-0076",
+            "file_seconds": 26.026,
+            "frame_id": "WTTW-014"
+          },
+          {
+            "asset_id": "AST-0077",
+            "file_seconds": 28.028,
+            "frame_id": "WTTW-015"
+          },
+          {
+            "asset_id": "AST-0078",
+            "file_seconds": 30.03,
+            "frame_id": "WTTW-016"
+          },
+          {
+            "asset_id": "AST-0079",
+            "file_seconds": 32.032,
+            "frame_id": "WTTW-017"
+          },
+          {
+            "asset_id": "AST-0080",
+            "file_seconds": 34.034,
+            "frame_id": "WTTW-018"
+          },
+          {
+            "asset_id": "AST-0081",
+            "file_seconds": 36.036,
+            "frame_id": "WTTW-019"
+          },
+          {
+            "asset_id": "AST-0082",
+            "file_seconds": 38.038,
+            "frame_id": "WTTW-020"
+          },
+          {
+            "asset_id": "AST-0083",
+            "file_seconds": 40.04,
+            "frame_id": "WTTW-021"
+          },
+          {
+            "asset_id": "AST-0084",
+            "file_seconds": 42.042,
+            "frame_id": "WTTW-022"
+          },
+          {
+            "asset_id": "AST-0085",
+            "file_seconds": 44.044,
+            "frame_id": "WTTW-023"
+          },
+          {
+            "asset_id": "AST-0086",
+            "file_seconds": 46.046,
+            "frame_id": "WTTW-024"
+          },
+          {
+            "asset_id": "AST-0087",
+            "file_seconds": 48.048,
+            "frame_id": "WTTW-025"
+          },
+          {
+            "asset_id": "AST-0088",
+            "file_seconds": 50.05,
+            "frame_id": "WTTW-026"
+          },
+          {
+            "asset_id": "AST-0089",
+            "file_seconds": 52.052,
+            "frame_id": "WTTW-027"
+          },
+          {
+            "asset_id": "AST-0090",
+            "file_seconds": 54.054,
+            "frame_id": "WTTW-028"
+          },
+          {
+            "asset_id": "AST-0091",
+            "file_seconds": 56.056,
+            "frame_id": "WTTW-029"
+          },
+          {
+            "asset_id": "AST-0092",
+            "file_seconds": 58.058,
+            "frame_id": "WTTW-030"
+          },
+          {
+            "asset_id": "AST-0093",
+            "file_seconds": 60.06,
+            "frame_id": "WTTW-031"
+          },
+          {
+            "asset_id": "AST-0094",
+            "file_seconds": 62.062,
+            "frame_id": "WTTW-032"
+          },
+          {
+            "asset_id": "AST-0095",
+            "file_seconds": 64.064,
+            "frame_id": "WTTW-033"
+          },
+          {
+            "asset_id": "AST-0096",
+            "file_seconds": 66.066,
+            "frame_id": "WTTW-034"
+          },
+          {
+            "asset_id": "AST-0097",
+            "file_seconds": 68.068,
+            "frame_id": "WTTW-035"
+          },
+          {
+            "asset_id": "AST-0098",
+            "file_seconds": 70.07,
+            "frame_id": "WTTW-036"
+          },
+          {
+            "asset_id": "AST-0099",
+            "file_seconds": 72.072,
+            "frame_id": "WTTW-037"
+          },
+          {
+            "asset_id": "AST-0100",
+            "file_seconds": 74.074,
+            "frame_id": "WTTW-038"
+          },
+          {
+            "asset_id": "AST-0101",
+            "file_seconds": 76.076,
+            "frame_id": "WTTW-039"
+          },
+          {
+            "asset_id": "AST-0102",
+            "file_seconds": 78.078,
+            "frame_id": "WTTW-040"
+          },
+          {
+            "asset_id": "AST-0103",
+            "file_seconds": 80.08,
+            "frame_id": "WTTW-041"
+          },
+          {
+            "asset_id": "AST-0104",
+            "file_seconds": 82.082,
+            "frame_id": "WTTW-042"
+          },
+          {
+            "asset_id": "AST-0105",
+            "file_seconds": 84.084,
+            "frame_id": "WTTW-043"
+          },
+          {
+            "asset_id": "AST-0106",
+            "file_seconds": 86.086,
+            "frame_id": "WTTW-044"
+          },
+          {
+            "asset_id": "AST-0107",
+            "file_seconds": 88.088,
+            "frame_id": "WTTW-045"
+          },
+          {
+            "asset_id": "AST-0108",
+            "file_seconds": 90.09,
+            "frame_id": "WTTW-046"
+          },
+          {
+            "asset_id": "AST-0109",
+            "file_seconds": 92.092,
+            "frame_id": "WTTW-047"
+          },
+          {
+            "asset_id": "AST-0110",
+            "file_seconds": 94.094,
+            "frame_id": "WTTW-048"
+          },
+          {
+            "asset_id": "AST-0111",
+            "file_seconds": 96.096,
+            "frame_id": "WTTW-049"
+          },
+          {
+            "asset_id": "AST-0112",
+            "file_seconds": 98.098,
+            "frame_id": "WTTW-050"
+          }
+        ],
+        "kind": "derivative",
+        "known_edits": [],
+        "original_media_history": null,
+        "processing": {
+          "arguments": [
+            "python",
+            "work/visual_inventory_session.py",
+            "assemble"
+          ],
+          "claimed_as_recovered_evidence": false,
+          "executable": "Python standard library / separate visual agent inspection",
+          "generative": false,
+          "method": "Merge individually authored per-frame visual inspection packets, preserving original submissions and applying separately requested wording corrections",
+          "output_sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed",
+          "settings": {
+            "ai_authored_annotations": true,
+            "frames": 78,
+            "pixel_processing": "none in this annotation operation"
+          },
+          "stream_notes": "Visual/text observations only; no source audio or generated image enhancement",
+          "time_base": "Exact selected PNG locators in frame-index; file-relative decoded seconds",
+          "tool_version": "Python 3.13.12; actual analyst/reviewer identities in preserved packets"
+        },
+        "provenance_limits": "Raw descriptive extraction, not physical source authentication or independent historical corroboration; speech absent",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers; no publication authorization",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed",
+        "source_id": null,
+        "storage": {
+          "access_limit": "Owner and selected reviewers; source restrictions remain",
+          "alias": "project",
+          "relative_path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "original_media_history": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "source_id": "Not applicable: multi-input derivative; source lineage comes from all78 frame inputs",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-11-08",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [
+          "AST-0033"
+        ],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0014",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root/resume_review",
+          "limits": "Museum attribution comes from the Commons description. Direct uploader metadata, upload date, playback and surrounding material remain unverified. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+          "linked_media": "uninspected",
+          "text": "URL located through Commons source link; publisher page fetch failed",
+          "underlying_records": "unverified"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Museum attribution comes from the Commons description. Direct uploader metadata, upload date, playback and surrounding material remain unverified. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "blocked",
+        "revision": 2,
+        "source_locator": "URL: https://www.youtube.com/watch?v=dKnwhokvgxE",
+        "source_type": "Recording/player listing lead",
+        "title": "WGN Channel9 - The Nine O'Clock News - The1st Max Headroom Incident (1987)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      },
+      "proposed": {
+        "access_date": "2026-12-25",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [
+          "AST-0033"
+        ],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0014",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root plus actual separate analysts and /root/visual_inventory_review",
+          "limits": "Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.",
+          "linked_media": "28 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening",
+          "text": "Preserved YouTube title/format/uploader metadata plus retained prior metadata scope",
+          "underlying_records": "Physical capture, original tape, historical feed and restoration provenance unverified",
+          "visual_inventory": "reports/media/visual-inventory-2026-12-25.md"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Museum attribution comes from the Commons description. Direct uploader metadata, upload date, playback and surrounding material remain unverified. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "partial",
+        "revision": 3,
+        "source_locator": "URL: https://www.youtube.com/watch?v=dKnwhokvgxE",
+        "source_type": "Recording/player listing lead",
+        "title": "WGN Channel9 - The Nine O'Clock News - The1st Max Headroom Incident (1987)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-11-08",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [
+          "AST-0034"
+        ],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0017",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root/resume_review",
+          "limits": "Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+          "linked_media": "uninspected",
+          "text": "Commons metadata link/title only; direct fetch failed",
+          "underlying_records": "unverified"
+        },
+        "known_edits_json": [
+          "Repository label reports restoration, upscaling and closed captions; method/settings/input history unverified"
+        ],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "blocked",
+        "revision": 2,
+        "source_locator": "URL: https://www.youtube.com/watch?v=V01Dv_TcxTI",
+        "source_type": "Recording/player listing lead",
+        "title": "Max Headroom Incident2nd Broadcast - RESTORED BY NOTELU (CC) (Upscaled)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      },
+      "proposed": {
+        "access_date": "2026-12-25",
+        "account_status_json": {
+          "firsthand": "unknown",
+          "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+          "retrospective": "unknown"
+        },
+        "asset_ids_json": [
+          "AST-0034"
+        ],
+        "completeness": "unknown",
+        "creator": "unknown",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Not independently established from inspected publisher material",
+            "precision": "unknown"
+          },
+          "publication_date": {
+            "basis": "Publication date not independently established",
+            "precision": "unknown"
+          }
+        },
+        "event_date": "unknown",
+        "id": "SRC-0017",
+        "inspection_json": {
+          "inherited_only": false,
+          "inspected_by": "/root plus actual separate analysts and /root/visual_inventory_review",
+          "limits": "Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.",
+          "linked_media": "50 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening",
+          "text": "Preserved YouTube title/format/uploader metadata plus retained prior metadata scope",
+          "underlying_records": "Physical capture, original tape, historical feed and restoration provenance unverified",
+          "visual_inventory": "reports/media/visual-inventory-2026-12-25.md"
+        },
+        "known_edits_json": [
+          "Repository label reports restoration, upscaling and closed captions; method/settings/input history unverified"
+        ],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record.",
+        "publication_date": "unknown",
+        "restrictions": "unknown",
+        "retired": false,
+        "retrieval_status": "partial",
+        "revision": 3,
+        "source_locator": "URL: https://www.youtube.com/watch?v=V01Dv_TcxTI",
+        "source_type": "Recording/player listing lead",
+        "title": "Max Headroom Incident2nd Broadcast - RESTORED BY NOTELU (CC) (Upscaled)",
+        "unknowns_json": {
+          "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+          "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+          "event_date": "A title or linked URL does not independently establish the represented historical event date",
+          "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+          "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+          "publication_date": "No directly verified publication/upload date for this represented item",
+          "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "tasks",
+      "previous": {
+        "completion_condition": "Every selected still has inspected source location, observations, text/audio status, uncertainty and separate reviewer disposition; exact evidence preserved",
+        "dependencies_json": [
+          {
+            "id": "TASK-0004"
+          }
+        ],
+        "effort_timebox": "One bounded visual-inventory session; each analyst 60 minutes then report gaps",
+        "expected_output": "78-row evidence-linked JSON/CSV and readable report, review coverage, preserved frames and manifests",
+        "external_wait": "Speech requires audio-bearing source; cultural attribution requires dated primary evidence",
+        "id": "TASK-0012",
+        "legacy_aliases_json": [],
+        "method": "Inspect each native PNG; exact timestamp/hash/source lineage; separate appearance from identification and visible text from unavailable speech",
+        "next_action": "Protect inputs, freeze review plan then inspect all selected stills",
+        "output_refs_json": [],
+        "owner": "Lead with separate Research Analysts and Reviewing Investigator",
+        "priority": "P1",
+        "question": "Create and independently verify a visual observation and visible-text record for each selected still",
+        "reopening_condition": "Reopen on new copies/audio or corrected visual reading",
+        "result": "In progress; no new historical finding",
+        "retired": false,
+        "revision": 1,
+        "status": "active",
+        "unknowns_json": {}
+      },
+      "proposed": {
+        "completion_condition": "Every selected still has inspected source location, observations, text/audio status, uncertainty and separate reviewer disposition; exact evidence preserved",
+        "dependencies_json": [
+          {
+            "id": "TASK-0004"
+          }
+        ],
+        "effort_timebox": "One bounded visual-inventory session; each analyst 60 minutes then report gaps",
+        "expected_output": "78-row evidence-linked JSON/CSV and readable report, review coverage, preserved frames and manifests",
+        "external_wait": "Speech requires audio-bearing source; cultural attribution requires dated primary evidence",
+        "id": "TASK-0012",
+        "legacy_aliases_json": [],
+        "method": "Inspect each native PNG; exact timestamp/hash/source lineage; separate appearance from identification and visible text from unavailable speech",
+        "next_action": "Use exact frame evidence in new bounded questions; obtain less-processed copies/audio or dated primary product evidence as needed",
+        "output_refs_json": [
+          "reports/media/visual-inventory-2026-12-25.md",
+          "analysis/media-comparison/visual-inventory-2026-12-25/observations.json",
+          {
+            "id": "AST-0113",
+            "revision": 1
+          }
+        ],
+        "owner": "Lead with separate Research Analysts and Reviewing Investigator",
+        "priority": "P1",
+        "question": "Create and independently verify a visual observation and visible-text record for each selected still",
+        "reopening_condition": "Reopen on new copies/audio or corrected visual reading",
+        "result": "All78 selected native stills individually inspected and separately row-checked; exact source/hash/time/text/uncertainty records preserved. No speech transcript or product attribution.",
+        "retired": false,
+        "revision": 2,
+        "status": "done",
+        "unknowns_json": {}
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "tasks",
+      "previous": {
+        "completion_condition": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+        "dependencies_json": [
+          {
+            "id": "TASK-0004",
+            "note": "Required: original T04"
+          }
+        ],
+        "effort_timebox": "unknown",
+        "expected_output": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+        "external_wait": "Unprimed second listener and actual time-coded transcription, if disputed words are to be used",
+        "id": "TASK-0007",
+        "legacy_aliases_json": [
+          "T07"
+        ],
+        "method": "Create reproducible derivatives, uncertainty annotations, and blind second transcription for disputed passages.",
+        "next_action": "Obtain independent blind transcription before adopting any disputed wording; no wording used in FND-0001",
+        "output_refs_json": [
+          "analysis/media-comparison/comparison-report.md",
+          "analysis/media-comparison/recording-inventory.md"
+        ],
+        "owner": "AI + user as independent listener",
+        "priority": "P2",
+        "question": "Transcribe and compare recordings",
+        "reopening_condition": "Named actual listener with preferred words withheld and preserved inputs permits T067 completion",
+        "result": "Protected two real files and performed bounded visual context comparison; full annotated transcription and genuine blind second listening remain unperformed",
+        "retired": false,
+        "revision": 2,
+        "status": "waiting",
+        "unknowns_json": {
+          "effort_timebox": "The initial backlog supplies no numerical effort/timebox for this task; define a bounded reassessment timebox before activating its research."
+        }
+      },
+      "proposed": {
+        "completion_condition": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+        "dependencies_json": [
+          {
+            "id": "TASK-0004",
+            "note": "Required: original T04"
+          }
+        ],
+        "effort_timebox": "unknown",
+        "expected_output": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+        "external_wait": "Unprimed second listener and actual time-coded transcription, if disputed words are to be used",
+        "id": "TASK-0007",
+        "legacy_aliases_json": [
+          "T07"
+        ],
+        "method": "Create reproducible derivatives, uncertainty annotations, and blind second transcription for disputed passages.",
+        "next_action": "Obtain audio-bearing suitable inputs and unprimed listener before adopting disputed words; visible text/appearance inventory is not spoken transcription",
+        "output_refs_json": [
+          "analysis/media-comparison/comparison-report.md",
+          "analysis/media-comparison/recording-inventory.md",
+          "reports/media/visual-inventory-2026-12-25.md"
+        ],
+        "owner": "AI + user as independent listener",
+        "priority": "P2",
+        "question": "Transcribe and compare recordings",
+        "reopening_condition": "Named actual listener with preferred words withheld and preserved inputs permits T067 completion",
+        "result": "Protected prior comparison plus78-frame visual inventory performed; actual full spoken transcription and unprimed second listening remain unperformed",
+        "retired": false,
+        "revision": 3,
+        "status": "waiting",
+        "unknowns_json": {
+          "effort_timebox": "The initial backlog supplies no numerical effort/timebox for this task; define a bounded reassessment timebox before activating its research."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "cycles",
+      "previous": {
+        "actor": "research_assistant",
+        "alternatives": [
+          "Repeated visible features support limited descriptive observations",
+          "Apparent details are ambiguous, frame-specific or processing-dependent and cannot support identification"
+        ],
+        "analysis_input_manifest": [
+          {
+            "id": "AST-0033",
+            "revision": 1,
+            "sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441"
+          },
+          {
+            "id": "AST-0034",
+            "revision": 1,
+            "sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42"
+          }
+        ],
+        "analysis_started_at": "2026-12-25T14:39:43.308493+00:00",
+        "analysis_tool_manifest": [],
+        "created_at": "2026-12-25T14:39:42.017380+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0004"
+          }
+        ],
+        "evidence_needs": [
+          "All78 existing trial stills, exact manifests and protected video-only inputs",
+          "Existing dossier analyses as context only; no new product-history claims"
+        ],
+        "expected_output": "78-row reviewed visual inventory and report; task coverage and explicit unperformed audio/culture work",
+        "finding_ids": [],
+        "frozen_at": "2026-12-25T14:39:42.337818+00:00",
+        "frozen_plan_sha256": "7c76f4f0c089a97c93242bd99ae991259b62ab23f03fd8f814750e3e4f498f9c",
+        "hidden_assumptions": [
+          "Decoded appearance may differ from original physical object"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0002",
+        "input_assets": [
+          {
+            "id": "AST-0033",
+            "revision": 1
+          },
+          {
+            "id": "AST-0034",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior trial extraction/contact sheets already seen; this plan prospectively bounds new systematic per-frame review, not earlier acquisition"
+        ],
+        "method": null,
+        "necessary_conditions": [
+          "Exact frame/source identity and integrity",
+          "Actual image inspection plus separate review for each row"
+        ],
+        "plan": {
+          "alternatives": [
+            "Repeated visible features support limited descriptive observations",
+            "Apparent details are ambiguous, frame-specific or processing-dependent and cannot support identification"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0004"
+            }
+          ],
+          "evidence_needs": [
+            "All78 existing trial stills, exact manifests and protected video-only inputs",
+            "Existing dossier analyses as context only; no new product-history claims"
+          ],
+          "expected_output": "78-row reviewed visual inventory and report; task coverage and explicit unperformed audio/culture work",
+          "necessary_conditions": [
+            "Exact frame/source identity and integrity",
+            "Actual image inspection plus separate review for each row"
+          ],
+          "predictions": [
+            "Clear features recur in more than one selected view; single-frame/blurred readings remain qualified",
+            "Visible overlays can be distinguished from scene content; silent frames cannot establish speech",
+            "Restored appearance alone does not identify original materials, products, people or locations"
+          ],
+          "question": "Which directly visible text and object features are supportable in each selected WGN/WTTW still, and which remain indeterminate?",
+          "timebox": "One session; analysts60minutes each and independent review; stop on unavailable image or unsupported reading"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Clear features recur in more than one selected view; single-frame/blurred readings remain qualified",
+          "Visible overlays can be distinguished from scene content; silent frames cannot establish speech",
+          "Restored appearance alone does not identify original materials, products, people or locations"
+        ],
+        "question": "Which directly visible text and object features are supportable in each selected WGN/WTTW still, and which remain indeterminate?",
+        "reopening_condition": "New audio/copy/frame/primary product evidence",
+        "result": null,
+        "reversal_evidence": [
+          "Less-processed or denser frames contradict a reading"
+        ],
+        "revision": 2,
+        "schema_version": 1,
+        "search_ids": [],
+        "source_dependence": "Different hosted files do not establish independent capture lineages",
+        "state": "active",
+        "stopping_condition": "All78 frames accounted with checked or unresolved decisions",
+        "strongest_alternative": "Similar-looking features may be restoration, copying or sampling artefacts",
+        "timebox": "One session; analysts60minutes each and independent review; stop on unavailable image or unsupported reading",
+        "unknowns": {
+          "method": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      },
+      "proposed": {
+        "actor": "research_assistant",
+        "alternatives": [
+          "Repeated visible features support limited descriptive observations",
+          "Apparent details are ambiguous, frame-specific or processing-dependent and cannot support identification"
+        ],
+        "analysis_input_manifest": [
+          {
+            "id": "AST-0033",
+            "revision": 1,
+            "sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441"
+          },
+          {
+            "id": "AST-0034",
+            "revision": 1,
+            "sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42"
+          }
+        ],
+        "analysis_started_at": "2026-12-25T14:39:43.308493+00:00",
+        "analysis_tool_manifest": [],
+        "created_at": "2026-12-25T14:39:42.017380+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0004"
+          }
+        ],
+        "evidence_needs": [
+          "All78 existing trial stills, exact manifests and protected video-only inputs",
+          "Existing dossier analyses as context only; no new product-history claims"
+        ],
+        "expected_output": "78-row reviewed visual inventory and report; task coverage and explicit unperformed audio/culture work",
+        "finding_ids": [],
+        "frozen_at": "2026-12-25T14:39:42.337818+00:00",
+        "frozen_plan_sha256": "7c76f4f0c089a97c93242bd99ae991259b62ab23f03fd8f814750e3e4f498f9c",
+        "hidden_assumptions": [
+          "Decoded appearance may differ from original physical object"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0002",
+        "input_assets": [
+          {
+            "id": "AST-0033",
+            "revision": 1
+          },
+          {
+            "id": "AST-0034",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Silent acquired streams do not support speech transcription",
+          "Restored/upscaled WTTW methods unverified",
+          "Sparse samples omit intermediate motion; no continuous event/boundary inference",
+          "Earlier extraction predates this systematic review plan; exposure disclosed"
+        ],
+        "method": {
+          "actual_inspection": "Each78 PNG displayed individually to assigned analyst and actual separate reviewer; no contact-sheet-only certification",
+          "completed_at": "2026-12-25T17:39:33.636115+00:00",
+          "frame_index": "analysis/media-comparison/visual-inventory-2026-12-25/frame-index.json",
+          "input_protection": [
+            "BAK-0013",
+            "BAK-0014"
+          ],
+          "observations_asset_id": "AST-0113",
+          "question_test": "Per-frame distinguish visible descriptive features/text from ambiguous or unsupported identification",
+          "reproduction": "Two selected frames separately re-extracted byte-identically; all78 PNG hashes verified"
+        },
+        "necessary_conditions": [
+          "Exact frame/source identity and integrity",
+          "Actual image inspection plus separate review for each row"
+        ],
+        "plan": {
+          "alternatives": [
+            "Repeated visible features support limited descriptive observations",
+            "Apparent details are ambiguous, frame-specific or processing-dependent and cannot support identification"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0004"
+            }
+          ],
+          "evidence_needs": [
+            "All78 existing trial stills, exact manifests and protected video-only inputs",
+            "Existing dossier analyses as context only; no new product-history claims"
+          ],
+          "expected_output": "78-row reviewed visual inventory and report; task coverage and explicit unperformed audio/culture work",
+          "necessary_conditions": [
+            "Exact frame/source identity and integrity",
+            "Actual image inspection plus separate review for each row"
+          ],
+          "predictions": [
+            "Clear features recur in more than one selected view; single-frame/blurred readings remain qualified",
+            "Visible overlays can be distinguished from scene content; silent frames cannot establish speech",
+            "Restored appearance alone does not identify original materials, products, people or locations"
+          ],
+          "question": "Which directly visible text and object features are supportable in each selected WGN/WTTW still, and which remain indeterminate?",
+          "timebox": "One session; analysts60minutes each and independent review; stop on unavailable image or unsupported reading"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Clear features recur in more than one selected view; single-frame/blurred readings remain qualified",
+          "Visible overlays can be distinguished from scene content; silent frames cannot establish speech",
+          "Restored appearance alone does not identify original materials, products, people or locations"
+        ],
+        "question": "Which directly visible text and object features are supportable in each selected WGN/WTTW still, and which remain indeterminate?",
+        "reopening_condition": "New audio/copy/frame/primary product evidence",
+        "result": "All78 selected stills accounted for as scoped visual observations with confidence/limits and visible text status; unresolvable labels retained as candidates. No spoken transcript, mask maker/store/material, location, mechanism, identity or novelty established.",
+        "reversal_evidence": [
+          "Less-processed or denser frames contradict a reading"
+        ],
+        "revision": 3,
+        "schema_version": 1,
+        "search_ids": [],
+        "source_dependence": "Different hosted files do not establish independent capture lineages",
+        "state": "tested",
+        "stopping_condition": "All78 frames accounted with checked or unresolved decisions",
+        "strongest_alternative": "Similar-looking features may be restoration, copying or sampling artefacts",
+        "test_performed": true,
+        "timebox": "One session; analysts60minutes each and independent review; stop on unavailable image or unsupported reading",
+        "unknowns": {
+          "method": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      }
+    }
+  ],
+  "reason": "Preserve verified raw visual-observation derivative, current source inspection scope and honest task/cycle outcomes",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

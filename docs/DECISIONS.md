@@ -97,3 +97,34 @@ The first five published controls predated CHG-byte anchoring. Their currently o
 ## 2026-11-08 — Validated tooling and actual research checkpoint
 
 Public tooling is published on main at commit8c9fc89 (initial implementationdae05ca), with all research/docs/local roots excluded. An isolated public package passes92tests plus CLIbackup/clean-target recovery; workflow54tests and US5/US6/US3-US4 exercises passed. Acquired real recording files were protected before the prospectively frozen CYC-0001 was performed/reviewed. Current comparison status and an operational preface correct stale initial-planning cues without erasing original limitations. No novel contribution, identity or RF mechanism is claimed. Conditional blind-transcription and cultural work remain unperformed; first-delivery review explicitly accounts for them.
+
+## 2026-12-24 — Owner-authorized completion-check reconciliation
+
+The owner requested repair of the outdated completion check. A read-only pre-repair audit found
+only .gitignore changed from RVW-0008's relied-on files (528 reviewed bytes, 235 current bytes).
+The old review remains historically valid and SES-0004's exact protected snapshot still matched.
+Local HEAD d655f48 tracks actual research. This establishes local tracking, not whether that
+commit was pushed or who can access a remote. No current remote-visibility verification is made.
+
+Preserve the owner's current ignore/index/history configuration. Correct current README, STATUS
+and delivery-report repository descriptions; retain dated historical finding/review bytes and
+clarify that their older repository assurances are historical. The separate reviewer assesses
+this administrative reconciliation and retained review chain, without claiming fresh media
+inspection, blind listening or source authentication. Research results and conditional waits do
+not change. Close the new SES-0005 with a fresh exact-byte backup and mirrored publication before
+claiming current delivery acceptance. The owner-selected C: backup still does not protect drive
+loss. This repair performs no outreach, spending, Git staging, commit, push or history rewrite.
+
+## 2026-12-25 — Reviewed visual evidence, not waived listening/culture tasks
+
+The owner requested detailed still analysis across the dossier context. Added a separate TASK-0012/T085 visual branch rather than falsely complete T067/T068. Registered two pre-existing video-only downloads, verified original backups, froze CYC-0002 before new systematic native-frame inspection, and preserved earlier extraction exposure. All78 frames receive source/time/hash locators, visual observations, visible text and explicit absent-audio status. Separate review narrowed unsupported overlay-insertion history, one centered-dash location and two cropped clothing labels; original submissions remain. Two actual frame reproductions match bytes. No new product, retailer, material, person, location, motive, RF mechanism, source-authenticity or novelty assertion is made. Final current review and exact-byte SES-0006 backup/mirrored control are required; same-volume protection limits remain. No outreach, spending, request submission or publication.
+
+The extraction-review publication guard rejected an AST-targeted extraction RVW before any such review was published: the existing validator requires extraction targets to be CLMs. Preserve that operational correction rather than weaken validation. Added CLM-0025 r1 solely for the bounded78-row coverage assertion, supported by AST-0113 and explicit row sections; the separate reviewer supplements the unchanged actual per-row image/content assessment against this exact coverage claim. It does not promote candidate product or historical identities.
+
+## Owner-directed update2026-12-25 ? transcript-reference substitution
+
+The owner elected to close T067/T068 for now using published transcript references and potential alternates. Current disposition supersedes earlier waiting/unchecked descriptions: original tasks are administratively closed, NOT performed or verified. The reference catalog is derived/transcripts/web-transcript-references.md (Wikisource, Commons timed captions and partial Sound & Vision text). No audio, blind listening, period-cultural verification or new historical finding is certified. Original dependency/completion scopes and reopening conditions remain; source content is attributed, not promoted into verified speech. Current priority is visual/object analysis. Final review and SES-0007 exact-byte backup/mirrored closure determine effective completion.
+
+## 2026-12-26 — official FBI release comparison
+
+Owner authorized comparison for inconsistencies, gaps and release context. Preserved official download before analysis. CYC-0003 preflight blocked an erroneous dependency on its own unfinished output task; no content test occurred. Retired that plan without changing it, then froze CYC-0004 with completed records inventory prerequisite before inspecting pages. All16 pages displayed individually to Lead/Analyst/separate Reviewer. Retain the official deletion-sheet context and fuller old landscape pages; do not replace either source or claim independent corroboration. The two release request numbers are distinct, Page3 is not mapped to current pagination, and no missing-page content is inferred. Separate reviewer requested corrected current source-inspection wording and inclusion of the separate2023 letter in the finding's evidence basis; both retained corrections applied before acceptance. No hypothesis status, original T067/T068 closure, outreach or publication authorization changed. See comparison report and durable packets for exact scope. SES-0008 closure requires matching final review, exact-byte backup and mirrored control.

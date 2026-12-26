@@ -1,0 +1,1019 @@
+{
+  "actor": "research_assistant",
+  "author_identity": "/root",
+  "author_type": "AI Lead integrating separate analysts; actual analyst identities preserved in dataset",
+  "created_at": "2026-12-25T17:45:33.347667+00:00",
+  "decision": "accepted_with_limits",
+  "evidence_inspected": [
+    {
+      "byte_count": 466447,
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/observations-draft.json",
+      "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed"
+    },
+    {
+      "byte_count": 629920,
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/observations-draft.csv",
+      "sha256": "d64550e9cefac6694dc2add6d473da69d356c202db5e4dd94f243349462117c6"
+    },
+    {
+      "byte_count": 280620,
+      "path": "reports/media/visual-inventory-2026-12-25.md",
+      "sha256": "a7d7e9c59dc63936ddfd38c55420f330de92c5a054c4efe63c09d4d7c8fb92d2"
+    },
+    {
+      "byte_count": 28587,
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/frame-index.json",
+      "sha256": "7c46512fe4d1fbf983775dda3f2a31ce9d83e988af7848e1489d459b59b91fb6"
+    },
+    {
+      "byte_count": 1487,
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/reproduction-checks.json",
+      "sha256": "54184810ca09a7cf5a027d5d8ada6a3eda0729aa9e01d95b8992999bb0ca2aae"
+    },
+    {
+      "byte_count": 10221,
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/render_inventory.py",
+      "sha256": "31b71ed44e56f2f2ff8f23f0b247ad154db284fe75b8b28b9215ba11c10a999e"
+    },
+    {
+      "byte_count": 146446,
+      "path": "work/investigators/research-analyst/wgn-still-review-2026-12-25/observations.json",
+      "sha256": "13f95fa779de2b0e36988123fed770a671f3903ccb5661a456b2465b39463398"
+    },
+    {
+      "byte_count": 211428,
+      "path": "work/investigators/research_analyst/wttw-still-review-2026-12-25/observations.json",
+      "sha256": "ae7fa3ee4d18369d0d152ae54f59ddb0503e9e9984b00ebc1a9cada954a63670"
+    },
+    {
+      "byte_count": 97822,
+      "path": "work/investigators/research_analyst/wttw-still-review-2026-12-25/observations-partial-001-025.json",
+      "sha256": "537604fa04e660462298706314efd14b8053fe50c291ae3db2323f6c07625ade"
+    },
+    {
+      "byte_count": 45837,
+      "path": "work/investigators/reviewing-investigator/visual-inventory-2026-12-25/independent-observations.json",
+      "sha256": "f4502730acc86229da453a60abf7ce23194e79a61c38a2b6df56684c092b4a72"
+    },
+    {
+      "byte_count": 2641,
+      "path": "work/investigators/reviewing-investigator/visual-inventory-2026-12-25/intake-verification.json",
+      "sha256": "81fabd0e80e9dc1742d149cdc16e36e6035dd5e45b870ed3e87c578f624b2c13"
+    },
+    {
+      "byte_count": 466447,
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json",
+      "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed"
+    },
+    {
+      "byte_count": 629920,
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.csv",
+      "sha256": "d64550e9cefac6694dc2add6d473da69d356c202db5e4dd94f243349462117c6"
+    },
+    {
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/row-review.json",
+      "scope": "Unchanged full78 image/row assessment and exact basis.",
+      "sha256": "4b792961a2f08af4fd4ba21f94fee682fb3f0e36c68ec7aaaa71f1dd43fa7fef"
+    },
+    {
+      "id": "AST-0113",
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json",
+      "revision": 1,
+      "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed"
+    },
+    {
+      "id": "SRC-0014",
+      "revision": 4
+    },
+    {
+      "id": "SRC-0017",
+      "revision": 4
+    },
+    {
+      "asset_id": "AST-0035",
+      "frame_id": "WGN-001",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "dced1f808f4f5ab888a912893e911759cbf2555548e102e7d5ad6f772a1da792"
+    },
+    {
+      "asset_id": "AST-0036",
+      "frame_id": "WGN-002",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "c6c4e59942d39cb4934770fb6fb501b2e32ec08e6e9da6b12429747a90cbf9bc"
+    },
+    {
+      "asset_id": "AST-0037",
+      "frame_id": "WGN-003",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "1567ee9eec9803f566cc40bb37da573ecaef0c7baed3939f7c67aa83334dbe4d"
+    },
+    {
+      "asset_id": "AST-0038",
+      "frame_id": "WGN-004",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "ef3763434cdd2afdcfafcd8af2d0f48b89de318853679404d2785cd241f1b2f6"
+    },
+    {
+      "asset_id": "AST-0039",
+      "frame_id": "WGN-005",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "10c2d278a334014595d335b52641935005365520d24774969701a6ab88a4cfe2"
+    },
+    {
+      "asset_id": "AST-0040",
+      "frame_id": "WGN-006",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "0c6e439411f8d2e1661111dab8b5008287790ed8524170406ab5709e8ac8b1a7"
+    },
+    {
+      "asset_id": "AST-0041",
+      "frame_id": "WGN-007",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "921956deff595c17467f1fd493a7385775ff40368290a883411358e9154acd74"
+    },
+    {
+      "asset_id": "AST-0042",
+      "frame_id": "WGN-008",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "3dbceffcd8e69dd34723f64728335c2b59f66635f1f94ac979e9f66d237e528c"
+    },
+    {
+      "asset_id": "AST-0043",
+      "frame_id": "WGN-009",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "4c5a15a6f1cc8244d078c67e281c1845fab00e8f75077de88fad55374dd83e8d"
+    },
+    {
+      "asset_id": "AST-0044",
+      "frame_id": "WGN-010",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "3ed90d78c4925432c7f81c5b83549ef037465b6ea39133503ffdc680e05abea9"
+    },
+    {
+      "asset_id": "AST-0045",
+      "frame_id": "WGN-011",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "b6813493b02656209db5024c6bf48833ed2f14c6873f4356fad35f5088ce8949"
+    },
+    {
+      "asset_id": "AST-0046",
+      "frame_id": "WGN-012",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "c5b8dde802fc49a938fda1f0f38e4d1980798a67351dd883347c49d073d0a47f"
+    },
+    {
+      "asset_id": "AST-0047",
+      "frame_id": "WGN-013",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "6e0dbca7354c6d7773289b207e9d77a4b0b669e570a4d409d6b25732fa098da8"
+    },
+    {
+      "asset_id": "AST-0048",
+      "frame_id": "WGN-014",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "28dd7a1a566ae47cda2f75bfad69ce7178bee8b6d731342cde0981a17d08cf67"
+    },
+    {
+      "asset_id": "AST-0049",
+      "frame_id": "WGN-015",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "1b43720c0b95493db3a2120bb23cf75f39e5e277f96ae55d400c8d45ed3d4ec2"
+    },
+    {
+      "asset_id": "AST-0050",
+      "frame_id": "WGN-016",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "f944ce1e77b4aef93231c3250409c9badd56b8f5caafd39c3c4102e00623439f"
+    },
+    {
+      "asset_id": "AST-0051",
+      "frame_id": "WGN-017",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "6ef6be2b1646729749f16db458f4808894fd4676bfed3de0dbe01d307c3fab68"
+    },
+    {
+      "asset_id": "AST-0052",
+      "frame_id": "WGN-018",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "c787b38db4e109668b94845b60b21c0a964f4cc9c54e6cd64c563fb7f7830dbd"
+    },
+    {
+      "asset_id": "AST-0053",
+      "frame_id": "WGN-019",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "10d18d38634f40107080f0b075a8c5bbe40117d84fbe23687a10b835b9de919f"
+    },
+    {
+      "asset_id": "AST-0054",
+      "frame_id": "WGN-020",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "547744740aa50229c8f45c617f48180b9a0d0e6dd4bc6e8df9f30875b73a5d97"
+    },
+    {
+      "asset_id": "AST-0055",
+      "frame_id": "WGN-021",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "1a588e93c13a2e01a7fed8460031fd5c3dcd5f38a5d52b3382babe55ab392f47"
+    },
+    {
+      "asset_id": "AST-0056",
+      "frame_id": "WGN-022",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "dbd0046815bba440a6a5dda7cec966005ec4f2830aa2a47c34f5de5235b5f534"
+    },
+    {
+      "asset_id": "AST-0057",
+      "frame_id": "WGN-023",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "1ae2f427c364364e797c8e31b5c4f943d4cffe49d729a160f405b67de486d244"
+    },
+    {
+      "asset_id": "AST-0058",
+      "frame_id": "WGN-024",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "f0dc27e6f978e3fd63adc2e1954e09f91469fd948f2e55910afdee7e987e79f3"
+    },
+    {
+      "asset_id": "AST-0059",
+      "frame_id": "WGN-025",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "16bedc2137daa08f0051bf8f3e74ef831e4d04f44ec31c0c2d517caa3345d8be"
+    },
+    {
+      "asset_id": "AST-0060",
+      "frame_id": "WGN-026",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "821181c75354bff727b9a0dff06b5b64b564454007ab4c5a6da09f7f5fe62f17"
+    },
+    {
+      "asset_id": "AST-0061",
+      "frame_id": "WGN-027",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "74d63413aef62bf9feee0704beba6f86df1855ba38126e0211f40fbf061c8672"
+    },
+    {
+      "asset_id": "AST-0062",
+      "frame_id": "WGN-028",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6"
+    },
+    {
+      "asset_id": "AST-0063",
+      "frame_id": "WTTW-001",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "b8b17d2424d57db136c4cdd35b9e6e5ee1e0e1331917fa73be5004eeef272e76"
+    },
+    {
+      "asset_id": "AST-0064",
+      "frame_id": "WTTW-002",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "ded40548b2db9178cda7ba07ecdba767999feb5496e289129e80a5d4069bc31e"
+    },
+    {
+      "asset_id": "AST-0065",
+      "frame_id": "WTTW-003",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "3fbcaa5a78cd994d804aa2b29b2e3d8eb05be9703bb9793fec09471eb4bfce98"
+    },
+    {
+      "asset_id": "AST-0066",
+      "frame_id": "WTTW-004",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "2d1fcdb1c99073761490bd92df950787d9dfb61c261e7402201dc2e6367d3fc5"
+    },
+    {
+      "asset_id": "AST-0067",
+      "frame_id": "WTTW-005",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "f650fe56c70bd4c0db5451a0317b75b322e8437f62d808935b532784837d76d4"
+    },
+    {
+      "asset_id": "AST-0068",
+      "frame_id": "WTTW-006",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "337b986b2ae7d86c4fc0b2960a5930317e348cdd3c6646131478de605b92c4c9"
+    },
+    {
+      "asset_id": "AST-0069",
+      "frame_id": "WTTW-007",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "dd8849b53ad4061743c3db7cb5943de355e5fde37fc5bf253789d28bfe6c2ad5"
+    },
+    {
+      "asset_id": "AST-0070",
+      "frame_id": "WTTW-008",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "214d5600fb4580658d0f9410bc95d288af9c86efc7c74d7997d6bc60b1563839"
+    },
+    {
+      "asset_id": "AST-0071",
+      "frame_id": "WTTW-009",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "f02d878f315d7d23e34c8cac3669d258186160cc4661acc2688a6bc875dcda9b"
+    },
+    {
+      "asset_id": "AST-0072",
+      "frame_id": "WTTW-010",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "6dc1eacebf59d68a51d0df40ec34189ff8297c5af7a395facc1512190e306f2c"
+    },
+    {
+      "asset_id": "AST-0073",
+      "frame_id": "WTTW-011",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "91020cae9c5cff7f34c8aa99590b1edda63455a688c6f1a55738d301a69308a9"
+    },
+    {
+      "asset_id": "AST-0074",
+      "frame_id": "WTTW-012",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "98c9372182f11d36f7cc3c0dda8497d3ddbb8a34c8da3efb7505228059938e0d"
+    },
+    {
+      "asset_id": "AST-0075",
+      "frame_id": "WTTW-013",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "f02dc8bea67e258ea50d0329d6749f2d6571778babe1c16935355132dc41c006"
+    },
+    {
+      "asset_id": "AST-0076",
+      "frame_id": "WTTW-014",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "e0d109eb244e69b43d6e6396d8f000650cfd6a699f2ee0ddb49c934b30806019"
+    },
+    {
+      "asset_id": "AST-0077",
+      "frame_id": "WTTW-015",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "5c9177dd8e495f14030e1c252754dcc445ebc5b835e43493f4730e4374825ff0"
+    },
+    {
+      "asset_id": "AST-0078",
+      "frame_id": "WTTW-016",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "a6f43cc02bfed6fb6a2e1bc5b5a66e45bb1b97959be7886baffef4f4bbe4b1f9"
+    },
+    {
+      "asset_id": "AST-0079",
+      "frame_id": "WTTW-017",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "4ee4534bcf48af0eed11dceb05c119427eaa51a36cc02cf0f9069fec3d39945d"
+    },
+    {
+      "asset_id": "AST-0080",
+      "frame_id": "WTTW-018",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "e8cdeeb9dbc95f30b603789b52b7e0ea7ba7d277b45796d337113c33bb75a582"
+    },
+    {
+      "asset_id": "AST-0081",
+      "frame_id": "WTTW-019",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "179e41bbf970cba0c29e39d10b7c1130880a0f4217aa4fc3adf54e4c12f0001f"
+    },
+    {
+      "asset_id": "AST-0082",
+      "frame_id": "WTTW-020",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "176f131905a5fc15f32c8948fc5321b0c8ea944004907e306c2a40afd4a9a044"
+    },
+    {
+      "asset_id": "AST-0083",
+      "frame_id": "WTTW-021",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "a273966343a66cb413feb8a7d7c342194ed18bf0014741200a14d73d24a26f5e"
+    },
+    {
+      "asset_id": "AST-0084",
+      "frame_id": "WTTW-022",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "887ab2d74a82c6d717a265cd65b5c3adcac2a225c85e200d17215285cccb5f5e"
+    },
+    {
+      "asset_id": "AST-0085",
+      "frame_id": "WTTW-023",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "1757282236fb6f31d432c3200543dab82a94146a9efb10b6e93271e32f3e67ef"
+    },
+    {
+      "asset_id": "AST-0086",
+      "frame_id": "WTTW-024",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "3980d4391301264113a75d547ab218da179f9dd0b8719d286cf7159409b61339"
+    },
+    {
+      "asset_id": "AST-0087",
+      "frame_id": "WTTW-025",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "28bac9b2842765dfafd01e09964ba975d32ceb6dd149402aa5d7d828b13b1c0e"
+    },
+    {
+      "asset_id": "AST-0088",
+      "frame_id": "WTTW-026",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "c53106dd27fc33c08a45723de9c6af039f8b0ca5a3536e6a8e4435ba0c12cb6e"
+    },
+    {
+      "asset_id": "AST-0089",
+      "frame_id": "WTTW-027",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "fb2c32867aada125defb169dd8115e1f93801fd8ec217849e13a721d42f66c69"
+    },
+    {
+      "asset_id": "AST-0090",
+      "frame_id": "WTTW-028",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "02436d6c5e7f6161a63546edb0429ea0e309a2024b1b1bc96a20c0c7e9edce8d"
+    },
+    {
+      "asset_id": "AST-0091",
+      "frame_id": "WTTW-029",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "e01006f75db1af959feec05f5c83995e65a426f6c54b070296c1dcb46f482317"
+    },
+    {
+      "asset_id": "AST-0092",
+      "frame_id": "WTTW-030",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "207be945146f8276295fa22af867112f292fcb0d6b958e6efd79322544f56e58"
+    },
+    {
+      "asset_id": "AST-0093",
+      "frame_id": "WTTW-031",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "e157c30c3d30d7217985ee2d62dcb191a78eec98de3949676e8c84a5cb1ecb0b"
+    },
+    {
+      "asset_id": "AST-0094",
+      "frame_id": "WTTW-032",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "3b5bcd8cb7a414c6f5baf32edbdc4e310e5a7be58dde4ca86a0a0dd5f7414b85"
+    },
+    {
+      "asset_id": "AST-0095",
+      "frame_id": "WTTW-033",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "2e6881fbd53395385b469675f1bfdeb6ce7ae2efedab34104e5f765a6346a0c8"
+    },
+    {
+      "asset_id": "AST-0096",
+      "frame_id": "WTTW-034",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "ebace59451e7a3b1f636547a23727a7749562cdf478841a2f1af8167a64c5c4e"
+    },
+    {
+      "asset_id": "AST-0097",
+      "frame_id": "WTTW-035",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "660f8d24d388bb01bb7eb2305d9972d145615a8907f2fd5c355b18c460fd0f23"
+    },
+    {
+      "asset_id": "AST-0098",
+      "frame_id": "WTTW-036",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "b14c92c5a1fe82be2cb0e2e563f9af976704753f3c39fe19cc136784fdb36341"
+    },
+    {
+      "asset_id": "AST-0099",
+      "frame_id": "WTTW-037",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "5e2f871ed88cad86d0652893f56d92d6b6eea4f7531ec3214768340f7a8717fe"
+    },
+    {
+      "asset_id": "AST-0100",
+      "frame_id": "WTTW-038",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "ee2a10ce938a7f2157ec8a16fc4987358fc357285af2694acc51b7a750cb57ac"
+    },
+    {
+      "asset_id": "AST-0101",
+      "frame_id": "WTTW-039",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "fd7cb09c2f3f155075eab0fe47d030a20012c4a81b5d954997e189314566572a"
+    },
+    {
+      "asset_id": "AST-0102",
+      "frame_id": "WTTW-040",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "21a30a2c6c68991bdec5adfc507fe5ac8b1a65bbb731f9face66235edb5c24c1"
+    },
+    {
+      "asset_id": "AST-0103",
+      "frame_id": "WTTW-041",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "1e4fe0db816ec6bb24e0efb1d58bf6b91ac5cddf47993815eaf9e8ed584a3eff"
+    },
+    {
+      "asset_id": "AST-0104",
+      "frame_id": "WTTW-042",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "df6b1ebefa2107d9a2f1922bd95272d0e415e9eaf893372883f0d470f489d572"
+    },
+    {
+      "asset_id": "AST-0105",
+      "frame_id": "WTTW-043",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "74fcdef1e807232a8f8ad463909ab99f62b87ee6a1f3c8c559701ca1fd742f65"
+    },
+    {
+      "asset_id": "AST-0106",
+      "frame_id": "WTTW-044",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "52f8a559fc895cac9cc026153bae059a4a0b3534c6c8de7184dff5ee40b318ff"
+    },
+    {
+      "asset_id": "AST-0107",
+      "frame_id": "WTTW-045",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "ef4dbf42e5a4cba15e7fa24b4013dc728c1aea056ace7dccb216518f50462013"
+    },
+    {
+      "asset_id": "AST-0108",
+      "frame_id": "WTTW-046",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115"
+    },
+    {
+      "asset_id": "AST-0109",
+      "frame_id": "WTTW-047",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "16fd8a106e80fb96e33f5c604894d4632f81b35f6a696f09fcf64c34a59a743d"
+    },
+    {
+      "asset_id": "AST-0110",
+      "frame_id": "WTTW-048",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "b7c4d8db023611e2d7bf513019acf07167d3c9ee029e0d49f2ff9945a31aac09"
+    },
+    {
+      "asset_id": "AST-0111",
+      "frame_id": "WTTW-049",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "7bd9468b49ed6cb8bb6d7ec722c587df81f25cfae9cfc12dfd0954c7c958326d"
+    },
+    {
+      "asset_id": "AST-0112",
+      "frame_id": "WTTW-050",
+      "inspection": "Actual individual native image inspected and substantive row compared",
+      "sha256": "21e8f3280267765950fde430340561a3ed6c5a90dd3c5ccbb385eadea1559299"
+    }
+  ],
+  "exposure_rationale": "{\"authored_target\": false, \"case_context\": \"Read saved dossier and existing FND-0001 before review; assignment disclosed selected-frame scope, restored-copy and audio limits. No blind review claim.\", \"independent_image_observations\": \"All78 native frames individually inspected and own observations frozen14:44:30UTC before either analyst packet text was read.\", \"wording_review\": \"Subsequently read fixed WGN28 and WTTW50 row observations, object candidates, interpretations, limits, text status, confidence/reasons and questions. Compared against own actual images. WTTW050 explicitly reopened after analyst wording to check moderate visible-face reading.\", \"continuation\": \"Same actual reviewer identity continued after resumed parent instruction; no additional independent instance is manufactured.\", \"blind_listening\": false, \"audio_listened\": false, \"entire_video_viewed\": false} Not blind: exact proposed coverage proposition, evidence and caveats read. Same actual separate reviewer as full78 image/row review; no new independent instance claimed.",
+  "findings": [
+    "The proposition states a property of the retained inventory: every one of28 WGN and50 restored WTTW selected registered PNGs has an individual visual observation record. All78 distinct row IDs, exact native-file links/hashes and row-level dispositions were checked. High confidence is justified for bounded coverage only. EvidenceRefs locate the two exact row ranges in AST0113 and identify source revisions4. Caveats explicitly prevent whole-video, historical-authenticity, physical-identification, speech and blind-listening claims. No correction required.",
+    "All78 selected native stills individually inspected and all fixed observation rows accepted with stated limits.",
+    "Branding overlay in acquired copy; insertion history unverified.",
+    "Near horizontal center.",
+    "Partial outer garment/shoulder, moderate; complete garment identification unavailable.",
+    "No source authentication, speech transcript, blind listening or product/material/person/location attribution established."
+  ],
+  "id": "RVW-0010",
+  "preferred_theory_exposure": "not_blind",
+  "review_type": "extraction",
+  "reviewed_at": "2026-12-25T17:44:40Z",
+  "reviewed_basis": [
+    {
+      "id": "AST-0033",
+      "revision": 1,
+      "sha256": "1374799f7bc1674e5ccc81c636aaea387221d9f7ba2f6a4273d9352aa1decfad"
+    },
+    {
+      "id": "AST-0034",
+      "revision": 1,
+      "sha256": "a64998a75138edb32ec08a6c0d53f7abb602972407b601ccb6418568eeea1692"
+    },
+    {
+      "id": "AST-0035",
+      "revision": 1,
+      "sha256": "6322e51e43f37bd9b165cf96ba88ffdd26daed92413fec30f770d9623a66686e"
+    },
+    {
+      "id": "AST-0036",
+      "revision": 1,
+      "sha256": "8f0c6bc898ed89f4e6d306bacfa388a37ddc391089e767720550ece1d48a23eb"
+    },
+    {
+      "id": "AST-0037",
+      "revision": 1,
+      "sha256": "312970e65ce2df98d77eed7a9c4528cf32bb77f7b61ed98e2e056f90ace8a77a"
+    },
+    {
+      "id": "AST-0038",
+      "revision": 1,
+      "sha256": "e575fd8f30b7a04dec958ec24d56dfa95b00647d438733ebd9283ad3503aac16"
+    },
+    {
+      "id": "AST-0039",
+      "revision": 1,
+      "sha256": "3bee0f3292d7ff83c87faaf1cfdf327ce07fd72a82da4cf65714e73434cd35b9"
+    },
+    {
+      "id": "AST-0040",
+      "revision": 1,
+      "sha256": "deb9f11e5946e4ddafcf149ab3b520cf7237202966bdc324cc9afded8ec30432"
+    },
+    {
+      "id": "AST-0041",
+      "revision": 1,
+      "sha256": "1a580a4d65f39c231b276b5f418389828f619771b71aeb312ca50ae8492e3f64"
+    },
+    {
+      "id": "AST-0042",
+      "revision": 1,
+      "sha256": "2701b927a2e7c7d605efd80e6fb65c41df09930bfde56b6b1e8bf3a799caf19c"
+    },
+    {
+      "id": "AST-0043",
+      "revision": 1,
+      "sha256": "d46dd663b94652d9907f4f3210059aee788e1cb51186d9bf496e46b518f21f63"
+    },
+    {
+      "id": "AST-0044",
+      "revision": 1,
+      "sha256": "019ff1604d1c8332377f01fa036c5861a31c508c108c17103dce3c20e677fc1b"
+    },
+    {
+      "id": "AST-0045",
+      "revision": 1,
+      "sha256": "67d6cf9ef4affec8e89f57ab684d39c984e93fa169d4b95a6380454f570a7d53"
+    },
+    {
+      "id": "AST-0046",
+      "revision": 1,
+      "sha256": "9c0e3c58dc30666b4f573ec7d2edec2f11052e03cd14660f0015fc174f3e3bf3"
+    },
+    {
+      "id": "AST-0047",
+      "revision": 1,
+      "sha256": "88695cc5bea0db41632e737e51239c01c483804077c7166615191916b3de1eae"
+    },
+    {
+      "id": "AST-0048",
+      "revision": 1,
+      "sha256": "e19f51d9d11b4a90a9e13e95b03a5a47ef7b7c8001a09feee2eb15dc7d2df803"
+    },
+    {
+      "id": "AST-0049",
+      "revision": 1,
+      "sha256": "04920bf95a308359b4155cf4fecfafa69efc35aec4157ee719e61d6ebb64de8b"
+    },
+    {
+      "id": "AST-0050",
+      "revision": 1,
+      "sha256": "6563bbb7c47b05c43e909f75c328d88a3b60de82a522229fcc637cc3a7428550"
+    },
+    {
+      "id": "AST-0051",
+      "revision": 1,
+      "sha256": "c9c76bd9cea1cf169995e9e215184a573883a36894c62abb4fefa6ad0d4477dd"
+    },
+    {
+      "id": "AST-0052",
+      "revision": 1,
+      "sha256": "ed26a977f59b6f2183b4203c2f3f9734248fe6224b618d06869edcf0cde904d3"
+    },
+    {
+      "id": "AST-0053",
+      "revision": 1,
+      "sha256": "4c646cd4471d4e6ccdce78c02f5f4b7b3e6200294e4fd5e628a3252c006803fa"
+    },
+    {
+      "id": "AST-0054",
+      "revision": 1,
+      "sha256": "152d53a4a066fc9ad0e6de0696f4be8a6a51fdf45650f09a751873898a53447c"
+    },
+    {
+      "id": "AST-0055",
+      "revision": 1,
+      "sha256": "f6bda3be26e45e3d935c8930e63839ada6cff530799c1afdc1b389243099054e"
+    },
+    {
+      "id": "AST-0056",
+      "revision": 1,
+      "sha256": "ca50c72e2bcf349321c191ae0fe8310ee3ae7e77ba1ace709f8725f804a7c8fd"
+    },
+    {
+      "id": "AST-0057",
+      "revision": 1,
+      "sha256": "164225da7bdc9855dc536d14c9d9812cc3ff30de240217b08f0de5e7f2e85f6d"
+    },
+    {
+      "id": "AST-0058",
+      "revision": 1,
+      "sha256": "e04b52b4319c81f2f21218f547ab41182a543c64336ddfd24ef8702aa172a5bf"
+    },
+    {
+      "id": "AST-0059",
+      "revision": 1,
+      "sha256": "4e8d7401e39cd848158fa0493b4e047baeecc05d9bef2af0558701b69f7fd6f4"
+    },
+    {
+      "id": "AST-0060",
+      "revision": 1,
+      "sha256": "9e78ef18b3cc7f25cfa7a60e45b925eb4d4ea6d9abd4a8b5ccb8dd55fc5a113c"
+    },
+    {
+      "id": "AST-0061",
+      "revision": 1,
+      "sha256": "a61241c6de3dd89b94d9dd4c6e48c9f6fb0c0cfaa5474024c7de83eb910efb82"
+    },
+    {
+      "id": "AST-0062",
+      "revision": 2,
+      "sha256": "30fec4e44fc6236b315e014b61cfd1dab29e2dafc30cc212880b334942cc99f4"
+    },
+    {
+      "id": "AST-0063",
+      "revision": 1,
+      "sha256": "c42630a884deaa1fe182fe24e7835dd77736909b968067f86141c53319fd08eb"
+    },
+    {
+      "id": "AST-0064",
+      "revision": 1,
+      "sha256": "2fef716f5bbf4c82ccfd19bb8d262ca90ae00fc3913bfc574cf53e40923914b2"
+    },
+    {
+      "id": "AST-0065",
+      "revision": 1,
+      "sha256": "e9060eb0e68209994ff7a642e315712d3ea81c4231b49d34ecf718a1999c98ad"
+    },
+    {
+      "id": "AST-0066",
+      "revision": 1,
+      "sha256": "74f42b4ea69e9a1cca1d72cf4070f2d2e7adb0046a97d7579fa2d7fca1e3764f"
+    },
+    {
+      "id": "AST-0067",
+      "revision": 1,
+      "sha256": "f3f2ee2022b9729f1b4f5d01d29ed0826a1e8bdf684996c8ab0c3a4d60ddfc69"
+    },
+    {
+      "id": "AST-0068",
+      "revision": 1,
+      "sha256": "dd3bcef1a69b4a4cb3938c99d3e8eac16a3c7bd8e11172d7034b6838a28bb419"
+    },
+    {
+      "id": "AST-0069",
+      "revision": 1,
+      "sha256": "ae0404d1642fcdab37e37eda89656fc2190cbb51cd07f46289fd0520e9100a13"
+    },
+    {
+      "id": "AST-0070",
+      "revision": 1,
+      "sha256": "84bec78a2fe44485b0aec18ff78e41b0542ef85214706d5964274f8a6a4e1a3b"
+    },
+    {
+      "id": "AST-0071",
+      "revision": 1,
+      "sha256": "020f634349cb2c981cd49910cc8c846ca8ff52bd709e5c9974c011394803396b"
+    },
+    {
+      "id": "AST-0072",
+      "revision": 1,
+      "sha256": "7fd30d2726d52e6f562a3f1900fb6b05fca536cd684a91d34fa6544616c6775a"
+    },
+    {
+      "id": "AST-0073",
+      "revision": 1,
+      "sha256": "f1042233fb6800735e107dd3597fac1f6b500c54cbc4587227ff7f18b2ff0d93"
+    },
+    {
+      "id": "AST-0074",
+      "revision": 1,
+      "sha256": "bfbe228c63c15363d7d6f7344f5232afdd8a1e89e402c14d9056736022163b8f"
+    },
+    {
+      "id": "AST-0075",
+      "revision": 1,
+      "sha256": "6e5f17e48ea036006b63411b68a668f5dee738b332da5b6792edbdafd94bbe0d"
+    },
+    {
+      "id": "AST-0076",
+      "revision": 1,
+      "sha256": "c2e6d6f7327f15cd021bb3d3bea1a095d63ba2b52688b1a3c6704e8ad6a93ba6"
+    },
+    {
+      "id": "AST-0077",
+      "revision": 1,
+      "sha256": "b474c9ee08fb104824523ef8a1c901b5c0c267c0f2ec8f7cc6b09848c7125359"
+    },
+    {
+      "id": "AST-0078",
+      "revision": 1,
+      "sha256": "20d4719bfa5b8135113739f07bb78a3aefcf6e00b852d8ee16ce1acf67841dc6"
+    },
+    {
+      "id": "AST-0079",
+      "revision": 1,
+      "sha256": "bbbb0274607dfb5614317b2fc700810a8cad5936ee95e6d11f1d9e90b26faacd"
+    },
+    {
+      "id": "AST-0080",
+      "revision": 1,
+      "sha256": "0817a650490d449216090d683ed3007b25c2323ee233c119535e5705fe9b4f8b"
+    },
+    {
+      "id": "AST-0081",
+      "revision": 1,
+      "sha256": "4fdd233c50441edb4d24c51526db3f9c6a1dd9dce8045c7fb78b4e5057a2a3d5"
+    },
+    {
+      "id": "AST-0082",
+      "revision": 1,
+      "sha256": "4bdc0be01f7eabf43f4dd331331f45bb06f5cde73155e798b6972667f79c02a9"
+    },
+    {
+      "id": "AST-0083",
+      "revision": 1,
+      "sha256": "ca549e0f74bde5aa3e0e8d2f1d456ac583fa2d8415edddaeff0ec7640b9fc4b3"
+    },
+    {
+      "id": "AST-0084",
+      "revision": 1,
+      "sha256": "b965e362190ec50b09cc608c315876f6cc227384204a592865b78dd35e02e4c6"
+    },
+    {
+      "id": "AST-0085",
+      "revision": 1,
+      "sha256": "ae7c8a47fb7a59ee1a5cc91aa1e6d00034b9b22e68628423b5e441ab2014b92a"
+    },
+    {
+      "id": "AST-0086",
+      "revision": 1,
+      "sha256": "0339367048f15170c339ece781869b09b4d30304447fd2f513717bb3c134e0e3"
+    },
+    {
+      "id": "AST-0087",
+      "revision": 1,
+      "sha256": "01ee1687c86cc78beb3ca51357a4b94a661435d40a2830e1ca1153c87826366e"
+    },
+    {
+      "id": "AST-0088",
+      "revision": 1,
+      "sha256": "5306f135927a2f6a5fcddc85af166ef39dff411d4ed4c4331c768ea4b67fed42"
+    },
+    {
+      "id": "AST-0089",
+      "revision": 1,
+      "sha256": "f3ad0c628c4ed7c2c5f3e6d0f069c07a00bf88acd748aeb0b031f6aacdf71351"
+    },
+    {
+      "id": "AST-0090",
+      "revision": 1,
+      "sha256": "570ac6a0382516ad07fa3afa70edc4bcba22d8323b2a6c121f889e1f07bd2c02"
+    },
+    {
+      "id": "AST-0091",
+      "revision": 1,
+      "sha256": "e90d72e8f2262abfeb8d61e6a72b289751b0092db7257aba25fb0c7086004afc"
+    },
+    {
+      "id": "AST-0092",
+      "revision": 1,
+      "sha256": "cb3982f434a89d3ba21819f588585566f971881fc5656b2f2e6d309e5e49680b"
+    },
+    {
+      "id": "AST-0093",
+      "revision": 1,
+      "sha256": "0e4b45101b0a263f3451d6122d30adc9c501bb2948f8439b3fff821ab1a712c1"
+    },
+    {
+      "id": "AST-0094",
+      "revision": 1,
+      "sha256": "82c467ee9ed3d0c11d996909e87f22398ba369387131c784172dc6681f17f8a0"
+    },
+    {
+      "id": "AST-0095",
+      "revision": 1,
+      "sha256": "46ccd7d42160f342ac9987981cc13cbd3e91c067d61eff8e2dffc96dfb125708"
+    },
+    {
+      "id": "AST-0096",
+      "revision": 1,
+      "sha256": "e07f476729a47a2488b2e2818786db944347f5ea616bd9818e35de98c995c3ea"
+    },
+    {
+      "id": "AST-0097",
+      "revision": 1,
+      "sha256": "3e63e5560e8334748e681f272fb04ed313077bc698c302628988428d44895693"
+    },
+    {
+      "id": "AST-0098",
+      "revision": 1,
+      "sha256": "3640633923c4cdc9f2eb0d5888dab30900947042e5fff68384cbcbc0bbb408d3"
+    },
+    {
+      "id": "AST-0099",
+      "revision": 1,
+      "sha256": "eb8004e256e33fa1633207c02d8e0fc973d559b8b28e4db4bc9c3e4c3dd3070c"
+    },
+    {
+      "id": "AST-0100",
+      "revision": 1,
+      "sha256": "2749419e3ef0be25cc6138594fd08af6aca47126e719e27b960243004758f0d0"
+    },
+    {
+      "id": "AST-0101",
+      "revision": 1,
+      "sha256": "6e54a79f0d03c7c48a129dc7824a5f05533928cb1dcdab8b78d24d31f5de9848"
+    },
+    {
+      "id": "AST-0102",
+      "revision": 1,
+      "sha256": "5b5fb88f3fa6221866fac0f84acfd21f908f960b36508fc4fe8d3eafca7fea5e"
+    },
+    {
+      "id": "AST-0103",
+      "revision": 1,
+      "sha256": "91b6334d3b90044becfa8241ab3a97de6f81eb69762e9bfa97c61c93df4f62be"
+    },
+    {
+      "id": "AST-0104",
+      "revision": 1,
+      "sha256": "98ebaa49ca3969c8f0cb7c80c92ce6d5bc5155254a763aabb88ab89c4b2bc027"
+    },
+    {
+      "id": "AST-0105",
+      "revision": 1,
+      "sha256": "86b17d7fec389b90e6ee7a2f15a26f0f688cf259d3e99bb81115dd2a6481be61"
+    },
+    {
+      "id": "AST-0106",
+      "revision": 1,
+      "sha256": "1f6df86913d859fcb9ac3ca6e7f28e1ecba63dc30a9efbd0a5dbb512a2860405"
+    },
+    {
+      "id": "AST-0107",
+      "revision": 1,
+      "sha256": "6feffecf4dc49555df1153ab95553ebd6b8e37a7b07ac70bb1ea06438e5c6868"
+    },
+    {
+      "id": "AST-0108",
+      "revision": 1,
+      "sha256": "608ce5efcc7abcfa8e09e685849ea736a6b8df20d76ba04112278326177a52e4"
+    },
+    {
+      "id": "AST-0109",
+      "revision": 1,
+      "sha256": "42a69275bcc7e0712828b11ff66ca583db86a48b64bf2110254986210d715a48"
+    },
+    {
+      "id": "AST-0110",
+      "revision": 1,
+      "sha256": "a52ce4bd2a7392547519575ee9ff86c535586bf75cacdd32d16006cbf1d51810"
+    },
+    {
+      "id": "AST-0111",
+      "revision": 1,
+      "sha256": "75c1e4c792f026e204eda21717c848bca00dea12ac7968c935c21a226ad02990"
+    },
+    {
+      "id": "AST-0112",
+      "revision": 1,
+      "sha256": "e5c9c9331c5a2a66686f06782067f055447aca9913fb17c318494996139d98ee"
+    },
+    {
+      "id": "AST-0113",
+      "revision": 1,
+      "sha256": "7a8b8350a03f7d26e7aff83c48965be9173ce25e7c1adcd3dcf34c1b08a86888"
+    },
+    {
+      "id": "CLM-0025",
+      "revision": 1,
+      "sha256": "9378489fa2c989a81d636cd51373ef84a7bd9e51ef07b27d9e9c98e848044b9a"
+    },
+    {
+      "id": "SRC-0014",
+      "revision": 4,
+      "sha256": "c172cf1c337ade331dcb58b6fa2beea83f4e164d23b57a19d541ee4830904bde"
+    },
+    {
+      "id": "SRC-0017",
+      "revision": 4,
+      "sha256": "04139c7436cdbbad8ed294a4dbab8401028f444aec401c9bd38c6347b13ea723"
+    }
+  ],
+  "reviewer_identity": "/root/visual_inventory_review",
+  "reviewer_instance": "/root/visual_inventory_review:visual-inventory:2026-12-25",
+  "reviewer_type": "Separate AI agent instance from Lead and both analyst authors; no specialist qualification",
+  "revision": 1,
+  "schema_version": 1,
+  "superseded_review_id": null,
+  "target": {
+    "id": "CLM-0025",
+    "kind": "record",
+    "revision": 1
+  },
+  "unknowns": {
+    "superseded_review_id": "Not yet established; do not infer."
+  },
+  "unresolved_specialist_questions": [
+    "Capture date, original reception/feed, tape generation, digitization/edit chain and independence remain unknown.",
+    "Restoration/upscaling inputs and methods remain unknown; native offered-stream dimensions do not prove original detail.",
+    "Selected PNGs cannot prove continuous movement, a strike/contact, duration or an exact historical transition.",
+    "Flyswatter/paddle-like wording in WTTW041/042 is a provisional shape resemblance; only a long shaft and flat end are observed. Exact object type/material/function remains unestablished.",
+    "No WTTW selected-frame text is legible; that is not an absence claim about all video frames, original scene text or unseen captions.",
+    "No audio transcript, disputed wording, blind listening, dated product-history/culture conclusion, manufacturer/store/material/person/location/motive claim is established.",
+    "No specialist required for these coarse selected-frame descriptions. A qualified historical broadcast engineer is needed for mechanism/architecture questions; an actual unprimed listener and protected audio are needed for disputed wording; dated primary product evidence is needed before product/history identification."
+  ]
+}

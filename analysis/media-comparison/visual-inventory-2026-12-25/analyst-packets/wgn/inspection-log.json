@@ -1,0 +1,202 @@
+{
+  "analyst_identity": "/root/wgn_still_analysis",
+  "timestamp_basis": "Actual tool invocation and display-return times from JavaScript UTC clock; image assessment followed each returned batch. These are execution times, not historical event times.",
+  "entries": [
+    {
+      "filename": "wgn-30.030s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:16.759Z",
+      "returned_at_utc": "2026-12-25T14:40:16.876Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-31.031s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:16.760Z",
+      "returned_at_utc": "2026-12-25T14:40:16.876Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-32.032s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:16.760Z",
+      "returned_at_utc": "2026-12-25T14:40:16.876Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-33.033s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:16.760Z",
+      "returned_at_utc": "2026-12-25T14:40:16.876Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-34.034s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:16.760Z",
+      "returned_at_utc": "2026-12-25T14:40:16.876Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-35.035s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:24.632Z",
+      "returned_at_utc": "2026-12-25T14:40:24.783Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-36.036s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:24.633Z",
+      "returned_at_utc": "2026-12-25T14:40:24.783Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-37.037s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:24.633Z",
+      "returned_at_utc": "2026-12-25T14:40:24.783Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-38.038s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:24.633Z",
+      "returned_at_utc": "2026-12-25T14:40:24.784Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-39.039s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:24.633Z",
+      "returned_at_utc": "2026-12-25T14:40:24.784Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-40.040s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:33.117Z",
+      "returned_at_utc": "2026-12-25T14:40:33.279Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-41.041s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:33.117Z",
+      "returned_at_utc": "2026-12-25T14:40:33.280Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-42.042s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:33.117Z",
+      "returned_at_utc": "2026-12-25T14:40:33.280Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-43.043s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:33.117Z",
+      "returned_at_utc": "2026-12-25T14:40:33.280Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-44.044s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:33.117Z",
+      "returned_at_utc": "2026-12-25T14:40:33.280Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-45.045s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:44.853Z",
+      "returned_at_utc": "2026-12-25T14:40:45.014Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-46.046s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:44.853Z",
+      "returned_at_utc": "2026-12-25T14:40:45.014Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-47.047s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:44.853Z",
+      "returned_at_utc": "2026-12-25T14:40:45.014Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-48.048s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:44.853Z",
+      "returned_at_utc": "2026-12-25T14:40:45.015Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-49.049s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:44.853Z",
+      "returned_at_utc": "2026-12-25T14:40:45.015Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-50.050s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:53.482Z",
+      "returned_at_utc": "2026-12-25T14:40:53.633Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-51.051s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:53.483Z",
+      "returned_at_utc": "2026-12-25T14:40:53.633Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-52.052s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:53.483Z",
+      "returned_at_utc": "2026-12-25T14:40:53.633Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-53.053s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:53.483Z",
+      "returned_at_utc": "2026-12-25T14:40:53.633Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-54.054s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:53.483Z",
+      "returned_at_utc": "2026-12-25T14:40:53.634Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-55.055s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:59.673Z",
+      "returned_at_utc": "2026-12-25T14:40:59.760Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-56.056s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:59.673Z",
+      "returned_at_utc": "2026-12-25T14:40:59.760Z",
+      "status": "success"
+    },
+    {
+      "filename": "wgn-56.990s.png",
+      "tool": "view_image",
+      "opened_at_utc": "2026-12-25T14:40:59.673Z",
+      "returned_at_utc": "2026-12-25T14:40:59.760Z",
+      "status": "success"
+    }
+  ]
+}

@@ -1,0 +1,1322 @@
+{
+  "notes": [
+    {
+      "n": 1,
+      "scene": "program context",
+      "obs": [
+        "Close side view of an unmasked person's head and upper torso on the right, face directed downward and toward image left.",
+        "Light cream-colored garment has a tall folded collar with pronounced parallel ribs; dark background occupies most of the left and top.",
+        "A narrow horizontal distorted strip runs along the lower edge."
+      ],
+      "keys": [
+        "turtleneck"
+      ],
+      "interpretation": "Program-context image, distinct from the masked figure and banded background in later selected stills; program title is not identified from this image.",
+      "limits": [
+        "Dim background features cannot be classified.",
+        "No readable scene text."
+      ]
+    },
+    {
+      "n": 2,
+      "scene": "program context",
+      "obs": [
+        "Back and shoulders of a person in a light garment fill the lower-left and center; the ribbed collar is visible while the head is mostly out of view.",
+        "Background is dark; a soft-edged brown rectangular patch is at image left and small bright irregular patches at image right.",
+        "A narrow horizontal distorted strip crosses the bottom."
+      ],
+      "keys": [
+        "turtleneck"
+      ],
+      "interpretation": "Program-context framing; the still does not establish an action or location.",
+      "limits": [
+        "Background patches remain unidentified.",
+        "Face is not visible."
+      ]
+    },
+    {
+      "n": 3,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Predominantly grayscale upper-body view of a pale exaggerated face/head form near center, dark paired lens shapes across the eyes, raised swept-back ridges and an open molded-looking mouth.",
+        "A lapelled outer garment, pale collar and dark narrow strip below the chin are visible.",
+        "Alternating light and dark parallel bands run diagonally across the background; irregular bright patches appear among upper bands.",
+        "Dense waviness affects dark face/garment areas; lower edge has horizontal distortion."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "The face form resembles a character mask; the image alone does not establish mask material, maker or wearer.",
+      "limits": [
+        "Grayscale/overexposure and upstream restoration limit surface detail.",
+        "Dark left face area may include shadow and image distortion."
+      ]
+    },
+    {
+      "n": 4,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Front-facing pale peach/orange head form with swept raised ridges, deep angular cheeks and dark paired lenses; mouth opening has light tooth-like shapes.",
+        "Brown/orange lapelled outer garment over a light collar with a narrow dark neck strip.",
+        "Light/dark parallel background bands slope downward toward image right; bright irregular patches interrupt upper bands.",
+        "Dark irregular region covers much of the figure's image-left chest and cheek; bottom edge is horizontally displaced."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Broad mask, eyewear and jacket/tie candidate labels are supported by shape; exact construction and color fidelity remain unknown.",
+      "limits": [
+        "The dark region is not separately identifiable as a hand or object.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 5,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form is tilted toward image left; dark lenses, exaggerated angular nose/cheeks, raised swept ridges and mouth opening remain visible.",
+        "Brown/orange shoulder and lapel occupy lower right; pale collar and part of the dark neck strip appear below the chin.",
+        "Parallel light/dark background bands rise toward image right; bright rippled patches appear near the upper-right.",
+        "Wavy texture and bottom-edge distortion affect the image."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Tilted mask-and-eyewear appearance; no separate handheld object is securely resolved.",
+      "limits": [
+        "Fine textures and apparent seams may be introduced or changed by processing.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 6,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Upper-body figure is in lower-right/center, head angled toward image right; high bright forehead/ridges and dark paired lenses are prominent.",
+        "Brown/orange lapelled shoulders surround a light central collar; mouth and lower face are heavily darkened and distorted.",
+        "Background consists of almost horizontal light/dark parallel bands with a bright irregular patch above the head.",
+        "Waviness and a displaced lower strip obscure garment edges."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Mask and jacket candidates remain clear at broad scale; the dark lower-face area cannot be assigned a separate object.",
+      "limits": [
+        "Neck strip/tie not securely resolved in this frame.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 7,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Figure is bent far toward lower-left; only the side of the pale head form, an ear-shaped relief, dark lens edge, neck and brown/orange shoulder are visible.",
+        "Top of the head has swept ridged shapes; most of face is cropped below/left.",
+        "Light/dark parallel bands fill the rest of the frame at a shallow diagonal; bright irregular patches lie among upper-right bands.",
+        "Lower edge is horizontally distorted."
+      ],
+      "keys": [
+        "mask_profile",
+        "eyewear_partial",
+        "jacket_partial",
+        "bands"
+      ],
+      "interpretation": "Side/profile portion of the head covering; no inference about the underlying person or activity follows from the bent pose.",
+      "limits": [
+        "Most face and hands are out of view.",
+        "Collar/tie cannot be described securely."
+      ]
+    },
+    {
+      "n": 8,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Pale side of head form with ear-like relief and a small dark lens edge is cropped at lower-left.",
+        "Brown/orange shoulder/outer garment extends across the bottom-left and lower center; torso and hands lie beyond the crop.",
+        "Almost all remaining image is light/dark parallel bands rising toward image right; several bright irregular patches break the upper-right pattern.",
+        "Lower boundary contains a narrow displaced strip."
+      ],
+      "keys": [
+        "mask_profile",
+        "eyewear_partial",
+        "jacket_partial",
+        "bands"
+      ],
+      "interpretation": "Cropped side/profile portion of the same type of masked presentation; a static still cannot establish a continuous movement.",
+      "limits": [
+        "Face front and neck strip are not visible.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 9,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Only a pale cropped head/neck portion at the extreme lower-left and a brown/orange shoulder along the bottom are visible.",
+        "Most of the image is alternating light/dark parallel bands at a steep diagonal rising toward image right.",
+        "Irregular bright patches interrupt the upper-right bands; waviness and a displaced strip affect the lower edge."
+      ],
+      "keys": [
+        "head_partial",
+        "jacket_partial",
+        "bands"
+      ],
+      "interpretation": "Heavily cropped figure; background can be described as banded but its construction is undetermined.",
+      "limits": [
+        "Eyewear, mouth and hands are outside the visible crop.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 10,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Pale ridged side/top of the head form is cropped across lower-left; a brown/orange shoulder extends across the bottom center.",
+        "The exposed head portion has a dark angular inset; full eye and mouth geometry is outside the crop.",
+        "Parallel light/dark bands are nearly horizontal, with broad bright patches at upper center-right.",
+        "Strong zigzag/wavy texture affects the dark bands and garment."
+      ],
+      "keys": [
+        "head_partial",
+        "jacket_partial",
+        "bands"
+      ],
+      "interpretation": "Cropped head-covering and garment appearance; no secure separate prop.",
+      "limits": [
+        "The angular dark inset cannot independently identify an eyewear component.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 11,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Pale exaggerated head form and dark paired lenses face toward camera in the lower-right/center.",
+        "Brown/orange lapelled shoulders, a light collar and dark central neck strip are visible below the head.",
+        "A dark irregular foreground region reaches in front of the image-left cheek/chest; its boundary is poorly resolved.",
+        "Light/dark parallel bands cross behind at a shallow diagonal, with bright rippled patches above."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Mask/eyewear/garment labels remain supported; the dark foreground shape is unclassified.",
+      "limits": [
+        "No confident hand, glove or handheld-object identification for the dark shape.",
+        "Wavy detail is not material evidence."
+      ]
+    },
+    {
+      "n": 12,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Bright head form is angled downward in the lower-right/center; swept ridges and paired dark lens regions remain visible.",
+        "Brown/orange image-right lapel borders a pale collar.",
+        "A large dark irregular shape obscures much of the lower-left head/chest area, with a small light oval patch near its center.",
+        "Almost horizontal light/dark bands and bright upper-center patches fill the background."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Mask and outer garment broad labels; the dark foreground shape/light patch remain unresolved rather than named.",
+      "limits": [
+        "Lower face, neck strip and any grasped object are obscured.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 13,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Near-frontal pale head form with dark paired lenses, raised ridges and exaggerated mouth/cheek geometry.",
+        "A pale hand is raised vertically at image left beside the head, with several extended separated digits; dark sleeve and a pale cuff area are visible at the wrist.",
+        "Brown/orange outer garment and pale central collar are visible, with a dark neck strip beneath the head.",
+        "Parallel diagonal light/dark background bands and bright irregular upper-right patches; bottom strip is displaced."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "raised_hand",
+        "bands"
+      ],
+      "interpretation": "Raised open hand is clear; the pose alone does not establish a particular gesture's meaning.",
+      "limits": [
+        "Exact digit posture and wrist surface details are affected by blur/waviness.",
+        "No object can be identified between the digits."
+      ]
+    },
+    {
+      "n": 14,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form tilted toward image left, with high pale ridged forehead, dark paired lenses, long angular nose and open mouth.",
+        "Brown/orange lapel and light collar at lower right; dark foreground region obscures image-left lower face/chest.",
+        "Light/dark bands slope steeply down toward image right behind the head.",
+        "Lower boundary is horizontally displaced."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Tilted mask/eyewear presentation; dark foreground shape remains unidentified.",
+      "limits": [
+        "Neck strip/tie and any separate hand are not securely resolved.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 15,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Large close, heavily darkened and blurred head/face-shaped region fills the center; bright yellow/orange swept-ridge area is cropped at top-right.",
+        "Brown/orange shoulder and lapel occupy lower right; an irregular pale strip is visible beside the dark central region.",
+        "Light/dark diagonal bands remain visible around the left and right margins.",
+        "Heavy waviness obscures facial and foreground boundaries."
+      ],
+      "keys": [
+        "head_obscured",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Close masked-head candidate remains plausible from broad outline; this frame does not reliably resolve eyewear or a distinct handheld object.",
+      "limits": [
+        "Darkness, close crop and smear prevent finer object naming.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 16,
+      "scene": "intrusion imagery",
+      "obs": [
+        "A small pale cropped head/neck portion appears at lower-left, next to a brown/orange shoulder along the bottom.",
+        "The rest of the frame is filled with nearly horizontal, gently diagonal light/dark bands.",
+        "Broad bright irregular patches interrupt the upper-center/right bands; small wavy texture appears throughout.",
+        "The lower edge is displaced."
+      ],
+      "keys": [
+        "head_partial",
+        "jacket_partial",
+        "bands"
+      ],
+      "interpretation": "Very cropped figure; visible background pattern alone cannot establish construction or location.",
+      "limits": [
+        "No complete face, eyewear, hand or prop is visible.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 17,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Near-frontal pale head form is high at image right with dark paired lenses and exaggerated nose/mouth.",
+        "Both pale hands are low in front of the chest near the bottom; several digits overlap or curl, with dark shapes between/behind them.",
+        "Brown/orange lapelled outer garment, pale collar and dark central neck strip are visible.",
+        "Background bands rise toward image right; bright irregular patches and top-edge distortion are present."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "hands_low",
+        "bands"
+      ],
+      "interpretation": "Two hands are apparent, but their overlapping shapes do not securely identify a held object or a particular gesture.",
+      "limits": [
+        "Hands and any intervening item are partly cut by the lower edge.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 18,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Close upper-body head form faces slightly toward image left; swept ridges, dark paired lenses and open mouth shape are prominent.",
+        "Brown/orange image-right lapel and pale collar are visible; a dark foreground/shadow region merges with the image-left face/chest.",
+        "Light/dark background bands rise toward image right, with irregular bright patches near top-right.",
+        "Waviness and bottom-edge displacement affect the image."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Mask and eyewear remain clear; the dark merged region cannot be identified separately.",
+      "limits": [
+        "No secure hand or prop outline within the dark region.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 19,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form occupies lower-right, angled downward; pale ridged forehead and two dark lens-like regions are visible.",
+        "Brown/orange shoulder/lapel appears at image right; a long pale oblique strip lies beside the image-left lens and descends toward the bottom.",
+        "Dark lower-face/chest regions and zigzag texture obscure boundaries.",
+        "Almost horizontal light/dark bands and bright upper-center patches form the background."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Bow-like head angle is visible; the pale oblique strip is unclassified and could include a hand/garment edge or distorted image boundary.",
+      "limits": [
+        "The pale strip is not promoted to an identified prop.",
+        "Blur and waviness limit lower-face detail; no readable text."
+      ]
+    },
+    {
+      "n": 20,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form tilted toward image left, with ridged swept top, dark paired lenses and a wide mouth opening with light tooth-like forms.",
+        "Brown/orange image-right lapel, light collar and dark central neck strip are visible.",
+        "Large dark region obscures the image-left lower face/chest without a resolved separate outline.",
+        "Parallel diagonal background bands rise toward image right; lower edge is displaced."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Broad mask/eyewear/jacket/tie resemblance; no secure independent object within the dark region.",
+      "limits": [
+        "Apparent fine texture is processing-dependent.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 21,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form is tilted toward image left near center, with pale high forehead/ridges, dark paired lenses, angular cheeks and open mouth.",
+        "Brown/orange right shoulder/lapel and pale collar frame a dark neck strip.",
+        "A broad dark merged region extends across the image-left lower face/chest.",
+        "Background bands are nearly horizontal with irregular bright patches above the head."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Mask/eyewear/outer garment and neck strip are supported at broad scale; dark region remains unclassified.",
+      "limits": [
+        "No hand or separate prop can be resolved confidently.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 22,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Pale head form tilted markedly toward image left, showing raised swept ridges, paired dark lenses and angular open mouth.",
+        "Brown/orange lapelled shoulder is at image right; pale collar and dark neck strip extend into lower center.",
+        "Large dark area crosses image-left face/chest; a small pale patch appears low at center.",
+        "Light/dark background bands are steep diagonals rising toward image right; bright irregular patches are near top-right."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Tilted mask-and-eyewear presentation; the low pale patch does not securely identify a hand or object.",
+      "limits": [
+        "Strong waviness affects dark and pale boundaries.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 23,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Near-frontal head form is offset toward image right; pale swept top, dark paired lenses and exaggerated mouth/cheek shapes.",
+        "Brown/orange shoulders/lapels, pale central collar and narrow dark neck strip.",
+        "A dense dark irregular area crosses the image-left chest/cheek.",
+        "Background has shallow diagonal parallel light/dark bands with bright rippled patches above/right."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Mask/eyewear/garment forms are broad descriptive candidates; the dark patch is unresolved.",
+      "limits": [
+        "No reliable separate hand/prop outline.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 24,
+      "scene": "intrusion imagery, severely distorted",
+      "obs": [
+        "A central yellow/orange head-like area and lower dark paired lens-like patches are broken into repeated, horizontally displaced bands.",
+        "Light/dark background pattern is segmented into repeated zigzag and near-vertical pieces across the entire frame.",
+        "Brown/orange garment-like region is fragmented at lower-right; a pale lower-center patch is also displaced.",
+        "Large horizontal break lines cross the face and torso."
+      ],
+      "keys": [
+        "distorted_head",
+        "jacket_fragment",
+        "distorted_bands"
+      ],
+      "interpretation": "Broad mask/outer garment presentation is suggested, but severe image breakup prevents finer object classification.",
+      "limits": [
+        "No reliable hand, prop, mouth detail, seam or material reading.",
+        "Image breakup cannot by itself be assigned to the original transmission rather than copying/processing.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 25,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Near-frontal pale head form, slightly angled toward image left; swept raised top, paired dark lenses and angular nose/cheek/mouth shapes.",
+        "Brown/orange image-right lapel and pale collar with dark narrow neck strip.",
+        "Dark irregular region extends across image-left face/chest; wavy pattern is dense in dark portions.",
+        "Almost horizontal light/dark bands fill the background; bright patches and a narrow noisy band appear near the top."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Broad mask/eyewear/garment appearance; texture cannot establish material or a separate foreground object.",
+      "limits": [
+        "No secure separate hand or prop.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 26,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Near-frontal head form with flat bright swept top, dark paired lenses, pointed nose and angular open mouth.",
+        "Brown/orange lapel at image right and pale central collar with dark neck strip.",
+        "Steep diagonal light/dark bands fill background, with visibly bent/wavy upper edge and bright irregular top-right patches.",
+        "Dark region merges across image-left lower face and chest."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Broad mask/eyewear/garment labels; no separate item resolved in merged dark region.",
+      "limits": [
+        "Top-edge deformation and waviness limit fine geometry.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 27,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Pale head form centered right with swept ridges, paired dark lenses, angular nose/cheek relief and open mouth.",
+        "Brown/orange right lapel and pale central collar; central neck area is dark and partly obscured.",
+        "A large dark foreground/shadow patch covers much of image-left chest and lower face.",
+        "Background parallel light/dark bands slope gently down toward image right, with bright upper-right patches and top-edge noise."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Mask/eyewear/jacket candidates remain visible; central dark shape does not securely identify a tie or hand.",
+      "limits": [
+        "No secure separate prop or fine surface identification.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 28,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Only the curved bright yellow/orange ridged top/back of the head form appears at bottom center; face and eyewear lie below the crop.",
+        "A narrow brown/orange garment portion touches the bottom-right edge.",
+        "Almost the entire frame consists of diagonal parallel light/dark bands rising toward image right, with bent upper edge and irregular bright upper-right patches."
+      ],
+      "keys": [
+        "head_top",
+        "jacket_partial",
+        "bands"
+      ],
+      "interpretation": "Top of head-covering candidate; static crop does not establish an action or scene change.",
+      "limits": [
+        "Hands, face and any prop are unavailable in this frame.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 29,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form leans back and toward image left, making the chin/neck region more exposed; dark paired lenses and angular mouth remain visible.",
+        "Brown/orange lapelled outer garment opens around a broad pale shirt/collar area; a long dark neck strip extends down the center.",
+        "Background light/dark bands are nearly horizontal, with bright irregular patches above/right.",
+        "Wavy deformation and a noisy strip appear at the top."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "The central strip has a particularly clear necktie-like silhouette; no brand, material or participant inference follows.",
+      "limits": [
+        "Pale face highlights are partly washed out.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 30,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form is angled down and toward image left; swept top ridges, paired dark lenses, ear-shaped side relief and angular mouth are visible.",
+        "Brown/orange lapel at lower right borders a pale collar; image-left lower face/chest merge into darkness.",
+        "Light/dark parallel bands rise diagonally toward image right with bright top-right patches and a bent upper edge.",
+        "Dense waviness affects face and garment."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Mask/eyewear/jacket broad labels; no secure separate object in the dark region.",
+      "limits": [
+        "Neck strip is not completely resolved.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 31,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Near-frontal head form at image right/center with swept raised top, dark paired lenses and an open mouth-like gap.",
+        "Brown/orange shoulder/lapel at right, pale central collar and short visible dark neck strip.",
+        "A dark foreground/shadow region covers image-left chest and cheek.",
+        "Background bands are almost horizontal; strong zigzag texture crosses the right lapel and dark background bands."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Apparent zigzag lapel texture is only image appearance, not evidence of a fabric weave.",
+      "limits": [
+        "Dark region remains unclassified.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 32,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Near-frontal head form is slightly tilted toward image left, with broad swept top, dark paired lenses, long angular nose and open mouth.",
+        "Brown/orange right shoulder/lapel and pale collar; short dark neck strip below the chin.",
+        "Dark region obscures image-left lower face/chest.",
+        "Steep diagonal background bands rise to image right, with irregular bright upper-right patches and a bent top edge."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Broad mask/eyewear/garment labels; fine forehead/lapel waviness is not recovered texture.",
+      "limits": [
+        "No confidently separate hand or prop.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 33,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form is angled downward toward image left, retaining pale ridged top, dark paired lenses and side ear-shaped relief.",
+        "Brown/orange right shoulder/lapel and a pale triangular collar patch at lower center-right.",
+        "Dense dark area covers the image-left lower face/chest.",
+        "Shallow diagonal light/dark bands and bright irregular patches lie behind; upper edge has noisy displacement."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Downward-angled mask/eyewear/outer garment; neck strip and dark foreground region are unresolved.",
+      "limits": [
+        "No secure separate prop or material detail.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 34,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form tilts toward image left; large pale swept top, dark paired lenses and angular open mouth/cheeks.",
+        "Brown/orange right lapel, pale collar and short dark neck strip below chin.",
+        "Large dark area merges with the image-left cheek/chest.",
+        "Steep parallel background bands rise toward image right; rippled bright patches and bent upper edge remain visible."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "bands"
+      ],
+      "interpretation": "Mask/eyewear/jacket/tie appearance only; no secure handheld object.",
+      "limits": [
+        "Fine surface and seam readings remain processing-limited.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 35,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form turned toward image left, with bright ridged top, dark lens/bridge shapes and angular side/profile face relief.",
+        "Brown/orange shoulder/lapel at lower right and pale triangular collar patch.",
+        "Dark foreground/shadow region covers much of image-left face/chest.",
+        "Nearly horizontal light/dark background bands have bright irregular upper-center patches; colored noisy marks appear along top."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Profile-angled mask and eyewear appearance; colored marks at top are image artefacts of undetermined stage.",
+      "limits": [
+        "No secure tie or separate object outline.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 36,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Head form is low and slightly bowed, showing large pale swept top and paired dark lenses; lower face is partly obscured.",
+        "Brown/orange right shoulder/lapel surrounds a small pale collar area.",
+        "Large dark region extends across image-left lower face/chest.",
+        "Steep diagonal background bands rise toward image right with bright irregular upper-right patches and bent upper boundary."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Broad mask/eyewear/jacket labels; dark region does not securely identify a hand or prop.",
+      "limits": [
+        "Mouth/neck area obscured by darkness and waviness.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 37,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Bowed head form at lower-right with bright swept top and dark paired lens regions.",
+        "Brown/orange shoulders frame dark lower-face/chest area.",
+        "Pale curved hand/digit-like regions are visible low in front of the mouth/chest; overlapping dark shapes obscure their exact arrangement.",
+        "Shallow diagonal background bands, bright upper-right patches and noisy colored top strip; strong waviness throughout."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "hands_near",
+        "bands"
+      ],
+      "interpretation": "Hands near lower face/chest are a moderate-confidence candidate; no secure held-object label.",
+      "limits": [
+        "Overlapping fingers and dark regions prevent exact grasp/prop reading.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 38,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Bowed near-frontal head form at image right with pale swept top, dark paired lenses and pointed nose.",
+        "Pale overlapping hand/digit-like shapes lie in front of the lower face.",
+        "A dark rounded/irregular form with pale curved edge is at lower-left/center, partly cut by bottom edge; its connection to the hands is obscured.",
+        "Brown/orange right shoulder/lapel; diagonal light/dark background bands rise toward image right."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "hands_near",
+        "ambiguous_foreground",
+        "bands"
+      ],
+      "interpretation": "Possible handled item or overlapping hand/garment form remains unclassified; cannot identify a can, glove or other product from this frame.",
+      "limits": [
+        "No label or inscription is legible on the ambiguous shape.",
+        "Exact grasp and action unassessed."
+      ]
+    },
+    {
+      "n": 39,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Near-frontal head form at image right with bright swept top, dark paired lenses and angular open mouth.",
+        "A pale hand is raised at image left beside the temple, several digits curled; a second partly cropped pale hand/digit region is at the far-right edge.",
+        "Dark sleeves and brown/orange jacket shoulders/lapels; pale collar and dark neck strip low center.",
+        "Shallow diagonal light/dark background bands and bright upper-right patches; noisy top strip."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "tie",
+        "raised_hands",
+        "bands"
+      ],
+      "interpretation": "Raised hands are apparent; no gesture meaning or specific held object is established.",
+      "limits": [
+        "Right hand is cropped; exact digit postures affected by waviness.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 40,
+      "scene": "intrusion imagery",
+      "obs": [
+        "Near-frontal head form at image right with high pale swept top, paired dark lenses and open mouth containing light and reddish shapes.",
+        "Brown/orange jacket shoulders/lapels and broad pale collar frame a dark central neck region.",
+        "Light/dark diagonal bands rise toward image right behind figure, with bright irregular patches near top-right.",
+        "Dark region merges with the image-left cheek/chest; bottom strip is displaced."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "bands"
+      ],
+      "interpretation": "Broad mask/eyewear/jacket label; colored mouth shapes do not establish speech or the underlying mouth.",
+      "limits": [
+        "Central neck strip is partly obscured.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 41,
+      "scene": "intrusion imagery, wider/cropped composition",
+      "obs": [
+        "Close pale ridged head form with dark paired lenses is at image left, partly cut by left edge; brown/orange garment below.",
+        "A pale raised hand with separated digits is beside the top-right of that head form.",
+        "A second partly cropped figure is visible at image right in a dark/light patterned garment, with a pale forearm/hand low at right.",
+        "From the right-hand area, a long narrow irregular/wavy shaft extends up-left to a small flat oval-looking end near image center; horizontal light/dark bands fill the background."
+      ],
+      "keys": [
+        "mask",
+        "eyewear",
+        "jacket",
+        "raised_hand",
+        "second_figure",
+        "pattern_garment",
+        "tool_oval",
+        "bands"
+      ],
+      "interpretation": "Long-handled flat oval item resembles a flyswatter/paddle-like tool; label is provisional, with construction/material unassessed.",
+      "limits": [
+        "Second figure's head and much of torso are cropped.",
+        "Static still does not establish a strike, contact, intent or movement.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 42,
+      "scene": "intrusion imagery, cropped composition",
+      "obs": [
+        "Large brown/orange back/shoulder garment portion fills image left; head is out of view.",
+        "Second figure's patterned torso is partly cropped along right edge; pale hands/forearm are low at right.",
+        "A long narrow shaft runs diagonally up-left from the right-hand area to a flattened oval/paddle-shaped end near center-left.",
+        "Horizontal light/dark background bands have bright upper-left patches and waviness; lower edge is displaced."
+      ],
+      "keys": [
+        "jacket_partial",
+        "second_figure",
+        "pattern_garment",
+        "tool_oval",
+        "bands"
+      ],
+      "interpretation": "Flat oval item on shaft is a flyswatter/paddle-like candidate; no maker, material or exact mechanism identified.",
+      "limits": [
+        "The left garment crop alone does not establish a complete jacket.",
+        "Exact grip is partly obscured.",
+        "No motion/contact inference and no readable text."
+      ]
+    },
+    {
+      "n": 43,
+      "scene": "intrusion imagery, non-graphic nudity",
+      "obs": [
+        "Bent torso at image left has brown/orange upper garment; a non-graphic exposed rounded buttock/hip region lies below it, above a light band and dark lower garment edge.",
+        "Second partly cropped figure remains at image right in dark/light patterned clothing.",
+        "A pale forearm/hand extends leftward from image right across lower-right/center; the end of a narrow handled object is heavily blurred/indistinct.",
+        "Horizontal light/dark bands and image waviness fill the background."
+      ],
+      "keys": [
+        "outer_garment_partial",
+        "exposed_hip",
+        "second_figure",
+        "pattern_garment",
+        "extended_arm",
+        "bands"
+      ],
+      "interpretation": "The exposed area and extended arm are spatially visible; the still cannot establish contact, a strike or a continuous action.",
+      "limits": [
+        "No gender, identity, motive or sexual interpretation assigned.",
+        "Handled object's exact outline is not resolved in this frame.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 44,
+      "scene": "intrusion imagery, non-graphic nudity",
+      "obs": [
+        "A pale/yellow ridged face/head form is low at image left, tilted sideways and partly cropped; dark face region and angular nose/mouth-like relief are visible.",
+        "Brown/orange-clothed bent torso curves behind it, next to a partly exposed pale rounded buttock/hip area and lower light/dark garment boundaries.",
+        "Second figure's dark/light patterned garment is cropped at far right; hands/tool are not securely resolved.",
+        "Horizontal light/dark background bands and dense waviness."
+      ],
+      "keys": [
+        "mask_low",
+        "outer_garment_partial",
+        "exposed_hip_partial",
+        "second_figure",
+        "pattern_garment",
+        "bands"
+      ],
+      "interpretation": "The low head-form's relation to the torso is unresolved; do not infer that it is being worn, held, removed or attached from this still.",
+      "limits": [
+        "Non-graphic exposed-body description only; no gender/identity/motive.",
+        "No secure eyewear, hand or tool component reading.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 45,
+      "scene": "intrusion imagery, partial non-graphic nudity",
+      "obs": [
+        "Brown/orange bent torso garment dominates image left; only a small pale exposed hip/buttock portion is visible at the bottom below its hem.",
+        "Second figure's patterned garment is partly cropped at image right.",
+        "Pale forearm/hand extends into lower-right, with a dark/blurred narrow shape projecting toward center; no complete flat end is resolved.",
+        "Almost horizontal light/dark bands fill the background, with dense wavy distortion."
+      ],
+      "keys": [
+        "outer_garment_partial",
+        "exposed_hip_partial",
+        "second_figure",
+        "pattern_garment",
+        "extended_arm",
+        "bands"
+      ],
+      "interpretation": "Arm and blurred projecting shape are visible; exact object outline and any contact remain unassessed.",
+      "limits": [
+        "No gender, identity, motive or action inference.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 46,
+      "scene": "intrusion imagery, partial non-graphic nudity",
+      "obs": [
+        "Brown/orange bent torso garment at image left with a narrow pale exposed hip/buttock portion along bottom.",
+        "Second partly cropped figure occupies right edge in dark/light patterned garment; a pale hand/forearm extends diagonally down-left.",
+        "A pale/gray elongated blur projects from the right-hand area across lower center toward the left garment edge; the head/shaft boundary is indistinct.",
+        "Horizontal background bands show pronounced wavy and displaced patches."
+      ],
+      "keys": [
+        "outer_garment_partial",
+        "exposed_hip_partial",
+        "second_figure",
+        "pattern_garment",
+        "extended_arm",
+        "blurred_tool",
+        "bands"
+      ],
+      "interpretation": "Blurred handled-item candidate is consistent with a long-handled flat item, but this frame alone cannot establish object type, impact or contact.",
+      "limits": [
+        "No gender, identity, motive or inferred continuous movement.",
+        "Image smear prevents exact tool geometry.",
+        "No readable text."
+      ]
+    },
+    {
+      "n": 47,
+      "scene": "near-black image",
+      "obs": [
+        "Frame is almost entirely black/dark greenish.",
+        "Very faint vertical edge near image left and a tiny pale horizontal mark close to the bottom-right of center.",
+        "No recognizable figure, backdrop or scene object can be resolved."
+      ],
+      "keys": [],
+      "interpretation": "Near-black decoded frame; cause is undetermined and is not a measurement of a historical outage.",
+      "limits": [
+        "No visible scene detail or legible text.",
+        "Darkness cannot authenticate a broadcast transition or exclude unsampled content."
+      ]
+    },
+    {
+      "n": 48,
+      "scene": "near-black image",
+      "obs": [
+        "Frame is almost entirely black/dark greenish.",
+        "Faint vertical edge near image left and a tiny pale mark along the bottom near center.",
+        "No recognizable figure, backdrop or scene object can be resolved."
+      ],
+      "keys": [],
+      "interpretation": "Near-black decoded frame; cause remains undetermined.",
+      "limits": [
+        "No legible text or reliable scene detail.",
+        "No inference about historical outage, duration or unsampled intervals."
+      ]
+    },
+    {
+      "n": 49,
+      "scene": "program-context candidate, heavily distorted",
+      "obs": [
+        "Dark scene is overlaid by dense light zigzag/wavy marks across almost the entire frame.",
+        "Bright roughly rectangular patch at upper-right/center; rounded dark form with two small highlights lies near far-right edge.",
+        "Vertical irregular branch-like forms are faintly apparent at left/center; a small pale face-like patch is near lower-left/center.",
+        "The earlier parallel-banded background and frontal masked presentation are not recognizable in this selected image."
+      ],
+      "keys": [
+        "panel_distorted",
+        "rounded_prop"
+      ],
+      "interpretation": "Program-context candidate based on broad scene/panel correspondence with WTTW-050; this image alone leaves most objects indeterminate.",
+      "limits": [
+        "Severe waviness precludes secure person, device or structure classification.",
+        "No legible text.",
+        "Does not establish exact restoration boundary or continuity."
+      ]
+    },
+    {
+      "n": 50,
+      "scene": "program context",
+      "obs": [
+        "Dim scene contains a tall rectangular structure at center-right: large pale upper panel with curved top edge and irregular light protrusion at its upper-left; dark lower section has multiple horizontal slat/ridge-like lines.",
+        "An unmasked face is low at image left/center tilted upward; dark-clothed body-like region behind/left of the structure is largely obscured.",
+        "Several irregular upright branch-like forms rise along the left/center background.",
+        "A rounded dark form with two small bright highlights is near image right; no readable inscription is visible."
+      ],
+      "keys": [
+        "panel_structure",
+        "unmasked_face",
+        "branch_forms",
+        "rounded_prop"
+      ],
+      "interpretation": "Program-context image; central structure could be a chair-back/set structure or equipment-like prop, but function/material/program identity remain unassessed.",
+      "limits": [
+        "Low light and cropping prevent reliable functional or location identification.",
+        "No person identification or speech reading.",
+        "No legible text."
+      ]
+    }
+  ],
+  "object_definitions": {
+    "turtleneck": [
+      "Light garment with high folded ribbed collar.",
+      "turtleneck/polo-neck garment",
+      "high",
+      "High collar and parallel ribs are visible.",
+      "Fiber, brand and original color unknown."
+    ],
+    "mask": [
+      "Pale exaggerated face/head form with swept ridges and angular facial relief.",
+      "character-style mask/head covering",
+      "high",
+      "Exaggerated facial relief and hair-like ridges support this broad label.",
+      "Material, maker, wearer and fidelity unknown."
+    ],
+    "mask_profile": [
+      "Pale head-side with ear-shaped relief and swept ridges.",
+      "profile of mask/head covering",
+      "moderate",
+      "Side relief visible while front is cropped.",
+      "No underlying-person or material inference."
+    ],
+    "eyewear": [
+      "Two dark lens-shaped areas joined across the nose.",
+      "dark sunglasses-style eyewear",
+      "high",
+      "Paired lenses, bridge and frame-like edges visible.",
+      "Separate glasses versus combined mask component unknown; no maker/material inferred."
+    ],
+    "eyewear_partial": [
+      "Cropped dark lens/frame-like edge beside head-side.",
+      "partial eyewear component",
+      "moderate",
+      "Partial edge next to ear-shaped relief.",
+      "Full geometry outside crop."
+    ],
+    "jacket": [
+      "Upper-body outer garment with shoulder and folded/lapelled front edge.",
+      "lapelled jacket",
+      "high",
+      "Shoulder and lapel geometry visible.",
+      "Fabric, maker, store, date and original color unknown."
+    ],
+    "jacket_partial": [
+      "Curved shoulder/upper-body garment fragment along edge.",
+      "partial outer garment/shoulder",
+      "moderate",
+      "Only a shoulder-like cropped portion visible.",
+      "Complete garment identification unavailable."
+    ],
+    "tie": [
+      "Narrow dark strip below pale collar.",
+      "necktie",
+      "moderate",
+      "Position and elongated strip resemble a tie.",
+      "Occlusion/crop prevents complete outline."
+    ],
+    "bands": [
+      "Alternating light/dark parallel background bands.",
+      "banded backdrop",
+      "high",
+      "Repeated high-contrast bands visible.",
+      "Construction, material, mounting and location unknown; deformation may reflect processing."
+    ],
+    "head_partial": [
+      "Small pale head/neck-like fragment at edge.",
+      "cropped head-covering or neck portion",
+      "low",
+      "Only a small fragment is available.",
+      "No face, eyewear or construction identification from fragment."
+    ],
+    "head_obscured": [
+      "Dark head/face-like region with bright ridged upper portion.",
+      "obscured masked head",
+      "moderate",
+      "Broad outline and ridged top remain apparent.",
+      "Darkness/smear prevents finer labels."
+    ],
+    "head_top": [
+      "Curved bright ridged top portion at lower edge.",
+      "top/back of head covering",
+      "moderate",
+      "Ridged curve visible while face is cropped.",
+      "No underlying-person or material inference."
+    ],
+    "raised_hand": [
+      "Pale palm/hand with separated extended digits beside head.",
+      "raised open hand",
+      "high",
+      "Palm, wrist and several digits visibly separated.",
+      "Exact digit posture and gesture meaning unassessed."
+    ],
+    "hands_low": [
+      "Two pale hand-like regions with curled/overlapping digits low at chest.",
+      "hands",
+      "moderate",
+      "Digits/palm contours visible but overlap and crop.",
+      "Held item and specific gesture unresolved."
+    ],
+    "distorted_head": [
+      "Bright head-like area and dark paired patches split into displaced horizontal segments.",
+      "severely distorted mask/head and eyewear presentation",
+      "low",
+      "Only broad correspondence survives image breakup.",
+      "No finer component/prop reading reliable."
+    ],
+    "jacket_fragment": [
+      "Brown/orange fragmented lower-right torso-like patch.",
+      "outer garment fragment",
+      "low",
+      "Position compatible with outer garment; severe breakup.",
+      "Edges and fine features unreliable."
+    ],
+    "distorted_bands": [
+      "Repeated light/dark pattern broken into zigzag/vertical-looking segments.",
+      "distorted banded backdrop",
+      "moderate",
+      "Repeated high-contrast structure recognizable.",
+      "Cannot locate breakup in transmission/capture/processing chain."
+    ],
+    "hands_near": [
+      "Pale curved/overlapping digit-like regions near lower face/chest.",
+      "hands near face/chest",
+      "moderate",
+      "Some digit/palm-like contours visible amid overlapping dark areas.",
+      "Exact grasp and any held object unresolved."
+    ],
+    "raised_hands": [
+      "Raised pale hand/digit regions on both sides of head, one partly cropped.",
+      "raised hands",
+      "moderate",
+      "Distinct digit-like contours on image left and partly at right edge.",
+      "Exact digit posture/gesture meaning and any held object unassessed."
+    ],
+    "ambiguous_foreground": [
+      "Dark rounded/irregular lower foreground form with pale curved edge.",
+      "unclassified foreground form",
+      "unassessed",
+      "Outline is present but component boundaries are ambiguous.",
+      "Could include hand, garment or item; no product label or material established."
+    ],
+    "second_figure": [
+      "Partly cropped additional human figure at image right, with torso/forearm portions.",
+      "second visible figure",
+      "high",
+      "Separate torso/arm geometry at right is distinct from the left figure.",
+      "No gender, identity, role, motive or location inferred."
+    ],
+    "pattern_garment": [
+      "Dark/light patterned garment on right figure.",
+      "patterned upper-body garment",
+      "high",
+      "Alternating broad light/dark areas on torso/sleeve.",
+      "Fabric, cut, manufacturer and original color unknown."
+    ],
+    "tool_oval": [
+      "Long narrow shaft from right-hand area to a flat oval/paddle-like end.",
+      "flyswatter/paddle-like handled item",
+      "moderate",
+      "Flattened end attached to slender shaft supports resemblance.",
+      "Exact type, maker, material and action unestablished; waviness may be image distortion."
+    ],
+    "outer_garment_partial": [
+      "Brown/orange upper garment portion on bent torso.",
+      "partial outer garment",
+      "moderate",
+      "Garment hem and torso outline visible.",
+      "Complete garment/style/material unavailable from crop."
+    ],
+    "exposed_hip": [
+      "Non-graphic exposed rounded buttock/hip area below upper garment.",
+      "exposed buttock/hip",
+      "high",
+      "Rounded body contour and garment boundaries are clear.",
+      "Minimum clinical description only; no gender/identity/motive inferred."
+    ],
+    "exposed_hip_partial": [
+      "Small partly cropped exposed pale rounded body area below garment.",
+      "partial exposed buttock/hip",
+      "moderate",
+      "Limited body area between garment boundaries is visible.",
+      "Minimum clinical description; exact contour cropped; no gender/identity/motive."
+    ],
+    "extended_arm": [
+      "Pale forearm/hand extending from image right.",
+      "extended forearm/hand",
+      "high",
+      "Forearm and hand-like contour distinct from patterned garment.",
+      "No action, contact or intent inferred from still."
+    ],
+    "mask_low": [
+      "Pale ridged head/face-like form low at image left, with dark face area and angular relief.",
+      "low tilted mask/head covering",
+      "moderate",
+      "Ridged top and exaggerated angular face form resemble mask.",
+      "Relation to body/wearing/holding and construction unresolved."
+    ],
+    "blurred_tool": [
+      "Pale/gray elongated blur projecting from right-hand area.",
+      "blurred handled-item candidate",
+      "low",
+      "Elongated shape aligns with hand area but outline is smeared.",
+      "Object type, geometry and contact unassessed."
+    ],
+    "panel_distorted": [
+      "Bright roughly rectangular patch behind dense waviness.",
+      "rectangular scene panel candidate",
+      "low",
+      "Broad rectangular outline survives distortion.",
+      "Function/material unresolved; details unreliable."
+    ],
+    "panel_structure": [
+      "Tall rectangular form with pale upper panel and dark horizontally ridged/slatted lower section.",
+      "scene/set structure; possible chair-back or equipment-like prop",
+      "unassessed",
+      "Geometry is visible but function has competing plausible labels.",
+      "No device, manufacturer, material or location identification."
+    ],
+    "unmasked_face": [
+      "Dim unmasked face low at image left/center, angled upward.",
+      "visible face",
+      "moderate",
+      "Facial outline/features visible in low light.",
+      "Identity, age, gender, expression and speech unassessed."
+    ],
+    "branch_forms": [
+      "Irregular narrow upright/branch-like dark forms in background.",
+      "branch-like set/scene forms",
+      "moderate",
+      "Uneven upright branching contours visible.",
+      "Actual plants versus set props/material unknown."
+    ],
+    "rounded_prop": [
+      "Rounded dark far-right form with small bright highlights.",
+      "unclassified rounded scene form",
+      "unassessed",
+      "Broad round contour and highlights visible.",
+      "No device/material/function identification."
+    ]
+  },
+  "review_corrections": [
+    {
+      "received_at": "2026-12-25T14:46:46.172Z",
+      "review_channel": "Lead message relaying separate reviewer first25 check",
+      "frames": [
+        "WTTW-007",
+        "WTTW-008"
+      ],
+      "prior": "candidate lapelled jacket; high; shoulder and lapel geometry visible",
+      "corrected": "candidate partial outer garment/shoulder; moderate; only a cropped shoulder-like portion visible; complete garment identification unavailable",
+      "status": "applied to final notes; partial draft preserved"
+    }
+  ]
+}

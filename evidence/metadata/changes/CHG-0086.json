@@ -1,0 +1,361 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-26T16:45:30.340327+00:00",
+  "id": "CHG-0086",
+  "intended_final_file_manifest": {
+    "analysis/cycles/CYC-0003.json": {
+      "byte_count": 5031,
+      "sha256": "582cdaad51a0d6e0ed1053b2cf89e00cfaa4199d14586e9f919663a64911a55f"
+    },
+    "analysis/cycles/CYC-0004.json": {
+      "byte_count": 5016,
+      "sha256": "d337a301c622b83069b61afbfcc1015783907c45d7dcc4212d0885ff01b2e71e"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "cycles",
+      "previous": {
+        "actor": "/root",
+        "alternatives": [
+          "Same five substantive records plus administrative or blank page",
+          "Substantive added or omitted records, changed wording/redactions or other document differences",
+          "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+        ],
+        "analysis_started_at": null,
+        "created_at": "2026-12-26T16:44:41.978498+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0013"
+          }
+        ],
+        "evidence_needs": [
+          "Agency-hosted PDF and acquisition headers",
+          "AST-0011 five-page lab package and AST-0012 five-page release letter",
+          "Existing source/release context"
+        ],
+        "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+        "finding_ids": [],
+        "frozen_at": "2026-12-26T16:44:45.156489+00:00",
+        "frozen_plan_sha256": "68ffad941eae8b22b5f8b3cf11c7680535789b7485ccb9ade4d3fb6ba72c613e",
+        "hidden_assumptions": [
+          "Equal content is not equal scan bytes or a full custody chain"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0003",
+        "input_assets": [
+          {
+            "id": "AST-0114",
+            "revision": 1
+          },
+          {
+            "id": "AST-0011",
+            "revision": 1
+          },
+          {
+            "id": "AST-0012",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior indexed excerpts and existing dossier exposed; no blind novelty claim",
+          "Official host does not establish complete case file",
+          "Do not infer missing records destroyed or that Q1 matches online videos"
+        ],
+        "method": {},
+        "necessary_conditions": [
+          "Exact downloaded and retained originals unchanged and protected",
+          "Complete visual page inspection rather than OCR-only comparison"
+        ],
+        "plan": {
+          "alternatives": [
+            "Same five substantive records plus administrative or blank page",
+            "Substantive added or omitted records, changed wording/redactions or other document differences",
+            "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0013"
+            }
+          ],
+          "evidence_needs": [
+            "Agency-hosted PDF and acquisition headers",
+            "AST-0011 five-page lab package and AST-0012 five-page release letter",
+            "Existing source/release context"
+          ],
+          "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+          "necessary_conditions": [
+            "Exact downloaded and retained originals unchanged and protected",
+            "Complete visual page inspection rather than OCR-only comparison"
+          ],
+          "predictions": [
+            "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+            "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+            "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+          ],
+          "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+          "timebox": "One session; stop with named access/legibility limits if unresolved"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+          "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+          "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+        ],
+        "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+        "reopening_condition": "Additional or clearer records",
+        "result": null,
+        "reversal_evidence": [
+          "An unmatched substantive page or legible discrepancy"
+        ],
+        "revision": 2,
+        "schema_version": 1,
+        "search_ids": [
+          "SRCH-0085"
+        ],
+        "source_dependence": "Potential copies of same released documents, not independent historical corroboration",
+        "state": "planned",
+        "stopping_condition": "Every page crosswalked or specifically unresolved",
+        "strongest_alternative": "Any extra page may be administrative; any apparent text difference may be scanning",
+        "timebox": "One session; stop with named access/legibility limits if unresolved",
+        "unknowns": {
+          "analysis_started_at": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      },
+      "proposed": {
+        "actor": "/root",
+        "alternatives": [
+          "Same five substantive records plus administrative or blank page",
+          "Substantive added or omitted records, changed wording/redactions or other document differences",
+          "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+        ],
+        "analysis_started_at": null,
+        "created_at": "2026-12-26T16:44:41.978498+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0013"
+          }
+        ],
+        "evidence_needs": [
+          "Agency-hosted PDF and acquisition headers",
+          "AST-0011 five-page lab package and AST-0012 five-page release letter",
+          "Existing source/release context"
+        ],
+        "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+        "finding_ids": [],
+        "frozen_at": "2026-12-26T16:44:45.156489+00:00",
+        "frozen_plan_sha256": "68ffad941eae8b22b5f8b3cf11c7680535789b7485ccb9ade4d3fb6ba72c613e",
+        "hidden_assumptions": [
+          "Equal content is not equal scan bytes or a full custody chain"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0003",
+        "input_assets": [
+          {
+            "id": "AST-0114",
+            "revision": 1
+          },
+          {
+            "id": "AST-0011",
+            "revision": 1
+          },
+          {
+            "id": "AST-0012",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior indexed excerpts and existing dossier exposed; no blind novelty claim",
+          "Official host does not establish complete case file",
+          "Do not infer missing records destroyed or that Q1 matches online videos",
+          "CYC-0003 was frozen before retrieval but preflight blocked because its dependency mistakenly named its own unfinished output task. No PDF content was inspected. This replacement plan retains alternatives after acquisition, before any content test; retrieval remains logged under CYC-0003.",
+          "Preflight blocked before inspection: TASK-0013 is outcome work, not a prerequisite. Replaced by CYC-0004 with existing completed records inventory dependency."
+        ],
+        "method": {},
+        "necessary_conditions": [
+          "Exact downloaded and retained originals unchanged and protected",
+          "Complete visual page inspection rather than OCR-only comparison"
+        ],
+        "plan": {
+          "alternatives": [
+            "Same five substantive records plus administrative or blank page",
+            "Substantive added or omitted records, changed wording/redactions or other document differences",
+            "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0013"
+            }
+          ],
+          "evidence_needs": [
+            "Agency-hosted PDF and acquisition headers",
+            "AST-0011 five-page lab package and AST-0012 five-page release letter",
+            "Existing source/release context"
+          ],
+          "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+          "necessary_conditions": [
+            "Exact downloaded and retained originals unchanged and protected",
+            "Complete visual page inspection rather than OCR-only comparison"
+          ],
+          "predictions": [
+            "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+            "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+            "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+          ],
+          "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+          "timebox": "One session; stop with named access/legibility limits if unresolved"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+          "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+          "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+        ],
+        "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+        "reopening_condition": "Additional or clearer records",
+        "result": "No test performed; dependency-planning correction only",
+        "retired": true,
+        "reversal_evidence": [
+          "An unmatched substantive page or legible discrepancy"
+        ],
+        "revision": 3,
+        "schema_version": 1,
+        "search_ids": [
+          "SRCH-0085"
+        ],
+        "source_dependence": "Potential copies of same released documents, not independent historical corroboration",
+        "state": "planned",
+        "stopping_condition": "Every page crosswalked or specifically unresolved",
+        "strongest_alternative": "Any extra page may be administrative; any apparent text difference may be scanning",
+        "timebox": "One session; stop with named access/legibility limits if unresolved",
+        "unknowns": {
+          "analysis_started_at": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "cycles",
+      "previous": null,
+      "proposed": {
+        "actor": "research_assistant",
+        "alternatives": [
+          "Same five substantive records plus administrative or blank page",
+          "Substantive added or omitted records, changed wording/redactions or other document differences",
+          "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+        ],
+        "analysis_started_at": null,
+        "created_at": "2026-12-26T16:45:29.125663+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0009",
+            "note": "Existing records inventory is available; TASK-0013 tracks the outcome and is not a prerequisite"
+          }
+        ],
+        "evidence_needs": [
+          "Agency-hosted PDF and acquisition headers",
+          "AST-0011 five-page lab package and AST-0012 five-page release letter",
+          "Existing source/release context"
+        ],
+        "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+        "finding_ids": [],
+        "frozen_at": "2026-12-26T16:45:29.678162+00:00",
+        "frozen_plan_sha256": "cbd9615d5d5723614a5e639de302816eb89c5802ee0247531281bc49b385bca8",
+        "hidden_assumptions": [
+          "Equal content is not equal scan bytes or a full custody chain"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0004",
+        "input_assets": [
+          {
+            "id": "AST-0114",
+            "revision": 1
+          },
+          {
+            "id": "AST-0011",
+            "revision": 1
+          },
+          {
+            "id": "AST-0012",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior indexed excerpts and existing dossier exposed; no blind novelty claim",
+          "Official host does not establish complete case file",
+          "Do not infer missing records destroyed or that Q1 matches online videos",
+          "CYC-0003 was frozen before retrieval but preflight blocked because its dependency mistakenly named its own unfinished output task. No PDF content was inspected. This replacement plan retains alternatives after acquisition, before any content test; retrieval remains logged under CYC-0003."
+        ],
+        "method": {},
+        "necessary_conditions": [
+          "Exact downloaded and retained originals unchanged and protected",
+          "Complete visual page inspection rather than OCR-only comparison"
+        ],
+        "plan": {
+          "alternatives": [
+            "Same five substantive records plus administrative or blank page",
+            "Substantive added or omitted records, changed wording/redactions or other document differences",
+            "Apparent differences caused by scanning, ordering, cropping or legibility; historical relationship unresolved"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0009",
+              "note": "Existing records inventory is available; TASK-0013 tracks the outcome and is not a prerequisite"
+            }
+          ],
+          "evidence_needs": [
+            "Agency-hosted PDF and acquisition headers",
+            "AST-0011 five-page lab package and AST-0012 five-page release letter",
+            "Existing source/release context"
+          ],
+          "expected_output": "Reviewed page crosswalk, differences/gaps report and retained processing manifest",
+          "necessary_conditions": [
+            "Exact downloaded and retained originals unchanged and protected",
+            "Complete visual page inspection rather than OCR-only comparison"
+          ],
+          "predictions": [
+            "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+            "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+            "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+          ],
+          "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+          "timebox": "One session; stop with named access/legibility limits if unresolved"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "Same-content alternative predicts one-to-one matching record pages and administrative explanation for unmatched pages",
+          "Substantive difference predicts legible unmatched content or changed visible wording/redaction coverage",
+          "Scan alternative predicts matching identifiers and text despite pixel/layout differences"
+        ],
+        "question": "Does the agency-hosted release add, omit or alter records compared with retained third-party copies?",
+        "reopening_condition": "Additional or clearer records",
+        "result": null,
+        "reversal_evidence": [
+          "An unmatched substantive page or legible discrepancy"
+        ],
+        "revision": 1,
+        "schema_version": 1,
+        "search_ids": [],
+        "source_dependence": "Potential copies of same released documents, not independent historical corroboration",
+        "state": "planned",
+        "stopping_condition": "Every page crosswalked or specifically unresolved",
+        "strongest_alternative": "Any extra page may be administrative; any apparent text difference may be scanning",
+        "timebox": "One session; stop with named access/legibility limits if unresolved",
+        "unknowns": {
+          "analysis_started_at": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      }
+    }
+  ],
+  "reason": "Retain blocked prospective plan; correct self-dependent prerequisite through a fresh cycle without changing frozen history",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Analyst and Coordinator"
+  short_description: "Analyze evidence and coordinate research for Lead"
+  default_prompt: "Use $research-analyst to prepare a cited research packet and dependency plan for the Lead Investigator."

@@ -1,0 +1,244 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-26T19:10:47.909525+00:00",
+  "id": "CHG-0093",
+  "intended_final_file_manifest": {
+    "analysis/cycles/CYC-0005.json": {
+      "byte_count": 6189,
+      "sha256": "1067a41e2bdb1825014a56fe40ef14f41c86f3c72d21de9ad0e265ef0ff341bd"
+    },
+    "evidence/metadata/sessions/SES-0009.json": {
+      "byte_count": 2268,
+      "sha256": "4db366dfb8d84bf7aae7de67eb74024578c075b493f0b1deffe54f724f0d74c7"
+    },
+    "registers/tasks.csv": {
+      "byte_count": 20223,
+      "sha256": "867b0fac83b545cac1c53f2ce43a3162b0cc703ae09dc831aeed404dbf99ab9e"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "sessions",
+      "previous": null,
+      "proposed": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": null,
+        "completed_task_outputs": [],
+        "created_at": "2026-12-26T19:10:43.820831+00:00",
+        "current_milestone": "Whole-scene object/feature catalog and prioritized public lead research",
+        "current_question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+        "deferred_branches": [
+          "Audio and identity/RF inference remain outside this task"
+        ],
+        "disagreements": [],
+        "final_handoff": null,
+        "findings": [],
+        "gaps": [
+          "Prior sampling may miss short props",
+          "WTTW restoration/capture unknown"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0009",
+        "intended_completion_at": null,
+        "intended_state": "active",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected AST33/34/113",
+              "Frozen plan"
+            ],
+            "output": "Consolidate object/feature catalog and full-interval sampling with denser event checks",
+            "owner": "AI Lead with analysts"
+          },
+          {
+            "dependencies": [
+              "Stable visual features",
+              "Exact public source locators"
+            ],
+            "output": "Rank leads and research at least two high-value non-identical object/scene branches",
+            "owner": "AI Lead and analyst"
+          },
+          {
+            "dependencies": [
+              "Fixed report/catalog revisions",
+              "Actual inspected images and source scope"
+            ],
+            "output": "Challenge feature/source matching and preserve final reviewed catalog and handoff",
+            "owner": "Separate Reviewing Investigator and Lead"
+          }
+        ],
+        "reopening_condition": "New suitable copy, missed frame/object or dated source contradicts catalog",
+        "reserved_receipt_id": null,
+        "revision": 1,
+        "schema_version": 1,
+        "started_at": "2026-12-26T19:10:43.820812+00:00",
+        "stopping_condition": "Four owner steps performed with exact coverage/limits, separate review and protected handoff",
+        "unknowns": {
+          "closure_snapshot_id": "Not yet established; do not infer.",
+          "final_handoff": "Not yet established; do not infer.",
+          "intended_completion_at": "Not yet established; do not infer.",
+          "reserved_receipt_id": "Not yet established; do not infer."
+        },
+        "waits": []
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "tasks",
+      "previous": null,
+      "proposed": {
+        "completion_condition": "All78 rows crosswalked; complete chosen interval sampled with explicit remaining temporal gaps and dense event checks; every catalog item has source/frame/features/uncertainty/questions; ranking and at least two lead research branches documented; separate review and protection",
+        "dependencies_json": [
+          {
+            "id": "TASK-0012"
+          }
+        ],
+        "effort_timebox": "One sustained session; reassess if source access or restored artifacts prevent a test; timebox public search per branch",
+        "expected_output": "Machine-readable object/feature catalog, frame/coverage manifests, scene timeline, ranked lead queue and public-source research report",
+        "external_wait": "None for protected local inputs and public discovery; no paid/contact assumptions",
+        "id": "TASK-0014",
+        "legacy_aliases_json": [],
+        "method": "Consolidate all78 prior rows into object/scene categories; sample WGN30–57 and complete WTTW file across interval including context, inspect denser contiguous event windows, separate scene from artifacts/program; rank features before search; research strongest leads with exact period/source/fit limits; review and preserve",
+        "next_action": "Run protected-input preflight, then interval coverage and object consolidation",
+        "output_refs_json": [],
+        "owner": "AI Lead, Research Analysts and separate Reviewing Investigator",
+        "priority": "P1",
+        "question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+        "reopening_condition": "Additional suitable visual evidence or specific contrary source",
+        "result": "Four-step owner-authorized work begun; not yet performed",
+        "retired": false,
+        "revision": 1,
+        "status": "active",
+        "unknowns_json": {}
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "cycles",
+      "previous": null,
+      "proposed": {
+        "actor": "/root",
+        "alternatives": [
+          "Stable scene features support descriptive object categories and verifiable period comparisons",
+          "Apparent object identities/details arise from processing, occlusion, sparse sampling or surrounding program content",
+          "Objects are visible but generic or lack obtainable distinguishing source evidence, so no product/location attribution is supportable"
+        ],
+        "analysis_started_at": null,
+        "created_at": "2026-12-26T19:10:43.820867+00:00",
+        "dependencies": [
+          {
+            "id": "TASK-0012"
+          }
+        ],
+        "evidence_needs": [
+          "Protected AST33 WGN silent selected stream30–57seconds and AST34 WTTW complete silent stream",
+          "AST113 prior78-row extraction and its linked native PNGs",
+          "New interval survey/dense frames with exact source PTS and extraction logs",
+          "Dated public product/catalog/technical sources for ranked leads"
+        ],
+        "expected_output": "Machine-readable object/feature catalog, frame/coverage manifests, scene timeline, ranked lead queue and public-source research report",
+        "finding_ids": [],
+        "frozen_at": "2026-12-26T19:10:46.800357+00:00",
+        "frozen_plan_sha256": "1c0b14342a23583e75211f4a491c0b88fa7d3e9e72453b6f2b8356aaf1940297",
+        "hidden_assumptions": [
+          "Similar costume/backdrop does not establish same physical item or location",
+          "Distinctive-looking item need not be rare or attributable to a participant"
+        ],
+        "hypothesis_changes": [],
+        "id": "CYC-0005",
+        "input_assets": [
+          {
+            "id": "AST-0033",
+            "revision": 1
+          },
+          {
+            "id": "AST-0034",
+            "revision": 1
+          },
+          {
+            "id": "AST-0113",
+            "revision": 1
+          }
+        ],
+        "input_claims": [],
+        "limitations": [
+          "Prior78-frame inventory and public mask leads are already known, not blind",
+          "Sampling complete intervals is not inspection of every encoded frame; residual gaps must be quantified",
+          "WTTW restored/upscaled; no recovered detail claims",
+          "No audio, facial/speaker identification, outreach, spending or public publication"
+        ],
+        "method": {},
+        "necessary_conditions": [
+          "All inputs retain hashes/lineage and confirmed originals before analysis",
+          "Observe prior/dense frames before assigning product labels",
+          "Freeze feature ranking before targeted public searches; document known prior leads/exposure"
+        ],
+        "plan": {
+          "alternatives": [
+            "Stable scene features support descriptive object categories and verifiable period comparisons",
+            "Apparent object identities/details arise from processing, occlusion, sparse sampling or surrounding program content",
+            "Objects are visible but generic or lack obtainable distinguishing source evidence, so no product/location attribution is supportable"
+          ],
+          "dependencies": [
+            {
+              "id": "TASK-0012"
+            }
+          ],
+          "evidence_needs": [
+            "Protected AST33 WGN silent selected stream30–57seconds and AST34 WTTW complete silent stream",
+            "AST113 prior78-row extraction and its linked native PNGs",
+            "New interval survey/dense frames with exact source PTS and extraction logs",
+            "Dated public product/catalog/technical sources for ranked leads"
+          ],
+          "expected_output": "Machine-readable object/feature catalog, frame/coverage manifests, scene timeline, ranked lead queue and public-source research report",
+          "necessary_conditions": [
+            "All inputs retain hashes/lineage and confirmed originals before analysis",
+            "Observe prior/dense frames before assigning product labels",
+            "Freeze feature ranking before targeted public searches; document known prior leads/exposure"
+          ],
+          "predictions": [
+            "True visible object candidates recur or retain coherent shape/handling in neighboring frames",
+            "Processing-only details deform with image-wide artifacts or fail neighboring-frame checks",
+            "Program context is separable through scene boundaries and should not be added as intrusion evidence",
+            "Useful product matches require multiple stable diagnostic features plus dated source evidence; generic resemblance alone remains unresolved"
+          ],
+          "question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+          "timebox": "One sustained session; reassess if source access or restored artifacts prevent a test; timebox public search per branch"
+        },
+        "planned_by": "/root",
+        "predictions": [
+          "True visible object candidates recur or retain coherent shape/handling in neighboring frames",
+          "Processing-only details deform with image-wide artifacts or fail neighboring-frame checks",
+          "Program context is separable through scene boundaries and should not be added as intrusion evidence",
+          "Useful product matches require multiple stable diagnostic features plus dated source evidence; generic resemblance alone remains unresolved"
+        ],
+        "question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+        "reopening_condition": "Clearer/dense copy, missed object, diagnostic marking or dated primary source",
+        "result": null,
+        "reversal_evidence": [
+          "Neighboring frames or less-processed copy contradict shape",
+          "Dated packaging lacks necessary feature",
+          "Source postdates incident or is derivative speculation"
+        ],
+        "revision": 1,
+        "schema_version": 1,
+        "search_ids": [],
+        "source_dependence": "Existing two hosted copies are not independent historical capture authentication; public repeated labels not independent corroboration",
+        "state": "planned",
+        "stopping_condition": "Each scene item accounted, uncertainty retained, ranked branches researched/reviewed within bounded access",
+        "strongest_alternative": "Familiar labels can be prompted by prior transcripts or popular descriptions rather than stable pixels",
+        "timebox": "One sustained session; reassess if source access or restored artifacts prevent a test; timebox public search per branch",
+        "unknowns": {
+          "analysis_started_at": "Not yet established; do not infer.",
+          "result": "Not yet established; do not infer."
+        }
+      }
+    }
+  ],
+  "reason": "Owner-authorized whole-scene four-stage research; prospectively freeze alternatives before new extraction/search",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

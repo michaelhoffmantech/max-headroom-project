@@ -1,0 +1,2731 @@
+{
+  "schema": "provisional analyst packet; not canonical dossier publication",
+  "analyst_identity": "/root/wgn_still_analysis",
+  "assignment": "wgn-still-review-2026-12-25",
+  "question": "Which directly visible text and object features are supportable in each of the 28 selected WGN stills, and which remain indeterminate?",
+  "cycle": {
+    "id": "CYC-0002",
+    "revision_at_assembly": 2,
+    "frozen_at": "2026-12-25T14:39:42.337818+00:00",
+    "frozen_plan_sha256": "7c76f4f0c089a97c93242bd99ae991259b62ab23f03fd8f814750e3e4f498f9c",
+    "analysis_started_at": "2026-12-25T14:39:43.308493+00:00",
+    "timing_check": "frozen plan precedes analysis preflight and all 28 image displays; prior trial acquisition/extraction was already performed and is not retroactively frozen"
+  },
+  "coverage": {
+    "requested_count": 28,
+    "native_pngs_opened_and_assessed": 28,
+    "frame_ids": "WGN-001 through WGN-028",
+    "first_display_utc": "2026-12-25T14:40:16.759Z",
+    "last_display_return_utc": "2026-12-25T14:40:59.760Z",
+    "tool": "view_image",
+    "tool_version": "not exposed by tool",
+    "entire_video_playback": false,
+    "audio_listened": false,
+    "contact_sheet_substituted": false,
+    "enhancement_or_new_decode": false,
+    "limitations": "All selected PNGs, not all video frames or the whole historical interval. All images 960x720; coordinates approximate top-left pixel origin."
+  },
+  "source_dependence": "Single encoded WGN hosted-copy lineage. Prior FND-0001 and similar images in other copies do not authenticate this input or add independent corroboration.",
+  "prior_exposure": "Analyst read saved dossier/FND-0001 and reviews before image review; this is not a blind analysis or blind transcription.",
+  "protection_basis": "Lead greenlight for AST-0033 and CYC-0002; BAK-0013 receipt read as reported preflight basis. Analyst does not independently certify production backup.",
+  "rows": [
+    {
+      "frame_id": "WGN-001",
+      "station": "WGN",
+      "input_filename": "wgn-30.030s.png",
+      "youtube_seconds": 30.03,
+      "file_relative_seconds": 30.03,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0035",
+      "asset_revision": 1,
+      "input_sha256": "dced1f808f4f5ab888a912893e911759cbf2555548e102e7d5ad6f772a1da792",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-001",
+        "filename": "wgn-30.030s.png",
+        "file_seconds": 30.03,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-30.030s.png",
+        "asset_id": "AST-0035",
+        "asset_revision": 1,
+        "sha256": "dced1f808f4f5ab888a912893e911759cbf2555548e102e7d5ad6f772a1da792"
+      },
+      "inspection": {
+        "filename": "wgn-30.030s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:16.759Z",
+        "returned_at_utc": "2026-12-25T14:40:16.876Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black field fills the image above the lower-left white lettering; a faint warmer vertical band is visible along the image-left margin.",
+        "No scene object is recognizable in this selected image."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "What stage of the capture/edit/encoding chain produced the dark field?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-002",
+      "station": "WGN",
+      "input_filename": "wgn-31.031s.png",
+      "youtube_seconds": 31.031,
+      "file_relative_seconds": 31.031,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0036",
+      "asset_revision": 1,
+      "input_sha256": "c6c4e59942d39cb4934770fb6fb501b2e32ec08e6e9da6b12429747a90cbf9bc",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-002",
+        "filename": "wgn-31.031s.png",
+        "file_seconds": 31.031,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-31.031s.png",
+        "asset_id": "AST-0036",
+        "asset_revision": 1,
+        "sha256": "c6c4e59942d39cb4934770fb6fb501b2e32ec08e6e9da6b12429747a90cbf9bc"
+      },
+      "inspection": {
+        "filename": "wgn-31.031s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:16.760Z",
+        "returned_at_utc": "2026-12-25T14:40:16.876Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black field with faint colored vertical shading at image left and very low-contrast uneven tones across the center.",
+        "The lower-left lettering remains much brighter than the surrounding field; no scene object is recognizable."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Does a less-processed copy resolve any of the very dark tonal variation?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-003",
+      "station": "WGN",
+      "input_filename": "wgn-32.032s.png",
+      "youtube_seconds": 32.032,
+      "file_relative_seconds": 32.032,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0037",
+      "asset_revision": 1,
+      "input_sha256": "1567ee9eec9803f566cc40bb37da573ecaef0c7baed3939f7c67aa83334dbe4d",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-003",
+        "filename": "wgn-32.032s.png",
+        "file_seconds": 32.032,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-32.032s.png",
+        "asset_id": "AST-0037",
+        "asset_revision": 1,
+        "sha256": "1567ee9eec9803f566cc40bb37da573ecaef0c7baed3939f7c67aa83334dbe4d"
+      },
+      "inspection": {
+        "filename": "wgn-32.032s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:16.760Z",
+        "returned_at_utc": "2026-12-25T14:40:16.876Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Predominantly near-black image with a faint warm band near the left edge and slight low-contrast horizontal/vertical tonal variation.",
+        "Only the lower-left overlay is readily legible; no scene object is recognizable."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "What is the origin of the faint banding in the dark field?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-004",
+      "station": "WGN",
+      "input_filename": "wgn-33.033s.png",
+      "youtube_seconds": 33.033,
+      "file_relative_seconds": 33.033,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0038",
+      "asset_revision": 1,
+      "input_sha256": "ef3763434cdd2afdcfafcd8af2d0f48b89de318853679404d2785cd241f1b2f6",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-004",
+        "filename": "wgn-33.033s.png",
+        "file_seconds": 33.033,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-33.033s.png",
+        "asset_id": "AST-0038",
+        "asset_revision": 1,
+        "sha256": "ef3763434cdd2afdcfafcd8af2d0f48b89de318853679404d2785cd241f1b2f6"
+      },
+      "inspection": {
+        "filename": "wgn-33.033s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:16.760Z",
+        "returned_at_utc": "2026-12-25T14:40:16.876Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black image with a faint brownish vertical strip at image left; the center and right are also very dark.",
+        "White lower-left overlay is clearly separated in brightness from the field; no recognizable scene object is resolved."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Can original or less-processed imagery establish what the dark field represents?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-005",
+      "station": "WGN",
+      "input_filename": "wgn-34.034s.png",
+      "youtube_seconds": 34.034,
+      "file_relative_seconds": 34.034,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0039",
+      "asset_revision": 1,
+      "input_sha256": "10c2d278a334014595d335b52641935005365520d24774969701a6ab88a4cfe2",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-005",
+        "filename": "wgn-34.034s.png",
+        "file_seconds": 34.034,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-34.034s.png",
+        "asset_id": "AST-0039",
+        "asset_revision": 1,
+        "sha256": "10c2d278a334014595d335b52641935005365520d24774969701a6ab88a4cfe2"
+      },
+      "inspection": {
+        "filename": "wgn-34.034s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:16.760Z",
+        "returned_at_utc": "2026-12-25T14:40:16.876Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black field with a faint reddish/brown vertical region near the left edge and a barely visible dark horizontal level across the lower part.",
+        "The lower-left overlay is legible; no identifiable scene object is resolved."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "The next selected image differs strongly; what appears in the uninspected intervening frames?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-006",
+      "station": "WGN",
+      "input_filename": "wgn-35.035s.png",
+      "youtube_seconds": 35.035,
+      "file_relative_seconds": 35.035,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0040",
+      "asset_revision": 1,
+      "input_sha256": "0c6e439411f8d2e1661111dab8b5008287790ed8524170406ab5709e8ac8b1a7",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-006",
+        "filename": "wgn-35.035s.png",
+        "file_seconds": 35.035,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-35.035s.png",
+        "asset_id": "AST-0040",
+        "asset_revision": 1,
+        "sha256": "0c6e439411f8d2e1661111dab8b5008287790ed8524170406ab5709e8ac8b1a7"
+      },
+      "inspection": {
+        "filename": "wgn-35.035s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:24.632Z",
+        "returned_at_utc": "2026-12-25T14:40:24.783Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head lies left of center and tilts toward image left; the mouth region is oblique with a pale tooth-like strip between darker lip areas.",
+        "Broad alternating pale and dark blue-black bands run nearly horizontally, sloping down toward image right; bands have uneven edges.",
+        "Tan/orange-looking jacket shoulder occupies the lower-right; a light collar and narrow dark neck area are partly visible at the bottom. Image-left face and chest merge into a deep dark region.",
+        "Strong pink/orange color casts and fine horizontal streaking cross the hair-like top and face."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            190,
+            195,
+            290,
+            425
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Broad alternating pale and dark blue-black bands run nearly horizontally, sloping down toward image right; bands have uneven edges.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Is the dark region over the image-left lower face a shadow, an occluding object, or a combination?",
+        "Are the eye shapes a separate wearable item or part of the face covering?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-007",
+      "station": "WGN",
+      "input_filename": "wgn-36.036s.png",
+      "youtube_seconds": 36.036,
+      "file_relative_seconds": 36.036,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0041",
+      "asset_revision": 1,
+      "input_sha256": "921956deff595c17467f1fd493a7385775ff40368290a883411358e9154acd74",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-007",
+        "filename": "wgn-36.036s.png",
+        "file_seconds": 36.036,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-36.036s.png",
+        "asset_id": "AST-0041",
+        "asset_revision": 1,
+        "sha256": "921956deff595c17467f1fd493a7385775ff40368290a883411358e9154acd74"
+      },
+      "inspection": {
+        "filename": "wgn-36.036s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:24.633Z",
+        "returned_at_utc": "2026-12-25T14:40:24.783Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is near the center and comparatively upright; both dark eye shapes and a pale strip within the open-looking mouth region are visible.",
+        "Alternating light/dark diagonal bands rise toward image right and form repeated chevron-like bends near the upper-left edge.",
+        "Both jacket shoulders appear below the head; the image-right chest is green/yellow tinted, while the image-left chest is very dark.",
+        "A conspicuous thin horizontal disturbance crosses the image at about forehead height, with further bright/dark horizontal streaking near the lower edge."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            380,
+            155,
+            290,
+            430
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Alternating light/dark diagonal bands rise toward image right and form repeated chevron-like bends near the upper-left edge.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Did the horizontal disturbance originate in the broadcast, recording, later copying or encoding?",
+        "How much of the green/yellow chest appearance is a color artifact?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-008",
+      "station": "WGN",
+      "input_filename": "wgn-37.037s.png",
+      "youtube_seconds": 37.037,
+      "file_relative_seconds": 37.037,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0042",
+      "asset_revision": 1,
+      "input_sha256": "3dbceffcd8e69dd34723f64728335c2b59f66635f1f94ac979e9f66d237e528c",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-008",
+        "filename": "wgn-37.037s.png",
+        "file_seconds": 37.037,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-37.037s.png",
+        "asset_id": "AST-0042",
+        "asset_revision": 1,
+        "sha256": "3dbceffcd8e69dd34723f64728335c2b59f66635f1f94ac979e9f66d237e528c"
+      },
+      "inspection": {
+        "filename": "wgn-37.037s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:24.633Z",
+        "returned_at_utc": "2026-12-25T14:40:24.783Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is centered lower in the image and slightly inclined toward image left; the mouth-like opening and light chin area are visible.",
+        "Most background bands are almost horizontal with irregular edges and pale smearing toward the upper right.",
+        "Image-right tan/orange jacket shoulder and a light collar are visible; the image-left shoulder and lower face lie in a connected dark area.",
+        "Face and stripe edges are soft, with pink casts across the tall swept top and horizontal smearing in the background."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            350,
+            185,
+            300,
+            440
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Most background bands are almost horizontal with irregular edges and pale smearing toward the upper right.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Does clearer imagery distinguish the dark lower-face region from the shadowed jacket?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-009",
+      "station": "WGN",
+      "input_filename": "wgn-38.038s.png",
+      "youtube_seconds": 38.038,
+      "file_relative_seconds": 38.038,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0043",
+      "asset_revision": 1,
+      "input_sha256": "4c5a15a6f1cc8244d078c67e281c1845fab00e8f75077de88fad55374dd83e8d",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-009",
+        "filename": "wgn-38.038s.png",
+        "file_seconds": 38.038,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-38.038s.png",
+        "asset_id": "AST-0043",
+        "asset_revision": 1,
+        "sha256": "4c5a15a6f1cc8244d078c67e281c1845fab00e8f75077de88fad55374dd83e8d"
+      },
+      "inspection": {
+        "filename": "wgn-38.038s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:24.633Z",
+        "returned_at_utc": "2026-12-25T14:40:24.784Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is left of center and bowed/tilted toward image left; the dark eye shapes sit on a pronounced slant, and the lower face is less clearly resolved.",
+        "Alternating light/dark bands slope down toward image right; their slope changes near the top edge.",
+        "Tan/orange jacket shoulder dominates the lower right; a small pale collar area is visible below the chin.",
+        "The face is blurred with broad pink/yellow color patches and a horizontal dark/gray band near the bottom."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            190,
+            205,
+            340,
+            460
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Alternating light/dark bands slope down toward image right; their slope changes near the top edge.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Is apparent lower-face narrowing solely pose/blur, or is another occlusion present?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-010",
+      "station": "WGN",
+      "input_filename": "wgn-39.039s.png",
+      "youtube_seconds": 39.039,
+      "file_relative_seconds": 39.039,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0044",
+      "asset_revision": 1,
+      "input_sha256": "3ed90d78c4925432c7f81c5b83549ef037465b6ea39133503ffdc680e05abea9",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-010",
+        "filename": "wgn-39.039s.png",
+        "file_seconds": 39.039,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-39.039s.png",
+        "asset_id": "AST-0044",
+        "asset_revision": 1,
+        "sha256": "3ed90d78c4925432c7f81c5b83549ef037465b6ea39133503ffdc680e05abea9"
+      },
+      "inspection": {
+        "filename": "wgn-39.039s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:24.633Z",
+        "returned_at_utc": "2026-12-25T14:40:24.784Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head sits far to image left with a marked left tilt; the two dark eye shapes are angled, and the pale chin/mouth contours stand out against the dark left side.",
+        "Background bands rise toward image right and bend into chevron-like shapes near the upper left.",
+        "A broad tan/orange jacket shoulder and pale triangular collar fill the lower-right part; torso is cropped by the bottom edge.",
+        "Edges are soft and color is uneven; the tall swept top is pink with yellow highlights."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            65,
+            205,
+            395,
+            455
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Background bands rise toward image right and bend into chevron-like shapes near the upper left.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Can any surface texture be recovered from a clearer existing copy without inferring a material?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-011",
+      "station": "WGN",
+      "input_filename": "wgn-40.040s.png",
+      "youtube_seconds": 40.04,
+      "file_relative_seconds": 40.04,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0045",
+      "asset_revision": 1,
+      "input_sha256": "b6813493b02656209db5024c6bf48833ed2f14c6873f4356fad35f5088ce8949",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-011",
+        "filename": "wgn-40.040s.png",
+        "file_seconds": 40.04,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-40.040s.png",
+        "asset_id": "AST-0045",
+        "asset_revision": 1,
+        "sha256": "b6813493b02656209db5024c6bf48833ed2f14c6873f4356fad35f5088ce8949"
+      },
+      "inspection": {
+        "filename": "wgn-40.040s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:33.117Z",
+        "returned_at_utc": "2026-12-25T14:40:33.279Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is right of center, nearly upright and turned slightly toward image right; the projecting nose and mouth-like gap appear more in three-quarter view.",
+        "Long light/dark bands rise toward image right, with repeated angular turns near the upper-left edge.",
+        "The right shoulder is tan/orange and the left chest is very dark; the light shirt/collar area is partly cropped below.",
+        "Face edges show horizontal smearing; pale background stripes blend at the upper right."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            395,
+            175,
+            320,
+            455
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Long light/dark bands rise toward image right, with repeated angular turns near the upper-left edge.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Is the apparent three-quarter view consistent in denser frames, or increased by smear?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-012",
+      "station": "WGN",
+      "input_filename": "wgn-41.041s.png",
+      "youtube_seconds": 41.041,
+      "file_relative_seconds": 41.041,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0046",
+      "asset_revision": 1,
+      "input_sha256": "c5b8dde802fc49a938fda1f0f38e4d1980798a67351dd883347c49d073d0a47f",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-012",
+        "filename": "wgn-41.041s.png",
+        "file_seconds": 41.041,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-41.041s.png",
+        "asset_id": "AST-0046",
+        "asset_revision": 1,
+        "sha256": "c5b8dde802fc49a938fda1f0f38e4d1980798a67351dd883347c49d073d0a47f"
+      },
+      "inspection": {
+        "filename": "wgn-41.041s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:33.117Z",
+        "returned_at_utc": "2026-12-25T14:40:33.280Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is near the center and tilted mildly toward image left; an oblique pale mouth strip and prominent light chin remain visible.",
+        "Alternating bands are mostly horizontal with a modest downward slope to image right.",
+        "Tan/pink jacket shoulder is bright at lower right; a light collar and dark central neck strip are visible near the bottom.",
+        "Pink/yellow casts affect the face and hair-like top; horizontal softness limits edges on the left eye shape."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            325,
+            165,
+            315,
+            475
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Alternating bands are mostly horizontal with a modest downward slope to image right.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Which fine facial contours remain in a less-processed version?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-013",
+      "station": "WGN",
+      "input_filename": "wgn-42.042s.png",
+      "youtube_seconds": 42.042,
+      "file_relative_seconds": 42.042,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0047",
+      "asset_revision": 1,
+      "input_sha256": "6e0dbca7354c6d7773289b207e9d77a4b0b669e570a4d409d6b25732fa098da8",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-013",
+        "filename": "wgn-42.042s.png",
+        "file_seconds": 42.042,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-42.042s.png",
+        "asset_id": "AST-0047",
+        "asset_revision": 1,
+        "sha256": "6e0dbca7354c6d7773289b207e9d77a4b0b669e570a4d409d6b25732fa098da8"
+      },
+      "inspection": {
+        "filename": "wgn-42.042s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:33.117Z",
+        "returned_at_utc": "2026-12-25T14:40:33.280Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is left of center with a pronounced left tilt; the dark eye areas form a slanted pair and the mouth-like feature lies close to the dark lower-left region.",
+        "Broad pale/dark stripes run nearly horizontally, descending slightly toward image right.",
+        "A broad tan/orange right shoulder and pale triangular collar extend to the bottom; the image-left torso is very dark.",
+        "Pale smearing is strongest in the upper-right background, with soft contours around the tall swept top."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            170,
+            180,
+            340,
+            465
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Broad pale/dark stripes run nearly horizontally, descending slightly toward image right.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "What explains the pale smearing in the upper-right background?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-014",
+      "station": "WGN",
+      "input_filename": "wgn-43.043s.png",
+      "youtube_seconds": 43.043,
+      "file_relative_seconds": 43.043,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0048",
+      "asset_revision": 1,
+      "input_sha256": "28dd7a1a566ae47cda2f75bfad69ce7178bee8b6d731342cde0981a17d08cf67",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-014",
+        "filename": "wgn-43.043s.png",
+        "file_seconds": 43.043,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-43.043s.png",
+        "asset_id": "AST-0048",
+        "asset_revision": 1,
+        "sha256": "28dd7a1a566ae47cda2f75bfad69ce7178bee8b6d731342cde0981a17d08cf67"
+      },
+      "inspection": {
+        "filename": "wgn-43.043s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:33.117Z",
+        "returned_at_utc": "2026-12-25T14:40:33.280Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head occupies the left half, tilted toward image left; the eye shapes and pale nose are slanted and the lower mouth contour is dark.",
+        "Alternating bands rise toward image right, making angular bends near the top-left.",
+        "Tan/orange right shoulder fills the lower center/right; a pale collar edge appears below the chin.",
+        "Color fringes and softened edges affect the mask outline; no readable marking is resolved on the jacket."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            150,
+            195,
+            350,
+            465
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Alternating bands rise toward image right, making angular bends near the top-left.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Does clearer imagery show any construction boundary on the face covering?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-015",
+      "station": "WGN",
+      "input_filename": "wgn-44.044s.png",
+      "youtube_seconds": 44.044,
+      "file_relative_seconds": 44.044,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0049",
+      "asset_revision": 1,
+      "input_sha256": "1b43720c0b95493db3a2120bb23cf75f39e5e277f96ae55d400c8d45ed3d4ec2",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-015",
+        "filename": "wgn-44.044s.png",
+        "file_seconds": 44.044,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-44.044s.png",
+        "asset_id": "AST-0049",
+        "asset_revision": 1,
+        "sha256": "1b43720c0b95493db3a2120bb23cf75f39e5e277f96ae55d400c8d45ed3d4ec2"
+      },
+      "inspection": {
+        "filename": "wgn-44.044s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:33.117Z",
+        "returned_at_utc": "2026-12-25T14:40:33.280Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is center-right and tilted slightly toward image right; both dark eye shapes are visible, with a narrow light strip inside the mouth-like gap.",
+        "Light/dark bands rise toward image right and bend into repeated angular peaks along the upper edge.",
+        "Jacket shoulders are visible on both sides; the right side is tan/pink while the left side blends into a dark region extending across the lower face.",
+        "Horizontal smearing and pink/yellow patches obscure fine contours near the mouth and swept top."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            425,
+            165,
+            325,
+            485
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Light/dark bands rise toward image right and bend into repeated angular peaks along the upper edge.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Is the dark region across the lower-left face shadow or a separate foreground form?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-016",
+      "station": "WGN",
+      "input_filename": "wgn-45.045s.png",
+      "youtube_seconds": 45.045,
+      "file_relative_seconds": 45.045,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0050",
+      "asset_revision": 1,
+      "input_sha256": "f944ce1e77b4aef93231c3250409c9badd56b8f5caafd39c3c4102e00623439f",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-016",
+        "filename": "wgn-45.045s.png",
+        "file_seconds": 45.045,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-45.045s.png",
+        "asset_id": "AST-0050",
+        "asset_revision": 1,
+        "sha256": "f944ce1e77b4aef93231c3250409c9badd56b8f5caafd39c3c4102e00623439f"
+      },
+      "inspection": {
+        "filename": "wgn-45.045s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:44.853Z",
+        "returned_at_utc": "2026-12-25T14:40:45.014Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is left of center and mildly tilted toward image left; a narrow light mouth strip and bright lower chin are visible.",
+        "Light/dark bands rise toward image right, with chevron-like bends at the upper-left edge.",
+        "Tan/orange right shoulder is broad and a pale collar triangle sits below the chin; dark left shoulder merges with the shadowed lower face.",
+        "Face outline is soft and pink/orange; eye-area and cheek details remain low resolution."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            210,
+            195,
+            340,
+            465
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Light/dark bands rise toward image right, with chevron-like bends at the upper-left edge.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Can the small pale mouth region be distinguished from a painted/molded detail in clearer frames?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-017",
+      "station": "WGN",
+      "input_filename": "wgn-46.046s.png",
+      "youtube_seconds": 46.046,
+      "file_relative_seconds": 46.046,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0051",
+      "asset_revision": 1,
+      "input_sha256": "6ef6be2b1646729749f16db458f4808894fd4676bfed3de0dbe01d307c3fab68",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-017",
+        "filename": "wgn-46.046s.png",
+        "file_seconds": 46.046,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-46.046s.png",
+        "asset_id": "AST-0051",
+        "asset_revision": 1,
+        "sha256": "6ef6be2b1646729749f16db458f4808894fd4676bfed3de0dbe01d307c3fab68"
+      },
+      "inspection": {
+        "filename": "wgn-46.046s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:44.853Z",
+        "returned_at_utc": "2026-12-25T14:40:45.014Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is markedly right of center, inclined slightly toward image right, with the mouth-like dark gap and bright chin near the right side.",
+        "Bands run roughly horizontally with a shallow downward-right slope; pale areas are unevenly smeared.",
+        "Both shoulders are partly visible; image-right shoulder is tan/pink and a pale collar is exposed near the bottom-right.",
+        "A large dark region covers the image-left cheek/torso; horizontal blur softens its boundary against the nose and mouth."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            470,
+            185,
+            340,
+            470
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Bands run roughly horizontally with a shallow downward-right slope; pale areas are unevenly smeared.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Can the boundary of the dark region be resolved without assigning it an object type?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-018",
+      "station": "WGN",
+      "input_filename": "wgn-47.047s.png",
+      "youtube_seconds": 47.047,
+      "file_relative_seconds": 47.047,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0052",
+      "asset_revision": 1,
+      "input_sha256": "c787b38db4e109668b94845b60b21c0a964f4cc9c54e6cd64c563fb7f7830dbd",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-018",
+        "filename": "wgn-47.047s.png",
+        "file_seconds": 47.047,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-47.047s.png",
+        "asset_id": "AST-0052",
+        "asset_revision": 1,
+        "sha256": "c787b38db4e109668b94845b60b21c0a964f4cc9c54e6cd64c563fb7f7830dbd"
+      },
+      "inspection": {
+        "filename": "wgn-47.047s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:44.853Z",
+        "returned_at_utc": "2026-12-25T14:40:45.014Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is left of center with a mild leftward tilt; dark eye shapes and a pale curved mouth strip are distinguishable.",
+        "Light/dark bands are nearly horizontal and gently slope downward toward image right.",
+        "Right jacket shoulder is tan/orange; light collar and dark central neck region appear at the bottom.",
+        "Pink/orange casts dominate the swept top, while dark lower-left facial detail is lost in broad tonal blocks."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            230,
+            175,
+            330,
+            470
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Light/dark bands are nearly horizontal and gently slope downward toward image right.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "How stable are the apparent garment colors across less-processed copies?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-019",
+      "station": "WGN",
+      "input_filename": "wgn-48.048s.png",
+      "youtube_seconds": 48.048,
+      "file_relative_seconds": 48.048,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0053",
+      "asset_revision": 1,
+      "input_sha256": "10d18d38634f40107080f0b075a8c5bbe40117d84fbe23687a10b835b9de919f",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-019",
+        "filename": "wgn-48.048s.png",
+        "file_seconds": 48.048,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-48.048s.png",
+        "asset_id": "AST-0053",
+        "asset_revision": 1,
+        "sha256": "10d18d38634f40107080f0b075a8c5bbe40117d84fbe23687a10b835b9de919f"
+      },
+      "inspection": {
+        "filename": "wgn-48.048s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:44.853Z",
+        "returned_at_utc": "2026-12-25T14:40:45.015Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head lies just right of center and is comparatively upright; the nose is nearly frontal and a pale tooth-like strip appears in the mouth region.",
+        "Bands rise toward image right with angular bends near the upper-left edge.",
+        "Tan/orange right jacket shoulder and a pale collar show at the bottom; the left cheek/chest is dark.",
+        "Pink and yellow patches affect the upper head; fine streaking and softness limit eyewear/face boundaries."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            385,
+            190,
+            315,
+            470
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Bands rise toward image right with angular bends near the upper-left edge.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Are the pale/dark eye rims separate eyewear, integrated mask detail, or both?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-020",
+      "station": "WGN",
+      "input_filename": "wgn-49.049s.png",
+      "youtube_seconds": 49.049,
+      "file_relative_seconds": 49.049,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0054",
+      "asset_revision": 1,
+      "input_sha256": "547744740aa50229c8f45c617f48180b9a0d0e6dd4bc6e8df9f30875b73a5d97",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-020",
+        "filename": "wgn-49.049s.png",
+        "file_seconds": 49.049,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-49.049s.png",
+        "asset_id": "AST-0054",
+        "asset_revision": 1,
+        "sha256": "547744740aa50229c8f45c617f48180b9a0d0e6dd4bc6e8df9f30875b73a5d97"
+      },
+      "inspection": {
+        "filename": "wgn-49.049s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:44.853Z",
+        "returned_at_utc": "2026-12-25T14:40:45.015Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is near center with a small left tilt; the pale swept top, dark paired eye shapes and light chin are prominent.",
+        "Alternating bands rise toward image right and form repeated angular turns near the upper-left edge.",
+        "A tan/orange right shoulder sits beneath the head; pale collar material and a dark central neck strip are partly visible.",
+        "The lower-left face and left torso merge into a dark patch with an indistinct boundary; fine texture cannot be resolved."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            325,
+            180,
+            335,
+            475
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Alternating bands rise toward image right and form repeated angular turns near the upper-left edge.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Does the indistinct dark boundary reflect lighting, motion blur or another occlusion?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-021",
+      "station": "WGN",
+      "input_filename": "wgn-50.050s.png",
+      "youtube_seconds": 50.05,
+      "file_relative_seconds": 50.05,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0055",
+      "asset_revision": 1,
+      "input_sha256": "1a588e93c13a2e01a7fed8460031fd5c3dcd5f38a5d52b3382babe55ab392f47",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-021",
+        "filename": "wgn-50.050s.png",
+        "file_seconds": 50.05,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-50.050s.png",
+        "asset_id": "AST-0055",
+        "asset_revision": 1,
+        "sha256": "1a588e93c13a2e01a7fed8460031fd5c3dcd5f38a5d52b3382babe55ab392f47"
+      },
+      "inspection": {
+        "filename": "wgn-50.050s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:53.482Z",
+        "returned_at_utc": "2026-12-25T14:40:53.633Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Head is left of center with a strong tilt toward image left; the dark eye shapes are diagonal, and a pale mouth/chin line is angled toward the lower left.",
+        "Bands are mostly horizontal, descending toward image right, with blurred pale edges.",
+        "Tan/orange right shoulder extends toward the bottom-right corner, with a pale triangular collar below the chin.",
+        "Pink/yellow casts and horizontal blur remain visible; no legible label is resolved on the subject or backdrop."
+      ],
+      "objects": [
+        {
+          "label": "pale face covering with tall swept hair-like top",
+          "position_xywh_approx": [
+            145,
+            190,
+            355,
+            475
+          ],
+          "features": "Paired dark eye areas, projecting nose, angular cheek/chin and mouth-like detail; pale top has pink/yellow casts in this encoded image.",
+          "confidence": "high",
+          "uncertainty": "Descriptive appearance only; manufacturer, material, construction and wearer identity unresolved."
+        },
+        {
+          "label": "dark sunglasses-shaped eye areas with light rims",
+          "position": "upper face",
+          "features": "Two dark lens-shaped areas joined across the nose region.",
+          "confidence": "high",
+          "uncertainty": "Separate eyewear versus an integrated part of the face covering cannot be established."
+        },
+        {
+          "label": "jacket-like upper garment and light collar",
+          "position": "lower part of frame; torso cropped at bottom",
+          "features": "Broad tan/orange/pink-looking image-right shoulder, lapel-like edge, pale collar and darker central neck/chest region where visible.",
+          "confidence": "moderate",
+          "uncertainty": "Lighting/processing alter apparent color; exact garment, fabric/material, brand and store unassessed."
+        },
+        {
+          "label": "alternating light and dark striped background",
+          "position": "background around head and shoulders",
+          "features": "Bands are mostly horizontal, descending toward image right, with blurred pale edges.",
+          "confidence": "high",
+          "uncertainty": "Flat versus ridged surface, material, scale, support and location unestablished."
+        }
+      ],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "A mask/disguise and jacket-like garment are supported descriptive readings of these shapes; no person or product identification follows.",
+        "The dark image-left face/chest region could include shadow, occlusion and image degradation; it is not assigned a hand, glove or other object type.",
+        "Stripe orientation differs across selected samples, but these stills alone do not establish a continuous movement, rotation mechanism or physical material."
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in the coarse face-covering/eye-shape/stripe/text appearance; moderate overall because blur, color casts, horizontal artifacts and occlusion limit fine object boundaries.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "What occurs between this selected image and the following dark sample?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-022",
+      "station": "WGN",
+      "input_filename": "wgn-51.051s.png",
+      "youtube_seconds": 51.051,
+      "file_relative_seconds": 51.051,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0056",
+      "asset_revision": 1,
+      "input_sha256": "dbd0046815bba440a6a5dda7cec966005ec4f2830aa2a47c34f5de5235b5f534",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-022",
+        "filename": "wgn-51.051s.png",
+        "file_seconds": 51.051,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-51.051s.png",
+        "asset_id": "AST-0056",
+        "asset_revision": 1,
+        "sha256": "dbd0046815bba440a6a5dda7cec966005ec4f2830aa2a47c34f5de5235b5f534"
+      },
+      "inspection": {
+        "filename": "wgn-51.051s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:53.483Z",
+        "returned_at_utc": "2026-12-25T14:40:53.633Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black field replaces the recognizable bust/stripe view seen in the preceding selected sample.",
+        "A small pale horizontal dash is visible slightly left of center at about x480,y301; faint broad horizontal shading crosses the upper-middle field.",
+        "Lower-left overlay remains legible; the small dash does not resolve into a scene object."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "What produced the small central dash?",
+        "The exact change between 50.050s and 51.051s is uninspected."
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-023",
+      "station": "WGN",
+      "input_filename": "wgn-52.052s.png",
+      "youtube_seconds": 52.052,
+      "file_relative_seconds": 52.052,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0057",
+      "asset_revision": 1,
+      "input_sha256": "1ae2f427c364364e797c8e31b5c4f943d4cffe49d729a160f405b67de486d244",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-023",
+        "filename": "wgn-52.052s.png",
+        "file_seconds": 52.052,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-52.052s.png",
+        "asset_id": "AST-0057",
+        "asset_revision": 1,
+        "sha256": "1ae2f427c364364e797c8e31b5c4f943d4cffe49d729a160f405b67de486d244"
+      },
+      "inspection": {
+        "filename": "wgn-52.052s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:53.483Z",
+        "returned_at_utc": "2026-12-25T14:40:53.633Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black field with faint vertical banding on the image-left side and low-contrast horizontal variation.",
+        "A short pale mark appears just above the right end of the lower-left overlay, around x520,y670.",
+        "No scene object can be identified from the faint marks."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Is the short lower mark copying/encoding noise or other image content?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-024",
+      "station": "WGN",
+      "input_filename": "wgn-53.053s.png",
+      "youtube_seconds": 53.053,
+      "file_relative_seconds": 53.053,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0058",
+      "asset_revision": 1,
+      "input_sha256": "f0dc27e6f978e3fd63adc2e1954e09f91469fd948f2e55910afdee7e987e79f3",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-024",
+        "filename": "wgn-53.053s.png",
+        "file_seconds": 53.053,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-53.053s.png",
+        "asset_id": "AST-0058",
+        "asset_revision": 1,
+        "sha256": "f0dc27e6f978e3fd63adc2e1954e09f91469fd948f2e55910afdee7e987e79f3"
+      },
+      "inspection": {
+        "filename": "wgn-53.053s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:53.483Z",
+        "returned_at_utc": "2026-12-25T14:40:53.633Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Very dark field with more visible low-level colored/noisy marks near the bottom than in several adjacent selected dark images.",
+        "Short pale speckled horizontal marks sit at the extreme left around y590; faint repeated dark/light marks are visible low near x270, with a dim reddish/blue patch toward the lower right.",
+        "Lower-left white overlay remains readily legible; the other marks do not resolve into an identifiable object."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Which stage of recording or processing introduced the low-level colored and speckled marks?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-025",
+      "station": "WGN",
+      "input_filename": "wgn-54.054s.png",
+      "youtube_seconds": 54.054,
+      "file_relative_seconds": 54.054,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0059",
+      "asset_revision": 1,
+      "input_sha256": "16bedc2137daa08f0051bf8f3e74ef831e4d04f44ec31c0c2d517caa3345d8be",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-025",
+        "filename": "wgn-54.054s.png",
+        "file_seconds": 54.054,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-54.054s.png",
+        "asset_id": "AST-0059",
+        "asset_revision": 1,
+        "sha256": "16bedc2137daa08f0051bf8f3e74ef831e4d04f44ec31c0c2d517caa3345d8be"
+      },
+      "inspection": {
+        "filename": "wgn-54.054s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:53.483Z",
+        "returned_at_utc": "2026-12-25T14:40:53.634Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black field with a dim reddish/brown vertical band near the left edge and faint uneven tones elsewhere.",
+        "The lower-left white overlay is the only clearly legible text; no scene object is resolved."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Does a less-processed source clarify whether the faint field contains scene content or noise?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-026",
+      "station": "WGN",
+      "input_filename": "wgn-55.055s.png",
+      "youtube_seconds": 55.055,
+      "file_relative_seconds": 55.055,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0060",
+      "asset_revision": 1,
+      "input_sha256": "821181c75354bff727b9a0dff06b5b64b564454007ab4c5a6da09f7f5fe62f17",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-026",
+        "filename": "wgn-55.055s.png",
+        "file_seconds": 55.055,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-55.055s.png",
+        "asset_id": "AST-0060",
+        "asset_revision": 1,
+        "sha256": "821181c75354bff727b9a0dff06b5b64b564454007ab4c5a6da09f7f5fe62f17"
+      },
+      "inspection": {
+        "filename": "wgn-55.055s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:59.673Z",
+        "returned_at_utc": "2026-12-25T14:40:59.760Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black image with faint vertical reddish/greenish shading near the left border and subtle low-contrast horizontal blocks.",
+        "Bright white overlay occupies the lower-left; no recognizable scene object is resolved above it."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "What does the dark field represent in this exact copy?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-027",
+      "station": "WGN",
+      "input_filename": "wgn-56.056s.png",
+      "youtube_seconds": 56.056,
+      "file_relative_seconds": 56.056,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0061",
+      "asset_revision": 1,
+      "input_sha256": "74d63413aef62bf9feee0704beba6f86df1855ba38126e0211f40fbf061c8672",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-027",
+        "filename": "wgn-56.056s.png",
+        "file_seconds": 56.056,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.056s.png",
+        "asset_id": "AST-0061",
+        "asset_revision": 1,
+        "sha256": "74d63413aef62bf9feee0704beba6f86df1855ba38126e0211f40fbf061c8672"
+      },
+      "inspection": {
+        "filename": "wgn-56.056s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:59.673Z",
+        "returned_at_utc": "2026-12-25T14:40:59.760Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black field; faint broad colored/shaded vertical areas are visible near the left side.",
+        "Lower-left white text remains clearly legible while no scene object is identifiable in the field."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "Could fuller or less-processed imagery change the present unresolved scene-content assessment?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    },
+    {
+      "frame_id": "WGN-028",
+      "station": "WGN",
+      "input_filename": "wgn-56.990s.png",
+      "youtube_seconds": 56.990267,
+      "file_relative_seconds": 56.990267,
+      "source_id": "SRC-0014",
+      "source_revision": 2,
+      "input_asset_id": "AST-0033",
+      "input_asset_revision": 1,
+      "asset_id": "AST-0062",
+      "asset_revision": 2,
+      "input_sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6",
+      "image_dimensions": [
+        960,
+        720
+      ],
+      "evidence_locator": {
+        "frame_id": "WGN-028",
+        "filename": "wgn-56.990s.png",
+        "file_seconds": 56.990267,
+        "path": "derived/frames/visual-inventory-2026-12-25/wgn/wgn-56.990s.png",
+        "asset_id": "AST-0062",
+        "asset_revision": 2,
+        "sha256": "3644aafab22f9bd03057ab12469a2164fbca4b0e13fffd671e7a14ab813091e6"
+      },
+      "inspection": {
+        "filename": "wgn-56.990s.png",
+        "tool": "view_image",
+        "opened_at_utc": "2026-12-25T14:40:59.673Z",
+        "returned_at_utc": "2026-12-25T14:40:59.760Z",
+        "status": "success",
+        "coverage": "entire native PNG displayed individually through view_image and visually assessed; no contact sheet substituted"
+      },
+      "observations": [
+        "Near-black field at the last supplied in-window sample, with faint vertical tonal variation near image left.",
+        "Lower-left white overlay is legible; no scene object is recognizable in this selected image."
+      ],
+      "objects": [],
+      "visible_text": [
+        "www.FuzzyMemories.TV"
+      ],
+      "visible_text_details": [
+        {
+          "transcription": "www.FuzzyMemories.TV",
+          "position_xywh_approx": [
+            32,
+            674,
+            492,
+            35
+          ],
+          "classification": "later uploader watermark/overlay",
+          "confidence": "high",
+          "limits": "All displayed characters are legible, with softened edges. Capitalization transcribed as displayed. No other legible scene text was resolved in this selected image; no assertion about obscured text."
+        }
+      ],
+      "interpretations": [
+        "The dark field's origin is unresolved among source-scene, reception/capture, copying, editing and encoding possibilities. Appearance alone does not select one.",
+        "No recognizable scene object in this exact selected image is a visibility statement, not proof that no event or object existed in the original scene or omitted interval."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Near-black/dark field and bright overlay are directly visible. High confidence applies to this image's appearance only; faint marks and historical cause remain unassessed.",
+      "limitations": [
+        "Selected single PNG only; roughly one-second sampling omits intervening frames. No interval-wide absence or exact transition/broadcast-clock duration inferred.",
+        "Image appearance is from an encoded YouTube copy; capture authenticity, original feed, tape generation, digitization, prior editing and processing remain unknown.",
+        "Apparent colors and fine contours may reflect lighting, copying and encoding; no material, manufacturer, store, place or participant identification.",
+        "Uploader watermark is a later overlay, not an incident-origin physical object. No claim of novelty or distinctiveness.",
+        "No audio in the acquired input; speech, audio continuity and words unassessed."
+      ],
+      "questions": [
+        "This is a supplied sample rather than a proven historical endpoint; what do surrounding uninspected frames contain?"
+      ],
+      "speech_status": "unavailable: video-only input; not transcribed",
+      "speech": "unavailable: video-only input; not transcribed"
+    }
+  ]
+}

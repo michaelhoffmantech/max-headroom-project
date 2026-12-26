@@ -1,0 +1,412 @@
+[
+  {
+    "n": 1,
+    "kind": "dark",
+    "facts": [
+      "Near-black field fills the image above the lower-left white lettering; a faint warmer vertical band is visible along the image-left margin.",
+      "No scene object is recognizable in this selected image."
+    ],
+    "questions": [
+      "What stage of the capture/edit/encoding chain produced the dark field?"
+    ]
+  },
+  {
+    "n": 2,
+    "kind": "dark",
+    "facts": [
+      "Near-black field with faint colored vertical shading at image left and very low-contrast uneven tones across the center.",
+      "The lower-left lettering remains much brighter than the surrounding field; no scene object is recognizable."
+    ],
+    "questions": [
+      "Does a less-processed copy resolve any of the very dark tonal variation?"
+    ]
+  },
+  {
+    "n": 3,
+    "kind": "dark",
+    "facts": [
+      "Predominantly near-black image with a faint warm band near the left edge and slight low-contrast horizontal/vertical tonal variation.",
+      "Only the lower-left overlay is readily legible; no scene object is recognizable."
+    ],
+    "questions": [
+      "What is the origin of the faint banding in the dark field?"
+    ]
+  },
+  {
+    "n": 4,
+    "kind": "dark",
+    "facts": [
+      "Near-black image with a faint brownish vertical strip at image left; the center and right are also very dark.",
+      "White lower-left overlay is clearly separated in brightness from the field; no recognizable scene object is resolved."
+    ],
+    "questions": [
+      "Can original or less-processed imagery establish what the dark field represents?"
+    ]
+  },
+  {
+    "n": 5,
+    "kind": "dark",
+    "facts": [
+      "Near-black field with a faint reddish/brown vertical region near the left edge and a barely visible dark horizontal level across the lower part.",
+      "The lower-left overlay is legible; no identifiable scene object is resolved."
+    ],
+    "questions": [
+      "The next selected image differs strongly; what appears in the uninspected intervening frames?"
+    ]
+  },
+  {
+    "n": 6,
+    "kind": "masked",
+    "head_bbox": [
+      190,
+      195,
+      290,
+      425
+    ],
+    "pose": "Head lies left of center and tilts toward image left; the mouth region is oblique with a pale tooth-like strip between darker lip areas.",
+    "background": "Broad alternating pale and dark blue-black bands run nearly horizontally, sloping down toward image right; bands have uneven edges.",
+    "detail": "Tan/orange-looking jacket shoulder occupies the lower-right; a light collar and narrow dark neck area are partly visible at the bottom. Image-left face and chest merge into a deep dark region.",
+    "artifacts": "Strong pink/orange color casts and fine horizontal streaking cross the hair-like top and face.",
+    "questions": [
+      "Is the dark region over the image-left lower face a shadow, an occluding object, or a combination?",
+      "Are the eye shapes a separate wearable item or part of the face covering?"
+    ]
+  },
+  {
+    "n": 7,
+    "kind": "masked",
+    "head_bbox": [
+      380,
+      155,
+      290,
+      430
+    ],
+    "pose": "Head is near the center and comparatively upright; both dark eye shapes and a pale strip within the open-looking mouth region are visible.",
+    "background": "Alternating light/dark diagonal bands rise toward image right and form repeated chevron-like bends near the upper-left edge.",
+    "detail": "Both jacket shoulders appear below the head; the image-right chest is green/yellow tinted, while the image-left chest is very dark.",
+    "artifacts": "A conspicuous thin horizontal disturbance crosses the image at about forehead height, with further bright/dark horizontal streaking near the lower edge.",
+    "questions": [
+      "Did the horizontal disturbance originate in the broadcast, recording, later copying or encoding?",
+      "How much of the green/yellow chest appearance is a color artifact?"
+    ]
+  },
+  {
+    "n": 8,
+    "kind": "masked",
+    "head_bbox": [
+      350,
+      185,
+      300,
+      440
+    ],
+    "pose": "Head is centered lower in the image and slightly inclined toward image left; the mouth-like opening and light chin area are visible.",
+    "background": "Most background bands are almost horizontal with irregular edges and pale smearing toward the upper right.",
+    "detail": "Image-right tan/orange jacket shoulder and a light collar are visible; the image-left shoulder and lower face lie in a connected dark area.",
+    "artifacts": "Face and stripe edges are soft, with pink casts across the tall swept top and horizontal smearing in the background.",
+    "questions": [
+      "Does clearer imagery distinguish the dark lower-face region from the shadowed jacket?"
+    ]
+  },
+  {
+    "n": 9,
+    "kind": "masked",
+    "head_bbox": [
+      190,
+      205,
+      340,
+      460
+    ],
+    "pose": "Head is left of center and bowed/tilted toward image left; the dark eye shapes sit on a pronounced slant, and the lower face is less clearly resolved.",
+    "background": "Alternating light/dark bands slope down toward image right; their slope changes near the top edge.",
+    "detail": "Tan/orange jacket shoulder dominates the lower right; a small pale collar area is visible below the chin.",
+    "artifacts": "The face is blurred with broad pink/yellow color patches and a horizontal dark/gray band near the bottom.",
+    "questions": [
+      "Is apparent lower-face narrowing solely pose/blur, or is another occlusion present?"
+    ]
+  },
+  {
+    "n": 10,
+    "kind": "masked",
+    "head_bbox": [
+      65,
+      205,
+      395,
+      455
+    ],
+    "pose": "Head sits far to image left with a marked left tilt; the two dark eye shapes are angled, and the pale chin/mouth contours stand out against the dark left side.",
+    "background": "Background bands rise toward image right and bend into chevron-like shapes near the upper left.",
+    "detail": "A broad tan/orange jacket shoulder and pale triangular collar fill the lower-right part; torso is cropped by the bottom edge.",
+    "artifacts": "Edges are soft and color is uneven; the tall swept top is pink with yellow highlights.",
+    "questions": [
+      "Can any surface texture be recovered from a clearer existing copy without inferring a material?"
+    ]
+  },
+  {
+    "n": 11,
+    "kind": "masked",
+    "head_bbox": [
+      395,
+      175,
+      320,
+      455
+    ],
+    "pose": "Head is right of center, nearly upright and turned slightly toward image right; the projecting nose and mouth-like gap appear more in three-quarter view.",
+    "background": "Long light/dark bands rise toward image right, with repeated angular turns near the upper-left edge.",
+    "detail": "The right shoulder is tan/orange and the left chest is very dark; the light shirt/collar area is partly cropped below.",
+    "artifacts": "Face edges show horizontal smearing; pale background stripes blend at the upper right.",
+    "questions": [
+      "Is the apparent three-quarter view consistent in denser frames, or increased by smear?"
+    ]
+  },
+  {
+    "n": 12,
+    "kind": "masked",
+    "head_bbox": [
+      325,
+      165,
+      315,
+      475
+    ],
+    "pose": "Head is near the center and tilted mildly toward image left; an oblique pale mouth strip and prominent light chin remain visible.",
+    "background": "Alternating bands are mostly horizontal with a modest downward slope to image right.",
+    "detail": "Tan/pink jacket shoulder is bright at lower right; a light collar and dark central neck strip are visible near the bottom.",
+    "artifacts": "Pink/yellow casts affect the face and hair-like top; horizontal softness limits edges on the left eye shape.",
+    "questions": [
+      "Which fine facial contours remain in a less-processed version?"
+    ]
+  },
+  {
+    "n": 13,
+    "kind": "masked",
+    "head_bbox": [
+      170,
+      180,
+      340,
+      465
+    ],
+    "pose": "Head is left of center with a pronounced left tilt; the dark eye areas form a slanted pair and the mouth-like feature lies close to the dark lower-left region.",
+    "background": "Broad pale/dark stripes run nearly horizontally, descending slightly toward image right.",
+    "detail": "A broad tan/orange right shoulder and pale triangular collar extend to the bottom; the image-left torso is very dark.",
+    "artifacts": "Pale smearing is strongest in the upper-right background, with soft contours around the tall swept top.",
+    "questions": [
+      "What explains the pale smearing in the upper-right background?"
+    ]
+  },
+  {
+    "n": 14,
+    "kind": "masked",
+    "head_bbox": [
+      150,
+      195,
+      350,
+      465
+    ],
+    "pose": "Head occupies the left half, tilted toward image left; the eye shapes and pale nose are slanted and the lower mouth contour is dark.",
+    "background": "Alternating bands rise toward image right, making angular bends near the top-left.",
+    "detail": "Tan/orange right shoulder fills the lower center/right; a pale collar edge appears below the chin.",
+    "artifacts": "Color fringes and softened edges affect the mask outline; no readable marking is resolved on the jacket.",
+    "questions": [
+      "Does clearer imagery show any construction boundary on the face covering?"
+    ]
+  },
+  {
+    "n": 15,
+    "kind": "masked",
+    "head_bbox": [
+      425,
+      165,
+      325,
+      485
+    ],
+    "pose": "Head is center-right and tilted slightly toward image right; both dark eye shapes are visible, with a narrow light strip inside the mouth-like gap.",
+    "background": "Light/dark bands rise toward image right and bend into repeated angular peaks along the upper edge.",
+    "detail": "Jacket shoulders are visible on both sides; the right side is tan/pink while the left side blends into a dark region extending across the lower face.",
+    "artifacts": "Horizontal smearing and pink/yellow patches obscure fine contours near the mouth and swept top.",
+    "questions": [
+      "Is the dark region across the lower-left face shadow or a separate foreground form?"
+    ]
+  },
+  {
+    "n": 16,
+    "kind": "masked",
+    "head_bbox": [
+      210,
+      195,
+      340,
+      465
+    ],
+    "pose": "Head is left of center and mildly tilted toward image left; a narrow light mouth strip and bright lower chin are visible.",
+    "background": "Light/dark bands rise toward image right, with chevron-like bends at the upper-left edge.",
+    "detail": "Tan/orange right shoulder is broad and a pale collar triangle sits below the chin; dark left shoulder merges with the shadowed lower face.",
+    "artifacts": "Face outline is soft and pink/orange; eye-area and cheek details remain low resolution.",
+    "questions": [
+      "Can the small pale mouth region be distinguished from a painted/molded detail in clearer frames?"
+    ]
+  },
+  {
+    "n": 17,
+    "kind": "masked",
+    "head_bbox": [
+      470,
+      185,
+      340,
+      470
+    ],
+    "pose": "Head is markedly right of center, inclined slightly toward image right, with the mouth-like dark gap and bright chin near the right side.",
+    "background": "Bands run roughly horizontally with a shallow downward-right slope; pale areas are unevenly smeared.",
+    "detail": "Both shoulders are partly visible; image-right shoulder is tan/pink and a pale collar is exposed near the bottom-right.",
+    "artifacts": "A large dark region covers the image-left cheek/torso; horizontal blur softens its boundary against the nose and mouth.",
+    "questions": [
+      "Can the boundary of the dark region be resolved without assigning it an object type?"
+    ]
+  },
+  {
+    "n": 18,
+    "kind": "masked",
+    "head_bbox": [
+      230,
+      175,
+      330,
+      470
+    ],
+    "pose": "Head is left of center with a mild leftward tilt; dark eye shapes and a pale curved mouth strip are distinguishable.",
+    "background": "Light/dark bands are nearly horizontal and gently slope downward toward image right.",
+    "detail": "Right jacket shoulder is tan/orange; light collar and dark central neck region appear at the bottom.",
+    "artifacts": "Pink/orange casts dominate the swept top, while dark lower-left facial detail is lost in broad tonal blocks.",
+    "questions": [
+      "How stable are the apparent garment colors across less-processed copies?"
+    ]
+  },
+  {
+    "n": 19,
+    "kind": "masked",
+    "head_bbox": [
+      385,
+      190,
+      315,
+      470
+    ],
+    "pose": "Head lies just right of center and is comparatively upright; the nose is nearly frontal and a pale tooth-like strip appears in the mouth region.",
+    "background": "Bands rise toward image right with angular bends near the upper-left edge.",
+    "detail": "Tan/orange right jacket shoulder and a pale collar show at the bottom; the left cheek/chest is dark.",
+    "artifacts": "Pink and yellow patches affect the upper head; fine streaking and softness limit eyewear/face boundaries.",
+    "questions": [
+      "Are the pale/dark eye rims separate eyewear, integrated mask detail, or both?"
+    ]
+  },
+  {
+    "n": 20,
+    "kind": "masked",
+    "head_bbox": [
+      325,
+      180,
+      335,
+      475
+    ],
+    "pose": "Head is near center with a small left tilt; the pale swept top, dark paired eye shapes and light chin are prominent.",
+    "background": "Alternating bands rise toward image right and form repeated angular turns near the upper-left edge.",
+    "detail": "A tan/orange right shoulder sits beneath the head; pale collar material and a dark central neck strip are partly visible.",
+    "artifacts": "The lower-left face and left torso merge into a dark patch with an indistinct boundary; fine texture cannot be resolved.",
+    "questions": [
+      "Does the indistinct dark boundary reflect lighting, motion blur or another occlusion?"
+    ]
+  },
+  {
+    "n": 21,
+    "kind": "masked",
+    "head_bbox": [
+      145,
+      190,
+      355,
+      475
+    ],
+    "pose": "Head is left of center with a strong tilt toward image left; the dark eye shapes are diagonal, and a pale mouth/chin line is angled toward the lower left.",
+    "background": "Bands are mostly horizontal, descending toward image right, with blurred pale edges.",
+    "detail": "Tan/orange right shoulder extends toward the bottom-right corner, with a pale triangular collar below the chin.",
+    "artifacts": "Pink/yellow casts and horizontal blur remain visible; no legible label is resolved on the subject or backdrop.",
+    "questions": [
+      "What occurs between this selected image and the following dark sample?"
+    ]
+  },
+  {
+    "n": 22,
+    "kind": "dark",
+    "facts": [
+      "Near-black field replaces the recognizable bust/stripe view seen in the preceding selected sample.",
+      "A small pale horizontal dash is visible slightly left of center at about x480,y301; faint broad horizontal shading crosses the upper-middle field.",
+      "Lower-left overlay remains legible; the small dash does not resolve into a scene object."
+    ],
+    "questions": [
+      "What produced the small central dash?",
+      "The exact change between 50.050s and 51.051s is uninspected."
+    ]
+  },
+  {
+    "n": 23,
+    "kind": "dark",
+    "facts": [
+      "Near-black field with faint vertical banding on the image-left side and low-contrast horizontal variation.",
+      "A short pale mark appears just above the right end of the lower-left overlay, around x520,y670.",
+      "No scene object can be identified from the faint marks."
+    ],
+    "questions": [
+      "Is the short lower mark copying/encoding noise or other image content?"
+    ]
+  },
+  {
+    "n": 24,
+    "kind": "dark",
+    "facts": [
+      "Very dark field with more visible low-level colored/noisy marks near the bottom than in several adjacent selected dark images.",
+      "Short pale speckled horizontal marks sit at the extreme left around y590; faint repeated dark/light marks are visible low near x270, with a dim reddish/blue patch toward the lower right.",
+      "Lower-left white overlay remains readily legible; the other marks do not resolve into an identifiable object."
+    ],
+    "questions": [
+      "Which stage of recording or processing introduced the low-level colored and speckled marks?"
+    ]
+  },
+  {
+    "n": 25,
+    "kind": "dark",
+    "facts": [
+      "Near-black field with a dim reddish/brown vertical band near the left edge and faint uneven tones elsewhere.",
+      "The lower-left white overlay is the only clearly legible text; no scene object is resolved."
+    ],
+    "questions": [
+      "Does a less-processed source clarify whether the faint field contains scene content or noise?"
+    ]
+  },
+  {
+    "n": 26,
+    "kind": "dark",
+    "facts": [
+      "Near-black image with faint vertical reddish/greenish shading near the left border and subtle low-contrast horizontal blocks.",
+      "Bright white overlay occupies the lower-left; no recognizable scene object is resolved above it."
+    ],
+    "questions": [
+      "What does the dark field represent in this exact copy?"
+    ]
+  },
+  {
+    "n": 27,
+    "kind": "dark",
+    "facts": [
+      "Near-black field; faint broad colored/shaded vertical areas are visible near the left side.",
+      "Lower-left white text remains clearly legible while no scene object is identifiable in the field."
+    ],
+    "questions": [
+      "Could fuller or less-processed imagery change the present unresolved scene-content assessment?"
+    ]
+  },
+  {
+    "n": 28,
+    "kind": "dark",
+    "facts": [
+      "Near-black field at the last supplied in-window sample, with faint vertical tonal variation near image left.",
+      "Lower-left white overlay is legible; no scene object is recognizable in this selected image."
+    ],
+    "questions": [
+      "This is a supplied sample rather than a proven historical endpoint; what do surrounding uninspected frames contain?"
+    ]
+  }
+]

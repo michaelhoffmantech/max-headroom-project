@@ -1,0 +1,93 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-24T16:12:12.107190+00:00",
+  "id": "CHG-0058",
+  "intended_final_file_manifest": {
+    "evidence/metadata/sessions/SES-0005.json": {
+      "byte_count": 2693,
+      "sha256": "412cd3b175fb155f9828a43f941a5b6ea7689878fdaf20278fc6ec2f4e2b6363"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "sessions",
+      "previous": null,
+      "proposed": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": null,
+        "completed_task_outputs": [],
+        "created_at": "2026-12-24T16:12:11.551794+00:00",
+        "current_milestone": "Restore current first-delivery review and protected handoff",
+        "current_question": "Does the delivery review accurately describe the current Git tracking and match the final preserved project state?",
+        "deferred_branches": [
+          "RF mechanism/site/power pending dated architecture and qualified review"
+        ],
+        "disagreements": [],
+        "final_handoff": null,
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Qualified selected-file program-return context observation",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Unknown capture/feed/edit independence",
+          "Unperformed blind transcription and period cultural interpretation",
+          "Missing cited agency letter/Q1capture chain and dated as-built equipment"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0005",
+        "intended_completion_at": null,
+        "intended_state": "active",
+        "next_actions": [
+          {
+            "dependencies": [
+              "TASK-0007",
+              "Protected inputs and preferred words withheld"
+            ],
+            "output": "Actual annotated and blind second transcription if wording matters",
+            "owner": "Owner with unprimed listener"
+          },
+          {
+            "dependencies": [
+              "TASK-0009",
+              "Private contact/fee choice and current agency instructions"
+            ],
+            "output": "Decide on narrow UNSENT FBI records request",
+            "owner": "Owner"
+          },
+          {
+            "dependencies": [
+              "Dated equipment/monitoring records or fuller capture evidence"
+            ],
+            "output": "New prospectively frozen architecture/timing question",
+            "owner": "AI and qualified historical broadcast reviewer"
+          }
+        ],
+        "reopening_condition": "Any later change to reviewed content or protected session bytes requires another applicable review or backup.",
+        "reserved_receipt_id": null,
+        "revision": 1,
+        "schema_version": 1,
+        "started_at": "2026-12-24T16:12:11.551808+00:00",
+        "stopping_condition": "Stop after separate administrative review, exact-byte session backup, mirrored publication and read-only delivery verification.",
+        "unknowns": {
+          "closure_snapshot_id": "Pending this session final-byte close-session operation",
+          "final_handoff": "Pending this session final-byte close-session operation",
+          "intended_completion_at": "Pending this session final-byte close-session operation",
+          "reserved_receipt_id": "Pending this session final-byte close-session operation"
+        },
+        "waits": [
+          "ConditionalT067/T068 listening/content dependencies; no disputed words used"
+        ]
+      }
+    }
+  ],
+  "reason": "Open owner-authorized administrative repair; preserve prior historical session and research unchanged",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

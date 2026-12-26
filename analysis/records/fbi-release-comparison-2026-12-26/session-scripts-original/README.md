@@ -1,0 +1,1 @@
+These are preserved copies of the actual mutation/session scripts executed under work/. Their original paths and project-root resolution apply to that execution; do not rerun these scripts as a reproduction. The render_compare.py and compare_rasters.py scripts one directory above are read-only-input analysis reproductions.

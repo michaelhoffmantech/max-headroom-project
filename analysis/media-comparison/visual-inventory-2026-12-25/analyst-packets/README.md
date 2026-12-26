@@ -1,0 +1,1 @@
+Original analyst submissions, drafts, inspection logs and review dialogue are preserved here. They are not the current accepted observation dataset. Use ../observations.json and ../row-review.json for corrected, hash-bound current extraction. Earlier wording remains to preserve revision history.

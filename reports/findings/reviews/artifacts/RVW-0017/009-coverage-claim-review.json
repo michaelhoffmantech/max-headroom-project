@@ -1,0 +1,62 @@
+{
+  "reviewer_identity": "/root/visual_inventory_review",
+  "reviewer_instance": "/root/visual_inventory_review:visual-inventory:2026-12-25",
+  "reviewed_at_utc": "2026-12-25T17:44:40Z",
+  "decision": "accepted_with_limits",
+  "target": {
+    "kind": "record",
+    "id": "CLM-0025",
+    "revision": 1,
+    "record_snapshot": "analysis/media-comparison/visual-inventory-2026-12-25/coverage-claim.json",
+    "sha256": "9378489fa2c989a81d636cd51373ef84a7bd9e51ef07b27d9e9c98e848044b9a",
+    "byte_count": 2385
+  },
+  "preferred_theory_exposure": "Not blind: exact proposed coverage proposition, evidence and caveats read. Same actual separate reviewer as full78 image/row review; no new independent instance claimed.",
+  "basis": [
+    {
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/row-review.json",
+      "sha256": "4b792961a2f08af4fd4ba21f94fee682fb3f0e36c68ec7aaaa71f1dd43fa7fef",
+      "scope": "Unchanged full78 image/row assessment and exact basis."
+    },
+    {
+      "id": "AST-0113",
+      "revision": 1,
+      "path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json",
+      "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed"
+    },
+    {
+      "id": "SRC-0014",
+      "revision": 4
+    },
+    {
+      "id": "SRC-0017",
+      "revision": 4
+    }
+  ],
+  "inspected": "Read exact coverage-claim JSON and matching CLM0025r1 register fields, including proposition/category/confidence reasons, both section EvidenceRefs and all4 caveats. Snapshot SHA256 independently matched. Full78 native-image inspection and JSON/CSV/report/frame checks were already performed in the unchanged original packet; no repeated listening or new historical-source inspection claimed. Subsequently read report/renderer clarification identifying CLM0025r1 as extraction target with AST0113/native chain as basis; new report and renderer hashes independently matched.",
+  "updated_report_basis": {
+    "report": "reports/media/visual-inventory-2026-12-25.md",
+    "sha256": "312999a2e37e9594aa1d48431ae063eb4a29a7c4dfa52662d6b23afee8ad168e",
+    "renderer": "analysis/media-comparison/visual-inventory-2026-12-25/render_inventory.py",
+    "renderer_sha256": "6894e436b388c5bea5965b276d42f95004cb7c8a20b07fbd7295359bc505f65a",
+    "assessment": "Accepted with limits: target clarification accurately reflects the inspected validation restriction and retains the actual AST113/native-image content basis. The original packet remains historical for its earlier report hash. No row JSON/CSV change is claimed."
+  },
+  "assessment": "The proposition states a property of the retained inventory: every one of28 WGN and50 restored WTTW selected registered PNGs has an individual visual observation record. All78 distinct row IDs, exact native-file links/hashes and row-level dispositions were checked. High confidence is justified for bounded coverage only. EvidenceRefs locate the two exact row ranges in AST0113 and identify source revisions4. Caveats explicitly prevent whole-video, historical-authenticity, physical-identification, speech and blind-listening claims. No correction required.",
+  "questions_answers": [
+    {
+      "question": "Can the canonical extraction review bind the inventory directly as AST113?",
+      "answer": "Lead's attempted AST extraction review was rejected before publication; tools/dossier.py extraction target validation restricts this review type to CLM. Lead created narrow coverage CLM25r1 instead.",
+      "verification": "Read actual tools/dossier.py reference validation clause requiring extraction target prefix CLM. The current claim is a narrow coverage observation with actual evidence; no validator change/bypass or falsely published AST RVW claimed.",
+      "resolved": true
+    }
+  ],
+  "limits": [
+    "This supplements the unchanged actual AST113 content assessment; it does not replace or fabricate an earlier canonical review.",
+    "Coverage acceptance does not verify the physical truth of tentative object labels or authenticate source history/capture independence.",
+    "Video-only inputs contain no audio; T067/T068 requirements remain unmet and prior historical FND0001 remains unchanged.",
+    "No new FND, identity/motive/site/mechanism or period-product conclusion follows. Final milestone review and exact session backup/readiness remain separate."
+  ],
+  "unresolved_specialist_questions": [
+    "No specialist needed for inventory coverage; future mechanism, disputed-audio or product-history questions retain the needs stated in original row review."
+  ]
+}

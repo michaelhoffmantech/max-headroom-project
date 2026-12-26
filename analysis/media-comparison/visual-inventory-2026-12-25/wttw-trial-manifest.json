@@ -1,0 +1,445 @@
+{
+  "created_at": "2026-12-25T14:30:27.395421+00:00",
+  "status": "Provisional viewing-reference extraction; restored/upscaled copy, not newly authenticated evidence",
+  "source_url": "https://www.youtube.com/watch?v=V01Dv_TcxTI",
+  "video_id": "V01Dv_TcxTI",
+  "title": "Max Headroom Incident 2nd Broadcast - RESTORED BY NOTELU (CC) (Upscaled)",
+  "uploader": "ZetaReticuli1.",
+  "declared_processing": "Title labels restored, upscaled and CC; restoration methods and original inputs unverified",
+  "format_id": "399",
+  "width": 1440,
+  "height": 1080,
+  "offered_fps": 60,
+  "vcodec": "av01.0.09M.08",
+  "acodec": "none",
+  "source_file": "V01Dv_TcxTI-video-only.mp4",
+  "source_integrity": {
+    "sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+    "byte_count": 50903938
+  },
+  "input_backup_verified_before_decode": true,
+  "backup_failure_domain": "Owner-selected private separate directory on C:. Verified copies protect against accidental changes, not failure or loss of C:.",
+  "selection_filter": "select='if(isnan(prev_selected_t),1,gte(t-prev_selected_t,2))'",
+  "sampling_seconds": 2,
+  "frame_count": 50,
+  "frames": [
+    {
+      "sequence": 1,
+      "youtube_seconds": 0.0,
+      "filename": "frame-0001.png",
+      "sha256": "b8b17d2424d57db136c4cdd35b9e6e5ee1e0e1331917fa73be5004eeef272e76",
+      "byte_count": 304006
+    },
+    {
+      "sequence": 2,
+      "youtube_seconds": 2.002,
+      "filename": "frame-0002.png",
+      "sha256": "ded40548b2db9178cda7ba07ecdba767999feb5496e289129e80a5d4069bc31e",
+      "byte_count": 212512
+    },
+    {
+      "sequence": 3,
+      "youtube_seconds": 4.004,
+      "filename": "frame-0003.png",
+      "sha256": "3fbcaa5a78cd994d804aa2b29b2e3d8eb05be9703bb9793fec09471eb4bfce98",
+      "byte_count": 1078076
+    },
+    {
+      "sequence": 4,
+      "youtube_seconds": 6.006,
+      "filename": "frame-0004.png",
+      "sha256": "2d1fcdb1c99073761490bd92df950787d9dfb61c261e7402201dc2e6367d3fc5",
+      "byte_count": 1382396
+    },
+    {
+      "sequence": 5,
+      "youtube_seconds": 8.008,
+      "filename": "frame-0005.png",
+      "sha256": "f650fe56c70bd4c0db5451a0317b75b322e8437f62d808935b532784837d76d4",
+      "byte_count": 1393186
+    },
+    {
+      "sequence": 6,
+      "youtube_seconds": 10.01,
+      "filename": "frame-0006.png",
+      "sha256": "337b986b2ae7d86c4fc0b2960a5930317e348cdd3c6646131478de605b92c4c9",
+      "byte_count": 1252463
+    },
+    {
+      "sequence": 7,
+      "youtube_seconds": 12.012,
+      "filename": "frame-0007.png",
+      "sha256": "dd8849b53ad4061743c3db7cb5943de355e5fde37fc5bf253789d28bfe6c2ad5",
+      "byte_count": 1285991
+    },
+    {
+      "sequence": 8,
+      "youtube_seconds": 14.014,
+      "filename": "frame-0008.png",
+      "sha256": "214d5600fb4580658d0f9410bc95d288af9c86efc7c74d7997d6bc60b1563839",
+      "byte_count": 1351455
+    },
+    {
+      "sequence": 9,
+      "youtube_seconds": 16.016,
+      "filename": "frame-0009.png",
+      "sha256": "f02d878f315d7d23e34c8cac3669d258186160cc4661acc2688a6bc875dcda9b",
+      "byte_count": 1172611
+    },
+    {
+      "sequence": 10,
+      "youtube_seconds": 18.018,
+      "filename": "frame-0010.png",
+      "sha256": "6dc1eacebf59d68a51d0df40ec34189ff8297c5af7a395facc1512190e306f2c",
+      "byte_count": 1122173
+    },
+    {
+      "sequence": 11,
+      "youtube_seconds": 20.02,
+      "filename": "frame-0011.png",
+      "sha256": "91020cae9c5cff7f34c8aa99590b1edda63455a688c6f1a55738d301a69308a9",
+      "byte_count": 1190988
+    },
+    {
+      "sequence": 12,
+      "youtube_seconds": 22.022,
+      "filename": "frame-0012.png",
+      "sha256": "98c9372182f11d36f7cc3c0dda8497d3ddbb8a34c8da3efb7505228059938e0d",
+      "byte_count": 1172978
+    },
+    {
+      "sequence": 13,
+      "youtube_seconds": 24.024,
+      "filename": "frame-0013.png",
+      "sha256": "f02dc8bea67e258ea50d0329d6749f2d6571778babe1c16935355132dc41c006",
+      "byte_count": 1274379
+    },
+    {
+      "sequence": 14,
+      "youtube_seconds": 26.026,
+      "filename": "frame-0014.png",
+      "sha256": "e0d109eb244e69b43d6e6396d8f000650cfd6a699f2ee0ddb49c934b30806019",
+      "byte_count": 1295168
+    },
+    {
+      "sequence": 15,
+      "youtube_seconds": 28.028,
+      "filename": "frame-0015.png",
+      "sha256": "5c9177dd8e495f14030e1c252754dcc445ebc5b835e43493f4730e4374825ff0",
+      "byte_count": 1091691
+    },
+    {
+      "sequence": 16,
+      "youtube_seconds": 30.03,
+      "filename": "frame-0016.png",
+      "sha256": "a6f43cc02bfed6fb6a2e1bc5b5a66e45bb1b97959be7886baffef4f4bbe4b1f9",
+      "byte_count": 1130431
+    },
+    {
+      "sequence": 17,
+      "youtube_seconds": 32.032,
+      "filename": "frame-0017.png",
+      "sha256": "4ee4534bcf48af0eed11dceb05c119427eaa51a36cc02cf0f9069fec3d39945d",
+      "byte_count": 1118901
+    },
+    {
+      "sequence": 18,
+      "youtube_seconds": 34.034,
+      "filename": "frame-0018.png",
+      "sha256": "e8cdeeb9dbc95f30b603789b52b7e0ea7ba7d277b45796d337113c33bb75a582",
+      "byte_count": 1161182
+    },
+    {
+      "sequence": 19,
+      "youtube_seconds": 36.036,
+      "filename": "frame-0019.png",
+      "sha256": "179e41bbf970cba0c29e39d10b7c1130880a0f4217aa4fc3adf54e4c12f0001f",
+      "byte_count": 1007431
+    },
+    {
+      "sequence": 20,
+      "youtube_seconds": 38.038,
+      "filename": "frame-0020.png",
+      "sha256": "176f131905a5fc15f32c8948fc5321b0c8ea944004907e306c2a40afd4a9a044",
+      "byte_count": 1321297
+    },
+    {
+      "sequence": 21,
+      "youtube_seconds": 40.04,
+      "filename": "frame-0021.png",
+      "sha256": "a273966343a66cb413feb8a7d7c342194ed18bf0014741200a14d73d24a26f5e",
+      "byte_count": 967500
+    },
+    {
+      "sequence": 22,
+      "youtube_seconds": 42.042,
+      "filename": "frame-0022.png",
+      "sha256": "887ab2d74a82c6d717a265cd65b5c3adcac2a225c85e200d17215285cccb5f5e",
+      "byte_count": 1319086
+    },
+    {
+      "sequence": 23,
+      "youtube_seconds": 44.044,
+      "filename": "frame-0023.png",
+      "sha256": "1757282236fb6f31d432c3200543dab82a94146a9efb10b6e93271e32f3e67ef",
+      "byte_count": 1141589
+    },
+    {
+      "sequence": 24,
+      "youtube_seconds": 46.046,
+      "filename": "frame-0024.png",
+      "sha256": "3980d4391301264113a75d547ab218da179f9dd0b8719d286cf7159409b61339",
+      "byte_count": 1010000
+    },
+    {
+      "sequence": 25,
+      "youtube_seconds": 48.048,
+      "filename": "frame-0025.png",
+      "sha256": "28bac9b2842765dfafd01e09964ba975d32ceb6dd149402aa5d7d828b13b1c0e",
+      "byte_count": 1032051
+    },
+    {
+      "sequence": 26,
+      "youtube_seconds": 50.05,
+      "filename": "frame-0026.png",
+      "sha256": "c53106dd27fc33c08a45723de9c6af039f8b0ca5a3536e6a8e4435ba0c12cb6e",
+      "byte_count": 1267828
+    },
+    {
+      "sequence": 27,
+      "youtube_seconds": 52.052,
+      "filename": "frame-0027.png",
+      "sha256": "fb2c32867aada125defb169dd8115e1f93801fd8ec217849e13a721d42f66c69",
+      "byte_count": 1286290
+    },
+    {
+      "sequence": 28,
+      "youtube_seconds": 54.054,
+      "filename": "frame-0028.png",
+      "sha256": "02436d6c5e7f6161a63546edb0429ea0e309a2024b1b1bc96a20c0c7e9edce8d",
+      "byte_count": 1476187
+    },
+    {
+      "sequence": 29,
+      "youtube_seconds": 56.056,
+      "filename": "frame-0029.png",
+      "sha256": "e01006f75db1af959feec05f5c83995e65a426f6c54b070296c1dcb46f482317",
+      "byte_count": 1150582
+    },
+    {
+      "sequence": 30,
+      "youtube_seconds": 58.058,
+      "filename": "frame-0030.png",
+      "sha256": "207be945146f8276295fa22af867112f292fcb0d6b958e6efd79322544f56e58",
+      "byte_count": 1308524
+    },
+    {
+      "sequence": 31,
+      "youtube_seconds": 60.06,
+      "filename": "frame-0031.png",
+      "sha256": "e157c30c3d30d7217985ee2d62dcb191a78eec98de3949676e8c84a5cb1ecb0b",
+      "byte_count": 1226631
+    },
+    {
+      "sequence": 32,
+      "youtube_seconds": 62.062,
+      "filename": "frame-0032.png",
+      "sha256": "3b5bcd8cb7a414c6f5baf32edbdc4e310e5a7be58dde4ca86a0a0dd5f7414b85",
+      "byte_count": 1396572
+    },
+    {
+      "sequence": 33,
+      "youtube_seconds": 64.064,
+      "filename": "frame-0033.png",
+      "sha256": "2e6881fbd53395385b469675f1bfdeb6ce7ae2efedab34104e5f765a6346a0c8",
+      "byte_count": 1134456
+    },
+    {
+      "sequence": 34,
+      "youtube_seconds": 66.066,
+      "filename": "frame-0034.png",
+      "sha256": "ebace59451e7a3b1f636547a23727a7749562cdf478841a2f1af8167a64c5c4e",
+      "byte_count": 1217687
+    },
+    {
+      "sequence": 35,
+      "youtube_seconds": 68.068,
+      "filename": "frame-0035.png",
+      "sha256": "660f8d24d388bb01bb7eb2305d9972d145615a8907f2fd5c355b18c460fd0f23",
+      "byte_count": 1154888
+    },
+    {
+      "sequence": 36,
+      "youtube_seconds": 70.07,
+      "filename": "frame-0036.png",
+      "sha256": "b14c92c5a1fe82be2cb0e2e563f9af976704753f3c39fe19cc136784fdb36341",
+      "byte_count": 1356374
+    },
+    {
+      "sequence": 37,
+      "youtube_seconds": 72.072,
+      "filename": "frame-0037.png",
+      "sha256": "5e2f871ed88cad86d0652893f56d92d6b6eea4f7531ec3214768340f7a8717fe",
+      "byte_count": 1453184
+    },
+    {
+      "sequence": 38,
+      "youtube_seconds": 74.074,
+      "filename": "frame-0038.png",
+      "sha256": "ee2a10ce938a7f2157ec8a16fc4987358fc357285af2694acc51b7a750cb57ac",
+      "byte_count": 1424776
+    },
+    {
+      "sequence": 39,
+      "youtube_seconds": 76.076,
+      "filename": "frame-0039.png",
+      "sha256": "fd7cb09c2f3f155075eab0fe47d030a20012c4a81b5d954997e189314566572a",
+      "byte_count": 1356081
+    },
+    {
+      "sequence": 40,
+      "youtube_seconds": 78.078,
+      "filename": "frame-0040.png",
+      "sha256": "21a30a2c6c68991bdec5adfc507fe5ac8b1a65bbb731f9face66235edb5c24c1",
+      "byte_count": 1337816
+    },
+    {
+      "sequence": 41,
+      "youtube_seconds": 80.08,
+      "filename": "frame-0041.png",
+      "sha256": "1e4fe0db816ec6bb24e0efb1d58bf6b91ac5cddf47993815eaf9e8ed584a3eff",
+      "byte_count": 1065986
+    },
+    {
+      "sequence": 42,
+      "youtube_seconds": 82.082,
+      "filename": "frame-0042.png",
+      "sha256": "df6b1ebefa2107d9a2f1922bd95272d0e415e9eaf893372883f0d470f489d572",
+      "byte_count": 1055364
+    },
+    {
+      "sequence": 43,
+      "youtube_seconds": 84.084,
+      "filename": "frame-0043.png",
+      "sha256": "74fcdef1e807232a8f8ad463909ab99f62b87ee6a1f3c8c559701ca1fd742f65",
+      "byte_count": 1025950
+    },
+    {
+      "sequence": 44,
+      "youtube_seconds": 86.086,
+      "filename": "frame-0044.png",
+      "sha256": "52f8a559fc895cac9cc026153bae059a4a0b3534c6c8de7184dff5ee40b318ff",
+      "byte_count": 1267610
+    },
+    {
+      "sequence": 45,
+      "youtube_seconds": 88.088,
+      "filename": "frame-0045.png",
+      "sha256": "ef4dbf42e5a4cba15e7fa24b4013dc728c1aea056ace7dccb216518f50462013",
+      "byte_count": 1086919
+    },
+    {
+      "sequence": 46,
+      "youtube_seconds": 90.09,
+      "filename": "frame-0046.png",
+      "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115",
+      "byte_count": 1118482
+    },
+    {
+      "sequence": 47,
+      "youtube_seconds": 92.092,
+      "filename": "frame-0047.png",
+      "sha256": "16fd8a106e80fb96e33f5c604894d4632f81b35f6a696f09fcf64c34a59a743d",
+      "byte_count": 17317
+    },
+    {
+      "sequence": 48,
+      "youtube_seconds": 94.094,
+      "filename": "frame-0048.png",
+      "sha256": "b7c4d8db023611e2d7bf513019acf07167d3c9ee029e0d49f2ff9945a31aac09",
+      "byte_count": 19054
+    },
+    {
+      "sequence": 49,
+      "youtube_seconds": 96.096,
+      "filename": "frame-0049.png",
+      "sha256": "7bd9468b49ed6cb8bb6d7ec722c587df81f25cfae9cfc12dfd0954c7c958326d",
+      "byte_count": 1338958
+    },
+    {
+      "sequence": 50,
+      "youtube_seconds": 98.098,
+      "filename": "frame-0050.png",
+      "sha256": "21e8f3280267765950fde430340561a3ed6c5a90dd3c5ccbb385eadea1559299",
+      "byte_count": 423920
+    }
+  ],
+  "overviews": [
+    {
+      "filename": "overview-restored-01.png",
+      "sha256": "00d00388de711cc0a7767708ce47e8143fbddde548885718b81c51a39125705d",
+      "byte_count": 3506974
+    },
+    {
+      "filename": "overview-restored-02.png",
+      "sha256": "e02fe72d8be3ec2b2860750de4705eef21632340d005925ebbc6ee42e6efa4f7",
+      "byte_count": 3484710
+    }
+  ],
+  "ffmpeg_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "ffmpeg_integrity": {
+    "sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec",
+    "byte_count": 105423872
+  },
+  "commands": [
+    {
+      "arguments": [
+        "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-n",
+        "-i",
+        "C:\\dev\\max-headroom-project\\work\\wttw-youtube-stills-trial\\V01Dv_TcxTI-video-only.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-vf",
+        "select='if(isnan(prev_selected_t),1,gte(t-prev_selected_t,2))',showinfo",
+        "-fps_mode",
+        "vfr",
+        "C:\\dev\\max-headroom-project\\work\\wttw-youtube-stills-trial\\frames-every-2s\\frame-%04d.png"
+      ],
+      "returncode": 0,
+      "log": "frames.log"
+    },
+    {
+      "arguments": [
+        "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-n",
+        "-i",
+        "C:\\dev\\max-headroom-project\\work\\wttw-youtube-stills-trial\\V01Dv_TcxTI-video-only.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-vf",
+        "select='if(isnan(prev_selected_t),1,gte(t-prev_selected_t,2))',showinfo,scale=320:-1,pad=iw:ih+26:0:0:black,drawtext=font='Arial':text='%{pts\\:hms}  RESTORED':fontsize=15:fontcolor=white:x=5:y=h-22,tile=5x5:padding=4:margin=4:color=black",
+        "-fps_mode",
+        "vfr",
+        "C:\\dev\\max-headroom-project\\work\\wttw-youtube-stills-trial\\overview-restored-%02d.png"
+      ],
+      "returncode": 0,
+      "log": "overviews.log"
+    }
+  ],
+  "limits": [
+    "File-relative timestamps only; no historical duration inferred",
+    "Native dimensions of offered restored stream are not original 1987 resolving detail",
+    "Original restoration/upscaling/caption procedure and capture lineage unknown",
+    "No new enhancement, interpolation, sharpening, deinterlacing or generative processing applied",
+    "Sparse two-second samples omit intermediate movement and brief details",
+    "No audio fetched or inspected; no transcription or identity assessment",
+    "Any proposed physical detail needs comparison with less-processed copies before use as a finding"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "scope": "Local dossier/context preparation and supplied-asset inventory only",
+  "external_queries": [],
+  "external_query_reason": "Lead assignment explicitly requires no new web search; none performed.",
+  "local_discovery": [
+    {
+      "repository": "C:/dev/max-headroom-project",
+      "query": "rg --files registers reports/findings reports/reviews analysis docs reports/milestones work/youtube-stills-trial",
+      "filters": "named local directories; filenames only",
+      "result": "Located relevant dossier/media records; reports/reviews path did not exist, reviews located under reports/findings/reviews.",
+      "execution_time": "Not separately instrumented; actual command/tool receipt is in the assignment tool transcript before 2026-12-25T14:38:18Z. No exact timestamp is invented."
+    }
+  ],
+  "context_files_read": [
+    ".agents/investigators/protocol.md",
+    ".agents/skills/research-analyst/SKILL.md",
+    ".codex/agents/research_analyst.toml",
+    "INVESTIGATION_PLAN.md",
+    ".specify/memory/constitution.md",
+    "docs/STATUS.md",
+    "docs/METHODS.md",
+    "specs/001-investigation-dossier/spec.md",
+    "registers/tasks.csv",
+    "registers/hypotheses.csv",
+    "registers/claims.csv",
+    "registers/timeline.csv",
+    "registers/sources.csv",
+    "registers/searches.csv",
+    "reports/milestones/workstreams.md",
+    "reports/milestones/delivery-review.md",
+    "reports/findings/FND-0001.md",
+    "reports/findings/FND-0001.json",
+    "reports/findings/reviews/RVW-0003.json",
+    "reports/findings/reviews/RVW-0004.json",
+    "reports/findings/reviews/RVW-0005.json",
+    "analysis/media-comparison/recording-inventory.md",
+    "analysis/media-comparison/comparison-report.md",
+    "analysis/cycles/CYC-0001.json",
+    "analysis/culture/reference-catalog.md"
+  ],
+  "context_inspection_limits": "These are local text reads, not inspection of every linked source original or historical media. Early multi-file output was truncated; relevant plan/method/spec/finding/review/media context and relevant register sections were re-read separately. Do not infer complete original-source inspection from this list. Existing findings were prior exposure, not observations of the present PNGs.",
+  "asset_metadata_reads": [
+    "analysis/media-comparison/visual-inventory-2026-12-25/frame-index.json (WGN rows only relied on)",
+    "work/youtube-stills-trial/manifest-final.json",
+    "analysis/cycles/CYC-0002.json r2",
+    "evidence/metadata/assets/AST-0033.json r1",
+    "evidence/metadata/backups/BAK-0013.json r1",
+    "registers/sources.csv filtered to SRC-0014 r2",
+    "evidence/metadata/assets/AST-0035.json full text; all28 derivative sidecars parsed and exact hash/location/input/time assertions checked by build_packet.py"
+  ],
+  "actual_analysis_execution_times": "Every image display has an actual UTC invocation/return time in inspection-log.json; every integrity/assembly step is timestamped in method-log.json and verification.json.",
+  "negative_results_and_barriers": "No PNG failed to open. No hash/size/dimension/locator mismatch. No audio exists in the supplied acquired stream. Faint scene marks and fine object boundaries remain unresolved, rather than a failed historical necessary condition.",
+  "next_action": "Lead integration and separate per-row image/wording review only. No new search launched."
+}

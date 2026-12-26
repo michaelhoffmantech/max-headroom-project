@@ -1,0 +1,19 @@
+{
+  "basis_file": "analysis\\records\\fbi-release-comparison-2026-12-26\\final-review-basis.json",
+  "basis_files": 182,
+  "byte_count": 105007,
+  "document_files": 1,
+  "files_checked": 183,
+  "mismatches": [],
+  "records_checked": 323,
+  "sha256": "750a293b5fc08f0ce53dcec5bdf477094d54a83629a0fe31947bef5050ae0bdb",
+  "target": {
+    "byte_count": 19611,
+    "file": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "project",
+      "relative_path": "reports/milestones/delivery-review.md"
+    },
+    "sha256": "2c6f636fc04c17e75c4e48b874eabb3aaf43ad0df4f122b28471bc39f369c91b"
+  }
+}

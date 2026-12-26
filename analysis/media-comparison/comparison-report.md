@@ -12,3 +12,7 @@ The initial97.55s filename lead did not itself identify the contents; actual ima
 Blackdetect uses d=0.1, pix_th=0.1, pic_th=0.98. Its logs are pixel thresholds, not disruption boundaries. Example Commons initial black-detection interval0.007–9.583s and Archive24.724333–34.3673s are file statistics only; watermark/noise/encoding affect classification. Sampling is not an exact boundary measurement and may miss brief changes. Raw logs/framemd5 remain separately inspectable, with originals available for comparison. No default enhancement, deinterlacing, frame interpolation or generative reconstruction occurred.
 
 Strongest alternative: brief unsampled return or source editing. Overall confidence moderate; no exclusion from sampling alone. Reopen for overlooked frames, decoder error, changed bytes or fuller authenticated captures. Blind audio and dated cultural reference work remain waiting, with disputed words absent from supported findings.
+
+## 2026-12-25 visual-inventory extension
+
+A separate reviewed78-selected-still evidence inventory is in ../../reports/media/visual-inventory-2026-12-25.md, with JSON/CSV and exact registered PNG/input lineage. It does not revise FND-0001 or measure intrusion duration. It supplies detailed visual/visible-text candidates for later questions; speech and capture/restoration independence remain unresolved.

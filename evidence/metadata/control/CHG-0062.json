@@ -1,0 +1,34 @@
+{
+  "change_integrity": {
+    "byte_count": 9078,
+    "sha256": "c3904a8f409b5f5582190d2cea18fc5d7440f5e2ffe682f715a3c0dd872be7cd"
+  },
+  "closure": null,
+  "id": "CHG-0062",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 55956,
+        "sha256": "0abe47b8ef31a9f67636f530153513cd012511a9cfcb40c878196daf0bbed809"
+      },
+      "path": "registers/sources.csv",
+      "previous": {
+        "byte_count": 55942,
+        "sha256": "dd57921a29b94b2b1a0f576d912308c1a597a455698a7dac0e4fd846094bf6c3"
+      },
+      "staged": "registers/.sources.csv.CHG-0062.stage"
+    },
+    {
+      "new": {
+        "byte_count": 1783,
+        "sha256": "1374799f7bc1674e5ccc81c636aaea387221d9f7ba2f6a4273d9352aa1decfad"
+      },
+      "path": "evidence/metadata/assets/AST-0033.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0033.json.CHG-0062.stage"
+    }
+  ],
+  "prepared_at": "2026-12-25T14:39:22.907291+00:00",
+  "published_at": "2026-12-25T14:39:22.942307+00:00",
+  "state": "published"
+}

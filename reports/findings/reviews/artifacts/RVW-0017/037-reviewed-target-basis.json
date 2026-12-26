@@ -1,0 +1,470 @@
+{
+  "hashes": {
+    "CLM-0026": "39b7c30d295e57949c77da706677b729753f3a8751b2318c62464cb1e53f2583",
+    "CLM-0027": "61b0282cd355db6ebbaf6f150c80dce1d9b54de6b4b622d8a2fc482f5644120f",
+    "CLM-0028": "6bb916a7da3772542359756d23eb9dfa0562c4e840bdae2d9ed9aff8565519bb",
+    "FND-0002": "ef7868181a6def3f4ea8665fcefbeb2f6a7fb8b5b91c8aaa143de8ddbff6fb34",
+    "SRC-0018": "268032aca1ada86cfc339b96f27e1dd2c270f91076bf8465feea062d56e4a2af",
+    "SRC-0019": "d5edacc3e077c33e6c9c202de33fc280ea83947760169827c4132f8ec5eb3af7",
+    "SRC-0031": "79830e22727aa7b71758f4927d868f7bda50d5cefa6585d8bf83d5391b195e2b"
+  },
+  "records": {
+    "CLM-0026": {
+      "category": "reported_claim",
+      "caveats_json": [
+        "Page3 is release-sheet terminology; no demonstrated mapping to current PDFp3 or to a named absent record.",
+        "Different request number from the retained2023 letter; no complete-case claim."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Direct clear visual reading of the protected official-host scan. This confidence concerns its administrative statement, not unseen content.",
+      "contradicting_evidence_json": [],
+      "id": "CLM-0026",
+      "legacy_aliases_json": [],
+      "proposition": "Official AST-0114 PDF page1 states that one page designated Page3 was deleted as Referral/Direct under FOI/PA1759592-000.",
+      "retired": false,
+      "revision": 2,
+      "supporting_evidence_json": [
+        {
+          "asset_id": "AST-0114",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Administrative deletion-sheet fields",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "1"
+          },
+          "role": "Administrative deletion-sheet fields",
+          "source_id": "SRC-0031",
+          "source_revision": 5
+        }
+      ],
+      "unknowns_json": {}
+    },
+    "CLM-0027": {
+      "category": "observation",
+      "caveats_json": [
+        "Corresponding records, not byte identity, exact scan lineage or complete wording/redaction equivalence.",
+        "Official landscape pages clip margins; uncertain handwriting remains unresolved."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "All pages visually inspected; matching forms, handwriting, stamps, identifiers and legible overlapping content.",
+      "contradicting_evidence_json": [],
+      "id": "CLM-0027",
+      "legacy_aliases_json": [],
+      "proposition": "The five historical record pages in official AST-0114 correspond to the five records in retained AST-0011 in the page order2→1,3→2,4→5,5→4,6→3.",
+      "retired": false,
+      "revision": 2,
+      "supporting_evidence_json": [
+        {
+          "asset_id": "AST-0114",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Official five historical record pages",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "2–6"
+          },
+          "role": "Official five historical record pages",
+          "source_id": "SRC-0031",
+          "source_revision": 5
+        },
+        {
+          "asset_id": "AST-0011",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Retained five historical record pages",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "1–5"
+          },
+          "role": "Retained five historical record pages",
+          "source_id": "SRC-0018",
+          "source_revision": 3
+        }
+      ],
+      "unknowns_json": {}
+    },
+    "CLM-0028": {
+      "category": "observation",
+      "caveats_json": [
+        "Clipped margins prevent full redaction comparison.",
+        "Processing cause and timing not established; no recovered or inferred redacted text."
+      ],
+      "confidence": "high",
+      "confidence_reasons": "Direct complete-page image comparison shows form text and right-side content absent from the official presentation.",
+      "contradicting_evidence_json": [],
+      "id": "CLM-0028",
+      "legacy_aliases_json": [],
+      "proposition": "Official AST-0114 landscape pages5/6 clip side content visible in retained AST-0011 pages4/3 respectively.",
+      "retired": false,
+      "revision": 2,
+      "supporting_evidence_json": [
+        {
+          "asset_id": "AST-0114",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Visible clipping in official landscape pages",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "5–6"
+          },
+          "role": "Visible clipping in official landscape pages",
+          "source_id": "SRC-0031",
+          "source_revision": 5
+        },
+        {
+          "asset_id": "AST-0011",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Fuller retained landscape form margins",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "4 and 3 respectively"
+          },
+          "role": "Fuller retained landscape form margins",
+          "source_id": "SRC-0018",
+          "source_revision": 3
+        }
+      ],
+      "unknowns_json": {}
+    },
+    "FND-0002": {
+      "access_limits": "Private local research for owner and selected reviewers; no external publication",
+      "actor": "/root",
+      "alternatives": [
+        "Unseen clipped margin may contain a difference; no global redaction equivalence asserted",
+        "Administrative sheet describes processing, not contents or present availability of a named missing record"
+      ],
+      "audience": "owner_and_selected_reviewers",
+      "claims": [
+        {
+          "id": "CLM-0026",
+          "revision": 2
+        },
+        {
+          "id": "CLM-0027",
+          "revision": 2
+        },
+        {
+          "id": "CLM-0028",
+          "revision": 2
+        }
+      ],
+      "confidence": "moderate",
+      "confidence_reasons": "High confidence in legible sheet fields, record mapping and visible clipping; overall differences assessment limited by scan/crop/handwriting and unknown release processing.",
+      "created_at": "2026-12-26T16:49:26.106148+00:00",
+      "cycle_id": "CYC-0004",
+      "evidence": [
+        {
+          "asset_id": "AST-0114",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Administrative deletion-sheet fields",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "1"
+          },
+          "role": "Administrative deletion-sheet fields",
+          "source_id": "SRC-0031",
+          "source_revision": 5
+        },
+        {
+          "asset_id": "AST-0114",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Official five historical record pages",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "2–6"
+          },
+          "role": "Official five historical record pages",
+          "source_id": "SRC-0031",
+          "source_revision": 5
+        },
+        {
+          "asset_id": "AST-0011",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Retained five historical record pages",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "1–5"
+          },
+          "role": "Retained five historical record pages",
+          "source_id": "SRC-0018",
+          "source_revision": 3
+        },
+        {
+          "asset_id": "AST-0114",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Visible clipping in official landscape pages",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "5–6"
+          },
+          "role": "Visible clipping in official landscape pages",
+          "source_id": "SRC-0031",
+          "source_revision": 5
+        },
+        {
+          "asset_id": "AST-0011",
+          "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+          "locator": {
+            "description": "Fuller retained landscape form margins",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+            "value": "4 and 3 respectively"
+          },
+          "role": "Fuller retained landscape form margins",
+          "source_id": "SRC-0018",
+          "source_revision": 3
+        },
+        {
+          "asset_id": "AST-0012",
+          "limits": "Third-party letter copy; no basis to assign official sheet to this request or treat generic/unselected clauses as determinations",
+          "locator": {
+            "description": "December13,2023 letter for1612675-000 and separate release/checkbox context",
+            "kind": "page",
+            "precision": "Physical PDF page numbers; complete160dpi page inspection",
+            "value": "1–5; particularly p1 request number/date and checked first prior-release paragraph; p1–2 unchecked alternatives"
+          },
+          "role": "Supports distinction between official deletion-sheet processing request and retained2023 response; qualified possible additional records only",
+          "source_id": "SRC-0019",
+          "source_revision": 3
+        }
+      ],
+      "id": "FND-0002",
+      "limitations": [
+        "No complete case file, Q1 cassette or prints inspected",
+        "No complete redaction/wording equivalence; processing/copy direction unknown",
+        "No suspect, mechanism or historical novelty inference",
+        "Prior catalog/index exposure and original dependency preflight correction disclosed"
+      ],
+      "method": "Complete protected16-page visual comparison; five-record crosswalk; scan geometry and limited decoded-pixel checks; original release letter treated separately",
+      "narrative": {
+        "access_limit": "Owner and selected reviewers",
+        "alias": "project",
+        "byte_count": 9216,
+        "relative_path": "reports/records/fbi-release-comparison-2026-12-26.md",
+        "sha256": "d454c0ef3e53061c9e6e77b5f8145c7c6c6c272bf13ca0eb8963ffc24ddccf43"
+      },
+      "next_action": "Retain both copies; check public request-number references, then owner may choose targeted processing/disposition inquiry",
+      "novelty_category": "new_to_project",
+      "novelty_search_ids": [
+        "SRCH-0086"
+      ],
+      "question": "What does the official FBI release add or change relative to the retained copies?",
+      "result": "Same five identifiable lab records, reordered, plus administrative deleted-page information sheet; official landscape pages omit visible side content retained in existing copy. No additional substantive lab report or changed legible overlapping wording identified. Full case completeness and excluded-page identity unresolved.",
+      "revision": 2,
+      "schema_version": 1,
+      "unknowns": {}
+    },
+    "SRC-0018": {
+      "access_date": "2026-11-08",
+      "account_status_json": {
+        "firsthand": "yes",
+        "limits": "The laboratory describes its own 1988 examination of a copied tape; no direct 1987 off-air observation",
+        "retrospective": "yes"
+      },
+      "asset_ids_json": [
+        "AST-0011"
+      ],
+      "completeness": "partial",
+      "creator": "Federal Bureau of Investigation, Technical Services Division (attributed forms/report)",
+      "date_precision_json": {
+        "event_date": {
+          "basis": "Historical subject date identified in associated release letter, not direct incident observation",
+          "precision": "day"
+        },
+        "publication_date": {
+          "basis": "Main report date on PDF page 5 was visually checked; earlier forms retain separate dates",
+          "precision": "day"
+        }
+      },
+      "event_date": "1987-11-22",
+      "id": "SRC-0018",
+      "inspection_json": {
+        "inherited_only": false,
+        "limits": "The page 5 generation assessment applies only to Q1. No link to online assets established. Page 1 receipt date 8/11 differs from page 4/page 5 delivery date 8/10; retain distinct fields.",
+        "linked_media": "Q1 tape and six prints absent and uninspected",
+        "records_context": {
+          "agency_identifiers": [
+            "FBI 95-284429",
+            "Laboratory 80810015 E QE",
+            "Referring 1130A",
+            "FOIPA 1612675-000"
+          ],
+          "authentication_limits": "Third-party MuckRock copy and archived request context. Redacted partial laboratory package, not an independently authenticated complete agency case file.",
+          "kind": "agency_release",
+          "pagination": "Five PDF pages: worksheet 1, video worksheet 2, return invoice 3, evidence acknowledgment 4, December 7 report 5; July 20 request letter, tape and prints absent",
+          "release_letter_evidence": [
+            {
+              "limits": "MuckRock-hosted agency-letter copy; agency original/custody not independently authenticated; other boxes are unchecked",
+              "locator": {
+                "description": "PDF page 1 first checked box; pages 2-5 administrative continuation and addenda",
+                "kind": "page",
+                "precision": "PDF pages visually checked at 160 dpi",
+                "value": "PDF page 1 first checked box; pages 2-5 administrative continuation and addenda"
+              },
+              "role": "Release context for the five previously processed record pages",
+              "source_id": "SRC-0019",
+              "source_revision": 3
+            }
+          ]
+        },
+        "text": "All five scanned PDF pages visually inspected from the protected original via 160 dpi mechanical rendering; no OCR inference",
+        "underlying_records": "Partial released laboratory forms only; full case and agency originals unverified"
+      },
+      "known_edits_json": [],
+      "legacy_aliases_json": [],
+      "parent_source_ids_json": [],
+      "provenance_limits": "Five redacted previously processed laboratory pages. Cited July 20 FCC letter, tape, prints and full capture/custody history absent. No origin, identity, frequency or online-file authenticity established.",
+      "publication_date": "1988-12-07",
+      "restrictions": "Private owner/selected-reviewer inspection; no public data publication",
+      "retired": false,
+      "retrieval_status": "retrieved",
+      "revision": 3,
+      "source_locator": "https://cdn.muckrock.com/foia_files/2023/12/13/E1614a7be853f0bba1e9cff241597ce2ed96fbb1447474ad4ac_Q206652_R432036_D165128834.pdf",
+      "source_type": "Third-party hosted agency-release candidate",
+      "title": "FBI laboratory forms and December 7, 1988 report: Max Headroom Incident, Microwave Jamming",
+      "unknowns_json": {
+        "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred"
+      }
+    },
+    "SRC-0019": {
+      "access_date": "2026-11-08",
+      "account_status_json": {
+        "firsthand": "yes",
+        "limits": "Administrative release statement; no direct observation of the 1987 broadcast",
+        "retrospective": "yes"
+      },
+      "asset_ids_json": [
+        "AST-0012"
+      ],
+      "completeness": "partial",
+      "creator": "Federal Bureau of Investigation, Record/Information Dissemination Section (attributed signed letter)",
+      "date_precision_json": {
+        "event_date": {
+          "basis": "Subject line identifies the historical incident, not a new observation",
+          "precision": "day"
+        },
+        "publication_date": {
+          "basis": "PDF page 1 date visually checked",
+          "precision": "day"
+        }
+      },
+      "event_date": "1987-11-22",
+      "id": "SRC-0019",
+      "inspection_json": {
+        "inherited_only": false,
+        "limits": "Only the first substantive checkbox on page 1 is checked. Other alternatives on pages 1-2 are unmarked, although extracted text contains them all.",
+        "linked_media": "not_applicable",
+        "records_context": {
+          "agency_identifiers": [
+            "FOIPA 1612675-000",
+            "MuckRock 155546"
+          ],
+          "authentication_limits": "Third-party MuckRock CDN copy linked by archived request; not directly obtained from the agency. Administrative letter is not a complete incident case file.",
+          "kind": "agency_release",
+          "pagination": "Five PDF pages: letter pages 1-3, standard addendum 4, exemptions 5; separate from five released record pages",
+          "release_letter_evidence": [
+            {
+              "limits": "MuckRock-hosted agency-letter copy; agency original/custody not independently authenticated; other boxes are unchecked",
+              "locator": {
+                "description": "PDF page 1 first checked box; pages 2-5 administrative continuation and addenda",
+                "kind": "page",
+                "precision": "PDF pages visually checked at 160 dpi",
+                "value": "PDF page 1 first checked box; pages 2-5 administrative continuation and addenda"
+              },
+              "role": "Release context for the five previously processed record pages",
+              "source_id": "SRC-0019",
+              "source_revision": 3
+            }
+          ]
+        },
+        "text": "All five PDF pages visually inspected from the protected original via 160 dpi mechanical rendering",
+        "underlying_records": "Five partial prior-release record pages separately inspected as SRC-0018; no complete-case authentication"
+      },
+      "known_edits_json": [],
+      "legacy_aliases_json": [],
+      "parent_source_ids_json": [],
+      "provenance_limits": "Protected unchanged third-party release-letter copy. Checked prior-results paragraph permits possible additional records; it does not confirm definite existence, transfer, destruction or an exhaustive new search.",
+      "publication_date": "2023-12-13",
+      "restrictions": "Private owner/selected-reviewer inspection; no public data publication",
+      "retired": false,
+      "retrieval_status": "retrieved",
+      "revision": 3,
+      "source_locator": "https://cdn.muckrock.com/foia_files/2023/12/13/E1614a7be853f0bba1e9cff241597ce2ed96fbb1447474ad4ac_Q206652_R432036_D165128967.pdf",
+      "source_type": "Third-party hosted agency-release candidate",
+      "title": "FBI December 13, 2023 release letter and addenda, FOIPA 1612675-000",
+      "unknowns_json": {
+        "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred"
+      }
+    },
+    "SRC-0031": {
+      "access_date": "2026-12-26",
+      "account_status_json": {
+        "firsthand": "mixed",
+        "limits": "Released agency-generated administrative/laboratory records; all six PDF pages visually inspected as copies. No original historical paper, Q1 tape, prints or full case file inspected.",
+        "retrospective": "mixed"
+      },
+      "asset_ids_json": [
+        "AST-0114"
+      ],
+      "completeness": "partial",
+      "creator": "Federal Bureau of Investigation, FBI Vault",
+      "date_precision_json": {
+        "event_date": {
+          "basis": "Catalog subject date; records may have later administrative dates",
+          "precision": "day"
+        },
+        "publication_date": {
+          "basis": "Vault posting date not established",
+          "precision": "unknown"
+        }
+      },
+      "event_date": "1987-11-22",
+      "id": "SRC-0031",
+      "inspection_json": {
+        "limits": "Landscape officialp5/6 clip side content; uncertain handwriting not newly resolved. Source-host provenance does not establish full file/custody. Independent review pending.",
+        "linked_media": "No tape, prints or audiovisual recording acquired from this release",
+        "records_context": {
+          "agency_identifiers": [
+            "FOI/PA1759592-000 on deleted-page sheet",
+            "FBI95-284429",
+            "Lab80810015 E QE",
+            "Ref1130A"
+          ],
+          "authentication_limits": "Direct official-host acquisition confirmed; release posting date and full processing/custody chain unknown. Retained SRC19 letter belongs to different FOIPA1612675-000 and is not asserted to cover this Vault processing.",
+          "kind": "agency_release",
+          "pagination": "Physical PDF1 deleted-page information sheet; PDF2/3/4/5/6 correspond to retained AST11p1/2/5/4/3. Sheet Page3 label not mapped to current PDFpage.",
+          "release_letter_evidence": [],
+          "unknowns": {
+            "release_letter_evidence": "No release letter specific to FOI/PA1759592-000 is included; deletion information sheet is not a response letter."
+          }
+        },
+        "text": "All six PDF pages rendered and visually inspected by Lead after protection; officialp1 administrative sheet and five corresponding historical records",
+        "underlying_records": "Scanned released document copies only; original historical paper/Q1/prints uninspected"
+      },
+      "known_edits_json": [
+        "Redacted scan copy; official landscape pages clip side content"
+      ],
+      "legacy_aliases_json": [],
+      "parent_source_ids_json": [],
+      "provenance_limits": "Official-host acquisition and actual six-page inspection; one deletion-sheet processing entry, five corresponding lab records. Complete case file/scan lineage unknown; retain fuller third-party landscape pages.",
+      "publication_date": "unknown",
+      "restrictions": "Owner and selected reviewers; no external publication",
+      "retired": false,
+      "retrieval_status": "retrieved",
+      "revision": 5,
+      "source_locator": "https://vault.fbi.gov/max-headroom-incident-on-november-22-1987/max-headroom-incident-on-november-22-1987-final/at_download/file",
+      "source_type": "Agency-hosted released records PDF",
+      "title": "Max Headroom Incident on November 22, 1987 — official Vault PDF",
+      "unknowns_json": {
+        "completeness": "Not established for this bounded comparison.",
+        "publication_date": "Not established for this bounded comparison."
+      }
+    }
+  }
+}

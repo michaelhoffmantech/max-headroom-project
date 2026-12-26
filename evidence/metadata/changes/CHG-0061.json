@@ -1,0 +1,127 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-25T14:39:22.275803+00:00",
+  "id": "CHG-0061",
+  "intended_final_file_manifest": {
+    "evidence/metadata/sessions/SES-0006.json": {
+      "byte_count": 2480,
+      "sha256": "9735e47e14ad5e7f34f8756a7a1c46da758eb0423706af8a4349adcfbfce0d3a"
+    },
+    "registers/tasks.csv": {
+      "byte_count": 16713,
+      "sha256": "e403f8ca6560ea3fca3055a62550a22bea1174ab274050361d03978fb87dba7d"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "sessions",
+      "previous": null,
+      "proposed": {
+        "actor": "/root",
+        "closed_branches": [],
+        "closure_snapshot_id": null,
+        "completed_task_outputs": [],
+        "created_at": "2026-12-25T14:39:20.407725+00:00",
+        "current_milestone": "Evidence-linked visual still inventory",
+        "current_question": "Which directly visible observations and text can be verified in every selected WGN and restored WTTW still?",
+        "deferred_branches": [
+          "RF mechanism/site/power pending dated architecture and qualified review"
+        ],
+        "disagreements": [],
+        "final_handoff": null,
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Qualified selected-file program-return context observation",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Silent inputs cannot support speech transcription",
+          "Restoration/capture history unverified",
+          "Sparse samples omit intermediate frames"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0006",
+        "intended_completion_at": null,
+        "intended_state": "active",
+        "next_actions": [
+          {
+            "dependencies": [
+              "TASK-0007",
+              "Protected inputs and preferred words withheld"
+            ],
+            "output": "Actual annotated and blind second transcription if wording matters",
+            "owner": "Owner with unprimed listener"
+          },
+          {
+            "dependencies": [
+              "TASK-0009",
+              "Private contact/fee choice and current agency instructions"
+            ],
+            "output": "Decide on narrow UNSENT FBI records request",
+            "owner": "Owner"
+          },
+          {
+            "dependencies": [
+              "Dated equipment/monitoring records or fuller capture evidence"
+            ],
+            "output": "New prospectively frozen architecture/timing question",
+            "owner": "AI and qualified historical broadcast reviewer"
+          }
+        ],
+        "reopening_condition": "Audio, less-processed WTTW copy, denser samples or product primary evidence may refine the inventory",
+        "reserved_receipt_id": null,
+        "revision": 1,
+        "schema_version": 1,
+        "started_at": "2026-12-25T14:39:20.407742+00:00",
+        "stopping_condition": "Review all78 selected stills; publish traceable observations with separate checking; close exact final backup",
+        "unknowns": {
+          "closure_snapshot_id": "Pending actual close-session",
+          "final_handoff": "Pending actual close-session",
+          "intended_completion_at": "Pending actual close-session",
+          "reserved_receipt_id": "Pending actual close-session"
+        },
+        "waits": [
+          "ConditionalT067/T068 listening/content dependencies; no disputed words used"
+        ]
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "tasks",
+      "previous": null,
+      "proposed": {
+        "completion_condition": "Every selected still has inspected source location, observations, text/audio status, uncertainty and separate reviewer disposition; exact evidence preserved",
+        "dependencies_json": [
+          {
+            "id": "TASK-0004"
+          }
+        ],
+        "effort_timebox": "One bounded visual-inventory session; each analyst 60 minutes then report gaps",
+        "expected_output": "78-row evidence-linked JSON/CSV and readable report, review coverage, preserved frames and manifests",
+        "external_wait": "Speech requires audio-bearing source; cultural attribution requires dated primary evidence",
+        "id": "TASK-0012",
+        "legacy_aliases_json": [],
+        "method": "Inspect each native PNG; exact timestamp/hash/source lineage; separate appearance from identification and visible text from unavailable speech",
+        "next_action": "Protect inputs, freeze review plan then inspect all selected stills",
+        "output_refs_json": [],
+        "owner": "Lead with separate Research Analysts and Reviewing Investigator",
+        "priority": "P1",
+        "question": "Create and independently verify a visual observation and visible-text record for each selected still",
+        "reopening_condition": "Reopen on new copies/audio or corrected visual reading",
+        "result": "In progress; no new historical finding",
+        "retired": false,
+        "revision": 1,
+        "status": "active",
+        "unknowns_json": {}
+      }
+    }
+  ],
+  "reason": "Open actual visual-inventory session and separate scoped task; do not waive original T07/T08 dependencies",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

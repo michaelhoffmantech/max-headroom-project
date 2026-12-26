@@ -1,0 +1,376 @@
+{
+  "changed_review_basis": [
+    {
+      "current": {
+        "byte_count": 235,
+        "sha256": "4281650cab2a1b6f91bd9f009386d4549ef1c98198abb333990ca27731fbb412"
+      },
+      "path": ".gitignore",
+      "reviewed": {
+        "byte_count": 528,
+        "sha256": "eca572aac980775727b85823d33b16656a4c9c6f41f678e5d2ab57b5aff88549"
+      }
+    }
+  ],
+  "checked_at": "2026-12-24T16:12:10.421013+00:00",
+  "finding_state": "shareable_for_selected_reviewers",
+  "git_actions": "Read-only status/history/index inspection; no staging, commit, push, reset or untracking",
+  "head": "d655f4885026e6e8bf96d9ee74519d43f298dfce",
+  "local_git_tracks_research": {
+    "docs/STATUS.md": true,
+    "registers/sources.csv": true,
+    "reports/findings/FND-0001.md": true,
+    "reports/findings/reviews/RVW-0008.json": true
+  },
+  "old_review_current_valid": false,
+  "old_review_historical_valid": true,
+  "original_asset_ids": [
+    "AST-0001",
+    "AST-0002",
+    "AST-0003",
+    "AST-0011",
+    "AST-0012",
+    "AST-0013",
+    "AST-0014"
+  ],
+  "previous_session_current_closure_valid": true,
+  "record_hashes_before_repair": {
+    "analysis/cycles/CYC-0001.json": {
+      "byte_count": 11332,
+      "sha256": "eb6a884276f5d3e56a03f3d1152ef20abd6b6958001bc8cb6f125a0af771ef69"
+    },
+    "evidence/metadata/assets/AST-0001.json": {
+      "byte_count": 1407,
+      "sha256": "481797588cc3e217bde13c9a0dd0665bf553c07abdad8496eb2ab36aa0962ff0"
+    },
+    "evidence/metadata/assets/AST-0002.json": {
+      "byte_count": 1410,
+      "sha256": "a7e4e93f80e1750469931aff689ecbce440b1ba82ac697dec7f192bc5e3273f4"
+    },
+    "evidence/metadata/assets/AST-0003.json": {
+      "byte_count": 1419,
+      "sha256": "95e59f2ed3907f7e99c897508828490712ad40920506e6e1bc9cebb24acca39f"
+    },
+    "evidence/metadata/assets/AST-0004.json": {
+      "byte_count": 2105,
+      "sha256": "e19697634b2e1ae6ca54d95954197da2a66854df878ad151280d12469d7e766f"
+    },
+    "evidence/metadata/assets/AST-0005.json": {
+      "byte_count": 2105,
+      "sha256": "03de654d1c34129dc69cc78df0d0ab28aef3173c6abfcff84fd3977051f2ef7d"
+    },
+    "evidence/metadata/assets/AST-0006.json": {
+      "byte_count": 2106,
+      "sha256": "c59f61af9175cf2a8651e7e6993edd83d4a3676880d416721a42100500810b08"
+    },
+    "evidence/metadata/assets/AST-0007.json": {
+      "byte_count": 2106,
+      "sha256": "cd46c01d895992ed07d78df266daac56740e093278046150e8239fb5d4dc579b"
+    },
+    "evidence/metadata/assets/AST-0008.json": {
+      "byte_count": 2109,
+      "sha256": "828644d3058bafc1e1580335beaf0a78a4a69dea00f66ff8e5cf14afc146c968"
+    },
+    "evidence/metadata/assets/AST-0009.json": {
+      "byte_count": 2109,
+      "sha256": "993840c6cc5fa780b98890ca92b64f4d2e75abf794bf3143b3d310f81ce5659d"
+    },
+    "evidence/metadata/assets/AST-0010.json": {
+      "byte_count": 2109,
+      "sha256": "f38fd2eccd39c39cb7cc46c25dfa97d127e7ca3346f8a18028a5a56fa0890a5d"
+    },
+    "evidence/metadata/assets/AST-0011.json": {
+      "byte_count": 1467,
+      "sha256": "6537d9d5c4ed7f82efea32b1609e87a2d0f6ec972028cf917b569bd9f03f01bf"
+    },
+    "evidence/metadata/assets/AST-0012.json": {
+      "byte_count": 1471,
+      "sha256": "93f57233ce3b273abce00b27a3b86c517d5b82385366273bca110707ac1bd670"
+    },
+    "evidence/metadata/assets/AST-0013.json": {
+      "byte_count": 1564,
+      "sha256": "fcdb05abae03fed7d697545251c9859232657681dad4d873f76344919b95daf1"
+    },
+    "evidence/metadata/assets/AST-0014.json": {
+      "byte_count": 1562,
+      "sha256": "c865a24e63b84da2eed0a8c8166a1b1b5d27bad78988075e51f391f40338d261"
+    },
+    "evidence/metadata/assets/AST-0015.json": {
+      "byte_count": 2867,
+      "sha256": "7b19e8f23c5bee38a0fc91357521b82f7a97ae2fb852a4e62a466e108b5fe80a"
+    },
+    "evidence/metadata/assets/AST-0016.json": {
+      "byte_count": 2909,
+      "sha256": "a3bfa82a21cd9f560319fbaef16494fb509b5fc700b2caa7966b0a776adf4b1a"
+    },
+    "evidence/metadata/assets/AST-0017.json": {
+      "byte_count": 2918,
+      "sha256": "c03ce1ccb7b6e488d6e8091820687ad37bb1c2ee156c9f4780b1eaf8cd8739e4"
+    },
+    "evidence/metadata/assets/AST-0018.json": {
+      "byte_count": 2785,
+      "sha256": "c448fb15b104674a0da1beaadae692102edbd9610e18690d4b324e3064209572"
+    },
+    "evidence/metadata/assets/AST-0019.json": {
+      "byte_count": 2867,
+      "sha256": "c88cb88d83b96bd65b49a4161e9eeee8eb096375134b79ccfe8d618181cf1f1d"
+    },
+    "evidence/metadata/assets/AST-0020.json": {
+      "byte_count": 2909,
+      "sha256": "2bb9f195d4bee1a4ee2772a595bd2b0547d53613d4b364bf6d13f2c1d9433a4e"
+    },
+    "evidence/metadata/assets/AST-0021.json": {
+      "byte_count": 2916,
+      "sha256": "a127ee4de3f769c129f65b33f7495c4730c5ec418a411f145f7999cd1fb37893"
+    },
+    "evidence/metadata/assets/AST-0022.json": {
+      "byte_count": 2785,
+      "sha256": "31d5299410960665b6258eb2c4bb851f1a2c48d90b413ff19302b92932eca627"
+    },
+    "evidence/metadata/assets/AST-0023.json": {
+      "byte_count": 2686,
+      "sha256": "b8625c4ece284b2d2b9c149178de4a28c9053700f4a7b08ad736d76125be9cfa"
+    },
+    "evidence/metadata/assets/AST-0024.json": {
+      "byte_count": 2686,
+      "sha256": "d7776a50ce8d6b664b34f7a954c8c38a838b3603f159f0e2311b040d89072f51"
+    },
+    "evidence/metadata/assets/AST-0025.json": {
+      "byte_count": 2686,
+      "sha256": "db59320da76bf38e594ee64a000b3970a78971c1ac17ad336ff596a3b2b7a848"
+    },
+    "evidence/metadata/assets/AST-0026.json": {
+      "byte_count": 2686,
+      "sha256": "88d6f5720332aebbc7000703f65564b5e83816a8687fe7dad2f2df49605440dd"
+    },
+    "evidence/metadata/assets/AST-0027.json": {
+      "byte_count": 2686,
+      "sha256": "f367f70e28e06e2029a9a3e3a991deed4d3212bb07604f7e2e16643897b9bd82"
+    },
+    "evidence/metadata/assets/AST-0028.json": {
+      "byte_count": 2686,
+      "sha256": "010c798b9918b9683c2c6c282cc969085b9aff0b7d487c41ad9fc6688ba03171"
+    },
+    "evidence/metadata/assets/AST-0029.json": {
+      "byte_count": 2686,
+      "sha256": "b7a482732e39a053860234d4da8a198f0508d1821ba63446f39f5e9beab3a22f"
+    },
+    "evidence/metadata/assets/AST-0030.json": {
+      "byte_count": 2686,
+      "sha256": "f7b1ddc91e718898635a5f00cbb0e7955a45975f7aa3a33dd6c8a6eb52cdc3a9"
+    },
+    "evidence/metadata/assets/AST-0031.json": {
+      "byte_count": 2686,
+      "sha256": "67cfba3b89f4fd38b6183a09dc096ab3553fd53243795ce3d11736f038786c31"
+    },
+    "evidence/metadata/assets/AST-0032.json": {
+      "byte_count": 2686,
+      "sha256": "08a3d64743e87e6eebf7e31756dc9af9b20ff8876060f8db0241fd54dcf9c973"
+    },
+    "evidence/metadata/backups/BAK-0001.json": {
+      "byte_count": 26945,
+      "sha256": "d018f8eea1a98b7556a45593e8bfc1ae1559f044fc8085775e243e4052364d79"
+    },
+    "evidence/metadata/backups/BAK-0002.json": {
+      "byte_count": 1440,
+      "sha256": "67c7754e9c13521322647df8e569c1b90789f7ca034048b2e86f73c21d01d7eb"
+    },
+    "evidence/metadata/backups/BAK-0003.json": {
+      "byte_count": 1443,
+      "sha256": "1bbc890f6eceebdfdda35c8825a79af60135e49470e20448cccfa991e407b132"
+    },
+    "evidence/metadata/backups/BAK-0004.json": {
+      "byte_count": 1452,
+      "sha256": "7db93db5185b640e9c2f0ee78ac6bb8120141ff59c93f454be1d2b90f3af0220"
+    },
+    "evidence/metadata/backups/BAK-0005.json": {
+      "byte_count": 59282,
+      "sha256": "e8ef298423859f4912d93f6afd2a007f1025927cfa41bc565fc8d02daeeb10ca"
+    },
+    "evidence/metadata/backups/BAK-0006.json": {
+      "byte_count": 1453,
+      "sha256": "d7d0a372df0d11ca33d351f17234c39903057988cbda5f3b7868c2932bb32523"
+    },
+    "evidence/metadata/backups/BAK-0007.json": {
+      "byte_count": 1457,
+      "sha256": "8d58ce38adfc6416cb0c9ea8ffdd2f1204c827ca70cb66ff3d1187fccf9df8c6"
+    },
+    "evidence/metadata/backups/BAK-0008.json": {
+      "byte_count": 1486,
+      "sha256": "3b6e658dc84dd23d5ff4b090aab95687ac8da3b885ed8513ac408aabb5a327e2"
+    },
+    "evidence/metadata/backups/BAK-0009.json": {
+      "byte_count": 1484,
+      "sha256": "d4076415c41ba127a285f51c4ff7747055585e63be62082136d2870442a1f819"
+    },
+    "evidence/metadata/backups/BAK-0010.json": {
+      "byte_count": 130948,
+      "sha256": "2737cb45ae314505a30ded093c2c053daa891b740407a7dce835d4dd1bde28cb"
+    },
+    "evidence/metadata/backups/BAK-0011.json": {
+      "byte_count": 200252,
+      "sha256": "cb05006870d4f95b8df23399a057fba858c74daf470d17cf66b7f6da9899221b"
+    },
+    "evidence/metadata/sessions/SES-0001.json": {
+      "byte_count": 2713,
+      "sha256": "b337113647ee87273d2e8aa14a76a87479f76f2e8c30d5cb41334a1d7bb33da5"
+    },
+    "evidence/metadata/sessions/SES-0002.json": {
+      "byte_count": 2971,
+      "sha256": "6ff753a2986985685cb453b5d5ec76943711b7192d7723ba0a6fc4907fd9cde9"
+    },
+    "evidence/metadata/sessions/SES-0003.json": {
+      "byte_count": 3796,
+      "sha256": "0402550fde99a3107de13f6698fbe86950245e054ff3d548516e460c83b0e2b5"
+    },
+    "evidence/metadata/sessions/SES-0004.json": {
+      "byte_count": 3671,
+      "sha256": "4551df7ecf9d2907070e7131fbb2335f5a849183f6eaf0134b82f30af9a74a0d"
+    },
+    "registers/claims.csv": {
+      "byte_count": 21961,
+      "sha256": "54e2ddee08167c22010eefdaf1324562c4a1a072b578c67ea8b8794bfd1af31d"
+    },
+    "registers/hypotheses.csv": {
+      "byte_count": 8604,
+      "sha256": "5703d778597c5f9c4188b5fd3151c161872bfd376a0049fc66895471bf562903"
+    },
+    "registers/searches.csv": {
+      "byte_count": 50185,
+      "sha256": "731d5d907153fb4775daf3c4600e3e3cbdf63a2c4032fc62dcdf25c64f0c942f"
+    },
+    "registers/sources.csv": {
+      "byte_count": 55942,
+      "sha256": "dd57921a29b94b2b1a0f576d912308c1a597a455698a7dac0e4fd846094bf6c3"
+    },
+    "registers/tasks.csv": {
+      "byte_count": 15744,
+      "sha256": "a73e44444cbf4c9d905e8e0f2cf5c6912aa5e42a09d24d82b743518889a87509"
+    },
+    "registers/timeline.csv": {
+      "byte_count": 5401,
+      "sha256": "3f75928b6b8a07070d724471314d9de40e73a7514824466275b79ae99a8ec38c"
+    },
+    "reports/findings/FND-0001.json": {
+      "byte_count": 4263,
+      "sha256": "c75f5d24d5d697b4a7569edab55686bd8342aa90836974053320e0211138a453"
+    },
+    "reports/findings/reviews/RVW-0001.json": {
+      "byte_count": 20550,
+      "sha256": "9a1098454a3d1a2b0715b5c767b0cfee90368e3ece089b00d6e3d65a495c83d2"
+    },
+    "reports/findings/reviews/RVW-0002.json": {
+      "byte_count": 28857,
+      "sha256": "7ab56d16af57462e70a1836e76e9ce4e959f0d2cb6ad16505c444ba46e587ad2"
+    },
+    "reports/findings/reviews/RVW-0003.json": {
+      "byte_count": 10416,
+      "sha256": "36119cad4dd75f3c96e8ed6b887152b0b976d075aabe5c08d86d33876482eb67"
+    },
+    "reports/findings/reviews/RVW-0004.json": {
+      "byte_count": 9855,
+      "sha256": "e39bef171981aa9177b781709dd6529a7add4be0c8ca487d1e6ad24adf2fd874"
+    },
+    "reports/findings/reviews/RVW-0005.json": {
+      "byte_count": 9855,
+      "sha256": "2a0dcf90939cad63cdb08ed5bdab1c4e69856588670ea69ae52051f66457bb8a"
+    },
+    "reports/findings/reviews/RVW-0006.json": {
+      "byte_count": 26062,
+      "sha256": "06be5bed79cccb15d49a97aff175c6ebb0eb06fca8b6d96e1d1a209fb2a7d562"
+    },
+    "reports/findings/reviews/RVW-0007.json": {
+      "byte_count": 60360,
+      "sha256": "f8bdca9d09c61c64e9ce74613a0fad30f5a1761acb1c49798cb2dfeac4b0bdc4"
+    },
+    "reports/findings/reviews/RVW-0008.json": {
+      "byte_count": 62805,
+      "sha256": "de650bcc4fe643cdad86d2ae9125af1481db80a64084cdac604f274e731c135c"
+    }
+  },
+  "records_file_verification": {
+    "_exit_code": 0,
+    "blockers": [],
+    "changed_ids": [],
+    "checks": [
+      {
+        "name": "records",
+        "result": "pass"
+      }
+    ],
+    "command": "validate",
+    "created_paths": [],
+    "dataset_role": "actual",
+    "errors": [],
+    "finding_states": {
+      "FND-0001": "shareable_for_selected_reviewers"
+    },
+    "gaps": [
+      {
+        "code": "records_context_gap",
+        "dependency": "SRC-0018",
+        "message": "Partial/unknown released item does not establish a complete case file",
+        "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+        "reference": "SRC-0018"
+      },
+      {
+        "code": "records_context_gap",
+        "dependency": "SRC-0019",
+        "message": "Partial/unknown released item does not establish a complete case file",
+        "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+        "reference": "SRC-0019"
+      },
+      {
+        "code": "records_context_gap",
+        "dependency": "SRC-0023",
+        "message": "Release context remains unknown: release_letter_evidence",
+        "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+        "reference": "SRC-0023"
+      },
+      {
+        "code": "records_context_gap",
+        "dependency": "SRC-0024",
+        "message": "Release context remains unknown: release_letter_evidence, pagination",
+        "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+        "reference": "SRC-0024"
+      },
+      {
+        "code": "records_context_gap",
+        "dependency": "SRC-0025",
+        "message": "Holding/item access is unconfirmed; a directory lead is not confirmation",
+        "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+        "reference": "SRC-0025"
+      },
+      {
+        "code": "records_context_gap",
+        "dependency": "SRC-0026",
+        "message": "Holding/item access is unconfirmed; a directory lead is not confirmation",
+        "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+        "reference": "SRC-0026"
+      },
+      {
+        "code": "records_context_gap",
+        "dependency": "SRC-0027",
+        "message": "Holding/item access is unconfirmed; a directory lead is not confirmation",
+        "next_action": "Resolve the named evidence/access limitation or retain an explicit waiting state.",
+        "reference": "SRC-0027"
+      }
+    ],
+    "readiness": "ready",
+    "schema_version": 1,
+    "status": "ok"
+  },
+  "remote_publication_status": "Not checked; local tracking alone does not establish whether publication or public access occurred",
+  "research_records_changed": [],
+  "same_tool_bytes": true,
+  "scope": "Administrative completion-check repair; no new historical source inspection",
+  "tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "count": 92,
+    "log": "docs/inspections/2026-12-24-completion-tests.txt",
+    "result": "pass"
+  },
+  "tool_sha256": "0e5a2919c74f93b766d922eb17b4a3420799066f410a5c6e8adbe5357ef831c5",
+  "unchanged_scope": "Original assets, six research registers, CYC-0001, FND-0001 and RVW-0001 through RVW-0008 remain byte-identical",
+  "verified_at": "2026-12-24T16:14:58.489107+00:00"
+}
