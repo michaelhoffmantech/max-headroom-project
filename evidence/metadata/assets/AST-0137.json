@@ -1,0 +1,65 @@
+{
+  "acquired_at": "2026-12-31T23:53:39.269243+00:00",
+  "actor": "/root",
+  "byte_count": 58586,
+  "capture_date": null,
+  "completeness": "Complete manifest/dataset for its declared bounded inputs; historical completeness not implied",
+  "created_at": "2026-12-31T23:53:39.269253+00:00",
+  "digitization_history": "Manifest of native decoded PNGs and reduced labelled contact sheets, every output linked by PTS/SHA256/size and actual FFmpeg command; originals unchanged",
+  "id": "AST-0137",
+  "input_asset_ids": [
+    "AST-0033",
+    "AST-0034"
+  ],
+  "input_locators": [
+    {
+      "asset_id": "AST-0033",
+      "scope": "Exact input identified in method/linked manifest"
+    },
+    {
+      "asset_id": "AST-0034",
+      "scope": "Exact input identified in method/linked manifest"
+    }
+  ],
+  "kind": "derivative",
+  "known_edits": [
+    "Structured extraction/grouping; original observations and files retained"
+  ],
+  "original_media_history": "Derived from protected exact registered inputs; no new historical capture",
+  "processing": {
+    "arguments": [
+      "See retained extract_survey.py, source snapshot script and catalog integration script"
+    ],
+    "claimed_as_recovered_evidence": false,
+    "executable": "Python3.13; FFmpeg9.0.2 / PyMuPDF2.1 for linked frame sets",
+    "generative": false,
+    "method": "Manifest of native decoded PNGs and reduced labelled contact sheets, every output linked by PTS/SHA256/size and actual FFmpeg command; originals unchanged",
+    "output_sha256": "92a1e3d19311faa50f440cb6c5c6c76686159eabe3b537ef2d68670cdb10aa6a",
+    "settings": {
+      "manifest_includes_every_frame_and_contact_hash": true,
+      "native_frames_registered_through_bundle": "Stable frame IDs, source asset and exactPTS identify each still; all PNGs preserved in session snapshot"
+    },
+    "stream_notes": "Original videos silent; no interpolation, enhancement, OCR, sound or claimed recovered detail",
+    "time_base": "Source video PTS seconds for linked frames; not applicable for HTML text",
+    "tool_version": "Actual versions/commands/hashes in linked manifests and script"
+  },
+  "provenance_limits": "Manifest integrity and source lineage do not authenticate historical material; no generative recovery",
+  "receiver_feed": null,
+  "restrictions": "Owner and selected reviewers; no publication action",
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "92a1e3d19311faa50f440cb6c5c6c76686159eabe3b537ef2d68670cdb10aa6a",
+  "source_id": null,
+  "storage": {
+    "access_limit": "Owner and selected reviewers",
+    "alias": "project",
+    "relative_path": "derived/frames/object-catalog-extra-2026-12-26/manifest.json"
+  },
+  "tape_generation": null,
+  "unknowns": {
+    "capture_date": "Not yet established; do not infer.",
+    "receiver_feed": "Not yet established; do not infer.",
+    "source_id": "Not yet established; do not infer.",
+    "tape_generation": "Not yet established; do not infer."
+  }
+}

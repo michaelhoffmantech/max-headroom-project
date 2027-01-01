@@ -1,0 +1,343 @@
+{
+  "created_at": "2026-12-31T23:50:17.077955+00:00",
+  "inspection_scope": "Actual prior analysts reviewed22surveycontacts; resumed analyst48dense/resumedcontacts; actual distinct replacementreviewer70contacts plusnativechecks. Exact logs in preserved packets. Reduced samples are not continuous playback.",
+  "manifests": [
+    {
+      "byte_count": 138569,
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/manifest.json",
+      "sets": [
+        {
+          "asset": "AST-0033",
+          "frame_count": 54,
+          "label": "wgn",
+          "max_observed_sample_gap_seconds": 0.5005000000000024,
+          "window": {
+            "end_exclusive": 57,
+            "start_inclusive": 30
+          }
+        },
+        {
+          "asset": "AST-0034",
+          "frame_count": 199,
+          "label": "wttw",
+          "max_observed_sample_gap_seconds": 0.5005000000000024,
+          "window": {
+            "end_exclusive": 99.265834,
+            "start_inclusive": 0
+          }
+        }
+      ],
+      "sha256": "85137ac21dea5f62648b9d06de702f3455afa361f1dd9c2d4a1a5570d1f1e05f"
+    },
+    {
+      "byte_count": 197854,
+      "path": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+      "sets": [
+        {
+          "asset": "AST-0034",
+          "frame_count": 60,
+          "label": "wttw-prop-a",
+          "max_observed_sample_gap_seconds": 0.1334670000000031,
+          "window": {
+            "end_exclusive": 36,
+            "start_inclusive": 28
+          }
+        },
+        {
+          "asset": "AST-0034",
+          "frame_count": 75,
+          "label": "wttw-prop-b",
+          "max_observed_sample_gap_seconds": 0.13346700000001022,
+          "window": {
+            "end_exclusive": 80,
+            "start_inclusive": 70
+          }
+        },
+        {
+          "asset": "AST-0034",
+          "frame_count": 98,
+          "label": "wttw-final",
+          "max_observed_sample_gap_seconds": 0.13346700000001022,
+          "window": {
+            "end_exclusive": 92,
+            "start_inclusive": 79
+          }
+        },
+        {
+          "asset": "AST-0034",
+          "frame_count": 45,
+          "label": "wttw-start",
+          "max_observed_sample_gap_seconds": 0.0667340000000003,
+          "window": {
+            "end_exclusive": 5,
+            "start_inclusive": 2
+          }
+        },
+        {
+          "asset": "AST-0034",
+          "frame_count": 69,
+          "label": "wttw-return",
+          "max_observed_sample_gap_seconds": 0.13346700000001022,
+          "window": {
+            "end_exclusive": 99.265834,
+            "start_inclusive": 90
+          }
+        }
+      ],
+      "sha256": "c6abcadecff470ef55e33b3f0145af426a75e3ded79fe9a8240fb5564278407a"
+    },
+    {
+      "byte_count": 58586,
+      "path": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+      "sets": [
+        {
+          "asset": "AST-0034",
+          "frame_count": 53,
+          "label": "wttw-prop-early",
+          "max_observed_sample_gap_seconds": 0.0667340000000003,
+          "window": {
+            "end_exclusive": 25.5,
+            "start_inclusive": 22
+          }
+        },
+        {
+          "asset": "AST-0033",
+          "frame_count": 15,
+          "label": "wgn-start",
+          "max_observed_sample_gap_seconds": 0.06673400000000385,
+          "window": {
+            "end_exclusive": 35,
+            "start_inclusive": 34
+          }
+        },
+        {
+          "asset": "AST-0033",
+          "frame_count": 15,
+          "label": "wgn-end",
+          "max_observed_sample_gap_seconds": 0.06673400000000385,
+          "window": {
+            "end_exclusive": 51.3,
+            "start_inclusive": 50.3
+          }
+        },
+        {
+          "asset": "AST-0033",
+          "frame_count": 12,
+          "label": "wgn-backdrop",
+          "max_observed_sample_gap_seconds": 0.06673400000000385,
+          "window": {
+            "end_exclusive": 36.8,
+            "start_inclusive": 36
+          }
+        }
+      ],
+      "sha256": "92a1e3d19311faa50f440cb6c5c6c76686159eabe3b537ef2d68670cdb10aa6a"
+    },
+    {
+      "byte_count": 44373,
+      "path": "derived/frames/object-catalog-resumed-2026-12-31/manifest.json",
+      "sets": [
+        {
+          "asset": "AST-0034",
+          "frame_count": 36,
+          "label": "wttw-crescent",
+          "max_observed_sample_gap_seconds": 0.016684000000000587,
+          "window": {
+            "end_exclusive": 6.8,
+            "start_inclusive": 6.2
+          }
+        },
+        {
+          "asset": "AST-0034",
+          "frame_count": 24,
+          "label": "wttw-hand-early",
+          "max_observed_sample_gap_seconds": 0.06673399999999674,
+          "window": {
+            "end_exclusive": 70.1,
+            "start_inclusive": 68.5
+          }
+        },
+        {
+          "asset": "AST-0034",
+          "frame_count": 6,
+          "label": "wttw-terminal",
+          "max_observed_sample_gap_seconds": 0.016683999999997923,
+          "window": {
+            "end_exclusive": 99.265834,
+            "start_inclusive": 99.15
+          }
+        },
+        {
+          "asset": "AST-0033",
+          "frame_count": 3,
+          "label": "wgn-terminal",
+          "max_observed_sample_gap_seconds": 0.033367000000005476,
+          "window": {
+            "end_exclusive": 57,
+            "start_inclusive": 56.9
+          }
+        }
+      ],
+      "sha256": "c755af154a86c9292404537f0316fe4574157f6eac1d94bbd8395dafb11681dc"
+    }
+  ],
+  "new_entries": 764,
+  "prior_rows": 78,
+  "prior_rows_crosswalked": 78,
+  "unique_source_pts_counts": {
+    "AST-0033": 96,
+    "AST-0034": 612
+  },
+  "windows": [
+    {
+      "asset": "AST-0033",
+      "frame_count": 54,
+      "label": "wgn",
+      "max_observed_sample_gap_seconds": 0.5005000000000024,
+      "window": {
+        "end_exclusive": 57,
+        "start_inclusive": 30
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 199,
+      "label": "wttw",
+      "max_observed_sample_gap_seconds": 0.5005000000000024,
+      "window": {
+        "end_exclusive": 99.265834,
+        "start_inclusive": 0
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 60,
+      "label": "wttw-prop-a",
+      "max_observed_sample_gap_seconds": 0.1334670000000031,
+      "window": {
+        "end_exclusive": 36,
+        "start_inclusive": 28
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 75,
+      "label": "wttw-prop-b",
+      "max_observed_sample_gap_seconds": 0.13346700000001022,
+      "window": {
+        "end_exclusive": 80,
+        "start_inclusive": 70
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 98,
+      "label": "wttw-final",
+      "max_observed_sample_gap_seconds": 0.13346700000001022,
+      "window": {
+        "end_exclusive": 92,
+        "start_inclusive": 79
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 45,
+      "label": "wttw-start",
+      "max_observed_sample_gap_seconds": 0.0667340000000003,
+      "window": {
+        "end_exclusive": 5,
+        "start_inclusive": 2
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 69,
+      "label": "wttw-return",
+      "max_observed_sample_gap_seconds": 0.13346700000001022,
+      "window": {
+        "end_exclusive": 99.265834,
+        "start_inclusive": 90
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 53,
+      "label": "wttw-prop-early",
+      "max_observed_sample_gap_seconds": 0.0667340000000003,
+      "window": {
+        "end_exclusive": 25.5,
+        "start_inclusive": 22
+      }
+    },
+    {
+      "asset": "AST-0033",
+      "frame_count": 15,
+      "label": "wgn-start",
+      "max_observed_sample_gap_seconds": 0.06673400000000385,
+      "window": {
+        "end_exclusive": 35,
+        "start_inclusive": 34
+      }
+    },
+    {
+      "asset": "AST-0033",
+      "frame_count": 15,
+      "label": "wgn-end",
+      "max_observed_sample_gap_seconds": 0.06673400000000385,
+      "window": {
+        "end_exclusive": 51.3,
+        "start_inclusive": 50.3
+      }
+    },
+    {
+      "asset": "AST-0033",
+      "frame_count": 12,
+      "label": "wgn-backdrop",
+      "max_observed_sample_gap_seconds": 0.06673400000000385,
+      "window": {
+        "end_exclusive": 36.8,
+        "start_inclusive": 36
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 36,
+      "label": "wttw-crescent",
+      "max_observed_sample_gap_seconds": 0.016684000000000587,
+      "window": {
+        "end_exclusive": 6.8,
+        "start_inclusive": 6.2
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 24,
+      "label": "wttw-hand-early",
+      "max_observed_sample_gap_seconds": 0.06673399999999674,
+      "window": {
+        "end_exclusive": 70.1,
+        "start_inclusive": 68.5
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "frame_count": 6,
+      "label": "wttw-terminal",
+      "max_observed_sample_gap_seconds": 0.016683999999997923,
+      "window": {
+        "end_exclusive": 99.265834,
+        "start_inclusive": 99.15
+      }
+    },
+    {
+      "asset": "AST-0033",
+      "frame_count": 3,
+      "label": "wgn-terminal",
+      "max_observed_sample_gap_seconds": 0.033367000000005476,
+      "window": {
+        "end_exclusive": 57,
+        "start_inclusive": 56.9
+      }
+    }
+  ]
+}

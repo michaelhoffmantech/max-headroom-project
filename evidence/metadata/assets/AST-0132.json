@@ -1,0 +1,36 @@
+{
+  "acquired_at": "2026-12-31T23:48:50.078411+00:00",
+  "actor": "research_assistant",
+  "byte_count": 136390,
+  "capture_date": null,
+  "completeness": null,
+  "created_at": "2026-12-31T23:48:50.078480+00:00",
+  "digitization_history": "Unchanged downloaded HTML before local analysis; historical transcription process unknown",
+  "id": "AST-0132",
+  "input_asset_ids": [],
+  "input_locators": [],
+  "kind": "acquired_original",
+  "known_edits": [],
+  "original_media_history": "Current HTML response for third-party patent representation; not historical paper original",
+  "processing": null,
+  "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+  "receiver_feed": null,
+  "restrictions": "Owner and selected reviewers",
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "98e99fba8a0a6293812c4c1938619d932fc71741e1421ba09d5f8ee66438198f",
+  "source_id": "SRC-0033",
+  "storage": {
+    "access_limit": "Owner and selected reviewers",
+    "alias": "primary_evidence",
+    "relative_path": "AST-0132/US4283451A.html"
+  },
+  "tape_generation": null,
+  "unknowns": {
+    "capture_date": "Not yet established; do not infer.",
+    "completeness": "Not yet established; do not infer.",
+    "processing": "Not yet established; do not infer.",
+    "receiver_feed": "Not yet established; do not infer.",
+    "tape_generation": "Not yet established; do not infer."
+  }
+}

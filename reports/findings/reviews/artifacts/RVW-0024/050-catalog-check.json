@@ -1,0 +1,12 @@
+{
+  "reviewer_instance": "/root/objects_resumed_review",
+  "scope": "Read-only metadata/crosswalk equality, not a repeat inspection of prior78 PNGs or decoded video",
+  "catalog_sha256": "abee626d43d1231c5a7d0854834f2a7648da71368a0b76c2017908063a8647ed",
+  "prior_rows": 78,
+  "crosswalk_rows": 78,
+  "prior_object_instances": 279,
+  "feature_groups": 25,
+  "new_frame_entries_from_manifests": 764,
+  "unique_asset_pts": 708,
+  "crosswalk_discrepancies": []
+}

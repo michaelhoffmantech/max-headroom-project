@@ -1,0 +1,163 @@
+{
+  "reviewer_instance": "/root/objects_handoff_review",
+  "reviewer_type": "Separate generalist administrative/scope reviewer; no specialist credentials",
+  "reviewed_at": "2027-01-01T04:02:52.535668+00:00",
+  "exposure": {
+    "preferred_interpretation_shown": true,
+    "details": "Read Lead assignment, final narrative and prior reviewer assessment/notes. Not blind; no fresh image, video, audio, patent page or original-source passage inspection. Distinct from Lead and /root/objects_resumed_review."
+  },
+  "target": {
+    "byte_count": 23509,
+    "file": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "project",
+      "relative_path": "reports/milestones/delivery-review.md"
+    },
+    "sha256": "a6c4a2379d2d134b90b6bd2e7cb61724ce669929024ace81b0ce666b35728907"
+  },
+  "basis_manifest": {
+    "path": "analysis\\media-comparison\\object-catalog-2026-12-26\\final-review-basis.json",
+    "sha256": "ba62a61a86061c0569f1bff0347f01d0ffb1bdeaef81492e1b2e4dd8ce70d8e6",
+    "byte_count": 172566
+  },
+  "basis_files_including_target": 367,
+  "basis_records": 359,
+  "basis_errors": [],
+  "prior_review_reliance": {
+    "reviewer_instance": "/root/objects_resumed_review",
+    "assessment": {
+      "path": "work\\investigators\\reviewing_investigator\\objects-resumed-2026-12-31\\assessment.json",
+      "sha256": "422747f1fa06f27e0f936f9d5fc6c583d720e9f0521af0b50c61c6d04d6d9fa3",
+      "byte_count": 40800
+    },
+    "final_basis_check": {
+      "path": "work\\investigators\\reviewing_investigator\\objects-resumed-2026-12-31\\final-basis-check.json",
+      "sha256": "5db9b71b2c916bc29c5e9b4cc88b58d73c4d469fccc152c8f835f4f486dc9f5b",
+      "byte_count": 13337
+    },
+    "prior_checked_at": "2027-01-01T00:04:52.728847+00:00",
+    "inspection_log": {
+      "path": "work\\investigators\\reviewing_investigator\\objects-resumed-2026-12-31\\inspection-log.json",
+      "sha256": "93e11c3a62c6dd6853fa617fbb1052babae41d366c69f4492c42c5a139aab6db",
+      "byte_count": 69342
+    },
+    "source_inspection_log": {
+      "path": "work\\investigators\\reviewing_investigator\\objects-resumed-2026-12-31\\source-inspection-log.json",
+      "sha256": "2616bee57d23ee58daf6e89e23fab205db1fde8c4dfc3943206ed4db3e27c4e1",
+      "byte_count": 3245
+    },
+    "actual_prior_inspections": "Prior separate instance reports all70 contact sheets,21 native PNGs, selected live/retained patent HTML text and crosswalk checks. This reviewer read its logs/assessment and current records, not the underlying media anew. No patent drawings or audio inspected by that review.",
+    "prior_hash_counts": {
+      "native_png_entries": 764,
+      "unique_input_pts": 708,
+      "contact_pngs": 70,
+      "frame_or_contact_hash_errors": []
+    },
+    "reviews": [
+      {
+        "id": "RVW-0018",
+        "revision": 1,
+        "target": {
+          "id": "CLM-0029",
+          "kind": "record",
+          "revision": 2
+        },
+        "decision": "accepted_with_limits",
+        "reviewer_instance": "/root/objects_resumed_review",
+        "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+      },
+      {
+        "id": "RVW-0019",
+        "revision": 1,
+        "target": {
+          "id": "CLM-0030",
+          "kind": "record",
+          "revision": 1
+        },
+        "decision": "accepted_with_limits",
+        "reviewer_instance": "/root/objects_resumed_review",
+        "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+      },
+      {
+        "id": "RVW-0020",
+        "revision": 1,
+        "target": {
+          "id": "CLM-0031",
+          "kind": "record",
+          "revision": 1
+        },
+        "decision": "accepted_with_limits",
+        "reviewer_instance": "/root/objects_resumed_review",
+        "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+      },
+      {
+        "id": "RVW-0021",
+        "revision": 1,
+        "target": {
+          "id": "CLM-0032",
+          "kind": "record",
+          "revision": 1
+        },
+        "decision": "accepted_with_limits",
+        "reviewer_instance": "/root/objects_resumed_review",
+        "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+      },
+      {
+        "id": "RVW-0022",
+        "revision": 1,
+        "target": {
+          "id": "CLM-0033",
+          "kind": "record",
+          "revision": 1
+        },
+        "decision": "accepted_with_limits",
+        "reviewer_instance": "/root/objects_resumed_review",
+        "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+      },
+      {
+        "id": "RVW-0023",
+        "revision": 1,
+        "target": {
+          "id": "FND-0003",
+          "kind": "record",
+          "revision": 2
+        },
+        "decision": "accepted_with_limits",
+        "reviewer_instance": "/root/objects_resumed_review",
+        "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+      }
+    ]
+  },
+  "inspected_evidence": "Current narrative/status/plan preface/workstreams/report scope text; protocol/skill/role/AGENTS; saved prior assessments/inspection metadata and current canonical records. Current fixed file bytes and record revisions/hashes checked. No fresh media interpretation, historical source authentication or independent historical corroboration.",
+  "scope": {
+    "four_stages": "Consolidation25feature groups/78rows; sampled span/dense checks764entries/708uniquePTS; preserved rankings; four preincident disclosed-design controls in two research branches.",
+    "intervals": "WGN[30,57)file seconds; WTTW[0,99.265834)file seconds; sampled plus named dense windows, not continuous/every-frame whole-file viewing.",
+    "source_copies": "Protected silent AST0033/34 and current patent HTML AST0131-134/SRC0032-35; exact original paths/hashes retained in prior source log and current asset records. BAK0019-22 remain recorded protection, not independently repeated backup readback."
+  },
+  "questions_and_answers": {
+    "new_blocking_questions": [],
+    "prior_questions": "Prior assessment documents verified answers on selected intervals, mixed post91s context, disclosure-versus-commerce, category-versus-physical-sameness; final current narrative preserves those answers."
+  },
+  "corrections": [],
+  "remaining_uncertainty": [
+    "Capture/restoration/feed/lineage and authenticity unknown; repeated frames and reviews are not independent corroboration.",
+    "Inter-sample actions and historical broadcast boundaries/duration unknown; filePTS/runtime are not broadcast clocks.",
+    "Physical continuity, material, manufacturer, brand, retail availability, incident match, identity, motive, location and mechanism unestablished.",
+    "No historical novelty upgrade; T067/T068 and TASK0007/0008 retain ownerclosed/unperformed disposition.",
+    "SES0009 remains active pending exact final protection, mirrored control and delivery --verify-files; this is no closure or backup certification. Same-C: backup has shared drive failure domain."
+  ],
+  "specialist_needs": [
+    "None for this administrative/scope review. Qualified historical broadcast/video expertise would be required for artifact cause, RF mechanism or historical timing; archival/product evidence for exact commerce/product claims; unprimed listener for disputed speech."
+  ],
+  "decision": "accepted_with_limits",
+  "decision_reason": "Fixed current milestone narrative and basis are unchanged and accurately retain performed scope, prior actual separate review, limitations and pending closure gates.",
+  "canonical_write_performed": false,
+  "lead_supplement_read": {
+    "path": "work/object-catalog-latest-frame-integrity.json",
+    "sha256": "a76c48132b80d1e87887e89a52515160bc8b76b6508f3806b9c4a91cc427c6e3",
+    "checked_at": "2027-01-01T04:02:38.218570+00:00",
+    "frame_entries": 764,
+    "errors": [],
+    "limit": "Lead integrity-only result read; not independently rerun and not new media inspection."
+  }
+}

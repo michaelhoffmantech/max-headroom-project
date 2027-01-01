@@ -1,0 +1,50 @@
+[
+  {
+    "source_id": "SRC-0032",
+    "source_revision": 2,
+    "asset_id": "AST-0131",
+    "original_path": "evidence\\originals\\AST-0131\\US3421279A.html",
+    "original_sha256_actual": "7598b94ac8258ae4904e23e9f96d154d8b4f11cb5151624a1e8cc29a9c704a71",
+    "original_sha256_expected": "7598b94ac8258ae4904e23e9f96d154d8b4f11cb5151624a1e8cc29a9c704a71",
+    "text_path": "analysis/media-comparison/object-catalog-2026-12-26/US3421279A-retained-text.txt",
+    "text_sha256_actual": "884a8f01d79ef2c5c9d46a2c099173040a56452b3d09de66cd93a9fbbf3d55d8",
+    "text_sha256_expected": "884a8f01d79ef2c5c9d46a2c099173040a56452b3d09de66cd93a9fbbf3d55d8",
+    "inspection": "Live HTML rendered text and local original HTML stripped-text passage, derived text selected passages/date fields; no figures"
+  },
+  {
+    "source_id": "SRC-0033",
+    "source_revision": 2,
+    "asset_id": "AST-0132",
+    "original_path": "evidence\\originals\\AST-0132\\US4283451A.html",
+    "original_sha256_actual": "98e99fba8a0a6293812c4c1938619d932fc71741e1421ba09d5f8ee66438198f",
+    "original_sha256_expected": "98e99fba8a0a6293812c4c1938619d932fc71741e1421ba09d5f8ee66438198f",
+    "text_path": "analysis/media-comparison/object-catalog-2026-12-26/US4283451A-retained-text.txt",
+    "text_sha256_actual": "296416fde3a468ca79d14b651137ddf16ef199e47db5006d71265ebbcbe6ecd7",
+    "text_sha256_expected": "296416fde3a468ca79d14b651137ddf16ef199e47db5006d71265ebbcbe6ecd7",
+    "inspection": "Live HTML rendered text and local original HTML stripped-text passage, derived text selected passages/date fields; no figures"
+  },
+  {
+    "source_id": "SRC-0034",
+    "source_revision": 2,
+    "asset_id": "AST-0133",
+    "original_path": "evidence\\originals\\AST-0133\\US2963816A.html",
+    "original_sha256_actual": "0d0eb4ef09f329156c2f8b764d2c49dceb6b482057eef04d5bfbb1c373576ae5",
+    "original_sha256_expected": "0d0eb4ef09f329156c2f8b764d2c49dceb6b482057eef04d5bfbb1c373576ae5",
+    "text_path": "analysis/media-comparison/object-catalog-2026-12-26/US2963816A-retained-text.txt",
+    "text_sha256_actual": "cd3421f9d9fecb4b6a0aac1e06f00fcd08af15bac23f0b6570214937d6a3523f",
+    "text_sha256_expected": "cd3421f9d9fecb4b6a0aac1e06f00fcd08af15bac23f0b6570214937d6a3523f",
+    "inspection": "Live HTML rendered text and local original HTML stripped-text passage, derived text selected passages/date fields; no figures"
+  },
+  {
+    "source_id": "SRC-0035",
+    "source_revision": 2,
+    "asset_id": "AST-0134",
+    "original_path": "evidence\\originals\\AST-0134\\US2934851A.html",
+    "original_sha256_actual": "b7226397960a5996db3740f9ea7606e1c517efe286a3912b3947cec86a881d26",
+    "original_sha256_expected": "b7226397960a5996db3740f9ea7606e1c517efe286a3912b3947cec86a881d26",
+    "text_path": "analysis/media-comparison/object-catalog-2026-12-26/US2934851A-retained-text.txt",
+    "text_sha256_actual": "3e07918358994b8a87bba68d4cd96686c9b68d2d19f88a228e50307c3d368e51",
+    "text_sha256_expected": "3e07918358994b8a87bba68d4cd96686c9b68d2d19f88a228e50307c3d368e51",
+    "inspection": "Live HTML rendered text and local original HTML stripped-text passage, derived text selected passages/date fields; no figures"
+  }
+]

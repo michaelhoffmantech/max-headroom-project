@@ -1,0 +1,1 @@
+Preserved copies of actual scripts executed under work/. Their original paths/root-resolution apply to execution. Do not rerun canonical mutation scripts as reproduction. extract_survey.py one directory above is the input-preserving frame reproduction helper.

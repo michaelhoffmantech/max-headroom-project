@@ -1,0 +1,22 @@
+{
+  "change_integrity": {
+    "byte_count": 2168,
+    "sha256": "c58bfdee5e5826701b2122086d063a35ace0549de884469aa825ef55f8150e4f"
+  },
+  "closure": null,
+  "id": "CHG-0101",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 1409,
+        "sha256": "29479ffac08f617d1e5b20c0e5663c745f43fb805893b7106af62a26abb8c010"
+      },
+      "path": "evidence/metadata/backups/BAK-0021.json",
+      "previous": null,
+      "staged": "evidence/metadata/backups/.BAK-0021.json.CHG-0101.stage"
+    }
+  ],
+  "prepared_at": "2026-12-31T23:48:53.769024+00:00",
+  "published_at": "2026-12-31T23:48:53.794278+00:00",
+  "state": "published"
+}

@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "provisional": true,
+  "canonical_changes_applied": false,
+  "question": "What objects, scene changes and ambiguous foreground forms are visible in the complete WTTW survey interval, including missed opportunities in prior still inventory?",
+  "scope": "Stage2 WTTW survey and candidate detail for Lead; no public product research yet",
+  "assignment": {
+    "owner": "Lead /root",
+    "analyst": "/root/wttw_object_survey",
+    "task": "TASK-0014",
+    "session": "SES-0009",
+    "cycle": "CYC-0005 r2",
+    "timebox": "15 minutes after input ready",
+    "input_ready_observed": "2026-12-26T19:14:07Z",
+    "dependencies": [
+      "Complete WTTW survey manifest",
+      "Lead protected-input preflight",
+      "Later dense checks and frozen feature ranking before webresearch",
+      "Distinct reviewing investigator before promotion"
+    ]
+  },
+  "source": {
+    "asset": "AST-0034 r1",
+    "source": "SRC-0017 r4",
+    "sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+    "path": "evidence/originals/AST-0034/V01Dv_TcxTI-video-only.mp4",
+    "protection": "Lead reports BAK0014 and preflight result ok; analyst does not certify production backup",
+    "source_limits": "Silent restored/upscaled hosted derivative; capture, digitization, restoration methods and historical independence unknown"
+  },
+  "prior": {
+    "asset": "AST-0113 r1",
+    "path": "analysis/media-comparison/visual-inventory-2026-12-25/observations.json",
+    "sha256": "62df76f658994506c00ca23c89ba11aca76a5b4f2e6ba150a00909889b3477ed",
+    "inspection": "Read selected-row text/categories, not re-display of all prior native PNGs; prior labels known before this survey"
+  },
+  "method": {
+    "visual_tool": "functions.tools.view_image",
+    "pixel_processing": "None by analyst",
+    "parent_manifest_path": "derived/frames/object-catalog-survey-retry-2026-12-26/manifest.json",
+    "parent_manifest_sha256": "85137ac21dea5f62648b9d06de702f3455afa361f1dd9c2d4a1a5570d1f1e05f",
+    "extraction": [
+      "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-nostdin",
+      "-n",
+      "-i",
+      "C:\\dev\\max-headroom-project\\evidence\\originals\\AST-0034\\V01Dv_TcxTI-video-only.mp4",
+      "-map",
+      "0:v:0",
+      "-an",
+      "-vf",
+      "select='gte(t,0)*lt(t,99.265834)*not(mod(n,30))',showinfo",
+      "-fps_mode",
+      "passthrough",
+      "C:\\dev\\max-headroom-project\\derived\\frames\\object-catalog-survey-retry-2026-12-26\\wttw\\frame-%04d.png"
+    ],
+    "tool": {
+      "byte_count": 105423872,
+      "executable": "work/bin/ffmpeg.exe",
+      "sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec",
+      "version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "manifest_snapshot": "survey-manifest.json",
+    "hashes": "SHA256 verified for17 contacts and23 natives after inspection; no source-original rehash by analyst",
+    "coordinate_convention": "Image-left/right, native1440x1080; no measured crop coordinates claimed"
+  },
+  "coverage": {
+    "window": {
+      "end_exclusive": 99.265834,
+      "start_inclusive": 0
+    },
+    "first_pts": 0.0,
+    "last_pts": 99.099,
+    "max_sample_gap": 0.5005000000000024,
+    "terminal_unrepresented_seconds": 0.16683399999999438,
+    "sampled_not_every_frame": true,
+    "contact_pages": 17,
+    "thumbnails": 199,
+    "natives": 23
+  },
+  "observations": [
+    {
+      "provisional_label": "wttw-cylinder",
+      "evidence": [
+        {
+          "byte_count": 1425617,
+          "frame_id": "WTTW-S0047",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0047.png",
+          "sha256": "0d9a8878623a6577f6eee55f5452125b991083eee960eddc8d62806c97eaab45",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 23.023
+        },
+        {
+          "byte_count": 1345977,
+          "frame_id": "WTTW-S0048",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0048.png",
+          "sha256": "2d9fe151cfe1ea66d0ed5e46bb4f3329fc5a3c59140c88701136bbbc3beebdae",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 23.5235
+        },
+        {
+          "byte_count": 1097564,
+          "frame_id": "WTTW-S0066",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0066.png",
+          "sha256": "7c0f4c4057427324c3767e7d08ecc719a3b22bedb4cf45d6623bc9391e06168c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 32.5325
+        }
+      ],
+      "observed_features": [
+        "At23.023/23.523, short cylinder held beside image-left temple; pale oval/circular top has dark elongated opening/tab-like shape; red/orange side areas and broad pale vertical region.",
+        "At32.5325, cylinder-like top at lower chest faces camera and has a dark narrow slot; side is dark/red and occluded by fingers/crop.",
+        "No letter sequence read; geometry survives neighboring samples47/48 despite line tearing."
+      ],
+      "interpretation": "Beverage-can-shaped cylinder is a supported broad descriptive category. Same physical item at both moments is plausible but unverified.",
+      "uncertainty": "Original color/material/brand/content unknown; restored/upscaled source, finger occlusion and source artifacts. No scale or dimensional measurement.",
+      "prior_inventory_comparison": "Prior WTTW-013 at24.024 identifies raised open hand; WTTW-01732.032 identifies hands. Those selected times skip the clearest23-second cylinder; object should be added without rewriting accurate selected-frame observations.",
+      "proposed_priority": "high: dense22–25.5 and31–34, then feature freeze before dated packaging research"
+    },
+    {
+      "provisional_label": "wttw-mask-and-eyewear",
+      "evidence": [
+        {
+          "byte_count": 1183799,
+          "frame_id": "WTTW-S0008",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0008.png",
+          "sha256": "f6cea6eb1fbe464bc2e8b160ed6cb9ce350a6a554c88daeb5515fda0b2cfaedf",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 3.5035
+        },
+        {
+          "byte_count": 1214581,
+          "frame_id": "WTTW-S0015",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0015.png",
+          "sha256": "4f9ec0fb3305436cd81490dc8a58a557c36df95ed76a279f472a78e524f1e68e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 7.007
+        },
+        {
+          "byte_count": 1294952,
+          "frame_id": "WTTW-S0112",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0112.png",
+          "sha256": "90d60f3ed7839201b983ae911f2c8775168d881e24e99b7e012d3b6547db2d1a",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 55.5555
+        },
+        {
+          "byte_count": 1176510,
+          "frame_id": "WTTW-S0159",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0159.png",
+          "sha256": "06aeaabcf39f881c74aeae47cf9ac4f0c41854258d4efd73238a9a4fd35966b3",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 79.079
+        }
+      ],
+      "observed_features": [
+        "Pale angular face form, swept ridged hair relief, deep cheek/nose relief and dark mouth/tooth-like marks; paired dark lens regions linked across nose.",
+        "Light frame-shaped rims around paired dark lenses are prominent at79.079; frontal and side views retain general geometry."
+      ],
+      "interpretation": "Character-style mask/head covering and sunglasses-style eyewear; separate removable eyewear versus integrated component unresolved.",
+      "uncertainty": "No maker, wearer identity, original color or physical composition established. Known project labels are exposure, not fresh identification.",
+      "prior_inventory_comparison": "Existing broad categories confirmed in expanded sampled views; no distinct manufacturing diagnostic established.",
+      "proposed_priority": "medium: existing Lead product branch"
+    },
+    {
+      "provisional_label": "wttw-main-garments",
+      "evidence": [
+        {
+          "byte_count": 1214581,
+          "frame_id": "WTTW-S0015",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0015.png",
+          "sha256": "4f9ec0fb3305436cd81490dc8a58a557c36df95ed76a279f472a78e524f1e68e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 7.007
+        },
+        {
+          "byte_count": 1294952,
+          "frame_id": "WTTW-S0112",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0112.png",
+          "sha256": "90d60f3ed7839201b983ae911f2c8775168d881e24e99b7e012d3b6547db2d1a",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 55.5555
+        }
+      ],
+      "observed_features": [
+        "Brown/orange outer garment with broad folded lapels, pale pointed collar and dark narrow knot/strip below chin; longer dark strip visible55.5555.",
+        "Image texture varies strongly with zigzag interference."
+      ],
+      "interpretation": "Lapelled jacket, pale collared shirt and necktie-shaped strip are supported categories.",
+      "uncertainty": "Fabric, leather, maker, size, date and true color unestablished; clothing movement does not establish body identity.",
+      "prior_inventory_comparison": "Confirms prior garment categories; clearer neck strip presentation55–57 is a useful locator.",
+      "proposed_priority": "low: generic unless diagnostic feature emerges"
+    },
+    {
+      "provisional_label": "wttw-banded-backdrop",
+      "evidence": [
+        {
+          "byte_count": 1214581,
+          "frame_id": "WTTW-S0015",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0015.png",
+          "sha256": "4f9ec0fb3305436cd81490dc8a58a557c36df95ed76a279f472a78e524f1e68e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 7.007
+        },
+        {
+          "byte_count": 906009,
+          "frame_id": "WTTW-S0014",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0014.png",
+          "sha256": "94ce29a8460ca6a4e38bf089bd6aa9cb08f54fd7e3f79f3dcd8acf2a8f302fb1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 6.5065
+        },
+        {
+          "byte_count": 1176510,
+          "frame_id": "WTTW-S0159",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0159.png",
+          "sha256": "06aeaabcf39f881c74aeae47cf9ac4f0c41854258d4efd73238a9a4fd35966b3",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 79.079
+        },
+        {
+          "byte_count": 1049637,
+          "frame_id": "WTTW-S0162",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0162.png",
+          "sha256": "adecde533b5ba3789825af54ca33666117b16e43326b655187f248c21b17c368",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 80.5805
+        }
+      ],
+      "observed_features": [
+        "Repeated alternating parallel light/dark bands with irregular bright patches near upper area; orientation ranges from shallow to steep diagonals in first scene.",
+        "Late scene retains near-horizontal bands with a dark outer border visible at right; no support hardware resolved."
+      ],
+      "interpretation": "Banded backdrop; slats, corrugated sheet or other striped constructions remain alternatives.",
+      "uncertainty": "Reflectance, physical rotation, construction, size, mounting and location unresolved; image-wide distortions alter line geometry.",
+      "prior_inventory_comparison": "Confirms existing backdrop; distinguish first reorienting presentation from late near-horizontal view.",
+      "proposed_priority": "medium: construction comparison requires less-processed copy"
+    },
+    {
+      "provisional_label": "wttw-transient-crescent",
+      "evidence": [
+        {
+          "byte_count": 906009,
+          "frame_id": "WTTW-S0014",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0014.png",
+          "sha256": "94ce29a8460ca6a4e38bf089bd6aa9cb08f54fd7e3f79f3dcd8acf2a8f302fb1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 6.5065
+        }
+      ],
+      "observed_features": [
+        "At6.5065 a broad dark curved region enters from image left, with narrow yellowish curved line inside its edge; head/costume at right remain recognizable.",
+        "Immediately adjacent survey images6.006/7.007 lack the broad crescent."
+      ],
+      "interpretation": "Unclassified transient foreground/artifact candidate.",
+      "uncertainty": "Physical prop versus whole-image distortion unresolved from one survey frame; do not call it cable, hoop or equipment.",
+      "prior_inventory_comparison": "Not represented as a distinct object in prior selected stills.",
+      "proposed_priority": "high: local dense6–7 to eliminate false object"
+    },
+    {
+      "provisional_label": "wttw-hand-forms",
+      "evidence": [
+        {
+          "byte_count": 1082095,
+          "frame_id": "WTTW-S0139",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0139.png",
+          "sha256": "f1b4a494589a944868c3c79719b5e39083e218c218f4848e3652163cbb39d70e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 69.069
+        },
+        {
+          "byte_count": 1264499,
+          "frame_id": "WTTW-S0147",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0147.png",
+          "sha256": "a549a0df3760563d594282a73a714b353de4599cf7dc0f6bbf51943f0eb95a68",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 73.073
+        },
+        {
+          "byte_count": 1424776,
+          "frame_id": "WTTW-S0149",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0149.png",
+          "sha256": "ee2a10ce938a7f2157ec8a16fc4987358fc357285af2694acc51b7a750cb57ac",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 74.074
+        },
+        {
+          "byte_count": 1238999,
+          "frame_id": "WTTW-S0151",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0151.png",
+          "sha256": "eb876795b29b9531abca4b8309e4d7f36186472fa5b653f2a885792728dc91c8",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 75.075
+        },
+        {
+          "byte_count": 1078949,
+          "frame_id": "WTTW-S0152",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0152.png",
+          "sha256": "59ea4f6ca300b07947f03bcd10a079041a0f0c6314aaa94e8b3e0444450ca2f7",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 75.5755
+        },
+        {
+          "byte_count": 1274379,
+          "frame_id": "WTTW-S0049",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0049.png",
+          "sha256": "f02dc8bea67e258ea50d0329d6749f2d6571778babe1c16935355132dc41c006",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 24.024
+        }
+      ],
+      "observed_features": [
+        "At69.069 a pale horizontally extended lobed form crosses lower face/chest while a hand grasps at right.",
+        "At73.073/74.074/75.075 pale and dark finger-like shapes overlap in front of mouth/chest; some surfaces show dark crease-like lines.",
+        "Open palm with separated fingers raised beside hair at75.5755; comparable open hand appears24.024."
+      ],
+      "interpretation": "Glove/hand-covering-shaped form is a bounded candidate; actual hands and motion/processing blur remain strong alternatives for individual contours.",
+      "uncertainty": "No glove material, brand, count, putting-on/removal action or relationship to speech established. Cannot use transcripts to resolve image ambiguity.",
+      "prior_inventory_comparison": "Prior WTTW-038 already retains unclassified foreground form74.074. Expanded views supply earlier69.069 lead and neighboring manipulation locators, not a new verified product.",
+      "proposed_priority": "high: dense69–76 then reassess category"
+    },
+    {
+      "provisional_label": "wttw-late-patterned-garment",
+      "evidence": [
+        {
+          "byte_count": 1176510,
+          "frame_id": "WTTW-S0159",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0159.png",
+          "sha256": "06aeaabcf39f881c74aeae47cf9ac4f0c41854258d4efd73238a9a4fd35966b3",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 79.079
+        },
+        {
+          "byte_count": 1049637,
+          "frame_id": "WTTW-S0162",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0162.png",
+          "sha256": "adecde533b5ba3789825af54ca33666117b16e43326b655187f248c21b17c368",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 80.5805
+        },
+        {
+          "byte_count": 1088499,
+          "frame_id": "WTTW-S0167",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0167.png",
+          "sha256": "6340b2519378eac3e353acf9401435c447f3201de9981f6fde7a9eb388e48739",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 83.083
+        },
+        {
+          "byte_count": 1118482,
+          "frame_id": "WTTW-S0181",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0181.png",
+          "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 90.09
+        }
+      ],
+      "observed_features": [
+        "At78.5785 onward right edge contains cropped torso/arm with irregular high-contrast dark/light pattern and short-sleeve-like boundary; exposed forearm and hand visible.",
+        "Face and full body outside crop."
+      ],
+      "interpretation": "Patterned upper-body garment on an additional visible body segment in the late scene.",
+      "uncertainty": "No gender, identity, body-to-earlier-figure linkage or total participant count. Pattern is too blurred for textile/product identification.",
+      "prior_inventory_comparison": "Existing prior category confirmed; no distinct pattern match established.",
+      "proposed_priority": "low: generic/descriptive"
+    },
+    {
+      "provisional_label": "wttw-late-handled-item",
+      "evidence": [
+        {
+          "byte_count": 1176510,
+          "frame_id": "WTTW-S0159",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0159.png",
+          "sha256": "06aeaabcf39f881c74aeae47cf9ac4f0c41854258d4efd73238a9a4fd35966b3",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 79.079
+        },
+        {
+          "byte_count": 1049637,
+          "frame_id": "WTTW-S0162",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0162.png",
+          "sha256": "adecde533b5ba3789825af54ca33666117b16e43326b655187f248c21b17c368",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 80.5805
+        },
+        {
+          "byte_count": 1088499,
+          "frame_id": "WTTW-S0167",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0167.png",
+          "sha256": "6340b2519378eac3e353acf9401435c447f3201de9981f6fde7a9eb388e48739",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 83.083
+        },
+        {
+          "byte_count": 1118482,
+          "frame_id": "WTTW-S0181",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0181.png",
+          "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 90.09
+        }
+      ],
+      "observed_features": [
+        "Pale narrow elongated item extends from grasping right hand diagonally up/left to broader flattened end; in survey some shaft regions appear kinked/displaced.",
+        "At83.083 item is raised near-vertical, tip partly outside crop; at90.09 upper item/arm blur and lower hand near left body are visible."
+      ],
+      "interpretation": "Flyswatter/paddle-like handled item remains appropriate broad candidate.",
+      "uncertainty": "Tip mesh, construction, dimensions, exact stroke/contact and manufacturer unresolved; shaft kink may follow copying/encoding or motion.",
+      "prior_inventory_comparison": "Confirms prior handled-item category; neighboring views provide orientation/handling sequence.",
+      "proposed_priority": "medium: dense79–91 before any dated product comparison"
+    },
+    {
+      "provisional_label": "wttw-late-body-and-garment-state",
+      "evidence": [
+        {
+          "byte_count": 1088499,
+          "frame_id": "WTTW-S0167",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0167.png",
+          "sha256": "6340b2519378eac3e353acf9401435c447f3201de9981f6fde7a9eb388e48739",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 83.083
+        },
+        {
+          "byte_count": 1118482,
+          "frame_id": "WTTW-S0181",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0181.png",
+          "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 90.09
+        }
+      ],
+      "observed_features": [
+        "Bent brown/orange garment fills left; exposed rounded pale hip/buttock area below garment edge visible82.5825 onward; dark/light band at lower edge.",
+        "Head/mask appears low left in some86-second samples while patterned torso/right arm remain at right."
+      ],
+      "interpretation": "Pose/garment state change; no additional physical object required.",
+      "uncertainty": "Participant identity/count, body linkage and contact event count cannot be established from cropped samples.",
+      "prior_inventory_comparison": "Existing prior body/garment observations retained; this survey adds temporal brackets.",
+      "proposed_priority": "descriptive"
+    },
+    {
+      "provisional_label": "wttw-program-context",
+      "evidence": [
+        {
+          "byte_count": 304006,
+          "frame_id": "WTTW-S0001",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0001.png",
+          "sha256": "b8b17d2424d57db136c4cdd35b9e6e5ee1e0e1331917fa73be5004eeef272e76",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 0.0
+        },
+        {
+          "byte_count": 817437,
+          "frame_id": "WTTW-S0007",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0007.png",
+          "sha256": "d34dd106718130e95fa3b8c5915d9611d6f1b1f835c0a7b28c2b08131f29bc11",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 3.003
+        },
+        {
+          "byte_count": 357046,
+          "frame_id": "WTTW-S0194",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0194.png",
+          "sha256": "e49c31b99fb4865335c0bf0163e43f9380fbbf3aeeeb8fa46e46d968d389a75c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 96.5965
+        },
+        {
+          "byte_count": 401657,
+          "frame_id": "WTTW-S0199",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0199.png",
+          "sha256": "ef6923fb8f0ded1da1cf2f7c84cb546fcdd33faf911c0008293d89298dfdf828",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 99.099
+        }
+      ],
+      "observed_features": [
+        "Initial scene: dark background and light high ribbed folded collar/upper torso.",
+        "Final scene: rough branching forms, rectangular slatted prop, pale rounded-top panel, round glossy form and partial reclining face."
+      ],
+      "interpretation": "Surrounding program/set content, excluded from intrusion object catalog.",
+      "uncertainty": "Program attribution derives from dossier context; no episode, set designer, exact prop or performer identification attempted.",
+      "prior_inventory_comparison": "Prior initial/final program rows already exist; stronger separation avoids false scene-object additions.",
+      "proposed_priority": "exclude from intrusion research"
+    },
+    {
+      "provisional_label": "wttw-artifacts-dark-field",
+      "evidence": [
+        {
+          "byte_count": 817437,
+          "frame_id": "WTTW-S0007",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0007.png",
+          "sha256": "d34dd106718130e95fa3b8c5915d9611d6f1b1f835c0a7b28c2b08131f29bc11",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 3.003
+        },
+        {
+          "byte_count": 1183799,
+          "frame_id": "WTTW-S0008",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0008.png",
+          "sha256": "f6cea6eb1fbe464bc2e8b160ed6cb9ce350a6a554c88daeb5515fda0b2cfaedf",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 3.5035
+        },
+        {
+          "byte_count": 1010000,
+          "frame_id": "WTTW-S0093",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0093.png",
+          "sha256": "3980d4391301264113a75d547ab218da179f9dd0b8719d286cf7159409b61339",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 46.046
+        },
+        {
+          "byte_count": 14224,
+          "frame_id": "WTTW-S0183",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0183.png",
+          "sha256": "e9ad9c38ba9be923b2590d2b89aa0ff38b8d77ef122ebe666580e6fa1309808b",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 91.091
+        }
+      ],
+      "observed_features": [
+        "Zigzag/moire-like texture overlays initial torso, mask, garment and background; severe horizontal displacement duplicates image strips at46.046.",
+        "Near-black sample91.091 contains faint warmer left edge and tiny light mark at bottom; no coherent scene item."
+      ],
+      "interpretation": "Image/capture-chain appearances, not historical RF diagnosis or recovered details.",
+      "uncertainty": "Cannot locate artifact generation in original reception/copy/encoding/restoration chain; dark sample alone does not prove interruption length or absent action.",
+      "prior_inventory_comparison": "Existing artifact limits apply to all new product interpretations.",
+      "proposed_priority": "exclude as physical objects unless coherent neighboring-frame evidence"
+    }
+  ],
+  "scene_brackets": [
+    {
+      "before": {
+        "byte_count": 817437,
+        "frame_id": "WTTW-S0007",
+        "input_asset_id": "AST-0034",
+        "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0007.png",
+        "sha256": "d34dd106718130e95fa3b8c5915d9611d6f1b1f835c0a7b28c2b08131f29bc11",
+        "source_id": "SRC-0017",
+        "source_pts_seconds": 3.003
+      },
+      "after": {
+        "byte_count": 1183799,
+        "frame_id": "WTTW-S0008",
+        "input_asset_id": "AST-0034",
+        "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0008.png",
+        "sha256": "f6cea6eb1fbe464bc2e8b160ed6cb9ce350a6a554c88daeb5515fda0b2cfaedf",
+        "source_id": "SRC-0017",
+        "source_pts_seconds": 3.5035
+      },
+      "event": "Initial program torso to recognizable masked/backdrop scene"
+    },
+    {
+      "before": {
+        "byte_count": 1337816,
+        "frame_id": "WTTW-S0157",
+        "input_asset_id": "AST-0034",
+        "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0157.png",
+        "sha256": "21a30a2c6c68991bdec5adfc507fe5ac8b1a65bbb731f9face66235edb5c24c1",
+        "source_id": "SRC-0017",
+        "source_pts_seconds": 78.078
+      },
+      "after": {
+        "byte_count": 1169212,
+        "frame_id": "WTTW-S0158",
+        "input_asset_id": "AST-0034",
+        "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0158.png",
+        "sha256": "140402420387c587b80557832bd2e54210e77d349e728e76e6fc7b8b7f620c81",
+        "source_id": "SRC-0017",
+        "source_pts_seconds": 78.5785
+      },
+      "event": "Frontal main scene to large side head/second cropped torso and handled item"
+    },
+    {
+      "before": {
+        "byte_count": 1068364,
+        "frame_id": "WTTW-S0182",
+        "input_asset_id": "AST-0034",
+        "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0182.png",
+        "sha256": "dbf848cc112fbf33b1db5e2b5545c4a99494f17baaa0d0653c435f844210079d",
+        "source_id": "SRC-0017",
+        "source_pts_seconds": 90.5905
+      },
+      "after": {
+        "byte_count": 14224,
+        "frame_id": "WTTW-S0183",
+        "input_asset_id": "AST-0034",
+        "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0183.png",
+        "sha256": "e9ad9c38ba9be923b2590d2b89aa0ff38b8d77ef122ebe666580e6fa1309808b",
+        "source_id": "SRC-0017",
+        "source_pts_seconds": 91.091
+      },
+      "event": "Late scene to near-black"
+    },
+    {
+      "before": {
+        "byte_count": 16282,
+        "frame_id": "WTTW-S0192",
+        "input_asset_id": "AST-0034",
+        "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0192.png",
+        "sha256": "82b98f4edb4f33a7dc893daecd34f151db116c1cf4597eafe300bdaf77327eb7",
+        "source_id": "SRC-0017",
+        "source_pts_seconds": 95.5955
+      },
+      "after": {
+        "byte_count": 1338958,
+        "frame_id": "WTTW-S0193",
+        "input_asset_id": "AST-0034",
+        "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0193.png",
+        "sha256": "7bd9468b49ed6cb8bb6d7ec722c587df81f25cfae9cfc12dfd0954c7c958326d",
+        "source_id": "SRC-0017",
+        "source_pts_seconds": 96.096
+      },
+      "event": "Near-black to recognizable program/set scene"
+    }
+  ],
+  "alternatives": [
+    "Familiar brand/glove labels prompted by transcript exposure rather than visible diagnostic features",
+    "Apparent details from restoration/upscale/copy/encoding",
+    "Generic category visible but manufacturer/material/location not identifiable",
+    "Similar items in separate moments need not be the same physical object"
+  ],
+  "confidence": "High for displayed broad geometry and actual coverage; moderate for cylinder broad category; low/unresolved for glove, transient crescent and specific products. No historical authenticity or identity conclusion.",
+  "proposed_dense_windows": [
+    {
+      "start": 22,
+      "end": 25.5,
+      "reason": "cylinder raised beside head; missed by2s prior selection"
+    },
+    {
+      "start": 31,
+      "end": 34,
+      "reason": "cylinder top/handling"
+    },
+    {
+      "start": 6,
+      "end": 7,
+      "reason": "transient dark crescent versus artifact"
+    },
+    {
+      "start": 69,
+      "end": 76,
+      "reason": "hand/covering forms and state changes"
+    },
+    {
+      "start": 78,
+      "end": 91.2,
+      "reason": "scene transition/handled item and end bracket"
+    },
+    {
+      "start": 2.5,
+      "end": 4,
+      "reason": "initial transition"
+    },
+    {
+      "start": 95.5,
+      "end": 96.5,
+      "reason": "program return bracket"
+    }
+  ],
+  "proposed_changes": [
+    "Add cylinder category to consolidated catalog with exact evidence refs",
+    "Retain hand-covering and crescent as unresolved candidates until dense checks",
+    "Split intrusion/program/dark/artifact scene classes",
+    "Update source inspection scope to199 sampled thumbnails+23 natives only after Lead integration",
+    "No finding/hypothesis/task completion proposed from this packet alone"
+  ],
+  "next_action": "Lead to inspect requested dense windows, combine WGN coverage, freeze stable features/ranking and then research dated public sources for the strongest supported object leads.",
+  "stop_reopen": "Stop specific-product branch if no stable diagnostic detail or only derivative speculation; reopen with clearer/less-processed copy, coherent dense frames or dated source supplying multiple discriminating features.",
+  "query_log_file": "inspection-log.json",
+  "dependencies_remaining": [
+    "Dense candidate adjudication",
+    "Separate review",
+    "Lead canonical ingestion/protection of packet if relied on"
+  ],
+  "created_at": "2026-12-26T19:18:24.355980+00:00"
+}

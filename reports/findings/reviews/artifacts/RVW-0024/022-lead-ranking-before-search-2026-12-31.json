@@ -1,0 +1,85 @@
+{
+  "basis": "Prior78-row metadata catalog; Dec26 complete survey and partial root/analyst dense observations; current resumed Lead WGN36.036–36.770067contact and WTTW16.016native re-display. This is a research-priority choice, not probability or rarity ranking. Updated dense evidence may trigger a separately dated revision without changing this file.",
+  "criteria": [
+    "Stable distinguishable features",
+    "Accessible dated public comparison evidence",
+    "Ability to answer a meaningful question rather than generic resemblance",
+    "Cost of resolving image/processing ambiguities"
+  ],
+  "frozen_at": "2026-12-31T23:41:11.153080+00:00",
+  "leads": [
+    {
+      "distinguishability": "moderate broad profile, weak fine texture",
+      "evidence": [
+        "WGN-BACKDROP-S0001–0012",
+        "WTTW-S0033 PTS16.016",
+        "PriorWGN006–021 andWTTW003–046"
+      ],
+      "features": [
+        "Repeated light/dark parallel bands; angular turns toward upper edge; sloped/horizontal orientation changes; irregular bright patches"
+      ],
+      "key": "banded-backdrop",
+      "limits": "No absolute scale, material, manufacturer, support/drive, physical sameness or location identified",
+      "public_verifiability": "Dated construction/patent/product diagrams can test period plausibility and feature controls; no assumed exact model",
+      "question": "Can public period constructions provide falsifiable alternatives for ribbed surface versus flat pattern, and what image features would distinguish them?",
+      "rank": 1,
+      "research_now": true
+    },
+    {
+      "distinguishability": "moderate category, weak exact product",
+      "evidence": [
+        "WTTW-S0161/0165 PTS80.08/82.082",
+        "PriorWTTW041/042"
+      ],
+      "features": [
+        "Thin long shaft from right hand; flattened head; shape/shaft distorted across frames"
+      ],
+      "key": "handled-item",
+      "limits": "No logo/material/mesh count or exact matching manufacturer; no inferred contact/intent from still",
+      "public_verifiability": "Preincident flyswatter patent/catalog diagrams are attainable controls",
+      "question": "Which visible head/shaft features distinguish a flyswatter-type design from another paddle/handled prop; were those generic designs already available?",
+      "rank": 2,
+      "research_now": true
+    },
+    {
+      "distinguishability": "high broad can-shaped category; low brand/label readability",
+      "evidence": [
+        "WTTW-S0047/0048 PTS23.023/23.5235",
+        "WTTW-S0066 PTS32.5325"
+      ],
+      "features": [
+        "Short cylinder; pale circular/oval top with dark opening/tab-like detail; warm-colored side and pale region"
+      ],
+      "key": "cylinder",
+      "public_verifiability": "Period opening/packaging patents/collections can establish design controls if required",
+      "question": "Do dense frames resolve a stable readable mark or shape permitting more than generic beverage-can comparison?",
+      "rank": 3,
+      "research_now": "Only after dense legibility check; no brand search based solely on transcript"
+    },
+    {
+      "distinguishability": "high broad character resemblance; exactconstruction unresolved",
+      "features": [
+        "Tall swept ridges; angular nose/cheek/chin/mouth; dark paired lenses with pale rims"
+      ],
+      "key": "face-covering-and-eye-areas",
+      "public_verifiability": "Known dated licensed-mask reporting and collector packaging leads; exact dated full-face candidate still unverified",
+      "question": "Can a documented period product satisfy all stable geometry and construction requirements?",
+      "rank": 4,
+      "research_now": "Retain queued branch; no preference over other objects"
+    },
+    {
+      "distinguishability": "garmentcategorymoderate; makerandhandformlow",
+      "features": [
+        "Lapel/collar/dark neck strip; patterned garment at right; brief overlapping hand-level shapes"
+      ],
+      "key": "wardrobe-and-hand-forms",
+      "limits": "No original fabric/color/brand or person attribution",
+      "public_verifiability": "Weak without visible label/distinct construction; dense checks first",
+      "question": "Does a stable seam, motif or separable hand covering survive adjacent frames?",
+      "rank": 5,
+      "research_now": false
+    }
+  ],
+  "stage": "Before first targeted public source searches in this cycle",
+  "stopping_rule": "Bounded8–10minute source pass per top branch; record actual negative/access results, do not treat lack of match as custom-made or rare. No paid access/outreach/media soundtrack fetch."
+}

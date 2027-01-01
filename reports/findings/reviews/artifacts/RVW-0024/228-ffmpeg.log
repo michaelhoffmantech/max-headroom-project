@@ -1,0 +1,40 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\dev\max-headroom-project\evidence\originals\AST-0034\V01Dv_TcxTI-video-only.mp4':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    creation_time   : 2026-06-11T06:06:01.000000Z
+  Duration: 00:01:39.27, start: 0.000000, bitrate: 4102 kb/s
+  Stream #0:0[0x1](und): Video: av1 (libaom-av1) (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 1440x1080 [SAR 1:1 DAR 4:3], 4090 kb/s, 59.94 fps, 59.94 tbr, 60k tbn (default)
+    Metadata:
+      creation_time   : 2026-06-11T06:06:01.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Stream mapping:
+  Stream #0:0 -> #0:0 (av1 (libaom-av1) -> png (native))
+[Parsed_showinfo_1 @ 000001d82bbb6400] config in time_base: 1/60000, frame_rate: 60000/1001
+[Parsed_showinfo_1 @ 000001d82bbb6400] config out time_base: 0/0, frame_rate: 0/0
+[Parsed_showinfo_1 @ 000001d82bbb6400] n:   0 pts:5949944 pts_time:99.165733 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:DAB93C34 plane_checksum:[3B3F31CF 53378403 5C4E8653] mean:[30 127 128] stdev:[18.9 1.3 1.4]
+[Parsed_showinfo_1 @ 000001d82bbb6400] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+Output #0, image2, to 'C:\dev\max-headroom-project\derived\frames\object-catalog-resumed-2026-12-31\wttw-terminal\frame-%04d.png':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: png, rgb24(pc, gbr/bt709/bt709, progressive), 1440x1080 [SAR 1:1 DAR 4:3], q=2-31, 200 kb/s, 59.94 fps, 59.94 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 png
+      creation_time   : 2026-06-11T06:06:01.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+[Parsed_showinfo_1 @ 000001d82bbb6400] n:   1 pts:5950945 pts_time:99.182417 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:509B49D4 plane_checksum:[E0327C81 A8EF60A4 08DD6CA0] mean:[30 127 128] stdev:[18.8 1.3 1.4]
+[Parsed_showinfo_1 @ 000001d82bbb6400] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001d82bbb6400] n:   2 pts:5951946 pts_time:99.1991 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:898D9CC1 plane_checksum:[F8B8A9C7 AB6473F3 F6567EF8] mean:[30 127 128] stdev:[18.8 1.3 1.4]
+[Parsed_showinfo_1 @ 000001d82bbb6400] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001d82bbb6400] n:   3 pts:5952947 pts_time:99.215783 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:CA93CF50 plane_checksum:[729CE563 6FA97F77 AFA86A67] mean:[30 127 128] stdev:[18.8 1.3 1.4]
+[Parsed_showinfo_1 @ 000001d82bbb6400] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001d82bbb6400] n:   4 pts:5953948 pts_time:99.232467 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:0135FBC2 plane_checksum:[9131309C 307F665C 941164CA] mean:[30 127 128] stdev:[18.8 1.3 1.4]
+[Parsed_showinfo_1 @ 000001d82bbb6400] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001d82bbb6400] n:   5 pts:5954949 pts_time:99.24915 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:1072D8B7 plane_checksum:[FD919CD5 E2FE00C7 F8A93B1B] mean:[30 127 128] stdev:[18.7 1.3 1.4]
+[Parsed_showinfo_1 @ 000001d82bbb6400] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[out#0/image2 @ 000001d827ff0440] video:2404KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    6 fps=0.2 q=-0.0 Lsize=N/A time=00:01:39.26 bitrate=N/A speed=2.88x elapsed=0:00:34.41    

@@ -1,0 +1,51 @@
+{
+  "saved_at": "2026-12-31T23:42:59.264769+00:00",
+  "actor": "/root/objects_resumed_analyst",
+  "cycle": "CYC-0005 r2",
+  "exposure": "Read prior analyst and reviewer descriptions; independent proposed ranking, not blind. No public queries yet.",
+  "ranking": [
+    {
+      "rank": 1,
+      "feature": "face-covering/paired eyewear",
+      "distinguishing": "Tall swept ridged top, projecting nose, cheek/chin/mouth relief and pale eye rims recur across angles.",
+      "public_verifiability": "Dated costume catalog/packaging plausible; prior public mask exposure already known.",
+      "question_value": "High for category/period public availability; exact maker requires diagnostic geometry."
+    },
+    {
+      "rank": 2,
+      "feature": "final flat-end handled item",
+      "distinguishing": "Long thin shaft with broader flattened roughly rectangular/rounded end; pale blue cast; no reliable mesh or lettering. Zigzags coincide with image displacement.",
+      "public_verifiability": "Dated flyswatter patents/catalog figures can test broad typology; commercial availability distinct from patent.",
+      "question_value": "Moderate: tests generic availability versus unusual prop, low exact maker potential."
+    },
+    {
+      "rank": 3,
+      "feature": "cylinder",
+      "distinguishing": "Early red/orange side and light oval top; later light oval top with dark opening-like area and dark side; no stable letters.",
+      "public_verifiability": "Dated can-top designs available; colors/side graphics insufficient for targeted brand.",
+      "question_value": "Moderate category, low exact product."
+    },
+    {
+      "rank": 4,
+      "feature": "banded backdrop",
+      "distinguishing": "Repeated parallel bands, angular turns near upper edge and uneven bright patches; actual edge/support uncertain.",
+      "public_verifiability": "Lead owns search branch.",
+      "question_value": "Moderate morphology, low material/location."
+    },
+    {
+      "rank": 5,
+      "feature": "hand-covering forms",
+      "distinguishing": "Gray/dark digit-like volumes overlap hands near face 71.8-75.3; open pale hand follows. No stable seam/logo.",
+      "public_verifiability": "Low without secure material/construction.",
+      "question_value": "Resolve category locally; defer product search."
+    },
+    {
+      "rank": 6,
+      "feature": "patterned garment/outer garment/neck strip",
+      "distinguishing": "Broad light-dark curved pattern at right crop; brown lapelled outer garment/light collar/dark central strip; fine texture distorted.",
+      "public_verifiability": "Low due generic/cropped view.",
+      "question_value": "Descriptive only."
+    }
+  ],
+  "stop": "No product attribution from generic silhouette; reopen with diagnostic native detail or dated comparator."
+}

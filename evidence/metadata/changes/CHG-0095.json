@@ -1,0 +1,213 @@
+{
+  "actor": "/root",
+  "created_at": "2026-12-31T23:48:46.727131+00:00",
+  "id": "CHG-0095",
+  "intended_final_file_manifest": {
+    "registers/sources.csv": {
+      "byte_count": 71247,
+      "sha256": "cbd43b552426a943f1aa3d05881c155c7000be914aabfe6bed319ab34b2d9d98"
+    }
+  },
+  "operations": [
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": null,
+      "proposed": {
+        "access_date": "2026-12-31",
+        "account_status_json": {
+          "firsthand": "not_applicable",
+          "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+          "retrospective": "not_applicable"
+        },
+        "asset_ids_json": [],
+        "completeness": "partial",
+        "creator": "United States patent disclosure; Google Patents HTML transcription",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Technical comparison control, not incident record",
+            "precision": "not_applicable"
+          },
+          "publication_date": {
+            "basis": "Google Patents publication metadata and patent description header; third-party representation",
+            "precision": "day"
+          }
+        },
+        "event_date": "not_applicable",
+        "id": "SRC-0032",
+        "inspection_json": {
+          "limits": "Third-party HTML transcription; live text checked, no exact incident-object/product match or commercial availability inferred",
+          "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+          "text": "Root and actual separate reviewer read live HTML publication metadata and relevant Definitions/Description paragraphs: Metal building-sheet crests, valleys and sloping webs",
+          "underlying_records": "Historical paper/original patent custody uninspected; HTML snapshot intake to follow"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "publication_date": "1969-01-14",
+        "restrictions": "Owner and selected reviewers; no publication action authorized",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 1,
+        "source_locator": "https://patents.google.com/patent/US3421279A/en",
+        "source_type": "Published patent text; dated technical design control",
+        "title": "US3421279A — Corrugated building sheet",
+        "unknowns_json": {
+          "event_date": "Not established or not applicable to this bounded object/scene catalog."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": null,
+      "proposed": {
+        "access_date": "2026-12-31",
+        "account_status_json": {
+          "firsthand": "not_applicable",
+          "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+          "retrospective": "not_applicable"
+        },
+        "asset_ids_json": [],
+        "completeness": "partial",
+        "creator": "United States patent disclosure; Google Patents HTML transcription",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Technical comparison control, not incident record",
+            "precision": "not_applicable"
+          },
+          "publication_date": {
+            "basis": "Google Patents publication metadata and patent description header; third-party representation",
+            "precision": "day"
+          }
+        },
+        "event_date": "not_applicable",
+        "id": "SRC-0033",
+        "inspection_json": {
+          "limits": "Third-party HTML transcription; live text checked, no exact incident-object/product match or commercial availability inferred",
+          "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+          "text": "Root and actual separate reviewer read live HTML publication metadata and relevant Definitions/Description paragraphs: Rigid plastic corrugations and reflective/transmitting zones",
+          "underlying_records": "Historical paper/original patent custody uninspected; HTML snapshot intake to follow"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "publication_date": "1981-08-11",
+        "restrictions": "Owner and selected reviewers; no publication action authorized",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 1,
+        "source_locator": "https://patents.google.com/patent/US4283451A/en",
+        "source_type": "Published patent text; dated technical design control",
+        "title": "US4283451A — Light-transmitting roofing and cladding panel",
+        "unknowns_json": {
+          "event_date": "Not established or not applicable to this bounded object/scene catalog."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": null,
+      "proposed": {
+        "access_date": "2026-12-31",
+        "account_status_json": {
+          "firsthand": "not_applicable",
+          "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+          "retrospective": "not_applicable"
+        },
+        "asset_ids_json": [],
+        "completeness": "partial",
+        "creator": "United States patent disclosure; Google Patents HTML transcription",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Technical comparison control, not incident record",
+            "precision": "not_applicable"
+          },
+          "publication_date": {
+            "basis": "Google Patents publication metadata and patent description header; third-party representation",
+            "precision": "day"
+          }
+        },
+        "event_date": "not_applicable",
+        "id": "SRC-0034",
+        "inspection_json": {
+          "limits": "Third-party HTML transcription; live text checked, no exact incident-object/product match or commercial availability inferred",
+          "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+          "text": "Root and actual separate reviewer read live HTML publication metadata and relevant Definitions/Description paragraphs: Molded plastic head and wire handle",
+          "underlying_records": "Historical paper/original patent custody uninspected; HTML snapshot intake to follow"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "publication_date": "1960-12-13",
+        "restrictions": "Owner and selected reviewers; no publication action authorized",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 1,
+        "source_locator": "https://patents.google.com/patent/US2963816A/en",
+        "source_type": "Published patent text; dated technical design control",
+        "title": "US2963816A — Fly swatter",
+        "unknowns_json": {
+          "event_date": "Not established or not applicable to this bounded object/scene catalog."
+        }
+      }
+    },
+    {
+      "decision_context": {},
+      "entity_type": "sources",
+      "previous": null,
+      "proposed": {
+        "access_date": "2026-12-31",
+        "account_status_json": {
+          "firsthand": "not_applicable",
+          "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+          "retrospective": "not_applicable"
+        },
+        "asset_ids_json": [],
+        "completeness": "partial",
+        "creator": "United States patent disclosure; Google Patents HTML transcription",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Technical comparison control, not incident record",
+            "precision": "not_applicable"
+          },
+          "publication_date": {
+            "basis": "Google Patents publication metadata and patent description header; third-party representation",
+            "precision": "day"
+          }
+        },
+        "event_date": "not_applicable",
+        "id": "SRC-0035",
+        "inspection_json": {
+          "limits": "Third-party HTML transcription; live text checked, no exact incident-object/product match or commercial availability inferred",
+          "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+          "text": "Root and actual separate reviewer read live HTML publication metadata and relevant Definitions/Description paragraphs: One-piece molded thermoplastic design",
+          "underlying_records": "Historical paper/original patent custody uninspected; HTML snapshot intake to follow"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "publication_date": "1960-05-03",
+        "restrictions": "Owner and selected reviewers; no publication action authorized",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 1,
+        "source_locator": "https://patents.google.com/patent/US2934851A/en",
+        "source_type": "Published patent text; dated technical design control",
+        "title": "US2934851A — Fly swatter",
+        "unknowns_json": {
+          "event_date": "Not established or not applicable to this bounded object/scene catalog."
+        }
+      }
+    }
+  ],
+  "reason": "Register four dated public technical-disclosure controls with actual text-only inspection limits",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

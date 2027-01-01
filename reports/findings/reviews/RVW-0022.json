@@ -1,0 +1,565 @@
+{
+  "actor": "/root",
+  "author_identity": "/root",
+  "author_type": "AI Lead Investigator",
+  "created_at": "2026-12-31T23:59:36.490519+00:00",
+  "decision": "accepted_with_limits",
+  "evidence_inspected": [
+    {
+      "images": "All70 contact sheets and21 individually displayed native PNGs, exact paths/hashes/PTS in inspection-log.json; WGN contact003 omitted on first batch was redisplayed. These are764 extracted sample entries/708 unique positions, not continuous motion or all encoded frames of whole files. Earlier78-row extraction inherited and metadata-crosswalk checked; not all78 prior native PNGs re-displayed by this instance.",
+      "integrity": "Displayed image and retained source bytes hashed and matched manifests; no historical authentication or independent capture inference. Original backup/preflight receipts read as metadata; no backup object readback independently repeated.",
+      "sources": "Four current retained original HTML source copies AST131-134, corresponding derived-text selected passages/date fields and live Google Patents text, exact hashes in source-inspection-log.json. Final source metadata revision3 read. No patent PDF figure/page image inspected."
+    },
+    {
+      "byte_count": 40800,
+      "path": "analysis/media-comparison/object-catalog-2026-12-26/packets/resumed-reviewer/assessment.json",
+      "sha256": "422747f1fa06f27e0f936f9d5fc6c583d720e9f0521af0b50c61c6d04d6d9fa3"
+    }
+  ],
+  "exposure_rationale": "Read assignment categories, current dossier and prior /root/object_catalog_review frozen initial observations before own displays. Own visual observations/ranking frozen at visual-observations-frozen.md before new Lead catalog/ranking/report read. Then read full report, catalog and fixed claims/finding. Not blind; no audio heard. Different instance from Lead and prior reviewer, not a same-instance role switch.",
+  "findings": {
+    "corrections": [
+      {
+        "description": "Replace uninterrupted91-95.5dark shorthand with mixed/noisy program context; retain exact sampled locators.",
+        "severity": "blocking if omitted from a continuous-dark assertion",
+        "status": "incorporated and verified"
+      },
+      {
+        "description": "Final handled shaft zigzag is not reliable evidence of physically bent/segmented construction; image displacement affects backdrop too.",
+        "severity": "blocking for a physical construction match",
+        "status": "incorporated and verified"
+      },
+      {
+        "description": "Transient crescent should not be promoted to physical prop; classify distortion-associated/unresolved.",
+        "severity": "nonblocking bounded category refinement",
+        "status": "incorporated and verified"
+      }
+    ],
+    "questions_and_answers": [
+      {
+        "lead_answer": "WGN[30,57) owner-selected interval; WTTW entire[0,99.265834) silent file. Context stays excluded from intrusion props.",
+        "question": "What selected interval does whole-scene catalog cover, and does it exclude later WGN return?",
+        "verification": "Exact windows in four manifests and report match."
+      },
+      {
+        "lead_answer": "No; accept correction to mixed program-like/dark/distorted sampled images.",
+        "question": "Can the after91s phase be called continuously near-black until95.5s?",
+        "verification": "Native FINAL-S0091 and RETURN-S0033 plus return contact sheets; final report includes explicit correction."
+      },
+      {
+        "lead_answer": "No; preserve current HTML, describe preincident disclosed designs and missing diagnostics.",
+        "question": "Do patent disclosures prove actual manufacture, sales or local availability, or identify scene construction?",
+        "verification": "Final report section4 and CLM0031/32/SRC32-35r3 retain limits; raw HTML/text passages support only design disclosure."
+      },
+      {
+        "lead_answer": "Confirmed category recurrence only; Lead published CHG0105 CLM0029r2 explicitly saying physical sameness unestablished and FND0003r2 referencing it.",
+        "question": "Does CLM0029 mean the same physical cylinder across two moments?",
+        "verification": "Refreshed proposition and finding claim references read; report and catalog bytes unchanged. Ambiguity corrected before acceptance."
+      }
+    ],
+    "reason": "Read-only equality check found78/78 crosswalk rows retaining specified prior extraction fields,279 object entries and25 groups;764 new sample entries contain708 unique input/PTS positions. This checks catalog accounting, not every prior image anew.",
+    "remaining_uncertainty": [
+      "Original capture/feed/tape/digitization/restoration lineage and historical authenticity",
+      "Unsampled actions and exact historical intrusion/program boundaries",
+      "Physical identity across sequences or cylinder moments",
+      "Products/materials/markings/seams/joints/profile scale not resolved",
+      "Patent drawings, commercial production, retail stock and any exact incident connection unverified"
+    ]
+  },
+  "id": "RVW-0022",
+  "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft",
+  "review_type": "extraction",
+  "reviewed_at": "2026-12-31T23:56:08.909924+00:00",
+  "reviewed_basis": [
+    {
+      "id": "AST-0033",
+      "revision": 1,
+      "sha256": "1374799f7bc1674e5ccc81c636aaea387221d9f7ba2f6a4273d9352aa1decfad"
+    },
+    {
+      "id": "AST-0034",
+      "revision": 1,
+      "sha256": "a64998a75138edb32ec08a6c0d53f7abb602972407b601ccb6418568eeea1692"
+    },
+    {
+      "id": "AST-0035",
+      "revision": 1,
+      "sha256": "6322e51e43f37bd9b165cf96ba88ffdd26daed92413fec30f770d9623a66686e"
+    },
+    {
+      "id": "AST-0036",
+      "revision": 1,
+      "sha256": "8f0c6bc898ed89f4e6d306bacfa388a37ddc391089e767720550ece1d48a23eb"
+    },
+    {
+      "id": "AST-0037",
+      "revision": 1,
+      "sha256": "312970e65ce2df98d77eed7a9c4528cf32bb77f7b61ed98e2e056f90ace8a77a"
+    },
+    {
+      "id": "AST-0038",
+      "revision": 1,
+      "sha256": "e575fd8f30b7a04dec958ec24d56dfa95b00647d438733ebd9283ad3503aac16"
+    },
+    {
+      "id": "AST-0039",
+      "revision": 1,
+      "sha256": "3bee0f3292d7ff83c87faaf1cfdf327ce07fd72a82da4cf65714e73434cd35b9"
+    },
+    {
+      "id": "AST-0040",
+      "revision": 1,
+      "sha256": "deb9f11e5946e4ddafcf149ab3b520cf7237202966bdc324cc9afded8ec30432"
+    },
+    {
+      "id": "AST-0041",
+      "revision": 1,
+      "sha256": "1a580a4d65f39c231b276b5f418389828f619771b71aeb312ca50ae8492e3f64"
+    },
+    {
+      "id": "AST-0042",
+      "revision": 1,
+      "sha256": "2701b927a2e7c7d605efd80e6fb65c41df09930bfde56b6b1e8bf3a799caf19c"
+    },
+    {
+      "id": "AST-0043",
+      "revision": 1,
+      "sha256": "d46dd663b94652d9907f4f3210059aee788e1cb51186d9bf496e46b518f21f63"
+    },
+    {
+      "id": "AST-0044",
+      "revision": 1,
+      "sha256": "019ff1604d1c8332377f01fa036c5861a31c508c108c17103dce3c20e677fc1b"
+    },
+    {
+      "id": "AST-0045",
+      "revision": 1,
+      "sha256": "67d6cf9ef4affec8e89f57ab684d39c984e93fa169d4b95a6380454f570a7d53"
+    },
+    {
+      "id": "AST-0046",
+      "revision": 1,
+      "sha256": "9c0e3c58dc30666b4f573ec7d2edec2f11052e03cd14660f0015fc174f3e3bf3"
+    },
+    {
+      "id": "AST-0047",
+      "revision": 1,
+      "sha256": "88695cc5bea0db41632e737e51239c01c483804077c7166615191916b3de1eae"
+    },
+    {
+      "id": "AST-0048",
+      "revision": 1,
+      "sha256": "e19f51d9d11b4a90a9e13e95b03a5a47ef7b7c8001a09feee2eb15dc7d2df803"
+    },
+    {
+      "id": "AST-0049",
+      "revision": 1,
+      "sha256": "04920bf95a308359b4155cf4fecfafa69efc35aec4157ee719e61d6ebb64de8b"
+    },
+    {
+      "id": "AST-0050",
+      "revision": 1,
+      "sha256": "6563bbb7c47b05c43e909f75c328d88a3b60de82a522229fcc637cc3a7428550"
+    },
+    {
+      "id": "AST-0051",
+      "revision": 1,
+      "sha256": "c9c76bd9cea1cf169995e9e215184a573883a36894c62abb4fefa6ad0d4477dd"
+    },
+    {
+      "id": "AST-0052",
+      "revision": 1,
+      "sha256": "ed26a977f59b6f2183b4203c2f3f9734248fe6224b618d06869edcf0cde904d3"
+    },
+    {
+      "id": "AST-0053",
+      "revision": 1,
+      "sha256": "4c646cd4471d4e6ccdce78c02f5f4b7b3e6200294e4fd5e628a3252c006803fa"
+    },
+    {
+      "id": "AST-0054",
+      "revision": 1,
+      "sha256": "152d53a4a066fc9ad0e6de0696f4be8a6a51fdf45650f09a751873898a53447c"
+    },
+    {
+      "id": "AST-0055",
+      "revision": 1,
+      "sha256": "f6bda3be26e45e3d935c8930e63839ada6cff530799c1afdc1b389243099054e"
+    },
+    {
+      "id": "AST-0056",
+      "revision": 1,
+      "sha256": "ca50c72e2bcf349321c191ae0fe8310ee3ae7e77ba1ace709f8725f804a7c8fd"
+    },
+    {
+      "id": "AST-0057",
+      "revision": 1,
+      "sha256": "164225da7bdc9855dc536d14c9d9812cc3ff30de240217b08f0de5e7f2e85f6d"
+    },
+    {
+      "id": "AST-0058",
+      "revision": 1,
+      "sha256": "e04b52b4319c81f2f21218f547ab41182a543c64336ddfd24ef8702aa172a5bf"
+    },
+    {
+      "id": "AST-0059",
+      "revision": 1,
+      "sha256": "4e8d7401e39cd848158fa0493b4e047baeecc05d9bef2af0558701b69f7fd6f4"
+    },
+    {
+      "id": "AST-0060",
+      "revision": 1,
+      "sha256": "9e78ef18b3cc7f25cfa7a60e45b925eb4d4ea6d9abd4a8b5ccb8dd55fc5a113c"
+    },
+    {
+      "id": "AST-0061",
+      "revision": 1,
+      "sha256": "a61241c6de3dd89b94d9dd4c6e48c9f6fb0c0cfaa5474024c7de83eb910efb82"
+    },
+    {
+      "id": "AST-0062",
+      "revision": 2,
+      "sha256": "30fec4e44fc6236b315e014b61cfd1dab29e2dafc30cc212880b334942cc99f4"
+    },
+    {
+      "id": "AST-0063",
+      "revision": 1,
+      "sha256": "c42630a884deaa1fe182fe24e7835dd77736909b968067f86141c53319fd08eb"
+    },
+    {
+      "id": "AST-0064",
+      "revision": 1,
+      "sha256": "2fef716f5bbf4c82ccfd19bb8d262ca90ae00fc3913bfc574cf53e40923914b2"
+    },
+    {
+      "id": "AST-0065",
+      "revision": 1,
+      "sha256": "e9060eb0e68209994ff7a642e315712d3ea81c4231b49d34ecf718a1999c98ad"
+    },
+    {
+      "id": "AST-0066",
+      "revision": 1,
+      "sha256": "74f42b4ea69e9a1cca1d72cf4070f2d2e7adb0046a97d7579fa2d7fca1e3764f"
+    },
+    {
+      "id": "AST-0067",
+      "revision": 1,
+      "sha256": "f3f2ee2022b9729f1b4f5d01d29ed0826a1e8bdf684996c8ab0c3a4d60ddfc69"
+    },
+    {
+      "id": "AST-0068",
+      "revision": 1,
+      "sha256": "dd3bcef1a69b4a4cb3938c99d3e8eac16a3c7bd8e11172d7034b6838a28bb419"
+    },
+    {
+      "id": "AST-0069",
+      "revision": 1,
+      "sha256": "ae0404d1642fcdab37e37eda89656fc2190cbb51cd07f46289fd0520e9100a13"
+    },
+    {
+      "id": "AST-0070",
+      "revision": 1,
+      "sha256": "84bec78a2fe44485b0aec18ff78e41b0542ef85214706d5964274f8a6a4e1a3b"
+    },
+    {
+      "id": "AST-0071",
+      "revision": 1,
+      "sha256": "020f634349cb2c981cd49910cc8c846ca8ff52bd709e5c9974c011394803396b"
+    },
+    {
+      "id": "AST-0072",
+      "revision": 1,
+      "sha256": "7fd30d2726d52e6f562a3f1900fb6b05fca536cd684a91d34fa6544616c6775a"
+    },
+    {
+      "id": "AST-0073",
+      "revision": 1,
+      "sha256": "f1042233fb6800735e107dd3597fac1f6b500c54cbc4587227ff7f18b2ff0d93"
+    },
+    {
+      "id": "AST-0074",
+      "revision": 1,
+      "sha256": "bfbe228c63c15363d7d6f7344f5232afdd8a1e89e402c14d9056736022163b8f"
+    },
+    {
+      "id": "AST-0075",
+      "revision": 1,
+      "sha256": "6e5f17e48ea036006b63411b68a668f5dee738b332da5b6792edbdafd94bbe0d"
+    },
+    {
+      "id": "AST-0076",
+      "revision": 1,
+      "sha256": "c2e6d6f7327f15cd021bb3d3bea1a095d63ba2b52688b1a3c6704e8ad6a93ba6"
+    },
+    {
+      "id": "AST-0077",
+      "revision": 1,
+      "sha256": "b474c9ee08fb104824523ef8a1c901b5c0c267c0f2ec8f7cc6b09848c7125359"
+    },
+    {
+      "id": "AST-0078",
+      "revision": 1,
+      "sha256": "20d4719bfa5b8135113739f07bb78a3aefcf6e00b852d8ee16ce1acf67841dc6"
+    },
+    {
+      "id": "AST-0079",
+      "revision": 1,
+      "sha256": "bbbb0274607dfb5614317b2fc700810a8cad5936ee95e6d11f1d9e90b26faacd"
+    },
+    {
+      "id": "AST-0080",
+      "revision": 1,
+      "sha256": "0817a650490d449216090d683ed3007b25c2323ee233c119535e5705fe9b4f8b"
+    },
+    {
+      "id": "AST-0081",
+      "revision": 1,
+      "sha256": "4fdd233c50441edb4d24c51526db3f9c6a1dd9dce8045c7fb78b4e5057a2a3d5"
+    },
+    {
+      "id": "AST-0082",
+      "revision": 1,
+      "sha256": "4bdc0be01f7eabf43f4dd331331f45bb06f5cde73155e798b6972667f79c02a9"
+    },
+    {
+      "id": "AST-0083",
+      "revision": 1,
+      "sha256": "ca549e0f74bde5aa3e0e8d2f1d456ac583fa2d8415edddaeff0ec7640b9fc4b3"
+    },
+    {
+      "id": "AST-0084",
+      "revision": 1,
+      "sha256": "b965e362190ec50b09cc608c315876f6cc227384204a592865b78dd35e02e4c6"
+    },
+    {
+      "id": "AST-0085",
+      "revision": 1,
+      "sha256": "ae7c8a47fb7a59ee1a5cc91aa1e6d00034b9b22e68628423b5e441ab2014b92a"
+    },
+    {
+      "id": "AST-0086",
+      "revision": 1,
+      "sha256": "0339367048f15170c339ece781869b09b4d30304447fd2f513717bb3c134e0e3"
+    },
+    {
+      "id": "AST-0087",
+      "revision": 1,
+      "sha256": "01ee1687c86cc78beb3ca51357a4b94a661435d40a2830e1ca1153c87826366e"
+    },
+    {
+      "id": "AST-0088",
+      "revision": 1,
+      "sha256": "5306f135927a2f6a5fcddc85af166ef39dff411d4ed4c4331c768ea4b67fed42"
+    },
+    {
+      "id": "AST-0089",
+      "revision": 1,
+      "sha256": "f3ad0c628c4ed7c2c5f3e6d0f069c07a00bf88acd748aeb0b031f6aacdf71351"
+    },
+    {
+      "id": "AST-0090",
+      "revision": 1,
+      "sha256": "570ac6a0382516ad07fa3afa70edc4bcba22d8323b2a6c121f889e1f07bd2c02"
+    },
+    {
+      "id": "AST-0091",
+      "revision": 1,
+      "sha256": "e90d72e8f2262abfeb8d61e6a72b289751b0092db7257aba25fb0c7086004afc"
+    },
+    {
+      "id": "AST-0092",
+      "revision": 1,
+      "sha256": "cb3982f434a89d3ba21819f588585566f971881fc5656b2f2e6d309e5e49680b"
+    },
+    {
+      "id": "AST-0093",
+      "revision": 1,
+      "sha256": "0e4b45101b0a263f3451d6122d30adc9c501bb2948f8439b3fff821ab1a712c1"
+    },
+    {
+      "id": "AST-0094",
+      "revision": 1,
+      "sha256": "82c467ee9ed3d0c11d996909e87f22398ba369387131c784172dc6681f17f8a0"
+    },
+    {
+      "id": "AST-0095",
+      "revision": 1,
+      "sha256": "46ccd7d42160f342ac9987981cc13cbd3e91c067d61eff8e2dffc96dfb125708"
+    },
+    {
+      "id": "AST-0096",
+      "revision": 1,
+      "sha256": "e07f476729a47a2488b2e2818786db944347f5ea616bd9818e35de98c995c3ea"
+    },
+    {
+      "id": "AST-0097",
+      "revision": 1,
+      "sha256": "3e63e5560e8334748e681f272fb04ed313077bc698c302628988428d44895693"
+    },
+    {
+      "id": "AST-0098",
+      "revision": 1,
+      "sha256": "3640633923c4cdc9f2eb0d5888dab30900947042e5fff68384cbcbc0bbb408d3"
+    },
+    {
+      "id": "AST-0099",
+      "revision": 1,
+      "sha256": "eb8004e256e33fa1633207c02d8e0fc973d559b8b28e4db4bc9c3e4c3dd3070c"
+    },
+    {
+      "id": "AST-0100",
+      "revision": 1,
+      "sha256": "2749419e3ef0be25cc6138594fd08af6aca47126e719e27b960243004758f0d0"
+    },
+    {
+      "id": "AST-0101",
+      "revision": 1,
+      "sha256": "6e54a79f0d03c7c48a129dc7824a5f05533928cb1dcdab8b78d24d31f5de9848"
+    },
+    {
+      "id": "AST-0102",
+      "revision": 1,
+      "sha256": "5b5fb88f3fa6221866fac0f84acfd21f908f960b36508fc4fe8d3eafca7fea5e"
+    },
+    {
+      "id": "AST-0103",
+      "revision": 1,
+      "sha256": "91b6334d3b90044becfa8241ab3a97de6f81eb69762e9bfa97c61c93df4f62be"
+    },
+    {
+      "id": "AST-0104",
+      "revision": 1,
+      "sha256": "98ebaa49ca3969c8f0cb7c80c92ce6d5bc5155254a763aabb88ab89c4b2bc027"
+    },
+    {
+      "id": "AST-0105",
+      "revision": 1,
+      "sha256": "86b17d7fec389b90e6ee7a2f15a26f0f688cf259d3e99bb81115dd2a6481be61"
+    },
+    {
+      "id": "AST-0106",
+      "revision": 1,
+      "sha256": "1f6df86913d859fcb9ac3ca6e7f28e1ecba63dc30a9efbd0a5dbb512a2860405"
+    },
+    {
+      "id": "AST-0107",
+      "revision": 1,
+      "sha256": "6feffecf4dc49555df1153ab95553ebd6b8e37a7b07ac70bb1ea06438e5c6868"
+    },
+    {
+      "id": "AST-0108",
+      "revision": 1,
+      "sha256": "608ce5efcc7abcfa8e09e685849ea736a6b8df20d76ba04112278326177a52e4"
+    },
+    {
+      "id": "AST-0109",
+      "revision": 1,
+      "sha256": "42a69275bcc7e0712828b11ff66ca583db86a48b64bf2110254986210d715a48"
+    },
+    {
+      "id": "AST-0110",
+      "revision": 1,
+      "sha256": "a52ce4bd2a7392547519575ee9ff86c535586bf75cacdd32d16006cbf1d51810"
+    },
+    {
+      "id": "AST-0111",
+      "revision": 1,
+      "sha256": "75c1e4c792f026e204eda21717c848bca00dea12ac7968c935c21a226ad02990"
+    },
+    {
+      "id": "AST-0112",
+      "revision": 1,
+      "sha256": "e5c9c9331c5a2a66686f06782067f055447aca9913fb17c318494996139d98ee"
+    },
+    {
+      "id": "AST-0113",
+      "revision": 1,
+      "sha256": "7a8b8350a03f7d26e7aff83c48965be9173ce25e7c1adcd3dcf34c1b08a86888"
+    },
+    {
+      "id": "AST-0131",
+      "revision": 1,
+      "sha256": "ed502f30f70c70ffe631cb5dbcb9ea2ab7058da125a3c587e74d13829a2299b5"
+    },
+    {
+      "id": "AST-0132",
+      "revision": 1,
+      "sha256": "87dcee5ae1e5a22f1a3faca62ba8c41f543a4f8885243455d9f7c2449c722aa5"
+    },
+    {
+      "id": "AST-0133",
+      "revision": 1,
+      "sha256": "2a3808d1a036aef4b7cf6d4815fca56bae2b5c85f4ea045b9ec578e1aa9dfff1"
+    },
+    {
+      "id": "AST-0134",
+      "revision": 1,
+      "sha256": "d5a6065a65931fb0d150e91a2be6d37b556fc6dc05733b46f88ea96defcbc7b3"
+    },
+    {
+      "id": "AST-0135",
+      "revision": 1,
+      "sha256": "43d48a566f0b5caabd5a71908ea40b83fa452adcacd047fa98479313eeddbdf9"
+    },
+    {
+      "id": "AST-0136",
+      "revision": 1,
+      "sha256": "9a8467dc76e1ed2af5ca861cca4160f7322f8b06245c25a44cd94ce01e02b7cf"
+    },
+    {
+      "id": "AST-0137",
+      "revision": 1,
+      "sha256": "5282661523f78a027810d08956422ea1088b5b18a19a8faf1a40a039ee69b03d"
+    },
+    {
+      "id": "AST-0138",
+      "revision": 1,
+      "sha256": "bf7f9d1d174b5ced2541296519b1040f9d84514e5ab3eec7c38731a3d39ea09c"
+    },
+    {
+      "id": "AST-0139",
+      "revision": 1,
+      "sha256": "75d5b52bd26b122b39e3c0e09e74a1c8f51545f72e4f3291a89fa26e8de537cc"
+    },
+    {
+      "id": "AST-0140",
+      "revision": 1,
+      "sha256": "192873301208c5a0366bcad29a7c8c434bb5eaa3ad57042e8e45c436df8d1214"
+    },
+    {
+      "id": "CLM-0033",
+      "revision": 1,
+      "sha256": "482965e1fbb20dd853dff75625872d01301e4cb69830a01c72161f7e9fe19d0d"
+    },
+    {
+      "id": "SRC-0014",
+      "revision": 4,
+      "sha256": "c172cf1c337ade331dcb58b6fa2beea83f4e164d23b57a19d541ee4830904bde"
+    },
+    {
+      "id": "SRC-0017",
+      "revision": 4,
+      "sha256": "04139c7436cdbbad8ed294a4dbab8401028f444aec401c9bd38c6347b13ea723"
+    }
+  ],
+  "reviewer_identity": "/root/objects_resumed_review",
+  "reviewer_instance": "/root/objects_resumed_review",
+  "reviewer_type": "Separate replacement AI generalist Reviewing Investigator; no specialist credentials",
+  "revision": 1,
+  "schema_version": 1,
+  "superseded_review_id": null,
+  "target": {
+    "id": "CLM-0033",
+    "kind": "record",
+    "revision": 1
+  },
+  "unknowns": {
+    "superseded_review_id": "Not yet established; do not infer."
+  },
+  "unresolved_specialist_questions": [
+    "None required for accepted bounded visible descriptions, text attribution or metadata accounting.",
+    "Qualified historical broadcast/video specialist needed for artifact cause, signal path or historical timing conclusions.",
+    "Archival/product expertise and dated packaging/catalog evidence needed for actual manufacture, commerce or exact product identification; not supplied by this generalist review.",
+    "Unprimed listener needed if disputed speech becomes consequential; no listening review here."
+  ]
+}

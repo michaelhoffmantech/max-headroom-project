@@ -1,0 +1,33 @@
+{
+  "actual": {
+    "byte_count": 1400523,
+    "sha256": "16a129e746dffcc130b26ec7acc569e49532635f3807b1ac5d2d803c7878aba0"
+  },
+  "byte_identical": true,
+  "checked_at": "2027-01-01T00:00:12.387607+00:00",
+  "command": [
+    "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+    "-hide_banner",
+    "-nostdin",
+    "-n",
+    "-i",
+    "C:\\dev\\max-headroom-project\\evidence\\originals\\AST-0034\\V01Dv_TcxTI-video-only.mp4",
+    "-map",
+    "0:v:0",
+    "-an",
+    "-vf",
+    "select='gte(t,23.423399000)',showinfo",
+    "-frames:v",
+    "1",
+    "-fps_mode",
+    "passthrough",
+    "C:\\dev\\max-headroom-project\\work\\object-catalog-reproduction\\cylinder.png"
+  ],
+  "expected": {
+    "byte_count": 1400523,
+    "sha256": "16a129e746dffcc130b26ec7acc569e49532635f3807b1ac5d2d803c7878aba0"
+  },
+  "frame_id": "WTTW-PROP-EARLY-S0022",
+  "source_asset": "AST-0034",
+  "source_pts_seconds": 23.4234
+}

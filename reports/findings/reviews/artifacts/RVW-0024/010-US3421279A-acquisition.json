@@ -1,0 +1,23 @@
+{
+  "byte_count": 132727,
+  "completed_at": "2026-12-31T23:48:47.259372+00:00",
+  "headers": {
+    "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "Connection": "close",
+    "Content-Security-Policy-Report-Only": "script-src 'none'; form-action 'none'; frame-src 'none'; report-uri https://csp.withgoogle.com/csp/goa-cf66a5ad_2",
+    "Content-Type": "text/html",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Date": "Thu, 31 Dec 2026 23:48:47 GMT",
+    "Transfer-Encoding": "chunked",
+    "Vary": "Sec-Fetch-Dest",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Frontend-Version": "patent-search.search_20261211_RC01",
+    "X-Xss-Protection": "0"
+  },
+  "http_status": 200,
+  "requested_url": "https://patents.google.com/patent/US3421279A/en",
+  "resolved_url": "https://patents.google.com/patent/US3421279A/en",
+  "sha256": "7598b94ac8258ae4904e23e9f96d154d8b4f11cb5151624a1e8cc29a9c704a71",
+  "started_at": "2026-12-31T23:48:46.888579+00:00"
+}

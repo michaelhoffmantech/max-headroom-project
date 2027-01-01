@@ -1,0 +1,717 @@
+{
+  "analyst": "/root/wttw_object_survey",
+  "role": "research_analyst",
+  "inspection_interval_utc": {
+    "first_image_batch_started": "2026-12-26T19:14:07.6882094Z",
+    "recorded_after_inspection": "2026-12-26T19:18:24.290332+00:00",
+    "precision": "Actual first-batch shell timestamp; subsequent per-image timestamps were not separately captured. Tool-call order is preserved below; no invented per-image times."
+  },
+  "contact_pages": [
+    {
+      "byte_count": 1765639,
+      "frame_ids": [
+        "WTTW-S0001",
+        "WTTW-S0002",
+        "WTTW-S0003",
+        "WTTW-S0004",
+        "WTTW-S0005",
+        "WTTW-S0006",
+        "WTTW-S0007",
+        "WTTW-S0008",
+        "WTTW-S0009",
+        "WTTW-S0010",
+        "WTTW-S0011",
+        "WTTW-S0012"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-001.png",
+      "sha256": "3d081acd7837fc394f58f8b28f2b218bb96859a62f1ed75c159d8f711c1e9d0d",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0001–0007: light high ribbed collar/upper torso in dark program scene; increasing whole-image zigzag disturbance at 2.5025/3.003. S0008–0012: pale angular mask, dark paired lenses, lapelled garment/pale collar appear against parallel banded backdrop. First mask survey sample3.5035; preceding3.003 program torso remains recognizable.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2910719,
+      "frame_ids": [
+        "WTTW-S0013",
+        "WTTW-S0014",
+        "WTTW-S0015",
+        "WTTW-S0016",
+        "WTTW-S0017",
+        "WTTW-S0018",
+        "WTTW-S0019",
+        "WTTW-S0020",
+        "WTTW-S0021",
+        "WTTW-S0022",
+        "WTTW-S0023",
+        "WTTW-S0024"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-002.png",
+      "sha256": "aa646aa5efb70139853e3eb11467f4741430c39c125b3d46ba2ee2f7d1df8f4e",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0013–0024: main costume and rotating/reorienting parallel background; head leans and dips. S0014 has large dark curved crescent at image left with thin yellow edge, transient against adjacent views. Candidate requires dense check before physical-object label.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 3014219,
+      "frame_ids": [
+        "WTTW-S0025",
+        "WTTW-S0026",
+        "WTTW-S0027",
+        "WTTW-S0028",
+        "WTTW-S0029",
+        "WTTW-S0030",
+        "WTTW-S0031",
+        "WTTW-S0032",
+        "WTTW-S0033",
+        "WTTW-S0034",
+        "WTTW-S0035",
+        "WTTW-S0036"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-003.png",
+      "sha256": "f4a234d5b5dfa0af48d67629657f87158416a8cc6957c799dd3346b77b038481",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0025–0036: head dips far down/left and partially out of crop, leaving shoulder/backdrop; rises at17.017. Large changing background angle is visible; material and support remain unestablished.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2846875,
+      "frame_ids": [
+        "WTTW-S0037",
+        "WTTW-S0038",
+        "WTTW-S0039",
+        "WTTW-S0040",
+        "WTTW-S0041",
+        "WTTW-S0042",
+        "WTTW-S0043",
+        "WTTW-S0044",
+        "WTTW-S0045",
+        "WTTW-S0046",
+        "WTTW-S0047",
+        "WTTW-S0048"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-004.png",
+      "sha256": "2f6397c275499488facdba52a3461ec2842b98f13d02796cec1d6d15f1722422",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0037–0048: repeated bends/return; S0046 whole-image dark/displaced interference. At23.023/23.523 (S0047/48), hand holds a short red/pale cylindrical item with pale top beside image-left head.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2892528,
+      "frame_ids": [
+        "WTTW-S0049",
+        "WTTW-S0050",
+        "WTTW-S0051",
+        "WTTW-S0052",
+        "WTTW-S0053",
+        "WTTW-S0054",
+        "WTTW-S0055",
+        "WTTW-S0056",
+        "WTTW-S0057",
+        "WTTW-S0058",
+        "WTTW-S0059",
+        "WTTW-S0060"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-005.png",
+      "sha256": "af7e1bb4aa96be9656b3acb55c1bebd79368567f5edcdfaed77b6cdf4afec289",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0049–0060: pale open hand beside head at24.024/24.5245; main figure leans forward and arm extends off image right at26.5265–27.027; returns to low left crop by29.029. No distinct new object inferred from the dark occlusion.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2881890,
+      "frame_ids": [
+        "WTTW-S0061",
+        "WTTW-S0062",
+        "WTTW-S0063",
+        "WTTW-S0064",
+        "WTTW-S0065",
+        "WTTW-S0066",
+        "WTTW-S0067",
+        "WTTW-S0068",
+        "WTTW-S0069",
+        "WTTW-S0070",
+        "WTTW-S0071",
+        "WTTW-S0072"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-006.png",
+      "sha256": "77a6e220e6355219ce1f855e899ac761a5c72f732801b6b52e3b46a85c0d3eca",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0061–0072: rises31.031, circular-topped cylinder visible near chest/right at31.531–33.033; fingers manipulate near lower face/chest. S0071 severe line displacement at35.035. Cylinder and hands leave lower crop.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2814015,
+      "frame_ids": [
+        "WTTW-S0073",
+        "WTTW-S0074",
+        "WTTW-S0075",
+        "WTTW-S0076",
+        "WTTW-S0077",
+        "WTTW-S0078",
+        "WTTW-S0079",
+        "WTTW-S0080",
+        "WTTW-S0081",
+        "WTTW-S0082",
+        "WTTW-S0083",
+        "WTTW-S0084"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-007.png",
+      "sha256": "7a9582fb5d4ef2f036a729bbc8d767806daf0421f823e3187db155d42d0f8c48",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0073–0084: rapid head dips and returns. Main costume/backdrop remain; no additional coherent separate foreground item recognized in these reduced samples.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2763811,
+      "frame_ids": [
+        "WTTW-S0085",
+        "WTTW-S0086",
+        "WTTW-S0087",
+        "WTTW-S0088",
+        "WTTW-S0089",
+        "WTTW-S0090",
+        "WTTW-S0091",
+        "WTTW-S0092",
+        "WTTW-S0093",
+        "WTTW-S0094",
+        "WTTW-S0095",
+        "WTTW-S0096"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-008.png",
+      "sha256": "f30b37766cedfbf6784d42c9b8b8253a80134d940b686cfc442e76108acb93b2",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0085–0096: similar main costume/backdrop; hand near lower face at45.5455; S0093 has severe horizontal tearing, duplicated/displaced face/backdrop strips. Do not catalog repeated strips as objects.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2810871,
+      "frame_ids": [
+        "WTTW-S0097",
+        "WTTW-S0098",
+        "WTTW-S0099",
+        "WTTW-S0100",
+        "WTTW-S0101",
+        "WTTW-S0102",
+        "WTTW-S0103",
+        "WTTW-S0104",
+        "WTTW-S0105",
+        "WTTW-S0106",
+        "WTTW-S0107",
+        "WTTW-S0108"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-009.png",
+      "sha256": "2552dcb5c8228a77ba1e79b85bafcc1af095763a1495d8929137155369ef320f",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0097–0108: front and tilted head views, main lapels/light collar/dark neck strip. No readable branding or additional stable foreground item recognized.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2897748,
+      "frame_ids": [
+        "WTTW-S0109",
+        "WTTW-S0110",
+        "WTTW-S0111",
+        "WTTW-S0112",
+        "WTTW-S0113",
+        "WTTW-S0114",
+        "WTTW-S0115",
+        "WTTW-S0116",
+        "WTTW-S0117",
+        "WTTW-S0118",
+        "WTTW-S0119",
+        "WTTW-S0120"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-010.png",
+      "sha256": "bc03f73f4c8f0a1a7207cce47fb82e724764edeeaae0e372134aac9034bb15f3",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0109–0120: head dips at54.054; severe color/displacement at54.5545; straighter upper body55.055–57.057 clearly exposes pale collar and dark necktie-shaped strip.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2813363,
+      "frame_ids": [
+        "WTTW-S0121",
+        "WTTW-S0122",
+        "WTTW-S0123",
+        "WTTW-S0124",
+        "WTTW-S0125",
+        "WTTW-S0126",
+        "WTTW-S0127",
+        "WTTW-S0128",
+        "WTTW-S0129",
+        "WTTW-S0130",
+        "WTTW-S0131",
+        "WTTW-S0132"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-011.png",
+      "sha256": "02cab2721001d260fcf531e7d0873321f2b6cf9b2a6aedb8317d18ed2e46b9b2",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0121–0132: main costume/backdrop persists, head tilts/leans. Changes in fine surface texture follow pervasive zigzag artifacts; no material identification.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2948912,
+      "frame_ids": [
+        "WTTW-S0133",
+        "WTTW-S0134",
+        "WTTW-S0135",
+        "WTTW-S0136",
+        "WTTW-S0137",
+        "WTTW-S0138",
+        "WTTW-S0139",
+        "WTTW-S0140",
+        "WTTW-S0141",
+        "WTTW-S0142",
+        "WTTW-S0143",
+        "WTTW-S0144"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-012.png",
+      "sha256": "044efac20babdf7fc0d286ab7627644c1f5aacb6bab0c5dcce2ee19aa3ab1a4a",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0133–0144: head dips66.5665–67.5675; at69.069 long pale lobed horizontal foreground form and grasping hand rise in front of chest/face; lowers or becomes occluded by70s. Needs dense check extending before70.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2998763,
+      "frame_ids": [
+        "WTTW-S0145",
+        "WTTW-S0146",
+        "WTTW-S0147",
+        "WTTW-S0148",
+        "WTTW-S0149",
+        "WTTW-S0150",
+        "WTTW-S0151",
+        "WTTW-S0152",
+        "WTTW-S0153",
+        "WTTW-S0154",
+        "WTTW-S0155",
+        "WTTW-S0156"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-013.png",
+      "sha256": "9d9a3d6bc7837b1ae914466ce4bf67418a15d99e13acd427586f66eec28ff93b",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0145–0156: repeated manipulation of pale/dark finger-like forms in front of mouth/chest72.072–75.075. Pale open palm raised75.5755; hand touches hair ridge76.076. S0155 contains backdrop with figure below crop77.077. Glove/hand-covering remains candidate, not material fact.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2940410,
+      "frame_ids": [
+        "WTTW-S0157",
+        "WTTW-S0158",
+        "WTTW-S0159",
+        "WTTW-S0160",
+        "WTTW-S0161",
+        "WTTW-S0162",
+        "WTTW-S0163",
+        "WTTW-S0164",
+        "WTTW-S0165",
+        "WTTW-S0166",
+        "WTTW-S0167",
+        "WTTW-S0168"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-014.png",
+      "sha256": "cebc8ac732ad5afe4c3c5ee0d318cea018d3f7b7fc152019459ad101b90a1fe5",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0157–0168: frontal view78.078 then much larger side head left and cropped patterned torso/right hand at78.5785, persistent near-horizontal backdrop; slender pale handled item extends diagonally from right with flatter tip. Left body bends away81.5815; exposed rounded hip/buttock and garment edge by82.5825. At83.083 right hand raises handled item.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 2889830,
+      "frame_ids": [
+        "WTTW-S0169",
+        "WTTW-S0170",
+        "WTTW-S0171",
+        "WTTW-S0172",
+        "WTTW-S0173",
+        "WTTW-S0174",
+        "WTTW-S0175",
+        "WTTW-S0176",
+        "WTTW-S0177",
+        "WTTW-S0178",
+        "WTTW-S0179",
+        "WTTW-S0180"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-015.png",
+      "sha256": "57c4bded55f81affda19727d49e6b048fbf05cb099f66cdedbbbef71cfceb5a5",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0169–0180: bent garment/exposed hip remains left, patterned torso/arm right; handled-item/forearm changes height across samples. Mask/head briefly low left86.086–86.5865. No continuous-motion/contact count inferred from half-second samples.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 571935,
+      "frame_ids": [
+        "WTTW-S0181",
+        "WTTW-S0182",
+        "WTTW-S0183",
+        "WTTW-S0184",
+        "WTTW-S0185",
+        "WTTW-S0186",
+        "WTTW-S0187",
+        "WTTW-S0188",
+        "WTTW-S0189",
+        "WTTW-S0190",
+        "WTTW-S0191",
+        "WTTW-S0192"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-016.png",
+      "sha256": "08404db6ba477dae6ac9218ae740a462aba0b04dad0eb74d9bcf3be7ae8d5a6d",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0181–0192: late scene at90.09/90.5905, near-black from91.091 to95.5955, including brighter gray horizontal-field samples94.5945/95.095. No scene object recognized in dark samples; no RF or editing cause inferred.",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 854092,
+      "frame_ids": [
+        "WTTW-S0193",
+        "WTTW-S0194",
+        "WTTW-S0195",
+        "WTTW-S0196",
+        "WTTW-S0197",
+        "WTTW-S0198",
+        "WTTW-S0199"
+      ],
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-017.png",
+      "sha256": "61bad191a43a0f97fbee5bf902dfa4a8c985b2594709533bfb7f7b6a99ae5054",
+      "inspection": "all labelled thumbnails displayed and visually assessed",
+      "note": "S0193–0199: different dark program/set scene96.096–99.099, with rough branch-like structures left, slatted rectangular prop center/right, pale rounded-top rectangular panel above, glossy round knob-like form far right, and partially visible reclining face low left. Separated from intrusion objects.",
+      "current_sha256_verified": true
+    }
+  ],
+  "contact_tool_batches": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      17
+    ]
+  ],
+  "initial_render_barrier": "First call requested pages1–3 but tool output discarded third image at limit; page3 re-opened next batch. No page3 inspection credited from discarded image.",
+  "native_tool_order": [
+    {
+      "byte_count": 1345977,
+      "frame_id": "WTTW-S0048",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0048.png",
+      "sha256": "2d9fe151cfe1ea66d0ed5e46bb4f3329fc5a3c59140c88701136bbbc3beebdae",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 23.5235,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1425617,
+      "frame_id": "WTTW-S0047",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0047.png",
+      "sha256": "0d9a8878623a6577f6eee55f5452125b991083eee960eddc8d62806c97eaab45",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 23.023,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1097564,
+      "frame_id": "WTTW-S0066",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0066.png",
+      "sha256": "7c0f4c4057427324c3767e7d08ecc719a3b22bedb4cf45d6623bc9391e06168c",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 32.5325,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1082095,
+      "frame_id": "WTTW-S0139",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0139.png",
+      "sha256": "f1b4a494589a944868c3c79719b5e39083e218c218f4848e3652163cbb39d70e",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 69.069,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1264499,
+      "frame_id": "WTTW-S0147",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0147.png",
+      "sha256": "a549a0df3760563d594282a73a714b353de4599cf7dc0f6bbf51943f0eb95a68",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 73.073,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1424776,
+      "frame_id": "WTTW-S0149",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0149.png",
+      "sha256": "ee2a10ce938a7f2157ec8a16fc4987358fc357285af2694acc51b7a750cb57ac",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 74.074,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1238999,
+      "frame_id": "WTTW-S0151",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0151.png",
+      "sha256": "eb876795b29b9531abca4b8309e4d7f36186472fa5b653f2a885792728dc91c8",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 75.075,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1176510,
+      "frame_id": "WTTW-S0159",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0159.png",
+      "sha256": "06aeaabcf39f881c74aeae47cf9ac4f0c41854258d4efd73238a9a4fd35966b3",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 79.079,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1088499,
+      "frame_id": "WTTW-S0167",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0167.png",
+      "sha256": "6340b2519378eac3e353acf9401435c447f3201de9981f6fde7a9eb388e48739",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 83.083,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1049637,
+      "frame_id": "WTTW-S0162",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0162.png",
+      "sha256": "adecde533b5ba3789825af54ca33666117b16e43326b655187f248c21b17c368",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 80.5805,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1118482,
+      "frame_id": "WTTW-S0181",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0181.png",
+      "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 90.09,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 304006,
+      "frame_id": "WTTW-S0001",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0001.png",
+      "sha256": "b8b17d2424d57db136c4cdd35b9e6e5ee1e0e1331917fa73be5004eeef272e76",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 0.0,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 817437,
+      "frame_id": "WTTW-S0007",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0007.png",
+      "sha256": "d34dd106718130e95fa3b8c5915d9611d6f1b1f835c0a7b28c2b08131f29bc11",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 3.003,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1214581,
+      "frame_id": "WTTW-S0015",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0015.png",
+      "sha256": "4f9ec0fb3305436cd81490dc8a58a557c36df95ed76a279f472a78e524f1e68e",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 7.007,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1294952,
+      "frame_id": "WTTW-S0112",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0112.png",
+      "sha256": "90d60f3ed7839201b983ae911f2c8775168d881e24e99b7e012d3b6547db2d1a",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 55.5555,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1078949,
+      "frame_id": "WTTW-S0152",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0152.png",
+      "sha256": "59ea4f6ca300b07947f03bcd10a079041a0f0c6314aaa94e8b3e0444450ca2f7",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 75.5755,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 906009,
+      "frame_id": "WTTW-S0014",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0014.png",
+      "sha256": "94ce29a8460ca6a4e38bf089bd6aa9cb08f54fd7e3f79f3dcd8acf2a8f302fb1",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 6.5065,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 14224,
+      "frame_id": "WTTW-S0183",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0183.png",
+      "sha256": "e9ad9c38ba9be923b2590d2b89aa0ff38b8d77ef122ebe666580e6fa1309808b",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 91.091,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 357046,
+      "frame_id": "WTTW-S0194",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0194.png",
+      "sha256": "e49c31b99fb4865335c0bf0163e43f9380fbbf3aeeeb8fa46e46d968d389a75c",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 96.5965,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1274379,
+      "frame_id": "WTTW-S0049",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0049.png",
+      "sha256": "f02dc8bea67e258ea50d0329d6749f2d6571778babe1c16935355132dc41c006",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 24.024,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1010000,
+      "frame_id": "WTTW-S0093",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0093.png",
+      "sha256": "3980d4391301264113a75d547ab218da179f9dd0b8719d286cf7159409b61339",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 46.046,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 1183799,
+      "frame_id": "WTTW-S0008",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0008.png",
+      "sha256": "f6cea6eb1fbe464bc2e8b160ed6cb9ce350a6a554c88daeb5515fda0b2cfaedf",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 3.5035,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    },
+    {
+      "byte_count": 401657,
+      "frame_id": "WTTW-S0199",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0199.png",
+      "sha256": "ef6923fb8f0ded1da1cf2f7c84cb546fcdd33faf911c0008293d89298dfdf828",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 99.099,
+      "inspection": "entire native PNG displayed through view_image and visually assessed",
+      "current_sha256_verified": true
+    }
+  ],
+  "native_count": 23,
+  "thumbnails_count": 199,
+  "continuous_playback": false,
+  "audio_listened": false,
+  "actual_query_log": [
+    {
+      "repository": "local workspace",
+      "query": "Get-Content protocol, research-analyst SKILL and role TOML; plan/constitution/status/methods/spec/workstream/delivery documents; local register/asset/cycle discovery",
+      "filters": "Relevant assignment CYC-0005/TASK-0014/SRC-0017/AST-0034/AST-0113",
+      "time": "2026-12-26 before19:14:07Z",
+      "time_precision": "Approximate execution period; individual exact command times unavailable",
+      "result": "CYC0005 freeze19:10:46.800357 precedes start-analysis19:11:18.025527; protected input preflight status ok. Prior50 WTTW selected rows supplied category context. Broad bootstrap command output truncated; do not claim every returned document fully inspected."
+    },
+    {
+      "repository": "local survey manifest",
+      "query": "Select AST-0034 set and display contacts001–017; open native frame indices listed in native_tool_order",
+      "filters": "Whole0–99.265834s requested window, sampled every30 native frames",
+      "time": "2026-12-26T19:14:07Z onward",
+      "result": "All17 pages/199 thumbnails +23 native frames actually displayed; no web searches performed"
+    }
+  ]
+}

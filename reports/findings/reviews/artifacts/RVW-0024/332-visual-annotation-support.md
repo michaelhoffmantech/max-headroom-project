@@ -1,0 +1,3 @@
+# Visual annotation support — not a spoken transcript
+
+The [78-selected-still report](../../reports/media/visual-inventory-2026-12-25.md) records visible text and visual action candidates for each exact PNG. Both new input streams contain video only. No spoken words were transcribed or lip-read, and no unprimed second listener was obtained. This file does not complete T067/sourceT07. Use the report and JSON row locators to align future audio-bearing evidence only after independently verifying the file relationship and timing. Do not invent words from a still or import existing online transcripts as verified source speech.

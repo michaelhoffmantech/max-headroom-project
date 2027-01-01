@@ -1,0 +1,393 @@
+{
+  "created_at_utc": "2026-12-26T19:15:49.975379+00:00",
+  "analyst": "/root/object_catalog_analyst",
+  "cycle_id": "CYC-0005",
+  "session_id": "SES-0009",
+  "task_id": "TASK-0014",
+  "authorization_basis": "Lead message confirms protected-input start-analysis passed before new pixels; CYC0005 r2 read: frozen19:10:46.800357Z, analysis_started19:11:18.025527Z",
+  "input_manifest": {
+    "path": "derived/frames/object-catalog-survey-retry-2026-12-26/manifest.json",
+    "sha256": "85137ac21dea5f62648b9d06de702f3455afa361f1dd9c2d4a1a5570d1f1e05f",
+    "input_asset_id": "AST-0033",
+    "revision": 1,
+    "sha256_input": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+    "source_id": "SRC-0014",
+    "current_source_revision": 4
+  },
+  "coverage": {
+    "survey_frames": 54,
+    "contact_sheets_displayed": 5,
+    "native_frames_displayed": 6,
+    "first_pts": 30.03,
+    "last_pts": 56.5565,
+    "max_sample_gap_seconds": 0.5005000000000024,
+    "unsampled_tail_to_57_seconds": 0.4435000000000002,
+    "scope": "All54 half-second survey samples assessed at contact-sheet size; only listed6 at native size; dense contiguous test not yet supplied/performed"
+  },
+  "inspection": [
+    {
+      "kind": "contact-sheet",
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-001.png",
+      "sha256": "f96f9e4f7979d0546dafff6b9bf9618a421e658862f5f3bebfadf81b5f939070",
+      "frame_ids": [
+        "WGN-S0001",
+        "WGN-S0002",
+        "WGN-S0003",
+        "WGN-S0004",
+        "WGN-S0005",
+        "WGN-S0006",
+        "WGN-S0007",
+        "WGN-S0008",
+        "WGN-S0009",
+        "WGN-S0010",
+        "WGN-S0011",
+        "WGN-S0012"
+      ],
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "limits": "Reduced labelled survey, not native inspection for every cell",
+      "actual_time_precision": "Calls occurred after Lead manifest handoff and before 2026-12-26T19:14:46.694382Z; exact per-call timestamps not retained",
+      "retry_note": null
+    },
+    {
+      "kind": "contact-sheet",
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-002.png",
+      "sha256": "b361d095b617aaa3160bc729521c847c83acb7bc83103dd1942fb12a01ec0e66",
+      "frame_ids": [
+        "WGN-S0013",
+        "WGN-S0014",
+        "WGN-S0015",
+        "WGN-S0016",
+        "WGN-S0017",
+        "WGN-S0018",
+        "WGN-S0019",
+        "WGN-S0020",
+        "WGN-S0021",
+        "WGN-S0022",
+        "WGN-S0023",
+        "WGN-S0024"
+      ],
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "limits": "Reduced labelled survey, not native inspection for every cell",
+      "actual_time_precision": "Calls occurred after Lead manifest handoff and before 2026-12-26T19:14:46.694382Z; exact per-call timestamps not retained",
+      "retry_note": null
+    },
+    {
+      "kind": "contact-sheet",
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-003.png",
+      "sha256": "eaa82d89ebfc122391e66e374647341c246eeaf6d370f616816bd0301e6e288e",
+      "frame_ids": [
+        "WGN-S0025",
+        "WGN-S0026",
+        "WGN-S0027",
+        "WGN-S0028",
+        "WGN-S0029",
+        "WGN-S0030",
+        "WGN-S0031",
+        "WGN-S0032",
+        "WGN-S0033",
+        "WGN-S0034",
+        "WGN-S0035",
+        "WGN-S0036"
+      ],
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "limits": "Reduced labelled survey, not native inspection for every cell",
+      "actual_time_precision": "Calls occurred after Lead manifest handoff and before 2026-12-26T19:14:46.694382Z; exact per-call timestamps not retained",
+      "retry_note": "contact003 initially omitted by tool output cap; explicitly reopened as a separate call before coverage counted"
+    },
+    {
+      "kind": "contact-sheet",
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-004.png",
+      "sha256": "7e05b200f95ce84d6fff2a91554d466634fb8275e66f15ed9cb18226aeac23b9",
+      "frame_ids": [
+        "WGN-S0037",
+        "WGN-S0038",
+        "WGN-S0039",
+        "WGN-S0040",
+        "WGN-S0041",
+        "WGN-S0042",
+        "WGN-S0043",
+        "WGN-S0044",
+        "WGN-S0045",
+        "WGN-S0046",
+        "WGN-S0047",
+        "WGN-S0048"
+      ],
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "limits": "Reduced labelled survey, not native inspection for every cell",
+      "actual_time_precision": "Calls occurred after Lead manifest handoff and before 2026-12-26T19:14:46.694382Z; exact per-call timestamps not retained",
+      "retry_note": null
+    },
+    {
+      "kind": "contact-sheet",
+      "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-005.png",
+      "sha256": "9348cb573e3b7ebfc6c5bf7d211d92a52434a776f1fc6ff7593048abd48c1dc0",
+      "frame_ids": [
+        "WGN-S0049",
+        "WGN-S0050",
+        "WGN-S0051",
+        "WGN-S0052",
+        "WGN-S0053",
+        "WGN-S0054"
+      ],
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "limits": "Reduced labelled survey, not native inspection for every cell",
+      "actual_time_precision": "Calls occurred after Lead manifest handoff and before 2026-12-26T19:14:46.694382Z; exact per-call timestamps not retained",
+      "retry_note": null
+    },
+    {
+      "kind": "native-PNG",
+      "byte_count": 31699,
+      "frame_id": "WGN-S0009",
+      "input_asset_id": "AST-0033",
+      "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0009.png",
+      "sha256": "10c2d278a334014595d335b52641935005365520d24774969701a6ab88a4cfe2",
+      "source_id": "SRC-0014",
+      "source_pts_seconds": 34.034,
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "observations": [
+        "Near-black field with faint tonal variation; lower-left white www.FuzzyMemories.TV overlay is clear. No recognizable scene object resolved."
+      ],
+      "confidence": "high for broad shapes/darkness/overlay; moderate for garment component and side-relief labels",
+      "limits": [
+        "Single image from encoded copy; no physical authenticity or material/product identity",
+        "No audio, no gesture meaning, no continuous-action determination"
+      ]
+    },
+    {
+      "kind": "native-PNG",
+      "byte_count": 591728,
+      "frame_id": "WGN-S0010",
+      "input_asset_id": "AST-0033",
+      "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0010.png",
+      "sha256": "aae6691527b568863a3eae6c61f1582e3d95546152368bc13765bbd0c82be8a4",
+      "source_id": "SRC-0014",
+      "source_pts_seconds": 34.5345,
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "observations": [
+        "Pale angular face covering with high swept top and paired dark eye areas; tan/orange-looking shoulder, light collar and dark central region.",
+        "Alternating parallel pale/dark background bands slope up-right. A horizontal disturbance passes through eye level and repeated bright/dark lower bands cross face/torso."
+      ],
+      "confidence": "high for broad shapes/darkness/overlay; moderate for garment component and side-relief labels",
+      "limits": [
+        "Single image from encoded copy; no physical authenticity or material/product identity",
+        "No audio, no gesture meaning, no continuous-action determination"
+      ]
+    },
+    {
+      "kind": "native-PNG",
+      "byte_count": 780018,
+      "frame_id": "WGN-S0013",
+      "input_asset_id": "AST-0033",
+      "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0013.png",
+      "sha256": "921956deff595c17467f1fd493a7385775ff40368290a883411358e9154acd74",
+      "source_id": "SRC-0014",
+      "source_pts_seconds": 36.036,
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "observations": [
+        "Near-frontal pale swept/ridged head form with dark eye pair and light rims, angular nose, open-looking mouth and pale chin.",
+        "Light/dark backdrop bands bend into repeated chevrons across upper-left; upper-right contains uneven bright patches.",
+        "Tan/orange/green-tinted shoulders and pale collar; image-left lower face/chest remains dark and merges with garment."
+      ],
+      "confidence": "high for broad shapes/darkness/overlay; moderate for garment component and side-relief labels",
+      "limits": [
+        "Single image from encoded copy; no physical authenticity or material/product identity",
+        "No audio, no gesture meaning, no continuous-action determination"
+      ]
+    },
+    {
+      "kind": "native-PNG",
+      "byte_count": 637530,
+      "frame_id": "WGN-S0022",
+      "input_asset_id": "AST-0033",
+      "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0022.png",
+      "sha256": "bcdf3cdb254d609ac058c55e669b4722bcf8e90851a3774c9e32319f79d63fba",
+      "source_id": "SRC-0014",
+      "source_pts_seconds": 40.5405,
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "observations": [
+        "Head form in three-quarter angle toward image right; ear-shaped side relief visible on image left of head; tall swept top and paired dark eye regions.",
+        "Brown/orange-looking image-left shoulder has lapel-like fold/edge; pale collar/central light region is partly visible low in frame.",
+        "Backdrop has diagonal parallel light/dark bands and angular turns near top; blurred light streaks/patches cross upper-right. No readable construction marking."
+      ],
+      "confidence": "high for broad shapes/darkness/overlay; moderate for garment component and side-relief labels",
+      "limits": [
+        "Single image from encoded copy; no physical authenticity or material/product identity",
+        "No audio, no gesture meaning, no continuous-action determination"
+      ]
+    },
+    {
+      "kind": "native-PNG",
+      "byte_count": 809055,
+      "frame_id": "WGN-S0042",
+      "input_asset_id": "AST-0033",
+      "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0042.png",
+      "sha256": "1a023ae0ab47570e1141a99d6758eb013ffb39eb11514d6c90f89791e3b3abef",
+      "source_id": "SRC-0014",
+      "source_pts_seconds": 50.5505,
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "observations": [
+        "Pale angular head covering tilted left with paired dark eye regions, raised top and mouth-like gap.",
+        "Tan/orange shoulder/lapel at lower-right; pale collar below chin and broad merged dark lower-left face/chest region.",
+        "Diagonal repeated bands, bright uneven patches and angular bends toward upper edge; overlay at lower-left."
+      ],
+      "confidence": "high for broad shapes/darkness/overlay; moderate for garment component and side-relief labels",
+      "limits": [
+        "Single image from encoded copy; no physical authenticity or material/product identity",
+        "No audio, no gesture meaning, no continuous-action determination"
+      ]
+    },
+    {
+      "kind": "native-PNG",
+      "byte_count": 38482,
+      "frame_id": "WGN-S0043",
+      "input_asset_id": "AST-0033",
+      "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+      "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0043.png",
+      "sha256": "dbd0046815bba440a6a5dda7cec966005ec4f2830aa2a47c34f5de5235b5f534",
+      "source_id": "SRC-0014",
+      "source_pts_seconds": 51.051,
+      "status": "displayed and assessed",
+      "tool": "functions.tools.view_image",
+      "observations": [
+        "Near-black field; small pale horizontal dash near image center; low-contrast broad horizontal/vertical shading.",
+        "Lower-left overlay remains clear. No recognizable figure, backdrop or handheld prop resolved."
+      ],
+      "confidence": "high for broad shapes/darkness/overlay; moderate for garment component and side-relief labels",
+      "limits": [
+        "Single image from encoded copy; no physical authenticity or material/product identity",
+        "No audio, no gesture meaning, no continuous-action determination"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "range": "WGN-S0001..S0009",
+      "appearance": "Dark field and lower-left copy overlay."
+    },
+    {
+      "range": "WGN-S0010..S0042",
+      "appearance": "Pale head covering/eye regions, upper-body garment/collar and light/dark bands recur; orientation, tilt and crop vary. No secure additional standalone prop resolved in this survey."
+    },
+    {
+      "range": "WGN-S0043..S0054",
+      "appearance": "Dark field, faint marks and lower-left overlay recur."
+    }
+  ],
+  "sampled_boundaries": [
+    {
+      "before": {
+        "byte_count": 31699,
+        "frame_id": "WGN-S0009",
+        "input_asset_id": "AST-0033",
+        "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0009.png",
+        "sha256": "10c2d278a334014595d335b52641935005365520d24774969701a6ab88a4cfe2",
+        "source_id": "SRC-0014",
+        "source_pts_seconds": 34.034
+      },
+      "after": {
+        "byte_count": 591728,
+        "frame_id": "WGN-S0010",
+        "input_asset_id": "AST-0033",
+        "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0010.png",
+        "sha256": "aae6691527b568863a3eae6c61f1582e3d95546152368bc13765bbd0c82be8a4",
+        "source_id": "SRC-0014",
+        "source_pts_seconds": 34.5345
+      },
+      "meaning": "Recognizable scene first differs between these selected samples; exact boundary unmeasured."
+    },
+    {
+      "before": {
+        "byte_count": 809055,
+        "frame_id": "WGN-S0042",
+        "input_asset_id": "AST-0033",
+        "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0042.png",
+        "sha256": "1a023ae0ab47570e1141a99d6758eb013ffb39eb11514d6c90f89791e3b3abef",
+        "source_id": "SRC-0014",
+        "source_pts_seconds": 50.5505
+      },
+      "after": {
+        "byte_count": 38482,
+        "frame_id": "WGN-S0043",
+        "input_asset_id": "AST-0033",
+        "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+        "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0043.png",
+        "sha256": "dbd0046815bba440a6a5dda7cec966005ec4f2830aa2a47c34f5de5235b5f534",
+        "source_id": "SRC-0014",
+        "source_pts_seconds": 51.051
+      },
+      "meaning": "Recognizable scene followed by dark selected sample; exact boundary unmeasured."
+    }
+  ],
+  "interpretations": [
+    "Broad scene-category recurrence supports keeping backdrop, face-covering/eye regions and upper garment in catalog. It does not prove physical identity across stations.",
+    "Backdrop shape/orientation changes merit staging comparison; whether bands are flat pattern, ridged surface, folds or image deformation remains unresolved.",
+    "Dark lower-face/chest region cannot be securely promoted into glove, can, microphone or other separate object.",
+    "Fine apparent lapel/backdrop texture is limited by encoded softness, color casts and horizontal disturbances."
+  ],
+  "public_research_priorities_provisional": [
+    {
+      "feature": "banded-backdrop",
+      "value": "Broad repeated geometry and upper-edge angular turns offer multiple comparison features; useful to test construction/public availability versus generic stage design.",
+      "risk": "Current copy cannot establish material or mechanism; popularity of a label is not evidence."
+    },
+    {
+      "feature": "handled-item (WTTW prior observations only for this analyst)",
+      "value": "Flat end plus shaft can be checked against dated examples once WTTW dense review confirms stable shape.",
+      "risk": "Do not promote flyswatter label or impact/contact from current prior stills."
+    },
+    {
+      "feature": "face-covering/eye-areas",
+      "value": "Head silhouette, ridge placement, ear relief, mouth/chin form and eye-rim geometry offer stronger combined visual tests than general resemblance.",
+      "risk": "Prior candidate leads already exposed; no blind derivation or maker attribution."
+    },
+    {
+      "feature": "outer-garment/neck-strip/patterned-garment",
+      "value": "Record for completeness; generic form and degraded color presently offer little search discrimination.",
+      "risk": "No brand, fabric, gender or participant inference."
+    }
+  ],
+  "dependencies": [
+    "Lead dense WGN boundary/feature windows; no dense test claimed",
+    "WTTW analyst full survey/dense supplement before final global ranking",
+    "Lead freezes ranking before targeted public queries",
+    "Lead canonical integration and actual distinct review"
+  ],
+  "proposed_dense_windows_file_seconds": [
+    [
+      34.0,
+      34.7
+    ],
+    [
+      50.4,
+      51.2
+    ],
+    [
+      36.0,
+      36.6
+    ],
+    [
+      40.3,
+      40.8
+    ]
+  ],
+  "stopping_condition": "Stop broad WGN survey after54-cell accounting/native candidate checks; open denser window only for named unresolved boundary/feature question. Reopen for contradictory sample, clearer copy or diagnostic marking.",
+  "queries": []
+}

@@ -1,0 +1,75 @@
+{
+  "acquired_at": "2026-12-31T23:53:39.291497+00:00",
+  "actor": "/root",
+  "byte_count": 3280,
+  "capture_date": null,
+  "completeness": "Complete manifest/dataset for its declared bounded inputs; historical completeness not implied",
+  "created_at": "2026-12-31T23:53:39.291521+00:00",
+  "digitization_history": "Manifest of standard-library HTMLParser text derivatives; raw HTML originals unchanged/protected before extraction",
+  "id": "AST-0139",
+  "input_asset_ids": [
+    "AST-0131",
+    "AST-0132",
+    "AST-0133",
+    "AST-0134"
+  ],
+  "input_locators": [
+    {
+      "asset_id": "AST-0131",
+      "scope": "Exact input identified in method/linked manifest"
+    },
+    {
+      "asset_id": "AST-0132",
+      "scope": "Exact input identified in method/linked manifest"
+    },
+    {
+      "asset_id": "AST-0133",
+      "scope": "Exact input identified in method/linked manifest"
+    },
+    {
+      "asset_id": "AST-0134",
+      "scope": "Exact input identified in method/linked manifest"
+    }
+  ],
+  "kind": "derivative",
+  "known_edits": [
+    "Structured extraction/grouping; original observations and files retained"
+  ],
+  "original_media_history": "Derived from protected exact registered inputs; no new historical capture",
+  "processing": {
+    "arguments": [
+      "See retained extract_survey.py, source snapshot script and catalog integration script"
+    ],
+    "claimed_as_recovered_evidence": false,
+    "executable": "Python3.13; FFmpeg9.0.2 / PyMuPDF2.1 for linked frame sets",
+    "generative": false,
+    "method": "Manifest of standard-library HTMLParser text derivatives; raw HTML originals unchanged/protected before extraction",
+    "output_sha256": "35b2525a4745a564eb41daa37529a06a9aeae32a835cea77c553edff5286f70f",
+    "settings": {
+      "all_text_outputs_have_hash_and_input": true,
+      "parser": "HTMLParser handle_data, skip script/style, strip nonblank nodes, join LF"
+    },
+    "stream_notes": "Original videos silent; no interpolation, enhancement, OCR, sound or claimed recovered detail",
+    "time_base": "Source video PTS seconds for linked frames; not applicable for HTML text",
+    "tool_version": "Actual versions/commands/hashes in linked manifests and script"
+  },
+  "provenance_limits": "Manifest integrity and source lineage do not authenticate historical material; no generative recovery",
+  "receiver_feed": null,
+  "restrictions": "Owner and selected reviewers; no publication action",
+  "revision": 1,
+  "schema_version": 1,
+  "sha256": "35b2525a4745a564eb41daa37529a06a9aeae32a835cea77c553edff5286f70f",
+  "source_id": null,
+  "storage": {
+    "access_limit": "Owner and selected reviewers",
+    "alias": "project",
+    "relative_path": "analysis/media-comparison/object-catalog-2026-12-26/public-source-snapshots.json"
+  },
+  "tape_generation": null,
+  "unknowns": {
+    "capture_date": "Not yet established; do not infer.",
+    "receiver_feed": "Not yet established; do not infer.",
+    "source_id": "Not yet established; do not infer.",
+    "tape_generation": "Not yet established; do not infer."
+  }
+}

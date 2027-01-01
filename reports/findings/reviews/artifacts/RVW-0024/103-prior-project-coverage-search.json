@@ -1,0 +1,21 @@
+{
+  "command": [
+    "rg",
+    "-n",
+    "-i",
+    "1759592|deleted.page.information",
+    "reports",
+    "docs",
+    "registers",
+    "analysis/chronology",
+    "analysis/engineering",
+    "analysis/culture",
+    "derived/transcripts"
+  ],
+  "completed_at": "2026-12-26T16:49:21.454674+00:00",
+  "exit_code": 0,
+  "limits": "Search after draft creation; new comparison report self-matches. Only prior dossier coverage assessed; not an exhaustive historical novelty search.",
+  "started_at": "2026-12-26T16:49:21.372129+00:00",
+  "stderr": "",
+  "stdout": "reports\\records\\fbi-release-comparison-2026-12-26.md:5:The official six-page Vault PDF contains the same five identifiable laboratory records as the retained five-page MuckRock package, in a different order, plus a deleted-page information sheet. No additional substantive laboratory report was identified. The sheet adds specific release-processing context absent from the two retained PDFs: it records one deleted page under a different FOI/PA request number. Two official landscape pages also clip content that remains visible in the retained copy. Keep both copies.\nreports\\records\\fbi-release-comparison-2026-12-26.md:23:| 1 | No counterpart | Deleted-page information sheet: FOI/PA 1759592-000; total deleted pages 1; identifies Page 3 with the label `Referral/Direct`. This sheet is absent from AST-0011 and AST-0012. It is not the deleted page itself. |\nreports\\records\\fbi-release-comparison-2026-12-26.md:30:AST-0012 pages 1–5 have no direct page counterparts in the official PDF. They are the December 13, 2023 response letter, continuation/signature and standard addenda/exemptions. Its request number is 1612675-000, distinct from 1759592-000 on the official sheet. The letter's first selected paragraph says prior processed records were supplied and additional responsive records may exist. Other transfer, destruction and referral alternatives are unchecked. The letter's five enclosed record pages are accounted for by AST-0011; the letter does not certify an exhaustive historical file.\nreports\\records\\fbi-release-comparison-2026-12-26.md:48:Next: retain both copies and, if the owner later chooses records outreach, ask specifically for the processing/disposition context of the page designated Page 3 in FOI/PA 1759592-000, separately from the already identified July 20 letter/Q1/prints. First check existing public release references for that request number. No contact, request submission, payment or publication occurred. Reopen on additional/clearer pages, a specific mismatch, or release-processing records that identify the excluded page.\n"
+}

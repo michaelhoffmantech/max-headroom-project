@@ -1,0 +1,110 @@
+{
+  "actor": "/root",
+  "author_identity": "/root",
+  "author_type": "AI Lead Investigator",
+  "created_at": "2026-12-31T23:59:36.488401+00:00",
+  "decision": "accepted_with_limits",
+  "evidence_inspected": [
+    {
+      "images": "All70 contact sheets and21 individually displayed native PNGs, exact paths/hashes/PTS in inspection-log.json; WGN contact003 omitted on first batch was redisplayed. These are764 extracted sample entries/708 unique positions, not continuous motion or all encoded frames of whole files. Earlier78-row extraction inherited and metadata-crosswalk checked; not all78 prior native PNGs re-displayed by this instance.",
+      "integrity": "Displayed image and retained source bytes hashed and matched manifests; no historical authentication or independent capture inference. Original backup/preflight receipts read as metadata; no backup object readback independently repeated.",
+      "sources": "Four current retained original HTML source copies AST131-134, corresponding derived-text selected passages/date fields and live Google Patents text, exact hashes in source-inspection-log.json. Final source metadata revision3 read. No patent PDF figure/page image inspected."
+    },
+    {
+      "byte_count": 40800,
+      "path": "analysis/media-comparison/object-catalog-2026-12-26/packets/resumed-reviewer/assessment.json",
+      "sha256": "422747f1fa06f27e0f936f9d5fc6c583d720e9f0521af0b50c61c6d04d6d9fa3"
+    }
+  ],
+  "exposure_rationale": "Read assignment categories, current dossier and prior /root/object_catalog_review frozen initial observations before own displays. Own visual observations/ranking frozen at visual-observations-frozen.md before new Lead catalog/ranking/report read. Then read full report, catalog and fixed claims/finding. Not blind; no audio heard. Different instance from Lead and prior reviewer, not a same-instance role switch.",
+  "findings": {
+    "corrections": [
+      {
+        "description": "Replace uninterrupted91-95.5dark shorthand with mixed/noisy program context; retain exact sampled locators.",
+        "severity": "blocking if omitted from a continuous-dark assertion",
+        "status": "incorporated and verified"
+      },
+      {
+        "description": "Final handled shaft zigzag is not reliable evidence of physically bent/segmented construction; image displacement affects backdrop too.",
+        "severity": "blocking for a physical construction match",
+        "status": "incorporated and verified"
+      },
+      {
+        "description": "Transient crescent should not be promoted to physical prop; classify distortion-associated/unresolved.",
+        "severity": "nonblocking bounded category refinement",
+        "status": "incorporated and verified"
+      }
+    ],
+    "questions_and_answers": [
+      {
+        "lead_answer": "WGN[30,57) owner-selected interval; WTTW entire[0,99.265834) silent file. Context stays excluded from intrusion props.",
+        "question": "What selected interval does whole-scene catalog cover, and does it exclude later WGN return?",
+        "verification": "Exact windows in four manifests and report match."
+      },
+      {
+        "lead_answer": "No; accept correction to mixed program-like/dark/distorted sampled images.",
+        "question": "Can the after91s phase be called continuously near-black until95.5s?",
+        "verification": "Native FINAL-S0091 and RETURN-S0033 plus return contact sheets; final report includes explicit correction."
+      },
+      {
+        "lead_answer": "No; preserve current HTML, describe preincident disclosed designs and missing diagnostics.",
+        "question": "Do patent disclosures prove actual manufacture, sales or local availability, or identify scene construction?",
+        "verification": "Final report section4 and CLM0031/32/SRC32-35r3 retain limits; raw HTML/text passages support only design disclosure."
+      },
+      {
+        "lead_answer": "Confirmed category recurrence only; Lead published CHG0105 CLM0029r2 explicitly saying physical sameness unestablished and FND0003r2 referencing it.",
+        "question": "Does CLM0029 mean the same physical cylinder across two moments?",
+        "verification": "Refreshed proposition and finding claim references read; report and catalog bytes unchanged. Ambiguity corrected before acceptance."
+      }
+    ],
+    "reason": "Native WTTW-S0048 and S0067, all early/mid cylinder contacts: coherent short cylindrical body and light top support category at two times. Physical continuity, brand, contents, drinking and material unresolved.",
+    "remaining_uncertainty": [
+      "Original capture/feed/tape/digitization/restoration lineage and historical authenticity",
+      "Unsampled actions and exact historical intrusion/program boundaries",
+      "Physical identity across sequences or cylinder moments",
+      "Products/materials/markings/seams/joints/profile scale not resolved",
+      "Patent drawings, commercial production, retail stock and any exact incident connection unverified"
+    ]
+  },
+  "id": "RVW-0018",
+  "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft",
+  "review_type": "extraction",
+  "reviewed_at": "2026-12-31T23:56:08.909924+00:00",
+  "reviewed_basis": [
+    {
+      "id": "AST-0034",
+      "revision": 1,
+      "sha256": "a64998a75138edb32ec08a6c0d53f7abb602972407b601ccb6418568eeea1692"
+    },
+    {
+      "id": "CLM-0029",
+      "revision": 2,
+      "sha256": "a38537d54fb89b4046e4e00de09b67f0e07557aa8d4c59b43f4e4eabdda6d013"
+    },
+    {
+      "id": "SRC-0017",
+      "revision": 4,
+      "sha256": "04139c7436cdbbad8ed294a4dbab8401028f444aec401c9bd38c6347b13ea723"
+    }
+  ],
+  "reviewer_identity": "/root/objects_resumed_review",
+  "reviewer_instance": "/root/objects_resumed_review",
+  "reviewer_type": "Separate replacement AI generalist Reviewing Investigator; no specialist credentials",
+  "revision": 1,
+  "schema_version": 1,
+  "superseded_review_id": null,
+  "target": {
+    "id": "CLM-0029",
+    "kind": "record",
+    "revision": 2
+  },
+  "unknowns": {
+    "superseded_review_id": "Not yet established; do not infer."
+  },
+  "unresolved_specialist_questions": [
+    "None required for accepted bounded visible descriptions, text attribution or metadata accounting.",
+    "Qualified historical broadcast/video specialist needed for artifact cause, signal path or historical timing conclusions.",
+    "Archival/product expertise and dated packaging/catalog evidence needed for actual manufacture, commerce or exact product identification; not supplied by this generalist review.",
+    "Unprimed listener needed if disputed speech becomes consequential; no listening review here."
+  ]
+}

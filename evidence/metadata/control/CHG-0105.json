@@ -1,0 +1,37 @@
+{
+  "change_integrity": {
+    "byte_count": 22137,
+    "sha256": "b5d41a4d020c467a1d9ebc75029758dfc4749ea0feaf8e1a4f114573591da96b"
+  },
+  "closure": null,
+  "id": "CHG-0105",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 35045,
+        "sha256": "90ff9c29f60523d56d4ab87e4e3c3731be373623812bece47d497ccedf3dacb5"
+      },
+      "path": "registers/claims.csv",
+      "previous": {
+        "byte_count": 35010,
+        "sha256": "12ac0ce5ff53f0a063c79e15d1f6e51faebd09ec65d299435aff3dd1d670c890"
+      },
+      "staged": "registers/.claims.csv.CHG-0105.stage"
+    },
+    {
+      "new": {
+        "byte_count": 7902,
+        "sha256": "8cdd1cc8f2bfeee9006ff7e70de07e82bc615773501eabde3bc93ad5acc1dc79"
+      },
+      "path": "reports/findings/FND-0003.json",
+      "previous": {
+        "byte_count": 7902,
+        "sha256": "d8e3e37a4ef3259308610638929cf9b1d6f81f23c14a14196d8edd5034fd253a"
+      },
+      "staged": "reports/findings/.FND-0003.json.CHG-0105.stage"
+    }
+  ],
+  "prepared_at": "2026-12-31T23:55:28.485648+00:00",
+  "published_at": "2026-12-31T23:55:28.514894+00:00",
+  "state": "published"
+}

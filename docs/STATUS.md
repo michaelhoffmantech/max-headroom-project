@@ -1,41 +1,43 @@
 # Investigation status
 
-Last updated: 2026-12-26
-Current milestone: Official FBI release comparison; SES-0008 protected handoff
-Current bounded question: What does the official FBI release add or change relative to the retained records and separate release letter?
+Last updated: 2026-12-31
+Current milestone: Whole-scene object catalog and public-source research; SES-0009 handoff
+Current question: Which objects and staging features in the chosen WGN/WTTW intervals can be described reliably and investigated further?
 
-## Supported results
+## Results and outputs
 
-- FND-0002 r2, moderate overall confidence: [official-release comparison](../reports/records/fbi-release-comparison-2026-12-26.md). Five identifiable laboratory records recur in reordered form; the additional official page is an administrative deleted-page information sheet. CLM-0026/27/28 r2 preserve exact statement, mapping and clipping observations with high confidence in those visible details. Current accepted review readiness is determined by matching RVW records, not this note alone.
-- Official sheet FOI/PA1759592-000 states one deleted Page3, tagged Referral/Direct. This is not current PDFp3, a recovered deleted page, or an identified July20 letter. Retained2023 response belongs to FOIPA1612675-000. Keep their processing contexts distinct.
-- Official landscape pages5/6 clip content preserved in retained AST-0011p4/3. Keep both copies; no global text/redaction equivalence or direct scan lineage is claimed.
-- FND-0001 r2 remains unchanged: bounded, moderate-confidence selected WGN file-return-context result. No historical intrusion duration, capture authentication or mechanism follows.
-- The [78-still inventory](../reports/media/visual-inventory-2026-12-25.md), AST-0113 and prior native-page/frame reviews remain supporting evidence within their recorded source/processing/sampling limits. This session did not reperform video analysis.
+- [The report](../reports/media/object-and-scene-catalog-2026-12-31.md), [catalog JSON](../analysis/media-comparison/object-catalog-2026-12-26/object-catalog.json), CSV, frame index and coverage manifest account for all 78 earlier selected-frame records and 25 feature groups. The groups include scene features, program context, unresolved shapes and recording artifacts. They are not a count of physical objects or people.
+- FND-0003 r2 and its five claims record the bounded result: can-shaped appearances at two moments, a distortion-associated crescent, dated design controls and catalog coverage. The same physical can across moments, brand, contents, drinking, glove construction and exact handled-item product remain unestablished. Current matching RVW records determine review readiness.
+- The review covers 764 extracted sample entries at 708 unique source-video timestamps. All 70 contact sheets were displayed, with additional native-frame checks recorded separately. WGN scope is the owner's [30,57) second window; WTTW scope is the complete [0,99.265834) second silent file. Survey samples are at most 0.5005 seconds apart inside the interval, supplemented by named dense windows. This is sampled coverage, not continuous viewing or inspection of every encoded frame throughout.
+- Four patent texts, SRC-0032 through SRC-0035, provide designs disclosed before 1987. Unchanged HTML captures AST-0131 through AST-0134 were protected by BAK-0019 through BAK-0022 before local text extraction. They do not prove manufacture, sale, Chicago stock or use in the incident. Drawings were not visually inspected. Backdrop and handled-item research produced controls, not exact matches. Mask/eyewear remains one promising candidate among several; different research rankings are preserved.
+- Earlier FND-0001 r2 (selected WGN files' program-return context) and FND-0002 r2 (official FBI release comparison) remain unchanged, with their moderate confidence and source limits. The prior 78-still dataset AST-0113 remains intact. No new historical discovery, perpetrator profile or mechanism conclusion is claimed.
 
-## Completed work and preservation
+## Work and review history
 
-TASK-0013 records the comparison output and actual separate review. New original AST-0114/SRC-0031 was downloaded directly from FBI Vault; BAK-0017 protected it before CYC-0004 analysis. Sixteen page renders AST-0115–0130 link all3 originals and actual methods/hashes. Retained originals/receipts were checked before use. Analyst and distinct reviewer displayed all16 individual page images; identity/exposure and scope are saved with the comparison. They are not independent historical corroborators.
+The owner authorized all four stages, rather than a mask-only investigation. CYC-0005 was frozen and its protected-input preflight passed on December 26 before extraction. A usage interruption left SES-0009 active. The December 31 resumption verified the retained inputs and hashes, then continued the same cycle. Original and resumed work retain their actual dates and agent identities.
 
-CYC-0003 froze the initial plan before retrieval but preflight blocked its mistaken self-dependency on TASK-0013. No content test occurred. That plan is retained/retired. CYC-0004 froze the same alternatives with completed prior inventory prerequisite before all rendering/inspection; prior indexed excerpts and earlier acquisition exposure are disclosed. Reviewer requested two traceability corrections; revised source/claim/finding records retain the earlier versions. No HYP status changed.
+The preceding analysts reviewed the 253 survey samples. The resumed analyst inspected 48 dense/adaptive contact sheets and 12 native PNGs. A distinct replacement reviewer inspected all 70 contacts and 21 native PNGs, after exposure to the previous reviewer's saved notes. Its visual observations were frozen before reading the new catalog. Review agreement is not independent historical corroboration, specialist expertise or blind listening.
 
-SES-0008 requires matching final review, exact-byte session backup and mirrored publication. Effective completion is derived from those records and read-only delivery --verify-files. No advance claim of closure is made here. Owner-selected backup is a separate C: directory: separate copies, not protection against drive loss.
+TASK-0014 tracks the four outputs and actual separate review. Registered manifest assets AST-0135 through AST-0138 identify every new PNG/contact by stable frame ID, original video asset, timestamp and SHA-256. AST-0139 binds the public-text derivatives; AST-0140 binds the catalog and its inputs. New PNGs are addressed through those manifests, rather than given individual AST numbers. All linked files enter final preservation.
 
-## Missing evidence and limits
+The reviewer requested explicit wording separating a shared can-like category from one continuous physical item; CLM-0029 r2 and FND-0003 r2 retain the correction. Dense samples also correct the earlier shorthand of uninterrupted darkness after 91 seconds: WTTW contains mixed program-like, dark and noisy imagery. The crescent and shaft zigzags do not establish a physical prop or manufactured construction. Earlier extraction failure logs and all superseded packets remain available.
 
-Deleted-page identity/destination/disposition; specific response letter for1759592-000; complete agency file; cited July20,1988 letter; Q1 and six prints; scan/custody history and link between Q1 and online recordings remain unresolved. The two copies preserve the existing8/11 receipt versus8/10 delivery/acknowledgment statements without resolving them. A tape label is not a demonstrated capture date. Unknown/absent records are not evidence of destruction or any mechanism exclusion.
+Hypothesis statuses are unchanged. Original T067/T068 and TASK-0007/0008 remain CLOSED at owner direction, with their original speech, blind-listening and period-cultural work UNPERFORMED. This preliminary object-design research does not complete those deferred outputs.
 
-No new historical novelty, perpetrator profile, material/product/store identification, location, motive or RF verdict is established. Local Git tracks research; remote visibility is unverified. Nothing was staged, committed, pushed or externally published. Existing request and interview drafts remain UNSENT; no outreach, fees or travel occurred.
+## Remaining gaps
 
-## Task dispositions
+WTTW restoration, capture, feed, generation and independence remain unknown. No audio or lip reading was assessed. Short actions or objects may fall between samples. Better evidence would retain diagnostic labels, edges, profiles, seams or packaging details. Generic appearance cannot identify a manufacturer, store, material, participant, crew size, location, motive or RF mechanism.
 
-T067/T068 and TASK-0007/0008 remain CLOSED at owner direction, with original listening/blind transcription/period-cultural research UNPERFORMED. [Published transcript references](../derived/transcripts/web-transcript-references.md) are attributed leads only. TASK-0012 selected-still inventory remains complete within its selected-frame scope. Neither branch is silently upgraded by this document comparison.
+The FBI excluded page's identity/disposition, its specific response letter, the July 20, 1988 letter, Q1 cassette and six prints, complete agency file and link to online recordings remain unavailable. Existing records-request and interview drafts are UNSENT. No outreach, fees, travel, Git staging/commit/push or publication occurred. Local Git tracks research; remote visibility remains unverified.
 
-## Next three owned actions
+## Next three actions
 
-1. AI Lead and analyst: check existing public release references for FOI/PA1759592-000/Page3 processing context; depends on a bounded search and identifiable public records. Do not infer the missing page's identity in advance.
-2. AI Lead and reviewer: compare mask/eyewear/backdrop diagnostic features in less-processed or denser sequences; depends on protected suitable video-only inputs and a frozen question.
-3. AI Lead and analyst: test a specific mask/product availability candidate against dated packaging/catalogs/advertisements; depends on stable diagnostic features. Owner decides any restricted access, outreach or spending.
+1. AI Lead and analyst: obtain an attainable, less-processed copy or a specific diagnostic marking/edge/profile for one catalog candidate. Requires protected input and a frozen question. Stop repeating generic searches without new distinguishing evidence.
+2. AI Lead and reviewer: compare dated mask/eyewear packaging or another exact prop candidate against several stable features. Requires inspectable period evidence and explicit mismatch/reversal criteria; familiarity does not identify a participant.
+3. Owner, assisted by AI Lead: consider a targeted request for existing records only if worthwhile, including the excluded-page processing context for FBI request 1759592-000. Any contact, fee or travel requires the owner's decision and verified access.
 
-## Stopping and reopening
+## Preservation and reopening
 
-Stop this comparison after complete page accounting, separately reviewed bounded findings and protected handoff. Reopen for a clearer/full-edge scan, additional release pages, a concrete mismatch or processing/disposition evidence identifying the excluded page. Preserve both copies and prior revisions. Disputed speech reopens only if consequential to a future finding and its required evidence/listener is available.
+Close this increment only after matching extraction, finding and milestone reviews, an exact-byte session backup and coherently mirrored SES-0009 publication. Effective completion comes from those records and delivery --verify-files, not this note alone. The authorized backup is a separate C: directory; it protects separate copies, not loss of the drive.
+
+Reopen for a clearer frame/copy, overlooked object, stable identifier or contradictory dated source. Preserve earlier states. Identification and novelty are possible outcomes, not requirements for success.

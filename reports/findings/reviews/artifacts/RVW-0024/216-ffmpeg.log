@@ -1,0 +1,42 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\dev\max-headroom-project\evidence\originals\AST-0033\dKnwhokvgxE-video-only.mp4':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    creation_time   : 2026-11-02T04:04:52.000000Z
+  Duration: 00:01:37.40, start: 0.000000, bitrate: 851 kb/s
+  Stream #0:0[0x1](und): Video: av1 (libaom-av1) (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 960x720 [SAR 1:1 DAR 4:3], 729 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2026-11-02T04:04:52.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Stream mapping:
+  Stream #0:0 -> #0:0 (av1 (libaom-av1) -> png (native))
+[Parsed_showinfo_1 @ 0000027dcac65080] config in time_base: 1/30000, frame_rate: 30000/1001
+[Parsed_showinfo_1 @ 0000027dcac65080] config out time_base: 0/0, frame_rate: 0/0
+[Parsed_showinfo_1 @ 0000027dcac65080] n:   0 pts:1707706 pts_time:56.923533 duration:   1001 duration_time:0.0333667 fmt:yuv420p cl:unspecified sar:1/1 s:960x720 i:P iskey:0 type:P checksum:55231610 plane_checksum:[2CD80BED D6A019B0 CBD3F064] mean:[19 129 129] stdev:[16.5 1.1 0.5]
+[Parsed_showinfo_1 @ 0000027dcac65080] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+Output #0, image2, to 'C:\dev\max-headroom-project\derived\frames\object-catalog-resumed-2026-12-31\wgn-terminal\frame-%04d.png':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: png, rgb24(pc, gbr/bt709/bt709, progressive), 960x720 [SAR 1:1 DAR 4:3], q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 png
+      creation_time   : 2026-11-02T04:04:52.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+[Parsed_showinfo_1 @ 0000027dcac65080] n:   1 pts:1708707 pts_time:56.9569 duration:   1001 duration_time:0.0333667 fmt:yuv420p cl:unspecified sar:1/1 s:960x720 i:P iskey:0 type:P checksum:A7731043 plane_checksum:[7FD80C46 A24D1356 D73BF098] mean:[19 129 129] stdev:[16.5 1.1 0.5]
+[Parsed_showinfo_1 @ 0000027dcac65080] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 0000027dcac65080] n:   2 pts:1709708 pts_time:56.990267 duration:   1001 duration_time:0.0333667 fmt:yuv420p cl:unspecified sar:1/1 s:960x720 i:P iskey:0 type:P checksum:641E156D plane_checksum:[44BF1283 CB9412A6 355FF035] mean:[19 129 129] stdev:[16.5 1.1 0.5]
+[Parsed_showinfo_1 @ 0000027dcac65080] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:04.12    
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:04.63    
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:05.15    
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:05.66    
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:06.18    
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:06.69    
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:07.21    
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:07.73    
+[out#0/image2 @ 0000027dc8431000] video:125KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    3 fps=0.4 q=-0.0 Lsize=N/A time=00:00:57.02 bitrate=N/A speed=7.24x elapsed=0:00:07.87    

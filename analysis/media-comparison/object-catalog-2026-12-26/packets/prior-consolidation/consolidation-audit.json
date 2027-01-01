@@ -1,0 +1,26 @@
+{
+  "actual_audit_at_utc": "2026-12-26T19:14:03.278975+00:00",
+  "scope": "Metadata-only consistency, not pixel/authenticity verification",
+  "rows": 78,
+  "unique_frames": 78,
+  "mapped_prior_object_instances": 279,
+  "file_pts_matches_prior_youtube_field": true,
+  "source_revision_note": "Original row source_revision2 is retained as historical annotation basis; current SRC14/SRC17 r4 clarify later selected-frame inspection scope. No silent rebasing.",
+  "outputs": [
+    {
+      "path": "work\\investigators\\research_analyst\\object-catalog-2026-12-26\\consolidate.py",
+      "sha256": "ba0be9fa82b9761cc010fa41fbb44717423bda0c8f0f78c70b36942889909ea4",
+      "bytes": 15584
+    },
+    {
+      "path": "work\\investigators\\research_analyst\\object-catalog-2026-12-26\\object-catalog-consolidated.json",
+      "sha256": "33c2522d28914b978a45188ccc2e6bc300e2225a039fa49bd52b135aa9f7a985",
+      "bytes": 955743
+    },
+    {
+      "path": "work\\investigators\\research_analyst\\object-catalog-2026-12-26\\packet-consolidation.md",
+      "sha256": "8e919f399de646baa556bd683a3fc2360e7c8ec6b592d8250d68cf9b77ef4082",
+      "bytes": 7005
+    }
+  ]
+}

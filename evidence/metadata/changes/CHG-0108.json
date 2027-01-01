@@ -1,0 +1,225 @@
+{
+  "actor": "research_assistant",
+  "created_at": "2027-01-01T04:03:56.020793+00:00",
+  "id": "CHG-0108",
+  "intended_final_file_manifest": {
+    "docs/STATUS.md": {
+      "byte_count": 6698,
+      "sha256": "63031e391e9456aaca967f4c64b2acb7aeebe98e2a87e19cd4f1552243a0e5a6"
+    },
+    "evidence/metadata/sessions/SES-0009.json": {
+      "byte_count": 4394,
+      "sha256": "4d5b6d0f2ae60ca59ab8a4e20b94fae4e18733b364d1baedc6b4e2fdd9e405ee"
+    }
+  },
+  "operations": [
+    {
+      "entity_type": "sessions",
+      "previous": {
+        "actor": "/root",
+        "closed_branches": [
+          "Current generic public-control searches stop after bounded disclosed-design comparison; reopen for new distinguishing feature/source"
+        ],
+        "closure_snapshot_id": null,
+        "completed_task_outputs": [
+          {
+            "output_refs": [
+              "reports/media/object-and-scene-catalog-2026-12-31.md",
+              "analysis/media-comparison/object-catalog-2026-12-26/object-catalog.json"
+            ],
+            "result": "Four-stage object/scene work with actual separate extraction/reasoning review; complete chosen spans sampled, not continuous/every-frame viewing",
+            "task_id": "TASK-0014"
+          }
+        ],
+        "created_at": "2026-12-26T19:10:43.820831+00:00",
+        "current_milestone": "Whole-scene object/feature catalog and prioritized public lead research",
+        "current_question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+        "deferred_branches": [
+          "Original audio/blind transcription/period-cultural tasks remain owner-closed/unperformed",
+          "Identity, RF mechanism, transmitter site and motive require other evidence"
+        ],
+        "disagreements": [
+          "Lead research-priority selection differs from independent mask-first geometry rankings; criteria and original lists retained.",
+          "Reviewer category-versus-same-item question resolved through explicit CLM0029r2/FND3r2 wording.",
+          "Dense frames correct earlier coarse continuous-dark shorthand after91s to mixed dark/noise/program."
+        ],
+        "final_handoff": null,
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Unchanged selected WGN file-return context",
+            "revision": 2
+          },
+          {
+            "confidence": "moderate",
+            "id": "FND-0002",
+            "result": "Unchanged official FBI-release copy comparison",
+            "revision": 2
+          },
+          {
+            "confidence": "moderate",
+            "id": "FND-0003",
+            "result": "25feature-group catalog includes can-shaped cylinder missed by earlier selected-object labels, glove-like unresolved forms, finalhandleditem and costume/backdrop/staging/context. Curve at6.5s is distortion-associated/unresolved. Four patents supply preincident disclosed design controls only; no exactmaker/material/retailer/identity conclusion. Programcontext and sample gaps retained.",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Restoration/capture/feed/independence unknown; silent sampled files omit intersample actions",
+          "Exact maker/material/retailer and physical object continuity unestablished",
+          "Patents prove disclosed designs only; no manufacture/sale/stock/use",
+          "Specific FBI excluded-page processing and physical agency evidence remain unavailable"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0009",
+        "intended_completion_at": null,
+        "intended_state": "active",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected suitable input",
+              "Frozen distinguishing question"
+            ],
+            "output": "Seek attainable less-processed diagnostic marking/edge/profile for a catalog candidate",
+            "owner": "AI Lead and analyst"
+          },
+          {
+            "dependencies": [
+              "Inspectable period source",
+              "Explicit mismatch/reversal criteria"
+            ],
+            "output": "Compare exact dated mask/eyewear packaging or another prop against multiple stable features",
+            "owner": "AI Lead and reviewer"
+          },
+          {
+            "dependencies": [
+              "Owner authorization for any contact/fees",
+              "Verified custodian/access"
+            ],
+            "output": "Consider targeted existing-record retrieval only where useful, including FBI1759592-000 processing context",
+            "owner": "Owner with AI Lead assistance"
+          }
+        ],
+        "reopening_condition": "New suitable copy, missed frame/object or dated source contradicts catalog",
+        "reserved_receipt_id": null,
+        "revision": 2,
+        "schema_version": 1,
+        "started_at": "2026-12-26T19:10:43.820812+00:00",
+        "stopping_condition": "Four owner steps performed with exact coverage/limits, separate review and protected handoff",
+        "unknowns": {
+          "closure_snapshot_id": "Not yet established; do not infer.",
+          "final_handoff": "Not yet established; do not infer.",
+          "intended_completion_at": "Not yet established; do not infer.",
+          "reserved_receipt_id": "Not yet established; do not infer."
+        },
+        "waits": [
+          "Better visual diagnostics and exact period packaging; no essential owner input blocks this completed bounded increment"
+        ]
+      },
+      "proposed": {
+        "actor": "/root",
+        "closed_branches": [
+          "Current generic public-control searches stop after bounded disclosed-design comparison; reopen for new distinguishing feature/source"
+        ],
+        "closure_snapshot_id": "BAK-0023",
+        "completed_task_outputs": [
+          {
+            "output_refs": [
+              "reports/media/object-and-scene-catalog-2026-12-31.md",
+              "analysis/media-comparison/object-catalog-2026-12-26/object-catalog.json"
+            ],
+            "result": "Four-stage object/scene work with actual separate extraction/reasoning review; complete chosen spans sampled, not continuous/every-frame viewing",
+            "task_id": "TASK-0014"
+          }
+        ],
+        "created_at": "2026-12-26T19:10:43.820831+00:00",
+        "current_milestone": "Whole-scene object/feature catalog and prioritized public lead research",
+        "current_question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+        "deferred_branches": [
+          "Original audio/blind transcription/period-cultural tasks remain owner-closed/unperformed",
+          "Identity, RF mechanism, transmitter site and motive require other evidence"
+        ],
+        "disagreements": [
+          "Lead research-priority selection differs from independent mask-first geometry rankings; criteria and original lists retained.",
+          "Reviewer category-versus-same-item question resolved through explicit CLM0029r2/FND3r2 wording.",
+          "Dense frames correct earlier coarse continuous-dark shorthand after91s to mixed dark/noise/program."
+        ],
+        "final_handoff": {
+          "access_limit": "Private research state",
+          "alias": "project",
+          "relative_path": "docs/STATUS.md"
+        },
+        "findings": [
+          {
+            "confidence": "moderate",
+            "id": "FND-0001",
+            "result": "Unchanged selected WGN file-return context",
+            "revision": 2
+          },
+          {
+            "confidence": "moderate",
+            "id": "FND-0002",
+            "result": "Unchanged official FBI-release copy comparison",
+            "revision": 2
+          },
+          {
+            "confidence": "moderate",
+            "id": "FND-0003",
+            "result": "25feature-group catalog includes can-shaped cylinder missed by earlier selected-object labels, glove-like unresolved forms, finalhandleditem and costume/backdrop/staging/context. Curve at6.5s is distortion-associated/unresolved. Four patents supply preincident disclosed design controls only; no exactmaker/material/retailer/identity conclusion. Programcontext and sample gaps retained.",
+            "revision": 2
+          }
+        ],
+        "gaps": [
+          "Restoration/capture/feed/independence unknown; silent sampled files omit intersample actions",
+          "Exact maker/material/retailer and physical object continuity unestablished",
+          "Patents prove disclosed designs only; no manufacture/sale/stock/use",
+          "Specific FBI excluded-page processing and physical agency evidence remain unavailable"
+        ],
+        "hypothesis_changes": [],
+        "id": "SES-0009",
+        "intended_completion_at": "2027-01-01T04:03:55.905758+00:00",
+        "intended_state": "complete",
+        "next_actions": [
+          {
+            "dependencies": [
+              "Protected suitable input",
+              "Frozen distinguishing question"
+            ],
+            "output": "Seek attainable less-processed diagnostic marking/edge/profile for a catalog candidate",
+            "owner": "AI Lead and analyst"
+          },
+          {
+            "dependencies": [
+              "Inspectable period source",
+              "Explicit mismatch/reversal criteria"
+            ],
+            "output": "Compare exact dated mask/eyewear packaging or another prop against multiple stable features",
+            "owner": "AI Lead and reviewer"
+          },
+          {
+            "dependencies": [
+              "Owner authorization for any contact/fees",
+              "Verified custodian/access"
+            ],
+            "output": "Consider targeted existing-record retrieval only where useful, including FBI1759592-000 processing context",
+            "owner": "Owner with AI Lead assistance"
+          }
+        ],
+        "reopening_condition": "New suitable copy, missed frame/object or dated source contradicts catalog",
+        "reserved_receipt_id": "BAK-0023",
+        "revision": 3,
+        "schema_version": 1,
+        "started_at": "2026-12-26T19:10:43.820812+00:00",
+        "stopping_condition": "Four owner steps performed with exact coverage/limits, separate review and protected handoff",
+        "unknowns": {},
+        "waits": [
+          "Better visual diagnostics and exact period packaging; no essential owner input blocks this completed bounded increment"
+        ]
+      }
+    }
+  ],
+  "reason": "Protect exact final session bytes before completion",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

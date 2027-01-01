@@ -1,0 +1,33 @@
+{
+  "recorded_at": "2026-12-31T23:46:58.767950+00:00",
+  "exposure": "Lead relayed new reviewer program-like classification before these native displays; this is a primed follow-up, not independent blind adjudication.",
+  "native_frames": [
+    {
+      "byte_count": 1605100,
+      "frame_id": "WTTW-FINAL-S0091",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/frame-0091.png",
+      "sha256": "3cd77f92a3b483f8aa2b5b482cf773e806d1083c37aa456fb92ee9c78f397706",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 91.024267,
+      "actual_sha256": "3cd77f92a3b483f8aa2b5b482cf773e806d1083c37aa456fb92ee9c78f397706",
+      "hash_matches": true
+    },
+    {
+      "byte_count": 1595331,
+      "frame_id": "WTTW-RETURN-S0033",
+      "input_asset_id": "AST-0034",
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/frame-0033.png",
+      "sha256": "f55f167541571df52c89637667b37edffc6a334d8aad5ab97885294c107c2979",
+      "source_id": "SRC-0017",
+      "source_pts_seconds": 94.360933,
+      "actual_sha256": "f55f167541571df52c89637667b37edffc6a334d8aad5ab97885294c107c2979",
+      "hash_matches": true
+    }
+  ],
+  "observation": "S0091 and RETURN-S0033 contain heavy dense image-wide rippling with faint structured image underneath; RETURN-S0033 shows pale panel-like form upper right and lower pale face-like patch. These are consistent with returned-program image, not plain dark field.",
+  "interpretation": "Mixed/artifact transition; do not call91?95.5 continuously dark or infer first historical return from96.096 clearer image.",
+  "limit": "Exact scene attribution inS0091 is less secure due severe noise; no continuous playback, audio, or all-frame inspection."
+}

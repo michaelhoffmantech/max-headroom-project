@@ -1,0 +1,772 @@
+[
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 2392415,
+    "frame_ids": [
+      "WTTW-PROP-EARLY-S0001",
+      "WTTW-PROP-EARLY-S0002",
+      "WTTW-PROP-EARLY-S0003",
+      "WTTW-PROP-EARLY-S0004",
+      "WTTW-PROP-EARLY-S0005",
+      "WTTW-PROP-EARLY-S0006",
+      "WTTW-PROP-EARLY-S0007",
+      "WTTW-PROP-EARLY-S0008",
+      "WTTW-PROP-EARLY-S0009",
+      "WTTW-PROP-EARLY-S0010",
+      "WTTW-PROP-EARLY-S0011",
+      "WTTW-PROP-EARLY-S0012"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wttw-prop-early/contact-001.png",
+    "sha256": "8a5493c6e20bc9765c91129ca0584eb8d4cf3402c883a4e8a2b9395791bdbcc9"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 2938992,
+    "frame_ids": [
+      "WTTW-PROP-EARLY-S0013",
+      "WTTW-PROP-EARLY-S0014",
+      "WTTW-PROP-EARLY-S0015",
+      "WTTW-PROP-EARLY-S0016",
+      "WTTW-PROP-EARLY-S0017",
+      "WTTW-PROP-EARLY-S0018",
+      "WTTW-PROP-EARLY-S0019",
+      "WTTW-PROP-EARLY-S0020",
+      "WTTW-PROP-EARLY-S0021",
+      "WTTW-PROP-EARLY-S0022",
+      "WTTW-PROP-EARLY-S0023",
+      "WTTW-PROP-EARLY-S0024"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wttw-prop-early/contact-002.png",
+    "sha256": "c475b7e5d755cc2c3c5844ceb991ece3bc0bb66b5825b409dd59b1a1a4e5e715"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 2782396,
+    "frame_ids": [
+      "WTTW-PROP-EARLY-S0025",
+      "WTTW-PROP-EARLY-S0026",
+      "WTTW-PROP-EARLY-S0027",
+      "WTTW-PROP-EARLY-S0028",
+      "WTTW-PROP-EARLY-S0029",
+      "WTTW-PROP-EARLY-S0030",
+      "WTTW-PROP-EARLY-S0031",
+      "WTTW-PROP-EARLY-S0032",
+      "WTTW-PROP-EARLY-S0033",
+      "WTTW-PROP-EARLY-S0034",
+      "WTTW-PROP-EARLY-S0035",
+      "WTTW-PROP-EARLY-S0036"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wttw-prop-early/contact-003.png",
+    "sha256": "f956c9a66ba25df7ad4afeb532207c2e398da054a5049804f31083f3f93ccc07"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 2799339,
+    "frame_ids": [
+      "WTTW-PROP-EARLY-S0037",
+      "WTTW-PROP-EARLY-S0038",
+      "WTTW-PROP-EARLY-S0039",
+      "WTTW-PROP-EARLY-S0040",
+      "WTTW-PROP-EARLY-S0041",
+      "WTTW-PROP-EARLY-S0042",
+      "WTTW-PROP-EARLY-S0043",
+      "WTTW-PROP-EARLY-S0044",
+      "WTTW-PROP-EARLY-S0045",
+      "WTTW-PROP-EARLY-S0046",
+      "WTTW-PROP-EARLY-S0047",
+      "WTTW-PROP-EARLY-S0048"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wttw-prop-early/contact-004.png",
+    "sha256": "d5dbb747bdd1342c09e5967733830b5f1a0906797b739241337417f9cf989fb7"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 1177971,
+    "frame_ids": [
+      "WTTW-PROP-EARLY-S0049",
+      "WTTW-PROP-EARLY-S0050",
+      "WTTW-PROP-EARLY-S0051",
+      "WTTW-PROP-EARLY-S0052",
+      "WTTW-PROP-EARLY-S0053"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wttw-prop-early/contact-005.png",
+    "sha256": "ebf7525467f19f074407086d0937f4a9013c92c3c6d5238edb6f070a879bc6fd"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 1818355,
+    "frame_ids": [
+      "WGN-START-S0001",
+      "WGN-START-S0002",
+      "WGN-START-S0003",
+      "WGN-START-S0004",
+      "WGN-START-S0005",
+      "WGN-START-S0006",
+      "WGN-START-S0007",
+      "WGN-START-S0008",
+      "WGN-START-S0009",
+      "WGN-START-S0010",
+      "WGN-START-S0011",
+      "WGN-START-S0012"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wgn-start/contact-001.png",
+    "sha256": "310cbc4fafa976b9810520faf7ee8024f535f1884b94bb210b1edfc0f298025e"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 751761,
+    "frame_ids": [
+      "WGN-START-S0013",
+      "WGN-START-S0014",
+      "WGN-START-S0015"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wgn-start/contact-002.png",
+    "sha256": "dea765e52c42517bef12550ba2078b0d2e5fb4e3f35ace088ace86359bc319bf"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 2425254,
+    "frame_ids": [
+      "WGN-END-S0001",
+      "WGN-END-S0002",
+      "WGN-END-S0003",
+      "WGN-END-S0004",
+      "WGN-END-S0005",
+      "WGN-END-S0006",
+      "WGN-END-S0007",
+      "WGN-END-S0008",
+      "WGN-END-S0009",
+      "WGN-END-S0010",
+      "WGN-END-S0011",
+      "WGN-END-S0012"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wgn-end/contact-001.png",
+    "sha256": "57bfb1572785b4a82c23c19e15f3da4785fb36a0f6ff35e27333a6d97e66097e"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 47045,
+    "frame_ids": [
+      "WGN-END-S0013",
+      "WGN-END-S0014",
+      "WGN-END-S0015"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wgn-end/contact-002.png",
+    "sha256": "caf1fbaa32d7d06624a9efff9c44cad7521544d8b3e8c510ec59f9a12d02c474"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+    "byte_count": 3157272,
+    "frame_ids": [
+      "WGN-BACKDROP-S0001",
+      "WGN-BACKDROP-S0002",
+      "WGN-BACKDROP-S0003",
+      "WGN-BACKDROP-S0004",
+      "WGN-BACKDROP-S0005",
+      "WGN-BACKDROP-S0006",
+      "WGN-BACKDROP-S0007",
+      "WGN-BACKDROP-S0008",
+      "WGN-BACKDROP-S0009",
+      "WGN-BACKDROP-S0010",
+      "WGN-BACKDROP-S0011",
+      "WGN-BACKDROP-S0012"
+    ],
+    "path": "derived/frames/object-catalog-extra-2026-12-26/wgn-backdrop/contact-001.png",
+    "sha256": "df21368395ba23acee89a4a2d03b4e26244eee9a5719e6d29ac0d992644f04be"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 3000043,
+    "frame_ids": [
+      "WTTW-PROP-A-S0001",
+      "WTTW-PROP-A-S0002",
+      "WTTW-PROP-A-S0003",
+      "WTTW-PROP-A-S0004",
+      "WTTW-PROP-A-S0005",
+      "WTTW-PROP-A-S0006",
+      "WTTW-PROP-A-S0007",
+      "WTTW-PROP-A-S0008",
+      "WTTW-PROP-A-S0009",
+      "WTTW-PROP-A-S0010",
+      "WTTW-PROP-A-S0011",
+      "WTTW-PROP-A-S0012"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-a/contact-001.png",
+    "sha256": "742e21d43794cf964b10b32c8b56ee225419c0036decb5e4690c1b1e4e3a6005"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2817049,
+    "frame_ids": [
+      "WTTW-PROP-A-S0013",
+      "WTTW-PROP-A-S0014",
+      "WTTW-PROP-A-S0015",
+      "WTTW-PROP-A-S0016",
+      "WTTW-PROP-A-S0017",
+      "WTTW-PROP-A-S0018",
+      "WTTW-PROP-A-S0019",
+      "WTTW-PROP-A-S0020",
+      "WTTW-PROP-A-S0021",
+      "WTTW-PROP-A-S0022",
+      "WTTW-PROP-A-S0023",
+      "WTTW-PROP-A-S0024"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-a/contact-002.png",
+    "sha256": "b9c1bf035d669bd97e7fac24022de70d04fed24dd277960b832d65826bb985b8"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2910135,
+    "frame_ids": [
+      "WTTW-PROP-A-S0025",
+      "WTTW-PROP-A-S0026",
+      "WTTW-PROP-A-S0027",
+      "WTTW-PROP-A-S0028",
+      "WTTW-PROP-A-S0029",
+      "WTTW-PROP-A-S0030",
+      "WTTW-PROP-A-S0031",
+      "WTTW-PROP-A-S0032",
+      "WTTW-PROP-A-S0033",
+      "WTTW-PROP-A-S0034",
+      "WTTW-PROP-A-S0035",
+      "WTTW-PROP-A-S0036"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-a/contact-003.png",
+    "sha256": "cc714612944070c38f6006cc59e37bf0aaf5e8c3efa1f6eb86e157edf26a3556"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2842992,
+    "frame_ids": [
+      "WTTW-PROP-A-S0037",
+      "WTTW-PROP-A-S0038",
+      "WTTW-PROP-A-S0039",
+      "WTTW-PROP-A-S0040",
+      "WTTW-PROP-A-S0041",
+      "WTTW-PROP-A-S0042",
+      "WTTW-PROP-A-S0043",
+      "WTTW-PROP-A-S0044",
+      "WTTW-PROP-A-S0045",
+      "WTTW-PROP-A-S0046",
+      "WTTW-PROP-A-S0047",
+      "WTTW-PROP-A-S0048"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-a/contact-004.png",
+    "sha256": "a127c55af2a656dc99b8846f030e2d025dbe46c95cb74d79ea3b6b30eedf736a"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2783266,
+    "frame_ids": [
+      "WTTW-PROP-A-S0049",
+      "WTTW-PROP-A-S0050",
+      "WTTW-PROP-A-S0051",
+      "WTTW-PROP-A-S0052",
+      "WTTW-PROP-A-S0053",
+      "WTTW-PROP-A-S0054",
+      "WTTW-PROP-A-S0055",
+      "WTTW-PROP-A-S0056",
+      "WTTW-PROP-A-S0057",
+      "WTTW-PROP-A-S0058",
+      "WTTW-PROP-A-S0059",
+      "WTTW-PROP-A-S0060"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-a/contact-005.png",
+    "sha256": "71bfdfc546bb5e46d0282b616242b3e6ce1356af514058fa289964850c5b33f5"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2855634,
+    "frame_ids": [
+      "WTTW-PROP-B-S0001",
+      "WTTW-PROP-B-S0002",
+      "WTTW-PROP-B-S0003",
+      "WTTW-PROP-B-S0004",
+      "WTTW-PROP-B-S0005",
+      "WTTW-PROP-B-S0006",
+      "WTTW-PROP-B-S0007",
+      "WTTW-PROP-B-S0008",
+      "WTTW-PROP-B-S0009",
+      "WTTW-PROP-B-S0010",
+      "WTTW-PROP-B-S0011",
+      "WTTW-PROP-B-S0012"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/contact-001.png",
+    "sha256": "10223dbe14cbf7289ad0e64db3b0c51129b2fcdd3d5a70e610fa6072011046c2"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2973261,
+    "frame_ids": [
+      "WTTW-PROP-B-S0013",
+      "WTTW-PROP-B-S0014",
+      "WTTW-PROP-B-S0015",
+      "WTTW-PROP-B-S0016",
+      "WTTW-PROP-B-S0017",
+      "WTTW-PROP-B-S0018",
+      "WTTW-PROP-B-S0019",
+      "WTTW-PROP-B-S0020",
+      "WTTW-PROP-B-S0021",
+      "WTTW-PROP-B-S0022",
+      "WTTW-PROP-B-S0023",
+      "WTTW-PROP-B-S0024"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/contact-002.png",
+    "sha256": "5e4d762e148f5bef7938f58e2925fb5fcd238b8e3b871c3509bd0d17e779181c"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2870775,
+    "frame_ids": [
+      "WTTW-PROP-B-S0025",
+      "WTTW-PROP-B-S0026",
+      "WTTW-PROP-B-S0027",
+      "WTTW-PROP-B-S0028",
+      "WTTW-PROP-B-S0029",
+      "WTTW-PROP-B-S0030",
+      "WTTW-PROP-B-S0031",
+      "WTTW-PROP-B-S0032",
+      "WTTW-PROP-B-S0033",
+      "WTTW-PROP-B-S0034",
+      "WTTW-PROP-B-S0035",
+      "WTTW-PROP-B-S0036"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/contact-003.png",
+    "sha256": "ef38920c5fa77d2551d376d392bc40428706ec93f70fdee2dd19aeae2dabd556"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2841891,
+    "frame_ids": [
+      "WTTW-PROP-B-S0037",
+      "WTTW-PROP-B-S0038",
+      "WTTW-PROP-B-S0039",
+      "WTTW-PROP-B-S0040",
+      "WTTW-PROP-B-S0041",
+      "WTTW-PROP-B-S0042",
+      "WTTW-PROP-B-S0043",
+      "WTTW-PROP-B-S0044",
+      "WTTW-PROP-B-S0045",
+      "WTTW-PROP-B-S0046",
+      "WTTW-PROP-B-S0047",
+      "WTTW-PROP-B-S0048"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/contact-004.png",
+    "sha256": "4a6b722a0b624ca5b2239fb784db8e0366a07b780f3cc9242877eea0c0a31b24"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2871612,
+    "frame_ids": [
+      "WTTW-PROP-B-S0049",
+      "WTTW-PROP-B-S0050",
+      "WTTW-PROP-B-S0051",
+      "WTTW-PROP-B-S0052",
+      "WTTW-PROP-B-S0053",
+      "WTTW-PROP-B-S0054",
+      "WTTW-PROP-B-S0055",
+      "WTTW-PROP-B-S0056",
+      "WTTW-PROP-B-S0057",
+      "WTTW-PROP-B-S0058",
+      "WTTW-PROP-B-S0059",
+      "WTTW-PROP-B-S0060"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/contact-005.png",
+    "sha256": "d20d9c21347a2866dcfc1a93697c5e4e099a646a39b6f271b937c836fa107d38"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 3047690,
+    "frame_ids": [
+      "WTTW-PROP-B-S0061",
+      "WTTW-PROP-B-S0062",
+      "WTTW-PROP-B-S0063",
+      "WTTW-PROP-B-S0064",
+      "WTTW-PROP-B-S0065",
+      "WTTW-PROP-B-S0066",
+      "WTTW-PROP-B-S0067",
+      "WTTW-PROP-B-S0068",
+      "WTTW-PROP-B-S0069",
+      "WTTW-PROP-B-S0070",
+      "WTTW-PROP-B-S0071",
+      "WTTW-PROP-B-S0072"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/contact-006.png",
+    "sha256": "127e93918de78796969e17b62121f47705f2f0aed3e4cb4867a62444cbcc7664"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 733606,
+    "frame_ids": [
+      "WTTW-PROP-B-S0073",
+      "WTTW-PROP-B-S0074",
+      "WTTW-PROP-B-S0075"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/contact-007.png",
+    "sha256": "4903d5f62c0bbc85c4d5cec1e91651b71678dfc75edf4fd580f1d46befbd1e73"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2932842,
+    "frame_ids": [
+      "WTTW-FINAL-S0001",
+      "WTTW-FINAL-S0002",
+      "WTTW-FINAL-S0003",
+      "WTTW-FINAL-S0004",
+      "WTTW-FINAL-S0005",
+      "WTTW-FINAL-S0006",
+      "WTTW-FINAL-S0007",
+      "WTTW-FINAL-S0008",
+      "WTTW-FINAL-S0009",
+      "WTTW-FINAL-S0010",
+      "WTTW-FINAL-S0011",
+      "WTTW-FINAL-S0012"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/contact-001.png",
+    "sha256": "5eff84f87e5ce1a516ef6225bb9476ee3a7a7d838afc3733bddac8edf6b6401f"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2904780,
+    "frame_ids": [
+      "WTTW-FINAL-S0013",
+      "WTTW-FINAL-S0014",
+      "WTTW-FINAL-S0015",
+      "WTTW-FINAL-S0016",
+      "WTTW-FINAL-S0017",
+      "WTTW-FINAL-S0018",
+      "WTTW-FINAL-S0019",
+      "WTTW-FINAL-S0020",
+      "WTTW-FINAL-S0021",
+      "WTTW-FINAL-S0022",
+      "WTTW-FINAL-S0023",
+      "WTTW-FINAL-S0024"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/contact-002.png",
+    "sha256": "6f28fb11c0bde3ad4aec33a1312dcc4840a7737d18e01298c67b091eb9e75dfb"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2802291,
+    "frame_ids": [
+      "WTTW-FINAL-S0025",
+      "WTTW-FINAL-S0026",
+      "WTTW-FINAL-S0027",
+      "WTTW-FINAL-S0028",
+      "WTTW-FINAL-S0029",
+      "WTTW-FINAL-S0030",
+      "WTTW-FINAL-S0031",
+      "WTTW-FINAL-S0032",
+      "WTTW-FINAL-S0033",
+      "WTTW-FINAL-S0034",
+      "WTTW-FINAL-S0035",
+      "WTTW-FINAL-S0036"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/contact-003.png",
+    "sha256": "06f4a436b1bafb0650b5c08eb3d1a1b0976ea4c3bde37c37879c892b1a5c2d90"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2798964,
+    "frame_ids": [
+      "WTTW-FINAL-S0037",
+      "WTTW-FINAL-S0038",
+      "WTTW-FINAL-S0039",
+      "WTTW-FINAL-S0040",
+      "WTTW-FINAL-S0041",
+      "WTTW-FINAL-S0042",
+      "WTTW-FINAL-S0043",
+      "WTTW-FINAL-S0044",
+      "WTTW-FINAL-S0045",
+      "WTTW-FINAL-S0046",
+      "WTTW-FINAL-S0047",
+      "WTTW-FINAL-S0048"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/contact-004.png",
+    "sha256": "556b0558106dabc560cabd571c3591b224783c92351f031f72d67f66fff8f6ef"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2949082,
+    "frame_ids": [
+      "WTTW-FINAL-S0049",
+      "WTTW-FINAL-S0050",
+      "WTTW-FINAL-S0051",
+      "WTTW-FINAL-S0052",
+      "WTTW-FINAL-S0053",
+      "WTTW-FINAL-S0054",
+      "WTTW-FINAL-S0055",
+      "WTTW-FINAL-S0056",
+      "WTTW-FINAL-S0057",
+      "WTTW-FINAL-S0058",
+      "WTTW-FINAL-S0059",
+      "WTTW-FINAL-S0060"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/contact-005.png",
+    "sha256": "80c1dcf0e14f2ff798074837c0342bcd37531401d68990a2f91683d0dd9e2a2f"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2853052,
+    "frame_ids": [
+      "WTTW-FINAL-S0061",
+      "WTTW-FINAL-S0062",
+      "WTTW-FINAL-S0063",
+      "WTTW-FINAL-S0064",
+      "WTTW-FINAL-S0065",
+      "WTTW-FINAL-S0066",
+      "WTTW-FINAL-S0067",
+      "WTTW-FINAL-S0068",
+      "WTTW-FINAL-S0069",
+      "WTTW-FINAL-S0070",
+      "WTTW-FINAL-S0071",
+      "WTTW-FINAL-S0072"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/contact-006.png",
+    "sha256": "45a14ced7d29cf2d8440c9872a3a5555f1856eb7f51cc51745b770c6d2765fae"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2789990,
+    "frame_ids": [
+      "WTTW-FINAL-S0073",
+      "WTTW-FINAL-S0074",
+      "WTTW-FINAL-S0075",
+      "WTTW-FINAL-S0076",
+      "WTTW-FINAL-S0077",
+      "WTTW-FINAL-S0078",
+      "WTTW-FINAL-S0079",
+      "WTTW-FINAL-S0080",
+      "WTTW-FINAL-S0081",
+      "WTTW-FINAL-S0082",
+      "WTTW-FINAL-S0083",
+      "WTTW-FINAL-S0084"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/contact-007.png",
+    "sha256": "f76456063f59053fdbbf5d159ec524d5a14b78a8e1137aba454e51ab1043d241"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 1673093,
+    "frame_ids": [
+      "WTTW-FINAL-S0085",
+      "WTTW-FINAL-S0086",
+      "WTTW-FINAL-S0087",
+      "WTTW-FINAL-S0088",
+      "WTTW-FINAL-S0089",
+      "WTTW-FINAL-S0090",
+      "WTTW-FINAL-S0091",
+      "WTTW-FINAL-S0092",
+      "WTTW-FINAL-S0093",
+      "WTTW-FINAL-S0094",
+      "WTTW-FINAL-S0095",
+      "WTTW-FINAL-S0096"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/contact-008.png",
+    "sha256": "6f1934d2fc43ce9e0007ea0f6976a048789266e125478daf4ed4ab291520a090"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 17453,
+    "frame_ids": [
+      "WTTW-FINAL-S0097",
+      "WTTW-FINAL-S0098"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/contact-009.png",
+    "sha256": "a13933e4d75df1e67f9128a875c47f70887234bf70e1843034533ebad25ed103"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 1503669,
+    "frame_ids": [
+      "WTTW-START-S0001",
+      "WTTW-START-S0002",
+      "WTTW-START-S0003",
+      "WTTW-START-S0004",
+      "WTTW-START-S0005",
+      "WTTW-START-S0006",
+      "WTTW-START-S0007",
+      "WTTW-START-S0008",
+      "WTTW-START-S0009",
+      "WTTW-START-S0010",
+      "WTTW-START-S0011",
+      "WTTW-START-S0012"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-start/contact-001.png",
+    "sha256": "271c51fe3bf4df4c11900f07613a10f476923e1b28c2d21d9f36ae3128b4df1d"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2576053,
+    "frame_ids": [
+      "WTTW-START-S0013",
+      "WTTW-START-S0014",
+      "WTTW-START-S0015",
+      "WTTW-START-S0016",
+      "WTTW-START-S0017",
+      "WTTW-START-S0018",
+      "WTTW-START-S0019",
+      "WTTW-START-S0020",
+      "WTTW-START-S0021",
+      "WTTW-START-S0022",
+      "WTTW-START-S0023",
+      "WTTW-START-S0024"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-start/contact-002.png",
+    "sha256": "8d62c07070b4b8071edf2598ec8c9757ab14c55f88bfa04d798415cecb898cff"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2402761,
+    "frame_ids": [
+      "WTTW-START-S0025",
+      "WTTW-START-S0026",
+      "WTTW-START-S0027",
+      "WTTW-START-S0028",
+      "WTTW-START-S0029",
+      "WTTW-START-S0030",
+      "WTTW-START-S0031",
+      "WTTW-START-S0032",
+      "WTTW-START-S0033",
+      "WTTW-START-S0034",
+      "WTTW-START-S0035",
+      "WTTW-START-S0036"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-start/contact-003.png",
+    "sha256": "2680b95c05074295926de54086ec15a005618087bb46914210fe721bdd8c426b"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 2103822,
+    "frame_ids": [
+      "WTTW-START-S0037",
+      "WTTW-START-S0038",
+      "WTTW-START-S0039",
+      "WTTW-START-S0040",
+      "WTTW-START-S0041",
+      "WTTW-START-S0042",
+      "WTTW-START-S0043",
+      "WTTW-START-S0044",
+      "WTTW-START-S0045"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-start/contact-004.png",
+    "sha256": "fc6da466f102e530b2a3ffeccb1aaf5136a110fb0ab6599b7d8165503a5a3ed5"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 1904721,
+    "frame_ids": [
+      "WTTW-RETURN-S0001",
+      "WTTW-RETURN-S0002",
+      "WTTW-RETURN-S0003",
+      "WTTW-RETURN-S0004",
+      "WTTW-RETURN-S0005",
+      "WTTW-RETURN-S0006",
+      "WTTW-RETURN-S0007",
+      "WTTW-RETURN-S0008",
+      "WTTW-RETURN-S0009",
+      "WTTW-RETURN-S0010",
+      "WTTW-RETURN-S0011",
+      "WTTW-RETURN-S0012"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/contact-001.png",
+    "sha256": "03b0476c139d1ecfef413ef6b26c93daf3eb0419fa0d84d69d7a13d6df33e219"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 79751,
+    "frame_ids": [
+      "WTTW-RETURN-S0013",
+      "WTTW-RETURN-S0014",
+      "WTTW-RETURN-S0015",
+      "WTTW-RETURN-S0016",
+      "WTTW-RETURN-S0017",
+      "WTTW-RETURN-S0018",
+      "WTTW-RETURN-S0019",
+      "WTTW-RETURN-S0020",
+      "WTTW-RETURN-S0021",
+      "WTTW-RETURN-S0022",
+      "WTTW-RETURN-S0023",
+      "WTTW-RETURN-S0024"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/contact-002.png",
+    "sha256": "7bcc424638fdc461ec0b0463c69eaeacf9db6a8354b557514d9487e1ad303d70"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 331913,
+    "frame_ids": [
+      "WTTW-RETURN-S0025",
+      "WTTW-RETURN-S0026",
+      "WTTW-RETURN-S0027",
+      "WTTW-RETURN-S0028",
+      "WTTW-RETURN-S0029",
+      "WTTW-RETURN-S0030",
+      "WTTW-RETURN-S0031",
+      "WTTW-RETURN-S0032",
+      "WTTW-RETURN-S0033",
+      "WTTW-RETURN-S0034",
+      "WTTW-RETURN-S0035",
+      "WTTW-RETURN-S0036"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/contact-003.png",
+    "sha256": "45e7d9165c87c065868ef0896223af0d1e9d4b873ac05c7abde9d5d742f4764e"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 468103,
+    "frame_ids": [
+      "WTTW-RETURN-S0037",
+      "WTTW-RETURN-S0038",
+      "WTTW-RETURN-S0039",
+      "WTTW-RETURN-S0040",
+      "WTTW-RETURN-S0041",
+      "WTTW-RETURN-S0042",
+      "WTTW-RETURN-S0043",
+      "WTTW-RETURN-S0044",
+      "WTTW-RETURN-S0045",
+      "WTTW-RETURN-S0046",
+      "WTTW-RETURN-S0047",
+      "WTTW-RETURN-S0048"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/contact-004.png",
+    "sha256": "a963d901c3a05f59d6a9df392b3b143bf3269ecbed3bbb34472363afdada4e65"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 1098780,
+    "frame_ids": [
+      "WTTW-RETURN-S0049",
+      "WTTW-RETURN-S0050",
+      "WTTW-RETURN-S0051",
+      "WTTW-RETURN-S0052",
+      "WTTW-RETURN-S0053",
+      "WTTW-RETURN-S0054",
+      "WTTW-RETURN-S0055",
+      "WTTW-RETURN-S0056",
+      "WTTW-RETURN-S0057",
+      "WTTW-RETURN-S0058",
+      "WTTW-RETURN-S0059",
+      "WTTW-RETURN-S0060"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/contact-005.png",
+    "sha256": "18ae76add4f2b7c8d0c3677299ff361459f5295c6f9a966a0234bea3e3cfb32e"
+  },
+  {
+    "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+    "byte_count": 826616,
+    "frame_ids": [
+      "WTTW-RETURN-S0061",
+      "WTTW-RETURN-S0062",
+      "WTTW-RETURN-S0063",
+      "WTTW-RETURN-S0064",
+      "WTTW-RETURN-S0065",
+      "WTTW-RETURN-S0066",
+      "WTTW-RETURN-S0067",
+      "WTTW-RETURN-S0068",
+      "WTTW-RETURN-S0069"
+    ],
+    "path": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/contact-006.png",
+    "sha256": "4f95a4f6f7f0cec32393668538296675613325875ba2ad790ebed2855e93b4e1"
+  }
+]

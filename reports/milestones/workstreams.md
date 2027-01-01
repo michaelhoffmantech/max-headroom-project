@@ -33,3 +33,7 @@ The owner elected to close T067/T068 for now using published transcript referenc
 ## 2026-12-26 records evidence increment
 
 Workstream E's inventory, gaps and source-linked notes now include [the official-release comparison](../records/fbi-release-comparison-2026-12-26.md) through the inventory link above. FND-0002 is a bounded records comparison, not a solution to the crime. Other available products retain their previous scope; B spoken transcript and D verified period-reference catalog remain deferred under the owner's original task closures. No new broadcast media, listening, product identification, mechanism or suspect inference occurred. Existing request/interview drafts remain unsent.
+
+## 2026-12-31 whole-scene object research increment
+
+[The whole-scene report](../media/object-and-scene-catalog-2026-12-31.md), 25-group catalog, 78-row crosswalk, 764-sample index and four public technical controls supplement B's comparison/lineage and D's preliminary object-design questions. Original annotated speech and verified period-cultural outputs remain deferred under the owner's T067/T068 closures. A, C and E retain their earlier scope. Patent disclosure is not proof of an incident product or retail availability; program-context items remain excluded from intrusion prop matching.

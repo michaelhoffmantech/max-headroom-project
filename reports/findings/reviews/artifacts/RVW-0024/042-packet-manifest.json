@@ -1,0 +1,52 @@
+[
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\adaptive-inspection-log.json",
+    "sha256": "802c1c532adea2f0e38c2573d6b66f380abd885a82ff4afa1ba65c1573695bbd",
+    "bytes": 43073
+  },
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\build_packet.py",
+    "sha256": "8613c849fbf30d10d82c5326b6734b6ac37f654fe1dcf6f6448352320d9d90de",
+    "bytes": 13354
+  },
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\contact-index.json",
+    "sha256": "3bc12239054111ebfa6dd5f18d7855d990a9003d3f40086acbd8c1725c519fd4",
+    "bytes": 25475
+  },
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\inspection-log.json",
+    "sha256": "dc495224c8ddf089a69c215ea9f5330c914c8ca0826c5e1cf96c34de5b2fcea2",
+    "bytes": 266491
+  },
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\packet.md",
+    "sha256": "415094bb1def7404cd588ad4e3aaa6d26f97ad09820e9522219a8bb3fe65e769",
+    "bytes": 3345
+  },
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\ranked-features-frozen.json",
+    "sha256": "802a64d7383fdbdd35bc2489bdfcf22e3a93db7e7018256c4761675e258683a6",
+    "bytes": 2844
+  },
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\transition-correction-log.json",
+    "sha256": "cd1e0152861229750da0bc46edd0514cbff191635027362d2f41b4588014490e",
+    "bytes": 1987
+  },
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\updated-observations-before-transition-correction.json",
+    "sha256": "3153435dde404660c80071d98de27f5f1eb736b9368f918745418f3aae4f61ae",
+    "bytes": 26179
+  },
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\updated-observations.json",
+    "sha256": "ca6b8bed816b408c5e38ac2da7e22509a8f6a5ae7f84d70acb3e96b8597d6db4",
+    "bytes": 28854
+  },
+  {
+    "path": "work\\investigators\\research_analyst\\objects-resumed-2026-12-31\\web-query-log.json",
+    "sha256": "237cf567ff503d504cdc31baba3b783e7f0c6e5537f8c49a27824d34c9a11e2c",
+    "bytes": 82939
+  }
+]

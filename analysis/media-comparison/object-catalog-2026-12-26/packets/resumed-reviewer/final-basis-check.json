@@ -1,0 +1,309 @@
+{
+  "reviewer_instance": "/root/objects_resumed_review",
+  "checked_at_utc": "2027-01-01T00:04:52.728847+00:00",
+  "checked_at_chicago": "2026-12-31T18:04:52.728882-06:00",
+  "target": {
+    "byte_count": 23509,
+    "file": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "project",
+      "relative_path": "reports/milestones/delivery-review.md"
+    },
+    "sha256": "a6c4a2379d2d134b90b6bd2e7cb61724ce669929024ace81b0ce666b35728907"
+  },
+  "basis_manifest": {
+    "sha256": "ba62a61a86061c0569f1bff0347f01d0ffb1bdeaef81492e1b2e4dd8ce70d8e6",
+    "byte_count": 172566
+  },
+  "basis_files_including_target": 367,
+  "basis_file_errors": [],
+  "basis_records": 359,
+  "basis_record_errors": [],
+  "native_png_entries": 764,
+  "unique_input_pts": 708,
+  "contact_pngs": 70,
+  "frame_or_contact_hash_errors": [],
+  "cycle_transition": {
+    "from_revision": 3,
+    "to_revision": 4,
+    "from_state": "tested",
+    "to_state": "reviewed",
+    "changed_keys": [
+      "revision",
+      "state"
+    ],
+    "state_revision_only": true,
+    "frozen_plan_sha256": "1c0b14342a23583e75211f4a491c0b88fa7d3e9e72453b6f2b8356aaf1940297"
+  },
+  "reviews": [
+    {
+      "id": "RVW-0018",
+      "revision": 1,
+      "target": {
+        "id": "CLM-0029",
+        "kind": "record",
+        "revision": 2
+      },
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reviewer_instance": "/root/objects_resumed_review",
+      "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+    },
+    {
+      "id": "RVW-0019",
+      "revision": 1,
+      "target": {
+        "id": "CLM-0030",
+        "kind": "record",
+        "revision": 1
+      },
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reviewer_instance": "/root/objects_resumed_review",
+      "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+    },
+    {
+      "id": "RVW-0020",
+      "revision": 1,
+      "target": {
+        "id": "CLM-0031",
+        "kind": "record",
+        "revision": 1
+      },
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reviewer_instance": "/root/objects_resumed_review",
+      "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+    },
+    {
+      "id": "RVW-0021",
+      "revision": 1,
+      "target": {
+        "id": "CLM-0032",
+        "kind": "record",
+        "revision": 1
+      },
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reviewer_instance": "/root/objects_resumed_review",
+      "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+    },
+    {
+      "id": "RVW-0022",
+      "revision": 1,
+      "target": {
+        "id": "CLM-0033",
+        "kind": "record",
+        "revision": 1
+      },
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reviewer_instance": "/root/objects_resumed_review",
+      "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+    },
+    {
+      "id": "RVW-0023",
+      "revision": 1,
+      "target": {
+        "id": "FND-0003",
+        "kind": "record",
+        "revision": 2
+      },
+      "review_type": "finding",
+      "decision": "accepted_with_limits",
+      "reviewer_instance": "/root/objects_resumed_review",
+      "preferred_theory_exposure": "not_blind; independent replacement-instance visual freeze before new Lead draft"
+    }
+  ],
+  "review_basis_errors": [],
+  "task14": {
+    "id": "TASK-0014",
+    "revision": 2,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {},
+    "question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+    "owner": "AI Lead, Research Analysts and separate Reviewing Investigator",
+    "priority": "P1",
+    "dependencies_json": [
+      {
+        "id": "TASK-0012"
+      }
+    ],
+    "method": "Consolidate all78 prior rows into object/scene categories; sample WGN30–57 and complete WTTW file across interval including context, inspect denser contiguous event windows, separate scene from artifacts/program; rank features before search; research strongest leads with exact period/source/fit limits; review and preserve",
+    "expected_output": "Machine-readable object/feature catalog, frame/coverage manifests, scene timeline, ranked lead queue and public-source research report",
+    "completion_condition": "All78 rows crosswalked; complete chosen interval sampled with explicit remaining temporal gaps and dense event checks; every catalog item has source/frame/features/uncertainty/questions; ranking and at least two lead research branches documented; separate review and protection",
+    "output_refs_json": [
+      "reports/media/object-and-scene-catalog-2026-12-31.md",
+      "analysis/media-comparison/object-catalog-2026-12-26/object-catalog.json",
+      "analysis/media-comparison/object-catalog-2026-12-26/coverage.json",
+      "analysis/media-comparison/object-catalog-2026-12-26/packets/resumed-reviewer/assessment.json",
+      "FND-0003"
+    ],
+    "effort_timebox": "One sustained session; reassess if source access or restored artifacts prevent a test; timebox public search per branch",
+    "external_wait": "None for protected local inputs and public discovery; no paid/contact assumptions",
+    "status": "done",
+    "result": "All four owner stages performed:25feature groups/78-row mapping,764sample entries/708uniquePTS with named dense/native checks, pre-search rankings and public research of backdrop/handled-item disclosed-design controls. Separate fixed-target review accepted with limits. No exact product/person/mechanism conclusion.",
+    "next_action": "Seek diagnostic marks/edges or dated exact packaging; stop generic source searches until new discriminating evidence",
+    "reopening_condition": "Additional suitable visual evidence or specific contrary source"
+  },
+  "session9": {
+    "actor": "/root",
+    "closed_branches": [
+      "Current generic public-control searches stop after bounded disclosed-design comparison; reopen for new distinguishing feature/source"
+    ],
+    "closure_snapshot_id": null,
+    "completed_task_outputs": [
+      {
+        "output_refs": [
+          "reports/media/object-and-scene-catalog-2026-12-31.md",
+          "analysis/media-comparison/object-catalog-2026-12-26/object-catalog.json"
+        ],
+        "result": "Four-stage object/scene work with actual separate extraction/reasoning review; complete chosen spans sampled, not continuous/every-frame viewing",
+        "task_id": "TASK-0014"
+      }
+    ],
+    "created_at": "2026-12-26T19:10:43.820831+00:00",
+    "current_milestone": "Whole-scene object/feature catalog and prioritized public lead research",
+    "current_question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+    "deferred_branches": [
+      "Original audio/blind transcription/period-cultural tasks remain owner-closed/unperformed",
+      "Identity, RF mechanism, transmitter site and motive require other evidence"
+    ],
+    "disagreements": [
+      "Lead research-priority selection differs from independent mask-first geometry rankings; criteria and original lists retained.",
+      "Reviewer category-versus-same-item question resolved through explicit CLM0029r2/FND3r2 wording.",
+      "Dense frames correct earlier coarse continuous-dark shorthand after91s to mixed dark/noise/program."
+    ],
+    "final_handoff": null,
+    "findings": [
+      {
+        "confidence": "moderate",
+        "id": "FND-0001",
+        "result": "Unchanged selected WGN file-return context",
+        "revision": 2
+      },
+      {
+        "confidence": "moderate",
+        "id": "FND-0002",
+        "result": "Unchanged official FBI-release copy comparison",
+        "revision": 2
+      },
+      {
+        "confidence": "moderate",
+        "id": "FND-0003",
+        "result": "25feature-group catalog includes can-shaped cylinder missed by earlier selected-object labels, glove-like unresolved forms, finalhandleditem and costume/backdrop/staging/context. Curve at6.5s is distortion-associated/unresolved. Four patents supply preincident disclosed design controls only; no exactmaker/material/retailer/identity conclusion. Programcontext and sample gaps retained.",
+        "revision": 2
+      }
+    ],
+    "gaps": [
+      "Restoration/capture/feed/independence unknown; silent sampled files omit intersample actions",
+      "Exact maker/material/retailer and physical object continuity unestablished",
+      "Patents prove disclosed designs only; no manufacture/sale/stock/use",
+      "Specific FBI excluded-page processing and physical agency evidence remain unavailable"
+    ],
+    "hypothesis_changes": [],
+    "id": "SES-0009",
+    "intended_completion_at": null,
+    "intended_state": "active",
+    "next_actions": [
+      {
+        "dependencies": [
+          "Protected suitable input",
+          "Frozen distinguishing question"
+        ],
+        "output": "Seek attainable less-processed diagnostic marking/edge/profile for a catalog candidate",
+        "owner": "AI Lead and analyst"
+      },
+      {
+        "dependencies": [
+          "Inspectable period source",
+          "Explicit mismatch/reversal criteria"
+        ],
+        "output": "Compare exact dated mask/eyewear packaging or another prop against multiple stable features",
+        "owner": "AI Lead and reviewer"
+      },
+      {
+        "dependencies": [
+          "Owner authorization for any contact/fees",
+          "Verified custodian/access"
+        ],
+        "output": "Consider targeted existing-record retrieval only where useful, including FBI1759592-000 processing context",
+        "owner": "Owner with AI Lead assistance"
+      }
+    ],
+    "reopening_condition": "New suitable copy, missed frame/object or dated source contradicts catalog",
+    "reserved_receipt_id": null,
+    "revision": 2,
+    "schema_version": 1,
+    "started_at": "2026-12-26T19:10:43.820812+00:00",
+    "stopping_condition": "Four owner steps performed with exact coverage/limits, separate review and protected handoff",
+    "unknowns": {
+      "closure_snapshot_id": "Not yet established; do not infer.",
+      "final_handoff": "Not yet established; do not infer.",
+      "intended_completion_at": "Not yet established; do not infer.",
+      "reserved_receipt_id": "Not yet established; do not infer."
+    },
+    "waits": [
+      "Better visual diagnostics and exact period packaging; no essential owner input blocks this completed bounded increment"
+    ]
+  },
+  "validation_log": {
+    "path": "work/object-catalog-records-validation.json",
+    "bytes": {
+      "sha256": "fc111170450e117bf02c35c24417afc3e32b1621fde9ebc700615d3e00545ed3",
+      "byte_count": 64002
+    },
+    "command": "validate",
+    "status": "ok",
+    "checks": [
+      {
+        "name": "records",
+        "result": "pass"
+      }
+    ],
+    "blockers": [],
+    "errors": [],
+    "readiness": "ready",
+    "rerun": false
+  },
+  "reproduction_checks": [
+    {
+      "record": "analysis\\media-comparison\\object-catalog-2026-12-26\\cylinder-reproduction-check.json",
+      "record_sha256": "8149e341688b3f05fa00f695c9386ed5c2ab0b75d99c85da23bf0a2fb356e5b2",
+      "expected": {
+        "byte_count": 1400523,
+        "sha256": "16a129e746dffcc130b26ec7acc569e49532635f3807b1ac5d2d803c7878aba0"
+      },
+      "logged_actual": {
+        "byte_count": 1400523,
+        "sha256": "16a129e746dffcc130b26ec7acc569e49532635f3807b1ac5d2d803c7878aba0"
+      },
+      "output_actual_now": {
+        "sha256": "16a129e746dffcc130b26ec7acc569e49532635f3807b1ac5d2d803c7878aba0",
+        "byte_count": 1400523
+      },
+      "output_matches": true,
+      "independently_rerun": false
+    },
+    {
+      "record": "analysis\\media-comparison\\object-catalog-2026-12-26\\backdrop-reproduction-check.json",
+      "record_sha256": "917dd4a0173ca97238d9a670d2cdde7d850f6af4b286f39b8c3d6a35d045185a",
+      "expected": {
+        "byte_count": 750351,
+        "sha256": "98264901868b46204dc49148ef07d7a682bf024e9484ac674ed06f6d5cd89bd2"
+      },
+      "logged_actual": {
+        "byte_count": 750351,
+        "sha256": "98264901868b46204dc49148ef07d7a682bf024e9484ac674ed06f6d5cd89bd2"
+      },
+      "output_actual_now": {
+        "sha256": "98264901868b46204dc49148ef07d7a682bf024e9484ac674ed06f6d5cd89bd2",
+        "byte_count": 750351
+      },
+      "output_matches": true,
+      "independently_rerun": false
+    }
+  ],
+  "inspection_limit": "This is byte/record comparison, not fresh pixel interpretation or independent reproduction execution. Source visual/text review remains bounded by earlier own logs; historical source reviews inherited."
+}

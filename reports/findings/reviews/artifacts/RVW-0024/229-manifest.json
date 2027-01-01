@@ -1,0 +1,3016 @@
+{
+  "created_at": "2026-12-26T19:12:53.229477+00:00",
+  "method": "Full source decode; select native frames by source frame index, preserve exact showinfo PTS; no audio, enhancement, interpolation, OCR or generative processing. Contact sheets are reduced labelled viewing aids; native PNGs retain dimensions.",
+  "script": "analysis/media-comparison/object-catalog-2026-12-26/extract_survey.py",
+  "sets": [
+    {
+      "asset": "AST-0033",
+      "command": [
+        "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-n",
+        "-i",
+        "C:\\dev\\max-headroom-project\\evidence\\originals\\AST-0033\\dKnwhokvgxE-video-only.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-vf",
+        "select='gte(t,30)*lt(t,57)*not(mod(n,15))',showinfo",
+        "-fps_mode",
+        "passthrough",
+        "C:\\dev\\max-headroom-project\\derived\\frames\\object-catalog-survey-retry-2026-12-26\\wgn\\frame-%04d.png"
+      ],
+      "contact_sheets": [
+        {
+          "byte_count": 844499,
+          "frame_ids": [
+            "WGN-S0001",
+            "WGN-S0002",
+            "WGN-S0003",
+            "WGN-S0004",
+            "WGN-S0005",
+            "WGN-S0006",
+            "WGN-S0007",
+            "WGN-S0008",
+            "WGN-S0009",
+            "WGN-S0010",
+            "WGN-S0011",
+            "WGN-S0012"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-001.png",
+          "sha256": "f96f9e4f7979d0546dafff6b9bf9618a421e658862f5f3bebfadf81b5f939070"
+        },
+        {
+          "byte_count": 3131424,
+          "frame_ids": [
+            "WGN-S0013",
+            "WGN-S0014",
+            "WGN-S0015",
+            "WGN-S0016",
+            "WGN-S0017",
+            "WGN-S0018",
+            "WGN-S0019",
+            "WGN-S0020",
+            "WGN-S0021",
+            "WGN-S0022",
+            "WGN-S0023",
+            "WGN-S0024"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-002.png",
+          "sha256": "b361d095b617aaa3160bc729521c847c83acb7bc83103dd1942fb12a01ec0e66"
+        },
+        {
+          "byte_count": 3148742,
+          "frame_ids": [
+            "WGN-S0025",
+            "WGN-S0026",
+            "WGN-S0027",
+            "WGN-S0028",
+            "WGN-S0029",
+            "WGN-S0030",
+            "WGN-S0031",
+            "WGN-S0032",
+            "WGN-S0033",
+            "WGN-S0034",
+            "WGN-S0035",
+            "WGN-S0036"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-003.png",
+          "sha256": "eaa82d89ebfc122391e66e374647341c246eeaf6d370f616816bd0301e6e288e"
+        },
+        {
+          "byte_count": 1675114,
+          "frame_ids": [
+            "WGN-S0037",
+            "WGN-S0038",
+            "WGN-S0039",
+            "WGN-S0040",
+            "WGN-S0041",
+            "WGN-S0042",
+            "WGN-S0043",
+            "WGN-S0044",
+            "WGN-S0045",
+            "WGN-S0046",
+            "WGN-S0047",
+            "WGN-S0048"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-004.png",
+          "sha256": "7e05b200f95ce84d6fff2a91554d466634fb8275e66f15ed9cb18226aeac23b9"
+        },
+        {
+          "byte_count": 84296,
+          "frame_ids": [
+            "WGN-S0049",
+            "WGN-S0050",
+            "WGN-S0051",
+            "WGN-S0052",
+            "WGN-S0053",
+            "WGN-S0054"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/contact-005.png",
+          "sha256": "9348cb573e3b7ebfc6c5bf7d211d92a52434a776f1fc6ff7593048abd48c1dc0"
+        }
+      ],
+      "frame_count": 54,
+      "frames": [
+        {
+          "byte_count": 31234,
+          "frame_id": "WGN-S0001",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0001.png",
+          "sha256": "dced1f808f4f5ab888a912893e911759cbf2555548e102e7d5ad6f772a1da792",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 30.03
+        },
+        {
+          "byte_count": 31866,
+          "frame_id": "WGN-S0002",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0002.png",
+          "sha256": "c063bc6c0994e205a12958041271432f240f0902ae930a45eb5c02a93f91c168",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 30.5305
+        },
+        {
+          "byte_count": 31167,
+          "frame_id": "WGN-S0003",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0003.png",
+          "sha256": "c6c4e59942d39cb4934770fb6fb501b2e32ec08e6e9da6b12429747a90cbf9bc",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 31.031
+        },
+        {
+          "byte_count": 31533,
+          "frame_id": "WGN-S0004",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0004.png",
+          "sha256": "05a227ba0639a5f4c0230a6684dcc3d23f4f011a0dc40f0150004662cd236cb5",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 31.5315
+        },
+        {
+          "byte_count": 31812,
+          "frame_id": "WGN-S0005",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0005.png",
+          "sha256": "1567ee9eec9803f566cc40bb37da573ecaef0c7baed3939f7c67aa83334dbe4d",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 32.032
+        },
+        {
+          "byte_count": 31545,
+          "frame_id": "WGN-S0006",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0006.png",
+          "sha256": "cf4a58910a69ca5bf8c5791ea39c67d1933e4e34fea8542d252470ecb2a83e9c",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 32.5325
+        },
+        {
+          "byte_count": 31181,
+          "frame_id": "WGN-S0007",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0007.png",
+          "sha256": "ef3763434cdd2afdcfafcd8af2d0f48b89de318853679404d2785cd241f1b2f6",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 33.033
+        },
+        {
+          "byte_count": 31152,
+          "frame_id": "WGN-S0008",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0008.png",
+          "sha256": "a563f0da24aaece72c9308254ef67c85e1f345ae0562bd5c28ad4c235793fe5e",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 33.5335
+        },
+        {
+          "byte_count": 31699,
+          "frame_id": "WGN-S0009",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0009.png",
+          "sha256": "10c2d278a334014595d335b52641935005365520d24774969701a6ab88a4cfe2",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 34.034
+        },
+        {
+          "byte_count": 591728,
+          "frame_id": "WGN-S0010",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0010.png",
+          "sha256": "aae6691527b568863a3eae6c61f1582e3d95546152368bc13765bbd0c82be8a4",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 34.5345
+        },
+        {
+          "byte_count": 681952,
+          "frame_id": "WGN-S0011",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0011.png",
+          "sha256": "0c6e439411f8d2e1661111dab8b5008287790ed8524170406ab5709e8ac8b1a7",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 35.035
+        },
+        {
+          "byte_count": 570641,
+          "frame_id": "WGN-S0012",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0012.png",
+          "sha256": "8870f4e152ba7315dd07f587d4c9d3bcbcf9bb9fa92f8c4711da21b7bcbb8495",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 35.5355
+        },
+        {
+          "byte_count": 780018,
+          "frame_id": "WGN-S0013",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0013.png",
+          "sha256": "921956deff595c17467f1fd493a7385775ff40368290a883411358e9154acd74",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 36.036
+        },
+        {
+          "byte_count": 744618,
+          "frame_id": "WGN-S0014",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0014.png",
+          "sha256": "975886bba14b14ea638a9a68ba393661ab162284a987fa96b991b175ed21cc11",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 36.5365
+        },
+        {
+          "byte_count": 474968,
+          "frame_id": "WGN-S0015",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0015.png",
+          "sha256": "3dbceffcd8e69dd34723f64728335c2b59f66635f1f94ac979e9f66d237e528c",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 37.037
+        },
+        {
+          "byte_count": 784361,
+          "frame_id": "WGN-S0016",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0016.png",
+          "sha256": "cd1e60a22e994c7fb9cbc604469826bcd660f02b2d7f2205db1e56fc211bf1c3",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 37.5375
+        },
+        {
+          "byte_count": 747932,
+          "frame_id": "WGN-S0017",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0017.png",
+          "sha256": "4c5a15a6f1cc8244d078c67e281c1845fab00e8f75077de88fad55374dd83e8d",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 38.038
+        },
+        {
+          "byte_count": 604975,
+          "frame_id": "WGN-S0018",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0018.png",
+          "sha256": "33315770b239fcd14761f25a8b7a867563d3df277dd28859eb54b262d39c0618",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 38.5385
+        },
+        {
+          "byte_count": 663834,
+          "frame_id": "WGN-S0019",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0019.png",
+          "sha256": "3ed90d78c4925432c7f81c5b83549ef037465b6ea39133503ffdc680e05abea9",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 39.039
+        },
+        {
+          "byte_count": 744006,
+          "frame_id": "WGN-S0020",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0020.png",
+          "sha256": "29e23569afdbe7caf9ca440037e95c131d01629a4277b3e47efa03fb9ef656f9",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 39.5395
+        },
+        {
+          "byte_count": 753778,
+          "frame_id": "WGN-S0021",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0021.png",
+          "sha256": "b6813493b02656209db5024c6bf48833ed2f14c6873f4356fad35f5088ce8949",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 40.04
+        },
+        {
+          "byte_count": 637530,
+          "frame_id": "WGN-S0022",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0022.png",
+          "sha256": "bcdf3cdb254d609ac058c55e669b4722bcf8e90851a3774c9e32319f79d63fba",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 40.5405
+        },
+        {
+          "byte_count": 642623,
+          "frame_id": "WGN-S0023",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0023.png",
+          "sha256": "c5b8dde802fc49a938fda1f0f38e4d1980798a67351dd883347c49d073d0a47f",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 41.041
+        },
+        {
+          "byte_count": 785929,
+          "frame_id": "WGN-S0024",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0024.png",
+          "sha256": "a28bef15e70a1de7756d8f8c185f91a0808b154f75d5be81ef9b2d4bb0673481",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 41.5415
+        },
+        {
+          "byte_count": 578607,
+          "frame_id": "WGN-S0025",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0025.png",
+          "sha256": "6e0dbca7354c6d7773289b207e9d77a4b0b669e570a4d409d6b25732fa098da8",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 42.042
+        },
+        {
+          "byte_count": 663334,
+          "frame_id": "WGN-S0026",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0026.png",
+          "sha256": "6c292dd7472f269ffca9d7da934618eb80be9b3d4f0c3b46a6fda59d9f58fefb",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 42.5425
+        },
+        {
+          "byte_count": 762019,
+          "frame_id": "WGN-S0027",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0027.png",
+          "sha256": "28dd7a1a566ae47cda2f75bfad69ce7178bee8b6d731342cde0981a17d08cf67",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 43.043
+        },
+        {
+          "byte_count": 762994,
+          "frame_id": "WGN-S0028",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0028.png",
+          "sha256": "232cd967d570f02f9ad26379bb40ce2e7ea546a5aed9cafd4fb274397a07dcff",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 43.5435
+        },
+        {
+          "byte_count": 715036,
+          "frame_id": "WGN-S0029",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0029.png",
+          "sha256": "1b43720c0b95493db3a2120bb23cf75f39e5e277f96ae55d400c8d45ed3d4ec2",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 44.044
+        },
+        {
+          "byte_count": 739897,
+          "frame_id": "WGN-S0030",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0030.png",
+          "sha256": "8ffe53be4c0c27089defb1e080478b1194d34f22b793fa3c1e20ce00ddc575cf",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 44.5445
+        },
+        {
+          "byte_count": 769541,
+          "frame_id": "WGN-S0031",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0031.png",
+          "sha256": "f944ce1e77b4aef93231c3250409c9badd56b8f5caafd39c3c4102e00623439f",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 45.045
+        },
+        {
+          "byte_count": 635568,
+          "frame_id": "WGN-S0032",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0032.png",
+          "sha256": "85824879f0d3bc70d81c26fe7e04c26e885d3542d3b5dc4e4e41137918e3f343",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 45.5455
+        },
+        {
+          "byte_count": 637211,
+          "frame_id": "WGN-S0033",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0033.png",
+          "sha256": "6ef6be2b1646729749f16db458f4808894fd4676bfed3de0dbe01d307c3fab68",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 46.046
+        },
+        {
+          "byte_count": 810894,
+          "frame_id": "WGN-S0034",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0034.png",
+          "sha256": "55307de0c166091e9d266a9f1114c7fe53202f5f58b62f6acab154023b1e0da0",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 46.5465
+        },
+        {
+          "byte_count": 674289,
+          "frame_id": "WGN-S0035",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0035.png",
+          "sha256": "c787b38db4e109668b94845b60b21c0a964f4cc9c54e6cd64c563fb7f7830dbd",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 47.047
+        },
+        {
+          "byte_count": 694510,
+          "frame_id": "WGN-S0036",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0036.png",
+          "sha256": "b154abbd8a5899e618dfdd9855b7cf313e1cdd5de9419e80838e50edd036df0d",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 47.5475
+        },
+        {
+          "byte_count": 759074,
+          "frame_id": "WGN-S0037",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0037.png",
+          "sha256": "10d18d38634f40107080f0b075a8c5bbe40117d84fbe23687a10b835b9de919f",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 48.048
+        },
+        {
+          "byte_count": 771569,
+          "frame_id": "WGN-S0038",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0038.png",
+          "sha256": "8a046bb0a33b2f26f27c875b66306e6b505b3ea75427aff409307a7a2f09f262",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 48.5485
+        },
+        {
+          "byte_count": 751366,
+          "frame_id": "WGN-S0039",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0039.png",
+          "sha256": "547744740aa50229c8f45c617f48180b9a0d0e6dd4bc6e8df9f30875b73a5d97",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 49.049
+        },
+        {
+          "byte_count": 618778,
+          "frame_id": "WGN-S0040",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0040.png",
+          "sha256": "cf8e8eed91a98e7ea7ae9c8cea2a0cd0d42d22d78179bdf38c98c458cb0a93ef",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 49.5495
+        },
+        {
+          "byte_count": 686991,
+          "frame_id": "WGN-S0041",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0041.png",
+          "sha256": "1a588e93c13a2e01a7fed8460031fd5c3dcd5f38a5d52b3382babe55ab392f47",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 50.05
+        },
+        {
+          "byte_count": 809055,
+          "frame_id": "WGN-S0042",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0042.png",
+          "sha256": "1a023ae0ab47570e1141a99d6758eb013ffb39eb11514d6c90f89791e3b3abef",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 50.5505
+        },
+        {
+          "byte_count": 38482,
+          "frame_id": "WGN-S0043",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0043.png",
+          "sha256": "dbd0046815bba440a6a5dda7cec966005ec4f2830aa2a47c34f5de5235b5f534",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 51.051
+        },
+        {
+          "byte_count": 38890,
+          "frame_id": "WGN-S0044",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0044.png",
+          "sha256": "a878f4f7ef5d7be3ea4e7a1b720a0c41db9f3fe6d0ccab0106ba8961c30b171a",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 51.5515
+        },
+        {
+          "byte_count": 37795,
+          "frame_id": "WGN-S0045",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0045.png",
+          "sha256": "1ae2f427c364364e797c8e31b5c4f943d4cffe49d729a160f405b67de486d244",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 52.052
+        },
+        {
+          "byte_count": 40870,
+          "frame_id": "WGN-S0046",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0046.png",
+          "sha256": "11bc37e297e44e1a40c5472ac4f1071bea13f3f44b49e733c8c6c63cb562a802",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 52.5525
+        },
+        {
+          "byte_count": 50811,
+          "frame_id": "WGN-S0047",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0047.png",
+          "sha256": "f0dc27e6f978e3fd63adc2e1954e09f91469fd948f2e55910afdee7e987e79f3",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 53.053
+        },
+        {
+          "byte_count": 48950,
+          "frame_id": "WGN-S0048",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0048.png",
+          "sha256": "cfc236de92447add2a45ddffe63294391f1161009b96d1d57187bfde6ab13279",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 53.5535
+        },
+        {
+          "byte_count": 45075,
+          "frame_id": "WGN-S0049",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0049.png",
+          "sha256": "16bedc2137daa08f0051bf8f3e74ef831e4d04f44ec31c0c2d517caa3345d8be",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 54.054
+        },
+        {
+          "byte_count": 44605,
+          "frame_id": "WGN-S0050",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0050.png",
+          "sha256": "0b7ae01e0416f0c7f69402deac5938cfd10bd06e43c9517f38605c33348f0045",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 54.5545
+        },
+        {
+          "byte_count": 47496,
+          "frame_id": "WGN-S0051",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0051.png",
+          "sha256": "821181c75354bff727b9a0dff06b5b64b564454007ab4c5a6da09f7f5fe62f17",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 55.055
+        },
+        {
+          "byte_count": 43580,
+          "frame_id": "WGN-S0052",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0052.png",
+          "sha256": "9477f80a531016ebcf4562f3ccdf5aadeb8eb3785750e617bc1b66c0728c2925",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 55.5555
+        },
+        {
+          "byte_count": 41839,
+          "frame_id": "WGN-S0053",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0053.png",
+          "sha256": "74d63413aef62bf9feee0704beba6f86df1855ba38126e0211f40fbf061c8672",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 56.056
+        },
+        {
+          "byte_count": 42485,
+          "frame_id": "WGN-S0054",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wgn/frame-0054.png",
+          "sha256": "5b3f9167dfa783887c587937248be014bbff612d21da87a969245cbc025bbc84",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 56.5565
+        }
+      ],
+      "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+      "label": "wgn",
+      "limits": "Sampled frame inspection, not every encoded frame or continuous audio/motion viewing; source restoration and capture limits retained.",
+      "max_observed_sample_gap_seconds": 0.5005000000000024,
+      "native_frame_step": 15,
+      "window": {
+        "end_exclusive": 57,
+        "start_inclusive": 30
+      }
+    },
+    {
+      "asset": "AST-0034",
+      "command": [
+        "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-nostdin",
+        "-n",
+        "-i",
+        "C:\\dev\\max-headroom-project\\evidence\\originals\\AST-0034\\V01Dv_TcxTI-video-only.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-vf",
+        "select='gte(t,0)*lt(t,99.265834)*not(mod(n,30))',showinfo",
+        "-fps_mode",
+        "passthrough",
+        "C:\\dev\\max-headroom-project\\derived\\frames\\object-catalog-survey-retry-2026-12-26\\wttw\\frame-%04d.png"
+      ],
+      "contact_sheets": [
+        {
+          "byte_count": 1765639,
+          "frame_ids": [
+            "WTTW-S0001",
+            "WTTW-S0002",
+            "WTTW-S0003",
+            "WTTW-S0004",
+            "WTTW-S0005",
+            "WTTW-S0006",
+            "WTTW-S0007",
+            "WTTW-S0008",
+            "WTTW-S0009",
+            "WTTW-S0010",
+            "WTTW-S0011",
+            "WTTW-S0012"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-001.png",
+          "sha256": "3d081acd7837fc394f58f8b28f2b218bb96859a62f1ed75c159d8f711c1e9d0d"
+        },
+        {
+          "byte_count": 2910719,
+          "frame_ids": [
+            "WTTW-S0013",
+            "WTTW-S0014",
+            "WTTW-S0015",
+            "WTTW-S0016",
+            "WTTW-S0017",
+            "WTTW-S0018",
+            "WTTW-S0019",
+            "WTTW-S0020",
+            "WTTW-S0021",
+            "WTTW-S0022",
+            "WTTW-S0023",
+            "WTTW-S0024"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-002.png",
+          "sha256": "aa646aa5efb70139853e3eb11467f4741430c39c125b3d46ba2ee2f7d1df8f4e"
+        },
+        {
+          "byte_count": 3014219,
+          "frame_ids": [
+            "WTTW-S0025",
+            "WTTW-S0026",
+            "WTTW-S0027",
+            "WTTW-S0028",
+            "WTTW-S0029",
+            "WTTW-S0030",
+            "WTTW-S0031",
+            "WTTW-S0032",
+            "WTTW-S0033",
+            "WTTW-S0034",
+            "WTTW-S0035",
+            "WTTW-S0036"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-003.png",
+          "sha256": "f4a234d5b5dfa0af48d67629657f87158416a8cc6957c799dd3346b77b038481"
+        },
+        {
+          "byte_count": 2846875,
+          "frame_ids": [
+            "WTTW-S0037",
+            "WTTW-S0038",
+            "WTTW-S0039",
+            "WTTW-S0040",
+            "WTTW-S0041",
+            "WTTW-S0042",
+            "WTTW-S0043",
+            "WTTW-S0044",
+            "WTTW-S0045",
+            "WTTW-S0046",
+            "WTTW-S0047",
+            "WTTW-S0048"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-004.png",
+          "sha256": "2f6397c275499488facdba52a3461ec2842b98f13d02796cec1d6d15f1722422"
+        },
+        {
+          "byte_count": 2892528,
+          "frame_ids": [
+            "WTTW-S0049",
+            "WTTW-S0050",
+            "WTTW-S0051",
+            "WTTW-S0052",
+            "WTTW-S0053",
+            "WTTW-S0054",
+            "WTTW-S0055",
+            "WTTW-S0056",
+            "WTTW-S0057",
+            "WTTW-S0058",
+            "WTTW-S0059",
+            "WTTW-S0060"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-005.png",
+          "sha256": "af7e1bb4aa96be9656b3acb55c1bebd79368567f5edcdfaed77b6cdf4afec289"
+        },
+        {
+          "byte_count": 2881890,
+          "frame_ids": [
+            "WTTW-S0061",
+            "WTTW-S0062",
+            "WTTW-S0063",
+            "WTTW-S0064",
+            "WTTW-S0065",
+            "WTTW-S0066",
+            "WTTW-S0067",
+            "WTTW-S0068",
+            "WTTW-S0069",
+            "WTTW-S0070",
+            "WTTW-S0071",
+            "WTTW-S0072"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-006.png",
+          "sha256": "77a6e220e6355219ce1f855e899ac761a5c72f732801b6b52e3b46a85c0d3eca"
+        },
+        {
+          "byte_count": 2814015,
+          "frame_ids": [
+            "WTTW-S0073",
+            "WTTW-S0074",
+            "WTTW-S0075",
+            "WTTW-S0076",
+            "WTTW-S0077",
+            "WTTW-S0078",
+            "WTTW-S0079",
+            "WTTW-S0080",
+            "WTTW-S0081",
+            "WTTW-S0082",
+            "WTTW-S0083",
+            "WTTW-S0084"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-007.png",
+          "sha256": "7a9582fb5d4ef2f036a729bbc8d767806daf0421f823e3187db155d42d0f8c48"
+        },
+        {
+          "byte_count": 2763811,
+          "frame_ids": [
+            "WTTW-S0085",
+            "WTTW-S0086",
+            "WTTW-S0087",
+            "WTTW-S0088",
+            "WTTW-S0089",
+            "WTTW-S0090",
+            "WTTW-S0091",
+            "WTTW-S0092",
+            "WTTW-S0093",
+            "WTTW-S0094",
+            "WTTW-S0095",
+            "WTTW-S0096"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-008.png",
+          "sha256": "f30b37766cedfbf6784d42c9b8b8253a80134d940b686cfc442e76108acb93b2"
+        },
+        {
+          "byte_count": 2810871,
+          "frame_ids": [
+            "WTTW-S0097",
+            "WTTW-S0098",
+            "WTTW-S0099",
+            "WTTW-S0100",
+            "WTTW-S0101",
+            "WTTW-S0102",
+            "WTTW-S0103",
+            "WTTW-S0104",
+            "WTTW-S0105",
+            "WTTW-S0106",
+            "WTTW-S0107",
+            "WTTW-S0108"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-009.png",
+          "sha256": "2552dcb5c8228a77ba1e79b85bafcc1af095763a1495d8929137155369ef320f"
+        },
+        {
+          "byte_count": 2897748,
+          "frame_ids": [
+            "WTTW-S0109",
+            "WTTW-S0110",
+            "WTTW-S0111",
+            "WTTW-S0112",
+            "WTTW-S0113",
+            "WTTW-S0114",
+            "WTTW-S0115",
+            "WTTW-S0116",
+            "WTTW-S0117",
+            "WTTW-S0118",
+            "WTTW-S0119",
+            "WTTW-S0120"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-010.png",
+          "sha256": "bc03f73f4c8f0a1a7207cce47fb82e724764edeeaae0e372134aac9034bb15f3"
+        },
+        {
+          "byte_count": 2813363,
+          "frame_ids": [
+            "WTTW-S0121",
+            "WTTW-S0122",
+            "WTTW-S0123",
+            "WTTW-S0124",
+            "WTTW-S0125",
+            "WTTW-S0126",
+            "WTTW-S0127",
+            "WTTW-S0128",
+            "WTTW-S0129",
+            "WTTW-S0130",
+            "WTTW-S0131",
+            "WTTW-S0132"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-011.png",
+          "sha256": "02cab2721001d260fcf531e7d0873321f2b6cf9b2a6aedb8317d18ed2e46b9b2"
+        },
+        {
+          "byte_count": 2948912,
+          "frame_ids": [
+            "WTTW-S0133",
+            "WTTW-S0134",
+            "WTTW-S0135",
+            "WTTW-S0136",
+            "WTTW-S0137",
+            "WTTW-S0138",
+            "WTTW-S0139",
+            "WTTW-S0140",
+            "WTTW-S0141",
+            "WTTW-S0142",
+            "WTTW-S0143",
+            "WTTW-S0144"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-012.png",
+          "sha256": "044efac20babdf7fc0d286ab7627644c1f5aacb6bab0c5dcce2ee19aa3ab1a4a"
+        },
+        {
+          "byte_count": 2998763,
+          "frame_ids": [
+            "WTTW-S0145",
+            "WTTW-S0146",
+            "WTTW-S0147",
+            "WTTW-S0148",
+            "WTTW-S0149",
+            "WTTW-S0150",
+            "WTTW-S0151",
+            "WTTW-S0152",
+            "WTTW-S0153",
+            "WTTW-S0154",
+            "WTTW-S0155",
+            "WTTW-S0156"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-013.png",
+          "sha256": "9d9a3d6bc7837b1ae914466ce4bf67418a15d99e13acd427586f66eec28ff93b"
+        },
+        {
+          "byte_count": 2940410,
+          "frame_ids": [
+            "WTTW-S0157",
+            "WTTW-S0158",
+            "WTTW-S0159",
+            "WTTW-S0160",
+            "WTTW-S0161",
+            "WTTW-S0162",
+            "WTTW-S0163",
+            "WTTW-S0164",
+            "WTTW-S0165",
+            "WTTW-S0166",
+            "WTTW-S0167",
+            "WTTW-S0168"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-014.png",
+          "sha256": "cebc8ac732ad5afe4c3c5ee0d318cea018d3f7b7fc152019459ad101b90a1fe5"
+        },
+        {
+          "byte_count": 2889830,
+          "frame_ids": [
+            "WTTW-S0169",
+            "WTTW-S0170",
+            "WTTW-S0171",
+            "WTTW-S0172",
+            "WTTW-S0173",
+            "WTTW-S0174",
+            "WTTW-S0175",
+            "WTTW-S0176",
+            "WTTW-S0177",
+            "WTTW-S0178",
+            "WTTW-S0179",
+            "WTTW-S0180"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-015.png",
+          "sha256": "57c4bded55f81affda19727d49e6b048fbf05cb099f66cdedbbbef71cfceb5a5"
+        },
+        {
+          "byte_count": 571935,
+          "frame_ids": [
+            "WTTW-S0181",
+            "WTTW-S0182",
+            "WTTW-S0183",
+            "WTTW-S0184",
+            "WTTW-S0185",
+            "WTTW-S0186",
+            "WTTW-S0187",
+            "WTTW-S0188",
+            "WTTW-S0189",
+            "WTTW-S0190",
+            "WTTW-S0191",
+            "WTTW-S0192"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-016.png",
+          "sha256": "08404db6ba477dae6ac9218ae740a462aba0b04dad0eb74d9bcf3be7ae8d5a6d"
+        },
+        {
+          "byte_count": 854092,
+          "frame_ids": [
+            "WTTW-S0193",
+            "WTTW-S0194",
+            "WTTW-S0195",
+            "WTTW-S0196",
+            "WTTW-S0197",
+            "WTTW-S0198",
+            "WTTW-S0199"
+          ],
+          "path": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/contact-017.png",
+          "sha256": "61bad191a43a0f97fbee5bf902dfa4a8c985b2594709533bfb7f7b6a99ae5054"
+        }
+      ],
+      "frame_count": 199,
+      "frames": [
+        {
+          "byte_count": 304006,
+          "frame_id": "WTTW-S0001",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0001.png",
+          "sha256": "b8b17d2424d57db136c4cdd35b9e6e5ee1e0e1331917fa73be5004eeef272e76",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 0.0
+        },
+        {
+          "byte_count": 211598,
+          "frame_id": "WTTW-S0002",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0002.png",
+          "sha256": "b8d4979b58c354d8f8f1fc38f86d41eac3153884b87c01c1ad5dc029e81c6974",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 0.5005
+        },
+        {
+          "byte_count": 228717,
+          "frame_id": "WTTW-S0003",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0003.png",
+          "sha256": "971754134201ba3599dd631a801da6b9f61ade9b18c50100dc215cd80c1ddec3",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 1.001
+        },
+        {
+          "byte_count": 267050,
+          "frame_id": "WTTW-S0004",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0004.png",
+          "sha256": "f87f1ecd8cac3fab204604cb6f52865bc37fcedebbb53c41291c82c6c8b464d1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 1.5015
+        },
+        {
+          "byte_count": 212512,
+          "frame_id": "WTTW-S0005",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0005.png",
+          "sha256": "ded40548b2db9178cda7ba07ecdba767999feb5496e289129e80a5d4069bc31e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 2.002
+        },
+        {
+          "byte_count": 439986,
+          "frame_id": "WTTW-S0006",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0006.png",
+          "sha256": "423571d526930e8abcc276f592172912d3889ab0f3680af050f04bac5f5018dd",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 2.5025
+        },
+        {
+          "byte_count": 817437,
+          "frame_id": "WTTW-S0007",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0007.png",
+          "sha256": "d34dd106718130e95fa3b8c5915d9611d6f1b1f835c0a7b28c2b08131f29bc11",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 3.003
+        },
+        {
+          "byte_count": 1183799,
+          "frame_id": "WTTW-S0008",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0008.png",
+          "sha256": "f6cea6eb1fbe464bc2e8b160ed6cb9ce350a6a554c88daeb5515fda0b2cfaedf",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 3.5035
+        },
+        {
+          "byte_count": 1078076,
+          "frame_id": "WTTW-S0009",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0009.png",
+          "sha256": "3fbcaa5a78cd994d804aa2b29b2e3d8eb05be9703bb9793fec09471eb4bfce98",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 4.004
+        },
+        {
+          "byte_count": 1261835,
+          "frame_id": "WTTW-S0010",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0010.png",
+          "sha256": "3850c16b640c57615b0f0a477f079a6e600df970bb3127a1816604b5036cf615",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 4.5045
+        },
+        {
+          "byte_count": 993229,
+          "frame_id": "WTTW-S0011",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0011.png",
+          "sha256": "4f4c7ef9d4316ef3d0f2361ef1356a5c0606b056243c748f403c0b0c67fcf668",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 5.005
+        },
+        {
+          "byte_count": 1340798,
+          "frame_id": "WTTW-S0012",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0012.png",
+          "sha256": "68bbafc3216a5478213bc4b36a18f5c409e86d5725e4385a109fa1bf5c8b4ba2",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 5.5055
+        },
+        {
+          "byte_count": 1382396,
+          "frame_id": "WTTW-S0013",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0013.png",
+          "sha256": "2d1fcdb1c99073761490bd92df950787d9dfb61c261e7402201dc2e6367d3fc5",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 6.006
+        },
+        {
+          "byte_count": 906009,
+          "frame_id": "WTTW-S0014",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0014.png",
+          "sha256": "94ce29a8460ca6a4e38bf089bd6aa9cb08f54fd7e3f79f3dcd8acf2a8f302fb1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 6.5065
+        },
+        {
+          "byte_count": 1214581,
+          "frame_id": "WTTW-S0015",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0015.png",
+          "sha256": "4f9ec0fb3305436cd81490dc8a58a557c36df95ed76a279f472a78e524f1e68e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 7.007
+        },
+        {
+          "byte_count": 1343655,
+          "frame_id": "WTTW-S0016",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0016.png",
+          "sha256": "0c21d60a4e34e3896c92f0ef102f3c78ba02f89b274ea3c3f893a52e8df62a0d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 7.5075
+        },
+        {
+          "byte_count": 1393186,
+          "frame_id": "WTTW-S0017",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0017.png",
+          "sha256": "f650fe56c70bd4c0db5451a0317b75b322e8437f62d808935b532784837d76d4",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 8.008
+        },
+        {
+          "byte_count": 1090923,
+          "frame_id": "WTTW-S0018",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0018.png",
+          "sha256": "38e2cf026c8d0a489e9f299c85aaa06ae1d7d0207ba85d7fc16ed43c91f10934",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 8.5085
+        },
+        {
+          "byte_count": 1316098,
+          "frame_id": "WTTW-S0019",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0019.png",
+          "sha256": "825f817e3742fc3b168c69f4b7f2abacaa9fb816e2034c740347938538bf2f75",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 9.009
+        },
+        {
+          "byte_count": 1454127,
+          "frame_id": "WTTW-S0020",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0020.png",
+          "sha256": "b206fe63ec97b4ae23ea6173e7507427178b20ddc7e9781c0270dfe8d160c89e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 9.5095
+        },
+        {
+          "byte_count": 1252463,
+          "frame_id": "WTTW-S0021",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0021.png",
+          "sha256": "337b986b2ae7d86c4fc0b2960a5930317e348cdd3c6646131478de605b92c4c9",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 10.01
+        },
+        {
+          "byte_count": 1146074,
+          "frame_id": "WTTW-S0022",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0022.png",
+          "sha256": "36d56f29cc948690d2ccebc85acd553a22269b521f6387b154e3782b36258401",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 10.5105
+        },
+        {
+          "byte_count": 1341993,
+          "frame_id": "WTTW-S0023",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0023.png",
+          "sha256": "1961661091c3e1047aea5d098f23e5faef98dfffaae8f10a124bfbf4ac7b3d4f",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 11.011
+        },
+        {
+          "byte_count": 1324264,
+          "frame_id": "WTTW-S0024",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0024.png",
+          "sha256": "3b7f822e4b3833b192d07a671bfb018192bb9090dec392983c0261bf55d964a8",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 11.5115
+        },
+        {
+          "byte_count": 1285991,
+          "frame_id": "WTTW-S0025",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0025.png",
+          "sha256": "dd8849b53ad4061743c3db7cb5943de355e5fde37fc5bf253789d28bfe6c2ad5",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 12.012
+        },
+        {
+          "byte_count": 1189333,
+          "frame_id": "WTTW-S0026",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0026.png",
+          "sha256": "a0cccbb867d45e8ab0e9a0e53bc96ba1896722d7209e96e4dbf11463d1da6b44",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 12.5125
+        },
+        {
+          "byte_count": 1432104,
+          "frame_id": "WTTW-S0027",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0027.png",
+          "sha256": "835d106433203eeec57708931c11fd4b4a82822bb39d539628c48620889081e9",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 13.013
+        },
+        {
+          "byte_count": 1140150,
+          "frame_id": "WTTW-S0028",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0028.png",
+          "sha256": "86d1884dd0aa54ea8703a6fd5f940a019ea227f9fd5dc4d9e8a157bf81e2c9e2",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 13.5135
+        },
+        {
+          "byte_count": 1351455,
+          "frame_id": "WTTW-S0029",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0029.png",
+          "sha256": "214d5600fb4580658d0f9410bc95d288af9c86efc7c74d7997d6bc60b1563839",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 14.014
+        },
+        {
+          "byte_count": 1337081,
+          "frame_id": "WTTW-S0030",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0030.png",
+          "sha256": "5ca29de14b872aaca3d599e59b7b9408df9908092e928c6fdc91428997402133",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 14.5145
+        },
+        {
+          "byte_count": 1150243,
+          "frame_id": "WTTW-S0031",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0031.png",
+          "sha256": "8e150b7123ec64d94a6d6b85b3a329650d7cfce364c447651a3288c74df8b73c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 15.015
+        },
+        {
+          "byte_count": 1180780,
+          "frame_id": "WTTW-S0032",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0032.png",
+          "sha256": "7415126ddb5dd6a804ce34361eb0323f92e62cad6b9b1824b903f9aaf608da76",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 15.5155
+        },
+        {
+          "byte_count": 1172611,
+          "frame_id": "WTTW-S0033",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0033.png",
+          "sha256": "f02d878f315d7d23e34c8cac3669d258186160cc4661acc2688a6bc875dcda9b",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 16.016
+        },
+        {
+          "byte_count": 1135732,
+          "frame_id": "WTTW-S0034",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0034.png",
+          "sha256": "774553b31055d6f5624f0a2341aae0bab15eb793d796d1f49da7cb710107dad4",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 16.5165
+        },
+        {
+          "byte_count": 1430031,
+          "frame_id": "WTTW-S0035",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0035.png",
+          "sha256": "cd5028af85b752f18d921b6584c3c232f09435757349e1e32cf7a34375e3f9ac",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 17.017
+        },
+        {
+          "byte_count": 1434904,
+          "frame_id": "WTTW-S0036",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0036.png",
+          "sha256": "712f8c6380774c8135446a7be356e5630dcc9c6d88d5965cd6fd244ca6fe9a81",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 17.5175
+        },
+        {
+          "byte_count": 1122173,
+          "frame_id": "WTTW-S0037",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0037.png",
+          "sha256": "6dc1eacebf59d68a51d0df40ec34189ff8297c5af7a395facc1512190e306f2c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 18.018
+        },
+        {
+          "byte_count": 1317832,
+          "frame_id": "WTTW-S0038",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0038.png",
+          "sha256": "e1d6509044ed0d51e76254e16429f9abde9eb9eaaf1aabd18c7aee80e640abf8",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 18.5185
+        },
+        {
+          "byte_count": 1394371,
+          "frame_id": "WTTW-S0039",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0039.png",
+          "sha256": "3473c7ea90ad06c386123daa72a25dda8f8874addf736a4b75918113697132c8",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 19.019
+        },
+        {
+          "byte_count": 1349244,
+          "frame_id": "WTTW-S0040",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0040.png",
+          "sha256": "81841452ae42fee63a613ccb8602fd194282e1f32cab010289b19fc183428f71",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 19.5195
+        },
+        {
+          "byte_count": 1190988,
+          "frame_id": "WTTW-S0041",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0041.png",
+          "sha256": "91020cae9c5cff7f34c8aa99590b1edda63455a688c6f1a55738d301a69308a9",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 20.02
+        },
+        {
+          "byte_count": 1360298,
+          "frame_id": "WTTW-S0042",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0042.png",
+          "sha256": "7ac4a639d3e6904d7df529c10ed0b925269fb9092f213d799eff26dd7e527caf",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 20.5205
+        },
+        {
+          "byte_count": 1365349,
+          "frame_id": "WTTW-S0043",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0043.png",
+          "sha256": "cf9ac9eacf1af7005e8f2ed80d9a4800bcbdfd4835f6840ff404a69e0782b3e0",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 21.021
+        },
+        {
+          "byte_count": 1356577,
+          "frame_id": "WTTW-S0044",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0044.png",
+          "sha256": "0d480739ec8f9571b833c98ddf39d35343754e84b1166014789487525ab19a21",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 21.5215
+        },
+        {
+          "byte_count": 1172978,
+          "frame_id": "WTTW-S0045",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0045.png",
+          "sha256": "98c9372182f11d36f7cc3c0dda8497d3ddbb8a34c8da3efb7505228059938e0d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 22.022
+        },
+        {
+          "byte_count": 637253,
+          "frame_id": "WTTW-S0046",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0046.png",
+          "sha256": "93d8d7083c12b3b1fce5410bca76d70b3df4f36bf383e406362f6aaf43dff1e3",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 22.5225
+        },
+        {
+          "byte_count": 1425617,
+          "frame_id": "WTTW-S0047",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0047.png",
+          "sha256": "0d9a8878623a6577f6eee55f5452125b991083eee960eddc8d62806c97eaab45",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 23.023
+        },
+        {
+          "byte_count": 1345977,
+          "frame_id": "WTTW-S0048",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0048.png",
+          "sha256": "2d9fe151cfe1ea66d0ed5e46bb4f3329fc5a3c59140c88701136bbbc3beebdae",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 23.5235
+        },
+        {
+          "byte_count": 1274379,
+          "frame_id": "WTTW-S0049",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0049.png",
+          "sha256": "f02dc8bea67e258ea50d0329d6749f2d6571778babe1c16935355132dc41c006",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 24.024
+        },
+        {
+          "byte_count": 1021409,
+          "frame_id": "WTTW-S0050",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0050.png",
+          "sha256": "9e5201e8715f211bf035d4a6d127c69aaa1f5c111fa702dd1548b6037fa484fb",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 24.5245
+        },
+        {
+          "byte_count": 1241709,
+          "frame_id": "WTTW-S0051",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0051.png",
+          "sha256": "06bd637c5f427b657bbd6b32712c5fadacd34286ffbf678c30007ae3addb05da",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 25.025
+        },
+        {
+          "byte_count": 1312171,
+          "frame_id": "WTTW-S0052",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0052.png",
+          "sha256": "e7a9522cba89d317f7aecb94205ce497883e1f2a0564bd2ec2a53589d632d33a",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 25.5255
+        },
+        {
+          "byte_count": 1295168,
+          "frame_id": "WTTW-S0053",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0053.png",
+          "sha256": "e0d109eb244e69b43d6e6396d8f000650cfd6a699f2ee0ddb49c934b30806019",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 26.026
+        },
+        {
+          "byte_count": 1334891,
+          "frame_id": "WTTW-S0054",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0054.png",
+          "sha256": "c63201211c824b3991bbcd950cc327700e1787e656ed2c6db96be993c6b7786f",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 26.5265
+        },
+        {
+          "byte_count": 1209138,
+          "frame_id": "WTTW-S0055",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0055.png",
+          "sha256": "a2b54c1706fe3ba07c20ea55c7bc8cab1f52fdced5c55d2687d36b5753de6fd1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 27.027
+        },
+        {
+          "byte_count": 930348,
+          "frame_id": "WTTW-S0056",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0056.png",
+          "sha256": "e9930424f3f32efe72f4a64c0a1e3a16ada53528cb917ae53e05fd6dc5f4961c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 27.5275
+        },
+        {
+          "byte_count": 1091691,
+          "frame_id": "WTTW-S0057",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0057.png",
+          "sha256": "5c9177dd8e495f14030e1c252754dcc445ebc5b835e43493f4730e4374825ff0",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 28.028
+        },
+        {
+          "byte_count": 1142530,
+          "frame_id": "WTTW-S0058",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0058.png",
+          "sha256": "fabfca1f294f87b91222514aa56ec7064493814593314f98a86cd5513cc3652b",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 28.5285
+        },
+        {
+          "byte_count": 1355916,
+          "frame_id": "WTTW-S0059",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0059.png",
+          "sha256": "8021847722dc48d8707518b298331215bd45be0f7782e5ab62823dbd9f8ab9fa",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 29.029
+        },
+        {
+          "byte_count": 1285133,
+          "frame_id": "WTTW-S0060",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0060.png",
+          "sha256": "873beefe4955a8fa903aea23100deb6b834e87eeb53ee9fd299bf054521d98d5",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 29.5295
+        },
+        {
+          "byte_count": 1130431,
+          "frame_id": "WTTW-S0061",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0061.png",
+          "sha256": "a6f43cc02bfed6fb6a2e1bc5b5a66e45bb1b97959be7886baffef4f4bbe4b1f9",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 30.03
+        },
+        {
+          "byte_count": 1263026,
+          "frame_id": "WTTW-S0062",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0062.png",
+          "sha256": "e9476b43ec45342a3f6aa8c28a1060da4a7435be1545668bce68125fbdcf6a53",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 30.5305
+        },
+        {
+          "byte_count": 1329224,
+          "frame_id": "WTTW-S0063",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0063.png",
+          "sha256": "728d6a9088a5b04b419db4cd6c485771679b3bb51d43686a357263ed9c476b93",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 31.031
+        },
+        {
+          "byte_count": 1362019,
+          "frame_id": "WTTW-S0064",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0064.png",
+          "sha256": "ca864b3fbd3ab56e90ac080cb96d3e447e457861e2460aeaae0f2cdcea87d737",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 31.5315
+        },
+        {
+          "byte_count": 1118901,
+          "frame_id": "WTTW-S0065",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0065.png",
+          "sha256": "4ee4534bcf48af0eed11dceb05c119427eaa51a36cc02cf0f9069fec3d39945d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 32.032
+        },
+        {
+          "byte_count": 1097564,
+          "frame_id": "WTTW-S0066",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0066.png",
+          "sha256": "7c0f4c4057427324c3767e7d08ecc719a3b22bedb4cf45d6623bc9391e06168c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 32.5325
+        },
+        {
+          "byte_count": 1137435,
+          "frame_id": "WTTW-S0067",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0067.png",
+          "sha256": "f6ffeb6282bfc62b165f5dcb688d51ceb7ed15bb42a6e6941dcde7ce169a3045",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 33.033
+        },
+        {
+          "byte_count": 982123,
+          "frame_id": "WTTW-S0068",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0068.png",
+          "sha256": "249dd03188d4d7d466342eaadc7e5ed981b141dc69e9e1a4cf49fcacdba163eb",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 33.5335
+        },
+        {
+          "byte_count": 1161182,
+          "frame_id": "WTTW-S0069",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0069.png",
+          "sha256": "e8cdeeb9dbc95f30b603789b52b7e0ea7ba7d277b45796d337113c33bb75a582",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 34.034
+        },
+        {
+          "byte_count": 1285897,
+          "frame_id": "WTTW-S0070",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0070.png",
+          "sha256": "fcb1e5bf3eeba1de99e13715efb2e93b8af61c1b56af6075e3b2bce69421c0e3",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 34.5345
+        },
+        {
+          "byte_count": 1299560,
+          "frame_id": "WTTW-S0071",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0071.png",
+          "sha256": "a21e0a2a90f43b0bbd8b9bf81873b676a9bb03901576e532b438cf1e616b7c2c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 35.035
+        },
+        {
+          "byte_count": 1279368,
+          "frame_id": "WTTW-S0072",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0072.png",
+          "sha256": "ab0c8056109e3c9ee85f939ac183c24a6a861d10ffc5d6e35791bc44e36339f7",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 35.5355
+        },
+        {
+          "byte_count": 1007431,
+          "frame_id": "WTTW-S0073",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0073.png",
+          "sha256": "179e41bbf970cba0c29e39d10b7c1130880a0f4217aa4fc3adf54e4c12f0001f",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 36.036
+        },
+        {
+          "byte_count": 1358775,
+          "frame_id": "WTTW-S0074",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0074.png",
+          "sha256": "2a48ce6e5feb7ae5f67cda0f0a9039ca58807704b521924eab3b60d6daa97257",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 36.5365
+        },
+        {
+          "byte_count": 1122929,
+          "frame_id": "WTTW-S0075",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0075.png",
+          "sha256": "597ceff516f74a2309da7363e71c42acc62e514db9d77c649448969a4897d35c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 37.037
+        },
+        {
+          "byte_count": 1198968,
+          "frame_id": "WTTW-S0076",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0076.png",
+          "sha256": "03f5bd143645c73f9486347bc8f9969bdf0ffa5b0638ae8f9796ebcdbd216f12",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 37.5375
+        },
+        {
+          "byte_count": 1321297,
+          "frame_id": "WTTW-S0077",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0077.png",
+          "sha256": "176f131905a5fc15f32c8948fc5321b0c8ea944004907e306c2a40afd4a9a044",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 38.038
+        },
+        {
+          "byte_count": 1302689,
+          "frame_id": "WTTW-S0078",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0078.png",
+          "sha256": "f3a9ad04d9b21e3a3f286eb4611ec30e24446c3de8d2db5b38d1d46b67f0aeda",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 38.5385
+        },
+        {
+          "byte_count": 1233589,
+          "frame_id": "WTTW-S0079",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0079.png",
+          "sha256": "7f1180e2a2263445beebb970fa8c9a43fb4438a2eb7e377fe0086e24a2787b34",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 39.039
+        },
+        {
+          "byte_count": 1194229,
+          "frame_id": "WTTW-S0080",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0080.png",
+          "sha256": "3cd2b68caebef9d283c7fb955a004f3d7b6b61735ec6825c23e48556a7fe1579",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 39.5395
+        },
+        {
+          "byte_count": 967500,
+          "frame_id": "WTTW-S0081",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0081.png",
+          "sha256": "a273966343a66cb413feb8a7d7c342194ed18bf0014741200a14d73d24a26f5e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 40.04
+        },
+        {
+          "byte_count": 1047935,
+          "frame_id": "WTTW-S0082",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0082.png",
+          "sha256": "3b0416e7b34f099d91fc07961ff65c0f882430bf4d75998b741aea2166c2a127",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 40.5405
+        },
+        {
+          "byte_count": 974350,
+          "frame_id": "WTTW-S0083",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0083.png",
+          "sha256": "3600eb22158449a7df0aa0f89a533956960c3bb24e52878f6e7d6a806aa1b7f6",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 41.041
+        },
+        {
+          "byte_count": 1150990,
+          "frame_id": "WTTW-S0084",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0084.png",
+          "sha256": "fcbfe72442490a5a2eb0a4b642104ede244a85e860efbd2f264997d1809da10f",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 41.5415
+        },
+        {
+          "byte_count": 1319086,
+          "frame_id": "WTTW-S0085",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0085.png",
+          "sha256": "887ab2d74a82c6d717a265cd65b5c3adcac2a225c85e200d17215285cccb5f5e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 42.042
+        },
+        {
+          "byte_count": 1158382,
+          "frame_id": "WTTW-S0086",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0086.png",
+          "sha256": "a5226ef09b468cc16676b502f2c8f08928ab3d6bd5548978eeeaf0b8ac65b3ae",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 42.5425
+        },
+        {
+          "byte_count": 1189443,
+          "frame_id": "WTTW-S0087",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0087.png",
+          "sha256": "6979492d72a7014eb26c0a18bea27ef7e2dac51b1b81d1a45f5db117f7f5c943",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 43.043
+        },
+        {
+          "byte_count": 1249736,
+          "frame_id": "WTTW-S0088",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0088.png",
+          "sha256": "45b94bc068a1add128e6c46b2f605bebbcd9dbd296e2415ac2ad7fb443bc61cc",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 43.5435
+        },
+        {
+          "byte_count": 1141589,
+          "frame_id": "WTTW-S0089",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0089.png",
+          "sha256": "1757282236fb6f31d432c3200543dab82a94146a9efb10b6e93271e32f3e67ef",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 44.044
+        },
+        {
+          "byte_count": 1146896,
+          "frame_id": "WTTW-S0090",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0090.png",
+          "sha256": "3d721f4867c4474a6a8861fcacf6eee3ce2aa980e7a9c8e9fd7089f75f68e1b7",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 44.5445
+        },
+        {
+          "byte_count": 1285471,
+          "frame_id": "WTTW-S0091",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0091.png",
+          "sha256": "b6911f4f1d7ae4f263b898cd95cfd95a1ad16f7c8948cdb8519e6381be50d788",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 45.045
+        },
+        {
+          "byte_count": 1276485,
+          "frame_id": "WTTW-S0092",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0092.png",
+          "sha256": "ce1e1b98895b5a6394323aad1a974d713f5cd31c8774e4db972041038d5e16fa",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 45.5455
+        },
+        {
+          "byte_count": 1010000,
+          "frame_id": "WTTW-S0093",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0093.png",
+          "sha256": "3980d4391301264113a75d547ab218da179f9dd0b8719d286cf7159409b61339",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 46.046
+        },
+        {
+          "byte_count": 1189706,
+          "frame_id": "WTTW-S0094",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0094.png",
+          "sha256": "075ad0bf0b85d66fe0b02a828fa6be0a8efbf97c82f6a4fbc55f8fe8c3754a32",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 46.5465
+        },
+        {
+          "byte_count": 1215128,
+          "frame_id": "WTTW-S0095",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0095.png",
+          "sha256": "57aaae9d18260e3277a55c06d875bbbff972f6c092f6fdacf1897408c352a566",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 47.047
+        },
+        {
+          "byte_count": 997908,
+          "frame_id": "WTTW-S0096",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0096.png",
+          "sha256": "7bf94f160b1566a489c9f308257940fe8f351f00ee87f1cd90735ffe817d9cce",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 47.5475
+        },
+        {
+          "byte_count": 1032051,
+          "frame_id": "WTTW-S0097",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0097.png",
+          "sha256": "28bac9b2842765dfafd01e09964ba975d32ceb6dd149402aa5d7d828b13b1c0e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 48.048
+        },
+        {
+          "byte_count": 1028722,
+          "frame_id": "WTTW-S0098",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0098.png",
+          "sha256": "44d9c7e6f127a30378e3b100fc9a14e7a42a44b70b527dad7ad9d3f46432a386",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 48.5485
+        },
+        {
+          "byte_count": 1057702,
+          "frame_id": "WTTW-S0099",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0099.png",
+          "sha256": "9a6db3e6bebe1b14a801a1c7ec1df261bdebad376285293d9e2e1ac96eb8300b",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 49.049
+        },
+        {
+          "byte_count": 1282200,
+          "frame_id": "WTTW-S0100",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0100.png",
+          "sha256": "07826777a8e373e1189d63e9eb3373d0762774c95aeccfb6394305ff2b94f734",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 49.5495
+        },
+        {
+          "byte_count": 1267828,
+          "frame_id": "WTTW-S0101",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0101.png",
+          "sha256": "c53106dd27fc33c08a45723de9c6af039f8b0ca5a3536e6a8e4435ba0c12cb6e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 50.05
+        },
+        {
+          "byte_count": 1261487,
+          "frame_id": "WTTW-S0102",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0102.png",
+          "sha256": "c10f9d0c943c067a2de1cb4fceef84af3ace98c7283e9400454504ef8a213ce9",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 50.5505
+        },
+        {
+          "byte_count": 1275581,
+          "frame_id": "WTTW-S0103",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0103.png",
+          "sha256": "210c17104732e80a88cb842de1355c89b4065934139da407b7286013fcc27e9d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 51.051
+        },
+        {
+          "byte_count": 1073273,
+          "frame_id": "WTTW-S0104",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0104.png",
+          "sha256": "9b1a442b20e309b20b0a0409f9bfc1063a5dbbe563d1d2d9bce5be4ad61fe039",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 51.5515
+        },
+        {
+          "byte_count": 1286290,
+          "frame_id": "WTTW-S0105",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0105.png",
+          "sha256": "fb2c32867aada125defb169dd8115e1f93801fd8ec217849e13a721d42f66c69",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 52.052
+        },
+        {
+          "byte_count": 1236785,
+          "frame_id": "WTTW-S0106",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0106.png",
+          "sha256": "3915c9f523d3180a99022dec391ee7c7612332025b2182e4cadafeab4cafd819",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 52.5525
+        },
+        {
+          "byte_count": 1149206,
+          "frame_id": "WTTW-S0107",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0107.png",
+          "sha256": "72a08b453f6f4f3f1a16604520f52b7c2a898f0e6d54a2a3aa8f5ffc98cc856b",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 53.053
+        },
+        {
+          "byte_count": 1187330,
+          "frame_id": "WTTW-S0108",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0108.png",
+          "sha256": "9ecad4195ce93e3321c123f7fdcecfe651375c606c39c75cd6421498a4d24f97",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 53.5535
+        },
+        {
+          "byte_count": 1476187,
+          "frame_id": "WTTW-S0109",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0109.png",
+          "sha256": "02436d6c5e7f6161a63546edb0429ea0e309a2024b1b1bc96a20c0c7e9edce8d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 54.054
+        },
+        {
+          "byte_count": 1394147,
+          "frame_id": "WTTW-S0110",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0110.png",
+          "sha256": "4885c0d2eec7d176aa8ea4d0d88ed73a01d322ed3a81dacfc2bce670fc4ab999",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 54.5545
+        },
+        {
+          "byte_count": 1356275,
+          "frame_id": "WTTW-S0111",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0111.png",
+          "sha256": "611eabe7adba805f5c8a3b65b0b7732e63f47b826d0db33854567a8c27ad9ddd",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 55.055
+        },
+        {
+          "byte_count": 1294952,
+          "frame_id": "WTTW-S0112",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0112.png",
+          "sha256": "90d60f3ed7839201b983ae911f2c8775168d881e24e99b7e012d3b6547db2d1a",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 55.5555
+        },
+        {
+          "byte_count": 1150582,
+          "frame_id": "WTTW-S0113",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0113.png",
+          "sha256": "e01006f75db1af959feec05f5c83995e65a426f6c54b070296c1dcb46f482317",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 56.056
+        },
+        {
+          "byte_count": 1203119,
+          "frame_id": "WTTW-S0114",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0114.png",
+          "sha256": "16effe741ce25956f8cabcdc435bf22422782f16fa5dc5bf1ef298761d962315",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 56.5565
+        },
+        {
+          "byte_count": 1202625,
+          "frame_id": "WTTW-S0115",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0115.png",
+          "sha256": "aa28362dab2d46c910cc175f96d2c089c1101fda03f4ab75db147cec3ea37e1b",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 57.057
+        },
+        {
+          "byte_count": 1086716,
+          "frame_id": "WTTW-S0116",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0116.png",
+          "sha256": "b79268541f7e5b71593a445c423c9a93eaaa8af1f6ea7a9f25f680f5b40e2796",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 57.5575
+        },
+        {
+          "byte_count": 1308524,
+          "frame_id": "WTTW-S0117",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0117.png",
+          "sha256": "207be945146f8276295fa22af867112f292fcb0d6b958e6efd79322544f56e58",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 58.058
+        },
+        {
+          "byte_count": 1336970,
+          "frame_id": "WTTW-S0118",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0118.png",
+          "sha256": "50bd3688ec250dd78b61ed3db5a69d965b0823f5871e93497dfcc1ad4216514d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 58.5585
+        },
+        {
+          "byte_count": 1304020,
+          "frame_id": "WTTW-S0119",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0119.png",
+          "sha256": "dd804b103004a2d8036f07830084517afccfa874bb51a9f604fb095270353cb5",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 59.059
+        },
+        {
+          "byte_count": 1205689,
+          "frame_id": "WTTW-S0120",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0120.png",
+          "sha256": "54e20d40fca6a3a0be8e44dc2a7ee41fe5598bfda44867a379b4d809eaa82b81",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 59.5595
+        },
+        {
+          "byte_count": 1226631,
+          "frame_id": "WTTW-S0121",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0121.png",
+          "sha256": "e157c30c3d30d7217985ee2d62dcb191a78eec98de3949676e8c84a5cb1ecb0b",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 60.06
+        },
+        {
+          "byte_count": 1145787,
+          "frame_id": "WTTW-S0122",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0122.png",
+          "sha256": "6b5fb05581d425befb253b086c9a40e1af70e0e33fdf20d6891217adc1be5170",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 60.5605
+        },
+        {
+          "byte_count": 1057980,
+          "frame_id": "WTTW-S0123",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0123.png",
+          "sha256": "09c13084e2f619d4db92d90f6993e44985ab8a67542586df39178dcec4dd910c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 61.061
+        },
+        {
+          "byte_count": 1219660,
+          "frame_id": "WTTW-S0124",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0124.png",
+          "sha256": "3cdbcc686dc96b9d6fd699be4fe451dd0b0bcb766fafbd3f66d35435839a577a",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 61.5615
+        },
+        {
+          "byte_count": 1396572,
+          "frame_id": "WTTW-S0125",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0125.png",
+          "sha256": "3b5bcd8cb7a414c6f5baf32edbdc4e310e5a7be58dde4ca86a0a0dd5f7414b85",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 62.062
+        },
+        {
+          "byte_count": 1341901,
+          "frame_id": "WTTW-S0126",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0126.png",
+          "sha256": "fecbfe27bc4b71ed1afea6766179c6c15d10342047bc89a5aea62ba4f1467be9",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 62.5625
+        },
+        {
+          "byte_count": 1321193,
+          "frame_id": "WTTW-S0127",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0127.png",
+          "sha256": "d5edc1f3295e567e9dfae8548c9cabc8130552a116e093609507bdbb5cc51292",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 63.063
+        },
+        {
+          "byte_count": 1134698,
+          "frame_id": "WTTW-S0128",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0128.png",
+          "sha256": "dd22e88ea7c2057b9bc894423ddb65c18bc1f6f1193232d7cc3ab667140a38fe",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 63.5635
+        },
+        {
+          "byte_count": 1134456,
+          "frame_id": "WTTW-S0129",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0129.png",
+          "sha256": "2e6881fbd53395385b469675f1bfdeb6ce7ae2efedab34104e5f765a6346a0c8",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 64.064
+        },
+        {
+          "byte_count": 1198072,
+          "frame_id": "WTTW-S0130",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0130.png",
+          "sha256": "67f674ddaec209a1960fcfbba880df29ee302d60eb5e131efd8888aece5c89f6",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 64.5645
+        },
+        {
+          "byte_count": 1052662,
+          "frame_id": "WTTW-S0131",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0131.png",
+          "sha256": "95c3e5504474f93034950668fc32988deaaf170b5ff236dd8bbaf0d7d4aac3d3",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 65.065
+        },
+        {
+          "byte_count": 1087343,
+          "frame_id": "WTTW-S0132",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0132.png",
+          "sha256": "814305af33649989b068d873ee0d91a820370f0c2a8a2e41c216c3e3d28512bf",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 65.5655
+        },
+        {
+          "byte_count": 1217687,
+          "frame_id": "WTTW-S0133",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0133.png",
+          "sha256": "ebace59451e7a3b1f636547a23727a7749562cdf478841a2f1af8167a64c5c4e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 66.066
+        },
+        {
+          "byte_count": 1357355,
+          "frame_id": "WTTW-S0134",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0134.png",
+          "sha256": "5232e7664549990842bfaf38f1d898eceaa3c994d762ef0fd21c02bc629b5df6",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 66.5665
+        },
+        {
+          "byte_count": 1449865,
+          "frame_id": "WTTW-S0135",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0135.png",
+          "sha256": "d12b985b69e9db61199c965d50c0676db83077879be5d816927cd38c62f1ffc7",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 67.067
+        },
+        {
+          "byte_count": 1180379,
+          "frame_id": "WTTW-S0136",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0136.png",
+          "sha256": "0b8dc8532739148f092e8d317fbce00833e98497d4bdb6276aabc4e0dd515966",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 67.5675
+        },
+        {
+          "byte_count": 1154888,
+          "frame_id": "WTTW-S0137",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0137.png",
+          "sha256": "660f8d24d388bb01bb7eb2305d9972d145615a8907f2fd5c355b18c460fd0f23",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 68.068
+        },
+        {
+          "byte_count": 1159709,
+          "frame_id": "WTTW-S0138",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0138.png",
+          "sha256": "8a5282d65078df92af96decc60eefb390956c52bb8bf74a2f1420a6ba6ada39e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 68.5685
+        },
+        {
+          "byte_count": 1082095,
+          "frame_id": "WTTW-S0139",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0139.png",
+          "sha256": "f1b4a494589a944868c3c79719b5e39083e218c218f4848e3652163cbb39d70e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 69.069
+        },
+        {
+          "byte_count": 1225933,
+          "frame_id": "WTTW-S0140",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0140.png",
+          "sha256": "8605e802427140b007cab299bff5f38d628a400fb9a6f88d69400c613ce4211b",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 69.5695
+        },
+        {
+          "byte_count": 1356374,
+          "frame_id": "WTTW-S0141",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0141.png",
+          "sha256": "b14c92c5a1fe82be2cb0e2e563f9af976704753f3c39fe19cc136784fdb36341",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 70.07
+        },
+        {
+          "byte_count": 1325564,
+          "frame_id": "WTTW-S0142",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0142.png",
+          "sha256": "64bf81f9c3e8410cdef14fc8953aedcc29ef968ef60e692f0b02d074ce466a72",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 70.5705
+        },
+        {
+          "byte_count": 1303605,
+          "frame_id": "WTTW-S0143",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0143.png",
+          "sha256": "43d4701b5d471adbcc004f07eed5470fd7f863093d16ce9dcb7cdb3951fb6b80",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 71.071
+        },
+        {
+          "byte_count": 1067333,
+          "frame_id": "WTTW-S0144",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0144.png",
+          "sha256": "0870942fb6099d9bd5688be8217669fed46d5f1bba85d489ce3e66d31561e629",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 71.5715
+        },
+        {
+          "byte_count": 1453184,
+          "frame_id": "WTTW-S0145",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0145.png",
+          "sha256": "5e2f871ed88cad86d0652893f56d92d6b6eea4f7531ec3214768340f7a8717fe",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 72.072
+        },
+        {
+          "byte_count": 1221949,
+          "frame_id": "WTTW-S0146",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0146.png",
+          "sha256": "5830df31445b9acbea4068578b51549738f98498df00d5b5852677af9111a40c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 72.5725
+        },
+        {
+          "byte_count": 1264499,
+          "frame_id": "WTTW-S0147",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0147.png",
+          "sha256": "a549a0df3760563d594282a73a714b353de4599cf7dc0f6bbf51943f0eb95a68",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 73.073
+        },
+        {
+          "byte_count": 1266155,
+          "frame_id": "WTTW-S0148",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0148.png",
+          "sha256": "ecc776f69d97987e93d8059f14e46ec38a201ac32a216e0394bb5a170aff9004",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 73.5735
+        },
+        {
+          "byte_count": 1424776,
+          "frame_id": "WTTW-S0149",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0149.png",
+          "sha256": "ee2a10ce938a7f2157ec8a16fc4987358fc357285af2694acc51b7a750cb57ac",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 74.074
+        },
+        {
+          "byte_count": 1384725,
+          "frame_id": "WTTW-S0150",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0150.png",
+          "sha256": "b0c225e09ebd6de160faa0fda81bae99eaefaf80e033c8609f5b8947f8cb7b60",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 74.5745
+        },
+        {
+          "byte_count": 1238999,
+          "frame_id": "WTTW-S0151",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0151.png",
+          "sha256": "eb876795b29b9531abca4b8309e4d7f36186472fa5b653f2a885792728dc91c8",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 75.075
+        },
+        {
+          "byte_count": 1078949,
+          "frame_id": "WTTW-S0152",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0152.png",
+          "sha256": "59ea4f6ca300b07947f03bcd10a079041a0f0c6314aaa94e8b3e0444450ca2f7",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 75.5755
+        },
+        {
+          "byte_count": 1356081,
+          "frame_id": "WTTW-S0153",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0153.png",
+          "sha256": "fd7cb09c2f3f155075eab0fe47d030a20012c4a81b5d954997e189314566572a",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 76.076
+        },
+        {
+          "byte_count": 1341243,
+          "frame_id": "WTTW-S0154",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0154.png",
+          "sha256": "e9ed090d7063dbf07a67169386d5a0a93e243248df8ca2cb2951419d5fcf2fff",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 76.5765
+        },
+        {
+          "byte_count": 1105040,
+          "frame_id": "WTTW-S0155",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0155.png",
+          "sha256": "cdedc6bd81be9ed0d556e42f7e24b5ceddd640c0cfac99fa627acacd0880620f",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 77.077
+        },
+        {
+          "byte_count": 1139959,
+          "frame_id": "WTTW-S0156",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0156.png",
+          "sha256": "9ed0044ac13ff4e4155409bc9daefb416340793d4f8c7f631b9154ba6ff09690",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 77.5775
+        },
+        {
+          "byte_count": 1337816,
+          "frame_id": "WTTW-S0157",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0157.png",
+          "sha256": "21a30a2c6c68991bdec5adfc507fe5ac8b1a65bbb731f9face66235edb5c24c1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 78.078
+        },
+        {
+          "byte_count": 1169212,
+          "frame_id": "WTTW-S0158",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0158.png",
+          "sha256": "140402420387c587b80557832bd2e54210e77d349e728e76e6fc7b8b7f620c81",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 78.5785
+        },
+        {
+          "byte_count": 1176510,
+          "frame_id": "WTTW-S0159",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0159.png",
+          "sha256": "06aeaabcf39f881c74aeae47cf9ac4f0c41854258d4efd73238a9a4fd35966b3",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 79.079
+        },
+        {
+          "byte_count": 1127115,
+          "frame_id": "WTTW-S0160",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0160.png",
+          "sha256": "80bfb199320954d328b678c16e176343f009cbf0973ffc3c590cf255f6d34502",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 79.5795
+        },
+        {
+          "byte_count": 1065986,
+          "frame_id": "WTTW-S0161",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0161.png",
+          "sha256": "1e4fe0db816ec6bb24e0efb1d58bf6b91ac5cddf47993815eaf9e8ed584a3eff",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 80.08
+        },
+        {
+          "byte_count": 1049637,
+          "frame_id": "WTTW-S0162",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0162.png",
+          "sha256": "adecde533b5ba3789825af54ca33666117b16e43326b655187f248c21b17c368",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 80.5805
+        },
+        {
+          "byte_count": 1070116,
+          "frame_id": "WTTW-S0163",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0163.png",
+          "sha256": "92b8295f5d03658d5b90278fa2d5544d8a5e424f110d8187f4de5bd96471efd1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 81.081
+        },
+        {
+          "byte_count": 1007385,
+          "frame_id": "WTTW-S0164",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0164.png",
+          "sha256": "ea007a63761c641fb601057d983300e44b3b9566d0899e9fc2a92f523dd5490e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 81.5815
+        },
+        {
+          "byte_count": 1055364,
+          "frame_id": "WTTW-S0165",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0165.png",
+          "sha256": "df6b1ebefa2107d9a2f1922bd95272d0e415e9eaf893372883f0d470f489d572",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 82.082
+        },
+        {
+          "byte_count": 989393,
+          "frame_id": "WTTW-S0166",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0166.png",
+          "sha256": "3a9cb04f4d9cc9bf0d2f2f7261f33ee6d1f5610bae3fc64ed69aca5879973df2",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 82.5825
+        },
+        {
+          "byte_count": 1088499,
+          "frame_id": "WTTW-S0167",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0167.png",
+          "sha256": "6340b2519378eac3e353acf9401435c447f3201de9981f6fde7a9eb388e48739",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 83.083
+        },
+        {
+          "byte_count": 1049977,
+          "frame_id": "WTTW-S0168",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0168.png",
+          "sha256": "28f4852384e14740b9660a82b1d881dd679df9dd86430b140a932346eac71368",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 83.5835
+        },
+        {
+          "byte_count": 1025950,
+          "frame_id": "WTTW-S0169",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0169.png",
+          "sha256": "74fcdef1e807232a8f8ad463909ab99f62b87ee6a1f3c8c559701ca1fd742f65",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 84.084
+        },
+        {
+          "byte_count": 1035650,
+          "frame_id": "WTTW-S0170",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0170.png",
+          "sha256": "0343ee69e42d6ca551107fde2a3fd37a3237a72b7ce7c2def8c8700b9125bd16",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 84.5845
+        },
+        {
+          "byte_count": 1086166,
+          "frame_id": "WTTW-S0171",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0171.png",
+          "sha256": "152723be01293825334c9cfc2547f5471d5d733e286e2f355c036c92b8c5579c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 85.085
+        },
+        {
+          "byte_count": 1100899,
+          "frame_id": "WTTW-S0172",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0172.png",
+          "sha256": "af2216d58640acd6ba3549337a0400aa3bb837af131e01059d385888ac157365",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 85.5855
+        },
+        {
+          "byte_count": 1267610,
+          "frame_id": "WTTW-S0173",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0173.png",
+          "sha256": "52f8a559fc895cac9cc026153bae059a4a0b3534c6c8de7184dff5ee40b318ff",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 86.086
+        },
+        {
+          "byte_count": 1190716,
+          "frame_id": "WTTW-S0174",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0174.png",
+          "sha256": "d3670530a437b59f65e557b7516b80e54722abcc2fac0dd9ac68edc88a75b1bf",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 86.5865
+        },
+        {
+          "byte_count": 1121900,
+          "frame_id": "WTTW-S0175",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0175.png",
+          "sha256": "f616f9c17f1e5eb776c104e5bd1b485f9b373008c49d52707b98502c000adc5c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 87.087
+        },
+        {
+          "byte_count": 1139193,
+          "frame_id": "WTTW-S0176",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0176.png",
+          "sha256": "669aacc8589aaa9b3fbefda87e2f3293386428d577989ba38a64193f96c351a2",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 87.5875
+        },
+        {
+          "byte_count": 1086919,
+          "frame_id": "WTTW-S0177",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0177.png",
+          "sha256": "ef4dbf42e5a4cba15e7fa24b4013dc728c1aea056ace7dccb216518f50462013",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 88.088
+        },
+        {
+          "byte_count": 1090102,
+          "frame_id": "WTTW-S0178",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0178.png",
+          "sha256": "886160cef23ce82cd92ce22564fe28491ae732ab8bb8c86ae4e5ffff6bbc2619",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 88.5885
+        },
+        {
+          "byte_count": 1100323,
+          "frame_id": "WTTW-S0179",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0179.png",
+          "sha256": "2a0836981d2a734b4bb2ddbabee3028ea2e86b096aadf06349e32cd9114b9641",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 89.089
+        },
+        {
+          "byte_count": 1042608,
+          "frame_id": "WTTW-S0180",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0180.png",
+          "sha256": "407cf8967997efbe686dead9b281bde5bc8256fa62e3f058de86318d5660a562",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 89.5895
+        },
+        {
+          "byte_count": 1118482,
+          "frame_id": "WTTW-S0181",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0181.png",
+          "sha256": "262ca05ea35fa65ed660a754e314eb8a5a14a5c7b8b439f4c31fbe0ce6124115",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 90.09
+        },
+        {
+          "byte_count": 1068364,
+          "frame_id": "WTTW-S0182",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0182.png",
+          "sha256": "dbf848cc112fbf33b1db5e2b5545c4a99494f17baaa0d0653c435f844210079d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 90.5905
+        },
+        {
+          "byte_count": 14224,
+          "frame_id": "WTTW-S0183",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0183.png",
+          "sha256": "e9ad9c38ba9be923b2590d2b89aa0ff38b8d77ef122ebe666580e6fa1309808b",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 91.091
+        },
+        {
+          "byte_count": 16640,
+          "frame_id": "WTTW-S0184",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0184.png",
+          "sha256": "a31544923f9fb462c5acb96308060772b3815256eb07b9e88db3ce742ebe9847",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 91.5915
+        },
+        {
+          "byte_count": 17317,
+          "frame_id": "WTTW-S0185",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0185.png",
+          "sha256": "16fd8a106e80fb96e33f5c604894d4632f81b35f6a696f09fcf64c34a59a743d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 92.092
+        },
+        {
+          "byte_count": 21793,
+          "frame_id": "WTTW-S0186",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0186.png",
+          "sha256": "2d3db5a1c746ed589c1387478e87a7f33be1ff707d508587840959a8189e716a",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 92.5925
+        },
+        {
+          "byte_count": 20563,
+          "frame_id": "WTTW-S0187",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0187.png",
+          "sha256": "1affc8c681caf6a0a905e140f4f3564be385aba4ee30d65fc4ceaad671747010",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 93.093
+        },
+        {
+          "byte_count": 19420,
+          "frame_id": "WTTW-S0188",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0188.png",
+          "sha256": "42a2f8a07e1ed404a71183f68359dd8e516874eccf7ae2f00f9d01164d7e9a3f",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 93.5935
+        },
+        {
+          "byte_count": 19054,
+          "frame_id": "WTTW-S0189",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0189.png",
+          "sha256": "b7c4d8db023611e2d7bf513019acf07167d3c9ee029e0d49f2ff9945a31aac09",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 94.094
+        },
+        {
+          "byte_count": 31227,
+          "frame_id": "WTTW-S0190",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0190.png",
+          "sha256": "8f0785ea7696555ff7741302864d9a303aa0d8f7819c6396cf09a14a4c320e03",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 94.5945
+        },
+        {
+          "byte_count": 34207,
+          "frame_id": "WTTW-S0191",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0191.png",
+          "sha256": "5a299ca39fa48a955eebce687cb9b1cbd49c8d4a211ab7bf0804a3e3164f85ed",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 95.095
+        },
+        {
+          "byte_count": 16282,
+          "frame_id": "WTTW-S0192",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0192.png",
+          "sha256": "82b98f4edb4f33a7dc893daecd34f151db116c1cf4597eafe300bdaf77327eb7",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 95.5955
+        },
+        {
+          "byte_count": 1338958,
+          "frame_id": "WTTW-S0193",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0193.png",
+          "sha256": "7bd9468b49ed6cb8bb6d7ec722c587df81f25cfae9cfc12dfd0954c7c958326d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 96.096
+        },
+        {
+          "byte_count": 357046,
+          "frame_id": "WTTW-S0194",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0194.png",
+          "sha256": "e49c31b99fb4865335c0bf0163e43f9380fbbf3aeeeb8fa46e46d968d389a75c",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 96.5965
+        },
+        {
+          "byte_count": 583606,
+          "frame_id": "WTTW-S0195",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0195.png",
+          "sha256": "f86a73a89a8dd88a259df83542e6148e059c8359470d1feca2245caba9c4d6eb",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 97.097
+        },
+        {
+          "byte_count": 916650,
+          "frame_id": "WTTW-S0196",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0196.png",
+          "sha256": "e86bbe74054692e63f1a19c39556c51ad912c1fef82ef949a1ddfd2d727227db",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 97.5975
+        },
+        {
+          "byte_count": 423920,
+          "frame_id": "WTTW-S0197",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0197.png",
+          "sha256": "21e8f3280267765950fde430340561a3ed6c5a90dd3c5ccbb385eadea1559299",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 98.098
+        },
+        {
+          "byte_count": 431113,
+          "frame_id": "WTTW-S0198",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0198.png",
+          "sha256": "8c58b1ce93c391ca14747431336639497e0e3059fa248d3dc839b4cb7b66fd90",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 98.5985
+        },
+        {
+          "byte_count": 401657,
+          "frame_id": "WTTW-S0199",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-survey-retry-2026-12-26/wttw/frame-0199.png",
+          "sha256": "ef6923fb8f0ded1da1cf2f7c84cb546fcdd33faf911c0008293d89298dfdf828",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 99.099
+        }
+      ],
+      "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+      "label": "wttw",
+      "limits": "Sampled frame inspection, not every encoded frame or continuous audio/motion viewing; source restoration and capture limits retained.",
+      "max_observed_sample_gap_seconds": 0.5005000000000024,
+      "native_frame_step": 30,
+      "window": {
+        "end_exclusive": 99.265834,
+        "start_inclusive": 0
+      }
+    }
+  ],
+  "tool": {
+    "byte_count": 105423872,
+    "executable": "work/bin/ffmpeg.exe",
+    "sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec",
+    "version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+  }
+}

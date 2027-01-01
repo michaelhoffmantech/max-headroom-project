@@ -1,0 +1,124 @@
+{
+  "change_integrity": {
+    "byte_count": 89272,
+    "sha256": "2b6ce0ef1ada90f979ee6bd3739b44f25aa7f94bdf4771deede18bd5251ab8d6"
+  },
+  "closure": null,
+  "id": "CHG-0104",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 71922,
+        "sha256": "8b5daa9c2b9b4447f4df42f9c12feae045705e3c63a3efae9512f084fbeff61a"
+      },
+      "path": "registers/sources.csv",
+      "previous": {
+        "byte_count": 71303,
+        "sha256": "5fee0b3c723b5d39678d40184f4e49015489bcf5ee5958e272aadf1041157166"
+      },
+      "staged": "registers/.sources.csv.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 55766,
+        "sha256": "b25132ab557cd45511443d92dd9f5c1cd33e97c258a84392b8b19eb9503a9c33"
+      },
+      "path": "registers/searches.csv",
+      "previous": {
+        "byte_count": 51276,
+        "sha256": "e51f8821ad03669771953c63f2fa64f77e4cac55b45efe9afb83b18dcd579c89"
+      },
+      "staged": "registers/.searches.csv.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2955,
+        "sha256": "43d48a566f0b5caabd5a71908ea40b83fa452adcacd047fa98479313eeddbdf9"
+      },
+      "path": "evidence/metadata/assets/AST-0135.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0135.json.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2823,
+        "sha256": "9a8467dc76e1ed2af5ca861cca4160f7322f8b06245c25a44cd94ce01e02b7cf"
+      },
+      "path": "evidence/metadata/assets/AST-0136.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0136.json.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2947,
+        "sha256": "5282661523f78a027810d08956422ea1088b5b18a19a8faf1a40a039ee69b03d"
+      },
+      "path": "evidence/metadata/assets/AST-0137.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0137.json.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 2949,
+        "sha256": "bf7f9d1d174b5ced2541296519b1040f9d84514e5ab3eec7c38731a3d39ea09c"
+      },
+      "path": "evidence/metadata/assets/AST-0138.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0138.json.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3062,
+        "sha256": "75d5b52bd26b122b39e3c0e09e74a1c8f51545f72e4f3291a89fa26e8de537cc"
+      },
+      "path": "evidence/metadata/assets/AST-0139.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0139.json.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 3682,
+        "sha256": "192873301208c5a0366bcad29a7c8c434bb5eaa3ad57042e8e45c436df8d1214"
+      },
+      "path": "evidence/metadata/assets/AST-0140.json",
+      "previous": null,
+      "staged": "evidence/metadata/assets/.AST-0140.json.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 35010,
+        "sha256": "12ac0ce5ff53f0a063c79e15d1f6e51faebd09ec65d299435aff3dd1d670c890"
+      },
+      "path": "registers/claims.csv",
+      "previous": {
+        "byte_count": 27741,
+        "sha256": "1b4eb6e36570add45707955d422550e693f09713be5f1ba4dddae6a8d38832c8"
+      },
+      "staged": "registers/.claims.csv.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 7902,
+        "sha256": "d8e3e37a4ef3259308610638929cf9b1d6f81f23c14a14196d8edd5034fd253a"
+      },
+      "path": "reports/findings/FND-0003.json",
+      "previous": null,
+      "staged": "reports/findings/.FND-0003.json.CHG-0104.stage"
+    },
+    {
+      "new": {
+        "byte_count": 7848,
+        "sha256": "53c02c4d59f11550d57eb3fa052e2929236317f16f8b077b78bd3c3e3d6c58af"
+      },
+      "path": "analysis/cycles/CYC-0005.json",
+      "previous": {
+        "byte_count": 6643,
+        "sha256": "cc007d2ea156df1251f4ef7be9e6c87686b4a0f5b4a65657d07b4a8475c12c80"
+      },
+      "staged": "analysis/cycles/.CYC-0005.json.CHG-0104.stage"
+    }
+  ],
+  "prepared_at": "2026-12-31T23:54:06.750895+00:00",
+  "published_at": "2026-12-31T23:54:06.788178+00:00",
+  "state": "published"
+}

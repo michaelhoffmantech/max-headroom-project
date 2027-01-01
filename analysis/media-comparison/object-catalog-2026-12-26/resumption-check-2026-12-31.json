@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-31T23:41:06.410183+00:00",
+  "cycle": "CYC-0005",
+  "inputs_verified": true,
+  "manifests": [
+    {
+      "byte_count": 138569,
+      "contacts": 22,
+      "frames": 253,
+      "manifest": "derived/frames/object-catalog-survey-retry-2026-12-26/manifest.json",
+      "sha256": "85137ac21dea5f62648b9d06de702f3455afa361f1dd9c2d4a1a5570d1f1e05f"
+    },
+    {
+      "byte_count": 197854,
+      "contacts": 31,
+      "frames": 347,
+      "manifest": "derived/frames/object-catalog-dense-2026-12-26/manifest.json",
+      "sha256": "c6abcadecff470ef55e33b3f0145af426a75e3ded79fe9a8240fb5564278407a"
+    },
+    {
+      "byte_count": 58586,
+      "contacts": 10,
+      "frames": 95,
+      "manifest": "derived/frames/object-catalog-extra-2026-12-26/manifest.json",
+      "sha256": "92a1e3d19311faa50f440cb6c5c6c76686159eabe3b537ef2d68670cdb10aa6a"
+    }
+  ],
+  "notes": "Resume interrupted authorized session; Dec26 extraction/inspection dates retained; new work dated actualDec31. No fresh acquisition or backdated start.",
+  "session": "SES-0009"
+}

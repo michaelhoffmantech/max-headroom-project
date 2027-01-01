@@ -1,5 +1,35 @@
 {
+  "catalog_asset": "AST-0140",
+  "claims": [
+    "CLM-0029",
+    "CLM-0030",
+    "CLM-0031",
+    "CLM-0032",
+    "CLM-0033"
+  ],
   "cycles": "CYC-0005",
+  "finding": "FND-0003",
+  "frame_bundles": [
+    "AST-0135",
+    "AST-0136",
+    "AST-0137",
+    "AST-0138"
+  ],
+  "reviews": [
+    "RVW-0018",
+    "RVW-0019",
+    "RVW-0020",
+    "RVW-0021",
+    "RVW-0022",
+    "RVW-0023"
+  ],
   "sessions": "SES-0009",
-  "tasks": "TASK-0014"
+  "source_ids": [
+    "SRC-0032",
+    "SRC-0033",
+    "SRC-0034",
+    "SRC-0035"
+  ],
+  "tasks": "TASK-0014",
+  "text_bundle": "AST-0139"
 }

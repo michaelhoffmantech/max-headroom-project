@@ -1,0 +1,33 @@
+{
+  "actual": {
+    "byte_count": 750351,
+    "sha256": "98264901868b46204dc49148ef07d7a682bf024e9484ac674ed06f6d5cd89bd2"
+  },
+  "byte_identical": true,
+  "checked_at": "2027-01-01T00:00:51.705854+00:00",
+  "command": [
+    "C:\\dev\\max-headroom-project\\work\\bin\\ffmpeg.exe",
+    "-hide_banner",
+    "-nostdin",
+    "-n",
+    "-i",
+    "C:\\dev\\max-headroom-project\\evidence\\originals\\AST-0033\\dKnwhokvgxE-video-only.mp4",
+    "-map",
+    "0:v:0",
+    "-an",
+    "-vf",
+    "select='gte(t,36.236199000)',showinfo",
+    "-frames:v",
+    "1",
+    "-fps_mode",
+    "passthrough",
+    "C:\\dev\\max-headroom-project\\work\\object-catalog-reproduction\\backdrop.png"
+  ],
+  "expected": {
+    "byte_count": 750351,
+    "sha256": "98264901868b46204dc49148ef07d7a682bf024e9484ac674ed06f6d5cd89bd2"
+  },
+  "frame_id": "WGN-BACKDROP-S0004",
+  "source_asset": "AST-0033",
+  "source_pts_seconds": 36.2362
+}

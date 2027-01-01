@@ -1,0 +1,171 @@
+{
+  "access_limits": "Owner and selected reviewers; no outreach/spending/publication",
+  "actor": "/root",
+  "alternatives": [
+    "Generic resemblance rather than exact product match",
+    "Processing or overlapping hands/soft item rather than confidently identified glove",
+    "Printed/folded scenery or varied panel materials; patent appearance alone cannot select one",
+    "Some short actions/props remain between sampled frames"
+  ],
+  "audience": "owner_and_selected_reviewers",
+  "claims": [
+    {
+      "id": "CLM-0029",
+      "revision": 2
+    },
+    {
+      "id": "CLM-0030",
+      "revision": 1
+    },
+    {
+      "id": "CLM-0031",
+      "revision": 1
+    },
+    {
+      "id": "CLM-0032",
+      "revision": 1
+    },
+    {
+      "id": "CLM-0033",
+      "revision": 1
+    }
+  ],
+  "confidence": "moderate",
+  "confidence_reasons": "Descriptive recurrence/adjacent-frame checks support broad categories; restored source, occlusion, sampling, generic designs and missing diagnostics constrain interpretation.",
+  "created_at": "2026-12-31T23:53:39.942508+00:00",
+  "cycle_id": "CYC-0005",
+  "evidence": [
+    {
+      "asset_id": "AST-0034",
+      "limits": "Silent restored/upscaled hosted copy; no brand/material/identity/historical clock inferred",
+      "locator": {
+        "description": "Visible cylinder geometry in neighboring/dense samples",
+        "kind": "frame",
+        "precision": "Exact decoded frame IDs/PTS and PNG SHA256 in new-frame-index",
+        "time_base": "Source AST0034 decoded PTS seconds",
+        "value": "WTTW-S0047/0048 at23.023/23.5235; WTTW-PROP-EARLY-S0022 at23.4234; WTTW-PROP-A-S0035 at32.565867"
+      },
+      "role": "Visible cylinder geometry in neighboring/dense samples",
+      "source_id": "SRC-0017",
+      "source_revision": 4
+    },
+    {
+      "asset_id": "AST-0034",
+      "limits": "Silent restored/upscaled hosted copy; no brand/material/identity/historical clock inferred",
+      "locator": {
+        "description": "Curve, displaced face/backdrop and black bands in adjacent encoded frames",
+        "kind": "frame",
+        "precision": "Exact decoded frame IDs/PTS and PNG SHA256 in new-frame-index",
+        "time_base": "Source AST0034 decoded PTS seconds",
+        "value": "WTTW-CRESCENT-S0017–0019 (6.473133–6.5065)"
+      },
+      "role": "Curve, displaced face/backdrop and black bands in adjacent encoded frames",
+      "source_id": "SRC-0017",
+      "source_revision": 4
+    },
+    {
+      "asset_id": "AST-0131",
+      "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+      "locator": {
+        "description": "Metal-panel disclosed design and publication date",
+        "kind": "section",
+        "precision": "Retained HTML and derived text; exact scoped passage",
+        "value": "Publication metadata and Definitions/Description: Metal building-sheet crests, valleys and sloping webs"
+      },
+      "role": "Metal-panel disclosed design and publication date",
+      "source_id": "SRC-0032",
+      "source_revision": 3
+    },
+    {
+      "asset_id": "AST-0132",
+      "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+      "locator": {
+        "description": "Rigid-plastic reflective-panel disclosed design and publication date",
+        "kind": "section",
+        "precision": "Retained HTML and derived text; exact scoped passage",
+        "value": "Publication metadata and Definitions/Description: Rigid plastic corrugations and reflective/transmitting zones"
+      },
+      "role": "Rigid-plastic reflective-panel disclosed design and publication date",
+      "source_id": "SRC-0033",
+      "source_revision": 3
+    },
+    {
+      "asset_id": "AST-0133",
+      "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+      "locator": {
+        "description": "Head/socket/wire-handle disclosed design",
+        "kind": "section",
+        "precision": "Retained HTML and derived text; exact scoped passage",
+        "value": "Publication metadata and Definitions/Description: Molded plastic head and wire handle"
+      },
+      "role": "Head/socket/wire-handle disclosed design",
+      "source_id": "SRC-0034",
+      "source_revision": 3
+    },
+    {
+      "asset_id": "AST-0134",
+      "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+      "locator": {
+        "description": "One-piece molded disclosed design",
+        "kind": "section",
+        "precision": "Retained HTML and derived text; exact scoped passage",
+        "value": "Publication metadata and Definitions/Description: One-piece molded thermoplastic design"
+      },
+      "role": "One-piece molded disclosed design",
+      "source_id": "SRC-0035",
+      "source_revision": 3
+    },
+    {
+      "asset_id": "AST-0140",
+      "limits": "Groups are not physical-object/person counts; samples not entire motion history",
+      "locator": {
+        "description": "Bounded catalog coverage and source-linked grouping",
+        "kind": "section",
+        "precision": "Exact JSON keys and78row IDs",
+        "value": "counts, catalog and row_crosswalk; frame index/coverage manifests"
+      },
+      "role": "Catalog accounting only",
+      "source_id": "SRC-0014",
+      "source_revision": 4
+    },
+    {
+      "asset_id": "AST-0140",
+      "limits": "25groups include unresolved/context/overlays; no automatic product truth",
+      "locator": {
+        "description": "WTTW sampled observations and program/artifact separation",
+        "kind": "section",
+        "precision": "Exact JSON groups and source-linked occurrences",
+        "value": "counts, catalog and row_crosswalk; dense_visual_supplements"
+      },
+      "role": "Catalog accounting only",
+      "source_id": "SRC-0017",
+      "source_revision": 4
+    }
+  ],
+  "id": "FND-0003",
+  "limitations": [
+    "Not continuous playback/everyencodedframe across full files",
+    "Silent inputs; no audio or transcript verification",
+    "764sample entries include708unique sourcePTS positions and overlap",
+    "No newly authenticated1987 original, original timing, product/retailer or person",
+    "Historical novelty unclaimed; new-to-project visual consolidation only"
+  ],
+  "method": "Consolidate78prior rows; complete-span253sample survey; adaptive dense/native checks across511additional samples; rank before targeted queries; inspect/preserve four dated patenttext controls; actual separate review pending fixedtargets",
+  "narrative": {
+    "access_limit": "Owner and selected reviewers",
+    "alias": "project",
+    "byte_count": 45979,
+    "relative_path": "reports/media/object-and-scene-catalog-2026-12-31.md",
+    "sha256": "e49104b06ca4d07052e506d158fca72c502991d4056bc84c8bfdb3220f51ad11"
+  },
+  "next_action": "Seek less-processed diagnostic edges/markings and dated exact packaging only where it could discriminate a candidate; retain broad catalog and stop generic searches without new evidence",
+  "novelty_category": "new_to_project",
+  "novelty_search_ids": [
+    "SRCH-0093"
+  ],
+  "question": "What does broad object/scene review add beyond the prior selected-still inventory, and which source comparisons are justified?",
+  "result": "25feature-group catalog includes can-shaped cylinder missed by earlier selected-object labels, glove-like unresolved forms, finalhandleditem and costume/backdrop/staging/context. Curve at6.5s is distortion-associated/unresolved. Four patents supply preincident disclosed design controls only; no exactmaker/material/retailer/identity conclusion. Programcontext and sample gaps retained.",
+  "revision": 2,
+  "schema_version": 1,
+  "unknowns": {}
+}

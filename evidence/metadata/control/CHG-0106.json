@@ -1,0 +1,103 @@
+{
+  "change_integrity": {
+    "byte_count": 110519,
+    "sha256": "fbe86c33c7d44d608e5f6cf63a778a3af2db07df06bd0f0732e23447ec60cc5d"
+  },
+  "closure": null,
+  "id": "CHG-0106",
+  "outputs": [
+    {
+      "new": {
+        "byte_count": 20836,
+        "sha256": "5d27df593e2a4def51a42eedd2dc10f7162766a67155744315fc22d431bd77ea"
+      },
+      "path": "registers/tasks.csv",
+      "previous": {
+        "byte_count": 20223,
+        "sha256": "867b0fac83b545cac1c53f2ce43a3162b0cc703ae09dc831aeed404dbf99ab9e"
+      },
+      "staged": "registers/.tasks.csv.CHG-0106.stage"
+    },
+    {
+      "new": {
+        "byte_count": 6702,
+        "sha256": "69a2cbce39defaba90577ab7aa0ea36a7922f0e0c9b254bdad94d552d405f730"
+      },
+      "path": "reports/findings/reviews/RVW-0018.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/.RVW-0018.json.CHG-0106.stage"
+    },
+    {
+      "new": {
+        "byte_count": 6695,
+        "sha256": "400fdb1e82f914a48cc792432dab160aa49f72e7da16c6b0bb53cabba5d8120f"
+      },
+      "path": "reports/findings/reviews/RVW-0019.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/.RVW-0019.json.CHG-0106.stage"
+    },
+    {
+      "new": {
+        "byte_count": 6937,
+        "sha256": "b24b7eb4d6ec9a0a1cf58c7f7930ba9525b946f8b5c99f2c8497f91db893f426"
+      },
+      "path": "reports/findings/reviews/RVW-0020.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/.RVW-0020.json.CHG-0106.stage"
+    },
+    {
+      "new": {
+        "byte_count": 6950,
+        "sha256": "c0013d91d7a090e4890592a283e7ddb889f06b1c2c3c9cdd69042c1d351dfa8e"
+      },
+      "path": "reports/findings/reviews/RVW-0021.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/.RVW-0021.json.CHG-0106.stage"
+    },
+    {
+      "new": {
+        "byte_count": 19571,
+        "sha256": "02802b3a49e6605bc4c5030ce24e6bae2fa6c2d60e310115109c27b22bab54ce"
+      },
+      "path": "reports/findings/reviews/RVW-0022.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/.RVW-0022.json.CHG-0106.stage"
+    },
+    {
+      "new": {
+        "byte_count": 21096,
+        "sha256": "53f8e632d46e71e70f32eaed9326cbe5d6860633294c897340d68fb38ebee922"
+      },
+      "path": "reports/findings/reviews/RVW-0023.json",
+      "previous": null,
+      "staged": "reports/findings/reviews/.RVW-0023.json.CHG-0106.stage"
+    },
+    {
+      "new": {
+        "byte_count": 7850,
+        "sha256": "183f3e8588ff7d0f94640ec61de24ad3c59d1ab291a5a18909806b1a8ed3ecc9"
+      },
+      "path": "analysis/cycles/CYC-0005.json",
+      "previous": {
+        "byte_count": 7848,
+        "sha256": "53c02c4d59f11550d57eb3fa052e2929236317f16f8b077b78bd3c3e3d6c58af"
+      },
+      "staged": "analysis/cycles/.CYC-0005.json.CHG-0106.stage"
+    },
+    {
+      "new": {
+        "byte_count": 4500,
+        "sha256": "87f5d1a3b9b6e3ae403e15a52f319466a02f510a0547e1d1c9d273283dcde7ab"
+      },
+      "path": "evidence/metadata/sessions/SES-0009.json",
+      "previous": {
+        "byte_count": 2268,
+        "sha256": "4db366dfb8d84bf7aae7de67eb74024578c075b493f0b1deffe54f724f0d74c7"
+      },
+      "staged": "evidence/metadata/sessions/.SES-0009.json.CHG-0106.stage"
+    }
+  ],
+  "prepared_at": "2027-01-01T00:00:03.701313+00:00",
+  "published_at": "2027-01-01T00:00:03.736403+00:00",
+  "state": "published"
+}

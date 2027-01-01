@@ -1,0 +1,1094 @@
+US2934851A - Fly swatter 
+        - Google Patents
+US2934851A - Fly swatter 
+        - Google Patents
+Fly swatter
+Download PDF
+Info
+Publication number
+US2934851A
+US2934851A
+US795977A
+US79597759A
+US2934851A
+US 2934851 A
+US2934851 A
+US 2934851A
+US 795977 A
+US795977 A
+US 795977A
+US 79597759 A
+US79597759 A
+US 79597759A
+US 2934851 A
+US2934851 A
+US 2934851A
+Authority
+US
+United States
+Prior art keywords
+head
+side members
+handle
+cross
+braces
+Prior art date
+1959-02-27
+Legal status (The legal status is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the status listed.)
+Expired - Lifetime
+Application number
+US795977A
+Inventor
+Anthony J Grish
+Current Assignee (The listed assignees may be inaccurate. Google has not performed a legal analysis and makes no representation or warranty as to the accuracy of the list.)
+Individual
+Original Assignee
+Individual
+Priority date (The priority date is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the date listed.)
+1959-02-27
+Filing date
+1959-02-27
+Publication date
+1960-05-03
+1959-02-27
+Application filed by Individual
+filed
+Critical
+Individual
+1959-02-27
+Priority to US795977A
+priority
+Critical
+patent/US2934851A/en
+1960-05-03
+Application granted
+granted
+Critical
+1960-05-03
+Publication of US2934851A
+publication
+Critical
+patent/US2934851A/en
+1977-05-03
+Anticipated expiration
+legal-status
+Critical
+Status
+Expired - Lifetime
+legal-status
+Critical
+Current
+Links
+USPTO
+USPTO PatentCenter
+USPTO Assignment
+Espacenet
+Global Dossier
+Discuss
+238000000465
+moulding
+Methods
+0.000
+description
+9
+239000000463
+material
+Substances
+0.000
+description
+8
+239000012815
+thermoplastic material
+Substances
+0.000
+description
+7
+230000003247
+decreasing effect
+Effects
+0.000
+description
+5
+239000004677
+Nylon
+Substances
+0.000
+description
+4
+238000001746
+injection moulding
+Methods
+0.000
+description
+4
+229920001778
+nylon
+Polymers
+0.000
+description
+4
+238000010276
+construction
+Methods
+0.000
+description
+3
+229910003460
+diamond
+Inorganic materials
+0.000
+description
+3
+239000010432
+diamond
+Substances
+0.000
+description
+3
+238000000034
+method
+Methods
+0.000
+description
+3
+239000004033
+plastic
+Substances
+0.000
+description
+3
+229920003023
+plastic
+Polymers
+0.000
+description
+3
+241000238631
+Hexapoda
+Species
+0.000
+description
+2
+238000005452
+bending
+Methods
+0.000
+description
+2
+238000004519
+manufacturing process
+Methods
+0.000
+description
+2
+208000036366
+Sensation of pressure
+Diseases
+0.000
+description
+1
+238000005299
+abrasion
+Methods
+0.000
+description
+1
+238000007664
+blowing
+Methods
+0.000
+description
+1
+230000007423
+decrease
+Effects
+0.000
+description
+1
+230000009977
+dual effect
+Effects
+0.000
+description
+1
+238000002347
+injection
+Methods
+0.000
+description
+1
+239000007924
+injection
+Substances
+0.000
+description
+1
+230000005923
+long-lasting effect
+Effects
+0.000
+description
+1
+239000000843
+powder
+Substances
+0.000
+description
+1
+230000000284
+resting effect
+Effects
+0.000
+description
+1
+229920003002
+synthetic resin
+Polymers
+0.000
+description
+1
+239000000057
+synthetic resin
+Substances
+0.000
+description
+1
+229920001169
+thermoplastic
+Polymers
+0.000
+description
+1
+239000004416
+thermosoftening plastic
+Substances
+0.000
+description
+1
+210000000707
+wrist
+Anatomy
+0.000
+description
+1
+Images
+Classifications
+A
+—
+HUMAN NECESSITIES
+A01
+—
+AGRICULTURE; FORESTRY; ANIMAL HUSBANDRY; HUNTING; TRAPPING; FISHING
+A01M
+—
+CATCHING, TRAPPING OR SCARING OF ANIMALS; APPARATUS FOR THE DESTRUCTION OF NOXIOUS ANIMALS OR NOXIOUS PLANTS
+A01M3/00
+—
+Manual implements, other than sprayers or powder distributors, for catching or killing insects, e.g. butterfly nets
+A01M3/02
+—
+Fly-swatters
+Definitions
+fly swatter
+dictate its structural form. It should, of course, be light in weight for ease of handling. A relatively long handle is desirable, partly in order to reach to otherwise inacoessible points, but also in order that a simple flick of the wrist will cause the head or blade of the swatter to travel at high speed; Of course, the head should permit air to pass through readily to minimize air resistance to the stroke and to avoid blowing the insect away before being hit.
+the end of the handle
+should be relatively stiff and sizedto afford a firm grip for the user, whereas toward the head or blade and in the head itself more flexibility is desirable and preferably also enough resilience for the user to whip the head rapidly toward a surface, the handle bending beyond the hand grip during the effective stroke of the swatter and then springing back to its normal straight condition. Flexibility also minimizes the risk of breakage of or damage to the surface or object on which the insect may be resting when swatted. Above all, it is essential that such a device be capable of quantity production at nominal cost.
+the structural features and the resquirements of quantity productionrnentioned above
+cannot be met satisfactorily, however, without special provisions for flow of the hot plasticmate'rial during the molding operation.
+the present invention
+resides in a particular swatter de' sign and construction "set forth hereinafter and defined in the claims, whereby the dual result is secured of providing the desirable structural features mentioned above in a physical shape such that the corresponding mold space provides for adequate flow of the material and complete filling of the most remote corners and smallest interstices in spite of the necessarily and inherently diflicult-to-fill design.
+Fig. 1
+is a plan view of a fly swatter of preferred design
+Fig. 2
+is a side view of the fly swatter
+Fig. 3
+is a section on the line 33 of Fig. 1;
+Fig. 4
+is an enlarged detail of part of the head of the fly swatter.
+Figs. 5 and 6
+are sections on the lines 5-5 and 6-6 respectively of Fig. 1.
+the two main parts of the swatter
+are the handle indicated generally at 1 and the head indicated generally at 2.
+the entire swatter
+is made in one piece by molding thermoplastic material, preferably nylon plastic, by injection molding or like pressure molding technique.
+thermoplastic material
+preferably nylon plastic
+injection molding or like pressure molding technique
+For molding purposes, and also to provide stiffness at the end of the handle and relative flexibility toward and in the head, the thickness of the swatter progressively decreases from the extreme end of the handle to the head, as clearly shown by Fig. 2.
+the handle 1
+comprises two spaced parallel side members 3 and 4 connected at suitable points throughout their length by cross braces and suitably terminating at their outer ends in a loop 5 which may be used to hang up the device when not in use.
+the members 3, 4 .
+are elongated in cross section, having their greatest dimension in a direction perpendicular to the plane of the head, their thickness in a direction parallel to said plane being substantially less.
+the taper of the handle mentioned above
+is provided by increasing the extent of elongation of the cross section of the side members toward the outer loop end of the handle.
+the cross section of these members
+is preferably in the shape of a diamond, and at the loop end is elongated to the extent that the long dimension is roughly three times the short dimension of the diamond.
+the loop end itself
+may have any desired thickness.
+the cross sectional elongation of the side members described above
+disappears at the loop end, the loop 5 itself being relatively hat and thin. Additional strength may be provided by a thin web 6 and a vertical rib 7.
+the cross sectional elongation of the side members'ii, 4 near the loop end
+contributes materially toward the stiffness desired in this portion of the handle for reasons stated above, 'while the decreasing elongation of the cross section of these side members toward the head results in increasing flexibility of the handle in said perpendicular direction.
+the cross braces between said side members
+are preferably arranged to promote these results, and at the same time to provide adequate resistance to collapse of the handle due to bending of the side members inwardly toward one another and/or tilting of either or both side members relative to their normal positions.
+cross braces
+A preferred arrangement of cross braces is shown in the drawings. Beginning at the loop. end is a series of seven cross braces having the same longitudinal spacing relative to each other. These cross braces also have the cross sectional shape of a perpendicularly elongated diamond, and their relatively close spacing makes for stiffness and rigidity in this grip portion of the handle. However, the perpendicular dimension of some of this series .of cross braces may be less than that of the side members, since they still provide stiffness against collapse of the side members whereas the remaining braces of full height prevent tilting of the side members as well as provide stilfness. As shown, every other cross brace 8 of the series has the same perpendicular dimension as the :side members 3 and 4 while the intermediate cross braces 9 are only about one-half to two-thirds as high, roughly speaking. 1
+the cross braces
+may -be spaced farther apart since as already explained the need for stifiness yields to the desire for flexibility in this section.
+These cross braces
+also vary in perpendicular cross sectional elongation for reasons explained above, preferably alternating like the braces 8 and 9.
+the inlet of the thermoplastic material
+should preferably be at or near the midpoint of the length of the mold, it is desirable to have a transverse mold channel connecting the channels of the side. members 3 and 4 near the midpoint of the moldspace and of sufiicient cross sectional size to permit ready flow of the material transversely between said side members and equalization of longitudinal flow in both directions from the point of injection.
+the head 2
+is composed of a lattice of intersecting filaments disposed at right angles and merging integrally at their intersections, as shown in Fig. 4, the longitudinally extending filaments being indicated at 13 and the transversely extending filaments at 14. At the intersections of these filaments, fillets 15 are preferably provided in each corner in order to relieve stresses in the material. 7
+certain of the filaments 13 and 14
+are of enlarged cross section and act as runners. These include the transversely extending, filament, 16 which forms the end of the head and with which the side members 3 and 4 merge.
+the mold channel which forms the filament 16
+is supplied with material through the channels forming the side members 3 and 4, flow through which is facilitated by their less elongated cross section (compare Figs.' 5 and 6).
+a fly swatter of thermoplastic material molded integrally into a one-piece structure
+comprising a substantially rectangular head and a handle extending from one side thereof, said handle comprising spaced parallel side members connected by cross braces and said head comprising a lattice-work of filaments intersecting each other at right angles, the dimensions of said side members in a direction perpendicular to the plane of the head being greatest at a point adjacent the end of the handle and decreasing progressively to the junctures of said side transverse filament '16 is kept approximately equal to that H 1
+certain of the longitudinal filaments
+are also enlarged in cross section to act as runners.
+the head 2
+has four such longitudinal runners, two of which indicated at 18 form the side edges of the head and not only strengthen it but also carry extra material from the ends of transverse filament 16 down to the ends of the transverse filaments 14. v It is in supplying these edge runners 18 that the diagonal braces 17 are especially advantageous. Near the center of the head, and approximately in line with the side members 3 and 4, are two more longitudinal runners 19. Preferably the height of the runners 18 and 19 tapers progressively from the transverse filament 16 to the opposite end of the head.
+the design and construction of the fly swatter shown in the drawings
+not only satisfy the requirements for satisfactory use, but also make it possible to provide a mold space so shaped asto be adapted for the injection molding or other pressure molding technique members withthat filament transverse to said handle which forms the edge of said head, said transverse filament and the adjoining ends of said side members having substantially the same'thickness in said perpendicular direction, and a plurality of transversely spaced longitudinal filaments starting from said transverse filament with said same thickness and extending with progressively decreasing thickness to the opposite free edge of said head, the remaining filaments of said head having a thickness substantially less than that of said transverse filament.
+a fly swatter as defined in claim '1
+two of said longitudinal filaments forming the side edges of said head and at least one longitudinal filament being disposedapp roximately midway between said side edges.
+a fly swatter as defined in claim 1
+having diagonal braces extending from said side members outwardly to said transverse filament.
+a fly swatter of thermoplastic material molded integrally into a one-piece structure
+comprising a substantially rectangular head and a handle extending from one side thereof, said head comprising a network of filaments intersecting eachother substantially at right angles, said handle comprising spaced parallel side members having a greater dimension in a direction perpendicular to the plane of said head than in a direction parallel to said plane, the dimensions of said side members in said perpendicular direction being greatest at a point adjacent the end of the handle and decreasing progressively to the junctures of said side members "with said head, said side members being joined integrally by a plurality of cross braces spaced along the length of the handle and elongated in cross-sectional shape with their greatest dimensions in said perpendicular direction but not exceeding the corresponding dimensions of said side members.
+a fly swatter as defined in claim 4
+alternate cross braces having approximately the same dimension as said side members in said perpendicular direction and the other cross braces having a substantially decreased dimension in said perpendicular direction.
+a fly swatter as defined in claim 4
+the spacing between cross braces being less at the end of the handle remote from said head and greater adjacent said head.
+Landscapes
+Life Sciences & Earth Sciences
+(
+AREA
+)
+Pest Control & Pesticides
+(
+AREA
+)
+Engineering & Computer Science
+(
+AREA
+)
+Insects & Arthropods
+(
+AREA
+)
+Wood Science & Technology
+(
+AREA
+)
+Zoology
+(
+AREA
+)
+Environmental Sciences
+(
+AREA
+)
+Injection Moulding Of Plastics Or The Like
+(
+AREA
+)
+Description
+y 3, 1960 A. J. GRISH 2,934,851
+FLY SWATTER Filed Feb. 27, 1959 IN VE NT OR ANTHONY d. GRISH ATTORNEYS nited This invention relates to fly swatters and more particularly to such devices which are made in one piece and entirely of molded thermoplastic material, such as nylon, for example.
+The purpose and manner of use of a fly swatter dictate its structural form. It should, of course, be light in weight for ease of handling. A relatively long handle is desirable, partly in order to reach to otherwise inacoessible points, but also in order that a simple flick of the wrist will cause the head or blade of the swatter to travel at high speed; Of course, the head should permit air to pass through readily to minimize air resistance to the stroke and to avoid blowing the insect away before being hit. The end of the handle should be relatively stiff and sizedto afford a firm grip for the user, whereas toward the head or blade and in the head itself more flexibility is desirable and preferably also enough resilience for the user to whip the head rapidly toward a surface, the handle bending beyond the hand grip during the effective stroke of the swatter and then springing back to its normal straight condition. Flexibility also minimizes the risk of breakage of or damage to the surface or object on which the insect may be resting when swatted. Above all, it is essential that such a device be capable of quantity production at nominal cost.
+It has been found that the foregoing requirements can be met very satisfactorily by fly swatters of the construction described hereinafter and made entirely of molded thermoplastic material in one piece. Various well known and readily available thermoplastic synthetic resins can be used for this purpose according to known pressure molding techniques. In injection molding, for example, a charge of heat-softened thermoplastic material is forced under pressure into a hollow mold and allowed to set or freeze therein, after which the pres-sure is discontinued, the mold opened, and the finished article removed. Nylon plastics and molding powders are especially suited for :the purpose because of their outstanding toughness, resistance, abrasion resistance, ability to be molded in thin sections, .etc. ,Swatters made from nylon plastic in its natural color have an attractive translucent creamy white appearance, are light, strong and durable, and have the known and inherent properties andqualities ofnylon.
+' The structural features and the resquirements of quantity productionrnentioned above cannot be met satisfactorily, however, without special provisions for flow of the hot plasticmate'rial during the molding operation. The present invention resides in a particular swatter de' sign and construction "set forth hereinafter and defined in the claims, whereby the dual result is secured of providing the desirable structural features mentioned above in a physical shape such that the corresponding mold space provides for adequate flow of the material and complete filling of the most remote corners and smallest interstices in spite of the necessarily and inherently diflicult-to-fill design.
+tes atent l 2,934,851 Patented May 3, 1960 In the drawings:
+Fig. 1 is a plan view of a fly swatter of preferred design;
+Fig. 2 is a side view of the fly swatter;
+Fig. 3 is a section on the line 33 of Fig. 1;
+Fig. 4 is an enlarged detail of part of the head of the fly swatter; and
+Figs. 5 and 6 are sections on the lines 5-5 and 6-6 respectively of Fig. 1.
+Referring to the drawings, the two main parts of the swatter are the handle indicated generally at 1 and the head indicated generally at 2. The entire swatter is made in one piece by molding thermoplastic material, preferably nylon plastic, by injection molding or like pressure molding technique. For molding purposes, and also to provide stiffness at the end of the handle and relative flexibility toward and in the head, the thickness of the swatter progressively decreases from the extreme end of the handle to the head, as clearly shown by Fig. 2.
+The handle 1 comprises two spaced
+parallel side members
+3 and 4 connected at suitable points throughout their length by cross braces and suitably terminating at their outer ends in a
+loop
+5 which may be used to hang up the device when not in use. Preferably the
+members
+3, 4 .are elongated in cross section, having their greatest dimension in a direction perpendicular to the plane of the head, their thickness in a direction parallel to said plane being substantially less. The taper of the handle mentioned above is provided by increasing the extent of elongation of the cross section of the side members toward the outer loop end of the handle. As shown, the cross section of these members is preferably in the shape of a diamond, and at the loop end is elongated to the extent that the long dimension is roughly three times the short dimension of the diamond.
+The loop end itself, however, may have any desired thickness. Preferably and as shown, the cross sectional elongation of the side members described above disappears at the loop end, the
+loop
+5 itself being relatively hat and thin. Additional strength may be provided by a
+thin web
+6 and a vertical rib 7.
+The cross sectional elongation of the side members'ii, 4 near the loop end contributes materially toward the stiffness desired in this portion of the handle for reasons stated above, 'while the decreasing elongation of the cross section of these side members toward the head results in increasing flexibility of the handle in said perpendicular direction. The cross braces between said side members are preferably arranged to promote these results, and at the same time to provide adequate resistance to collapse of the handle due to bending of the side members inwardly toward one another and/or tilting of either or both side members relative to their normal positions.
+A preferred arrangement of cross braces is shown in the drawings. Beginning at the loop. end is a series of seven cross braces having the same longitudinal spacing relative to each other. These cross braces also have the cross sectional shape of a perpendicularly elongated diamond, and their relatively close spacing makes for stiffness and rigidity in this grip portion of the handle. However, the perpendicular dimension of some of this series .of cross braces may be less than that of the side members, since they still provide stiffness against collapse of the side members whereas the remaining braces of full height prevent tilting of the side members as well as provide stilfness. As shown, every
+other cross brace
+8 of the series has the same perpendicular dimension as the :
+side members
+3 and 4 while the
+intermediate cross braces
+9 are only about one-half to two-thirds as high, roughly speaking. 1
+Throughout the remainder of the handle toward the head, the cross braces may -be spaced farther apart since as already explained the need for stifiness yields to the desire for flexibility in this section. These cross braces also vary in perpendicular cross sectional elongation for reasons explained above, preferably alternating like the
+braces
+8 and 9. Moreover, since for injection molding under pressure, the inlet of the thermoplastic material should preferably be at or near the midpoint of the length of the mold, it is desirable to have a transverse mold channel connecting the channels of the side.
+members
+3 and 4 near the midpoint of the moldspace and of sufiicient cross sectional size to permit ready flow of the material transversely between said side members and equalization of longitudinal flow in both directions from the point of injection. can'be accomplished advantageously by enlarging the cross section of one 'of the cross braces. In the drawings, these several results are accomplished by the provision of
+alternate cross braces
+10 which like the
+cross braces
+9 have less perpendicular dimensions than the side members, the
+intermediate braces
+11 and 12 however having the full height of .said side members. The
+brace
+11 serves as the transverse mold vchannel mentioned above, being substantially thicker in cross section as clearly shown in Fig. 3.
+The head 2 is composed of a lattice of intersecting filaments disposed at right angles and merging integrally at their intersections, as shown in Fig. 4, the longitudinally extending filaments being indicated at 13 and the transversely extending filaments at 14. At the intersections of these filaments, fillets 15 are preferably provided in each corner in order to relieve stresses in the material. 7 In order to provide for proper flow of material during the molding operation, certain of the
+filaments
+13 and 14 are of enlarged cross section and act as runners. These include the transversely extending, filament, 16 which forms the end of the head and with which the
+side members
+3 and 4 merge. During the molding operation, the mold channel which forms the
+filament
+16 is supplied with material through the channels forming the
+side members
+3 and 4, flow through which is facilitated by their less elongated cross section (compare Figs.' 5 and 6).
+Lateral flow of material along the mold channel of
+filament
+16 is further promoted by channels forming
+diagonal braces
+17 which extend from the side members outwardly to points adjacent the ends of the
+transverse filament
+16 and may be suitably curved as shown. In this way the supply of material available near'the ends of the needed for high quantity, low cost production. The re sulting product is not only very satisfactory in use, but also attractive in appearance and at the same time strong and durable, and inexpensive and long-lasting.
+It will be understood that reference should be had to the appended claims for a definition of the limits of the invention. 1
+What is claimed is:
+1. A fly swatter of thermoplastic material molded integrally into a one-piece structure comprising a substantially rectangular head and a handle extending from one side thereof, said handle comprising spaced parallel side members connected by cross braces and said head comprising a lattice-work of filaments intersecting each other at right angles, the dimensions of said side members in a direction perpendicular to the plane of the head being greatest at a point adjacent the end of the handle and decreasing progressively to the junctures of said side transverse filament '16 is kept approximately equal to that H 1 In order to assist in filling the channels for the
+transverse filaments
+14, certain of the longitudinal filaments are also enlarged in cross section to act as runners. In the form shown the head 2 has four such longitudinal runners, two of which indicated at 18 form the side edges of the head and not only strengthen it but also carry extra material from the ends of
+transverse filament
+16 down to the ends of the
+transverse filaments
+14. v It is in supplying these
+edge runners
+18 that the
+diagonal braces
+17 are especially advantageous. Near the center of the head, and approximately in line with the
+side members
+3 and 4, are two more
+longitudinal runners
+19. Preferably the height of the
+runners
+18 and 19 tapers progressively from the
+transverse filament
+16 to the opposite end of the head.
+Thus the design and construction of the fly swatter shown in the drawings not only satisfy the requirements for satisfactory use, but also make it possible to provide a mold space so shaped asto be adapted for the injection molding or other pressure molding technique members withthat filament transverse to said handle which forms the edge of said head, said transverse filament and the adjoining ends of said side members having substantially the same'thickness in said perpendicular direction, and a plurality of transversely spaced longitudinal filaments starting from said transverse filament with said same thickness and extending with progressively decreasing thickness to the opposite free edge of said head, the remaining filaments of said head having a thickness substantially less than that of said transverse filament.
+2. A fly swatter as defined in claim '1, two of said longitudinal filaments forming the side edges of said head and at least one longitudinal filament being disposedapp roximately midway between said side edges.
+3. A fly swatter as defined in claim 1 having diagonal braces extending from said side members outwardly to said transverse filament.
+4. A fly swatter of thermoplastic material molded integrally into a one-piece structure comprising a substantially rectangular head and a handle extending from one side thereof, said head comprising a network of filaments intersecting eachother substantially at right angles, said handle comprising spaced parallel side members having a greater dimension in a direction perpendicular to the plane of said head than in a direction parallel to said plane, the dimensions of said side members in said perpendicular direction being greatest at a point adjacent the end of the handle and decreasing progressively to the junctures of said side members "with said head, said side members being joined integrally by a plurality of cross braces spaced along the length of the handle and elongated in cross-sectional shape with their greatest dimensions in said perpendicular direction but not exceeding the corresponding dimensions of said side members.
+5. A fly swatter as defined in
+claim
+4, alternate cross braces having approximately the same dimension as said side members in said perpendicular direction and the other cross braces having a substantially decreased dimension in said perpendicular direction.
+6. A fly swatter as defined in
+claim
+4, the spacing between cross braces being less at the end of the handle remote from said head and greater adjacent said head.
+References Cited in the file of this patent I UNITED STATES PATENTS Sweden Aug. 19, 1911
+US795977A
+1959-02-27
+1959-02-27
+Fly swatter
+Expired - Lifetime
+US2934851A
+(
+en
+)
+Priority Applications (1)
+Application Number
+Priority Date
+Filing Date
+Title
+US795977A
+US2934851A
+(
+en
+)
+1959-02-27
+1959-02-27
+Fly swatter
+Applications Claiming Priority (1)
+Application Number
+Priority Date
+Filing Date
+Title
+US795977A
+US2934851A
+(
+en
+)
+1959-02-27
+1959-02-27
+Fly swatter
+Publications (1)
+Publication Number
+Publication Date
+US2934851A
+true
+US2934851A
+              (
+en
+)
+1960-05-03
+Family
+ID=25166928
+Family Applications (1)
+Application Number
+Title
+Priority Date
+Filing Date
+US795977A
+Expired - Lifetime
+US2934851A
+(
+en
+)
+1959-02-27
+1959-02-27
+Fly swatter
+Country Status (1)
+Country
+Link
+US
+(
+1
+)
+US2934851A
+(
+en
+)
+Cited By (16)
+* Cited by examiner, † Cited by third party
+Publication number
+Priority date
+Publication date
+Assignee
+Title
+US3984937A
+(
+en
+)
+*
+1975-07-21
+1976-10-12
+Hamilton Robert E
+Flyswatter device
+US4242828A
+(
+en
+)
+*
+1979-04-25
+1981-01-06
+Schurger Severin G
+Fly swatter
+USD281269S
+(
+en
+)
+1982-12-23
+1985-11-05
+Snyder Kirk D
+Fly swatter blade
+US4674227A
+(
+en
+)
+*
+1985-11-04
+1987-06-23
+Maier Bruce V
+Dual purpose flyswatter
+USD292428S
+(
+en
+)
+1985-05-13
+1987-10-20
+David L. Nelson
+Fly swatter blade
+US5377446A
+(
+en
+)
+*
+1993-07-26
+1995-01-03
+Dileo; Richard
+Flying insect swatter
+USD369198S
+(
+en
+)
+1995-01-30
+1996-04-23
+Hickman Edward R
+Combined fly swatter and vacuum
+USD415814S
+(
+en
+)
+*
+1998-07-13
+1999-10-26
+Present Investment Corp.
+Fly swatter
+USD532480S1
+(
+en
+)
+*
+2005-04-28
+2006-11-21
+Garcia Ronald D
+Flyswatter with telescopically extendable handle
+US20070271839A1
+(
+en
+)
+*
+2006-05-29
+2007-11-29
+Kuei-Tzu Su
+Electronic mosquito racket
+US7484328B1
+(
+en
+)
+*
+2004-05-05
+2009-02-03
+John Richard Daugherty
+Finger mounted insect dissuasion device and method of use
+US7739830B1
+(
+en
+)
+*
+2006-03-23
+2010-06-22
+Leola Wells
+Vacuum-creating fly swatter
+US8915014B1
+(
+en
+)
+*
+2004-05-05
+2014-12-23
+John Richard Daugherty
+Finger mounted insect dissuasion device and method of use
+USD754279S1
+(
+en
+)
+*
+2014-12-23
+2016-04-19
+Nancy Moore
+Fly swatter
+USD807469S1
+(
+en
+)
+*
+2015-05-06
+2018-01-09
+Charles Amash Imports, Inc.
+Jumbo telescopic fly swatter
+USD829067S1
+(
+en
+)
+2016-12-15
+2018-09-25
+Charles Amash Imports, Inc.
+Telescoping tool with stick handle
+Citations (3)
+* Cited by examiner, † Cited by third party
+Publication number
+Priority date
+Publication date
+Assignee
+Title
+US962869A
+(
+en
+)
+*
+1909-10-27
+1910-06-28
+Thomas Riley Wallis
+Insect-destroyer.
+US1628486A
+(
+en
+)
+*
+1926-10-26
+1927-05-10
+Azamber John
+Fly swatter
+US1882291A
+(
+en
+)
+*
+1931-12-07
+1932-10-11
+Stanley G Monroe
+Fly swatter
+1959
+1959-02-27
+US
+US795977A
+patent/US2934851A/en
+not_active
+Expired - Lifetime
+Patent Citations (3)
+* Cited by examiner, † Cited by third party
+Publication number
+Priority date
+Publication date
+Assignee
+Title
+US962869A
+(
+en
+)
+*
+1909-10-27
+1910-06-28
+Thomas Riley Wallis
+Insect-destroyer.
+US1628486A
+(
+en
+)
+*
+1926-10-26
+1927-05-10
+Azamber John
+Fly swatter
+US1882291A
+(
+en
+)
+*
+1931-12-07
+1932-10-11
+Stanley G Monroe
+Fly swatter
+Cited By (17)
+* Cited by examiner, † Cited by third party
+Publication number
+Priority date
+Publication date
+Assignee
+Title
+US3984937A
+(
+en
+)
+*
+1975-07-21
+1976-10-12
+Hamilton Robert E
+Flyswatter device
+US4242828A
+(
+en
+)
+*
+1979-04-25
+1981-01-06
+Schurger Severin G
+Fly swatter
+USD281269S
+(
+en
+)
+1982-12-23
+1985-11-05
+Snyder Kirk D
+Fly swatter blade
+USD292428S
+(
+en
+)
+1985-05-13
+1987-10-20
+David L. Nelson
+Fly swatter blade
+US4674227A
+(
+en
+)
+*
+1985-11-04
+1987-06-23
+Maier Bruce V
+Dual purpose flyswatter
+US5377446A
+(
+en
+)
+*
+1993-07-26
+1995-01-03
+Dileo; Richard
+Flying insect swatter
+USD369198S
+(
+en
+)
+1995-01-30
+1996-04-23
+Hickman Edward R
+Combined fly swatter and vacuum
+USD415814S
+(
+en
+)
+*
+1998-07-13
+1999-10-26
+Present Investment Corp.
+Fly swatter
+US8915014B1
+(
+en
+)
+*
+2004-05-05
+2014-12-23
+John Richard Daugherty
+Finger mounted insect dissuasion device and method of use
+US7484328B1
+(
+en
+)
+*
+2004-05-05
+2009-02-03
+John Richard Daugherty
+Finger mounted insect dissuasion device and method of use
+USD532480S1
+(
+en
+)
+*
+2005-04-28
+2006-11-21
+Garcia Ronald D
+Flyswatter with telescopically extendable handle
+US7739830B1
+(
+en
+)
+*
+2006-03-23
+2010-06-22
+Leola Wells
+Vacuum-creating fly swatter
+US20070271839A1
+(
+en
+)
+*
+2006-05-29
+2007-11-29
+Kuei-Tzu Su
+Electronic mosquito racket
+USD754279S1
+(
+en
+)
+*
+2014-12-23
+2016-04-19
+Nancy Moore
+Fly swatter
+USD807469S1
+(
+en
+)
+*
+2015-05-06
+2018-01-09
+Charles Amash Imports, Inc.
+Jumbo telescopic fly swatter
+USD823982S1
+(
+en
+)
+2015-05-06
+2018-07-24
+Charles Amash Imports, Inc.
+Jumbo telescopic fly swatter
+USD829067S1
+(
+en
+)
+2016-12-15
+2018-09-25
+Charles Amash Imports, Inc.
+Telescoping tool with stick handle
+Similar Documents
+Publication
+Publication Date
+Title
+US4697377A
+(
+en
+)
+1987-10-06
+Finger grip attachment for a fishing rod
+US3549189A
+(
+en
+)
+1970-12-22
+Tool handle
+US5727277A
+(
+en
+)
+1998-03-17
+Body washing apparatus with handle
+US5766104A
+(
+en
+)
+1998-06-16
+Toy striking implements
+US2075372A
+(
+en
+)
+1937-03-30
+Game device
+US5458108A
+(
+en
+)
+1995-10-17
+Hair comb
+US5197912A
+(
+en
+)
+1993-03-30
+Buoy for attachment to the net line of a fishing net
+AU567749B2
+(
+en
+)
+1987-12-03
+Flat body artificial lure
+US3576699A
+(
+en
+)
+1971-04-27
+Plastic bouquet holder
+US2673630A
+(
+en
+)
+1954-03-30
+Luggage handle
+KR930702042A
+(
+en
+)
+1993-09-08
+Sponge Foam Brush
+US586830A
+(
+en
+)
+1897-07-20
+Bicycle handle or gr
+US4621855A
+(
+en
+)
+1986-11-11
+Carrying handle
+US4190979A
+(
+en
+)
+1980-03-04
+Toy sleigh
+US2761685A
+(
+en
+)
+1956-09-04
+Shuttlecocks
+US1222791A
+(
+en
+)
+1917-04-17
+Kite.
+US5322279A
+(
+en
+)
+1994-06-21
+Double strung tennis racquet
+US2804276A
+(
+en
+)
+1957-08-27
+Kite
+US1994105A
+(
+en
+)
+1935-03-12
+Flexible fan handle
+US5261183A
+(
+en
+)
+1993-11-16
+Dual-position fish lure
+US2753649A
+(
+en
+)
+1956-07-10
+Artificial fish lure
+US2631295A
+(
+en
+)
+1953-03-17
+Artificial hand
+US2693330A
+(
+en
+)
+1954-11-02
+Plastic covered nonrigid winged box kite
+US4094035A
+(
+en
+)
+1978-06-13
+Curling broom
+JPH0371760U
+(
+en
+)
+1991-07-19

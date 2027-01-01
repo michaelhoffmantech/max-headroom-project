@@ -1,0 +1,63 @@
+{
+  "authorization": "Owner explicitly requests all four stages: consolidate, interval coverage/dense checks, rank, public research. No outreach/spending/publication authorized.",
+  "current_findings": [
+    {
+      "confidence": "moderate",
+      "id": "FND-0001",
+      "result": "Within the selected acquired digital files, Commons AST-0013 lacks recognizable return in the inspected sampled/terminal sequence; Archive AST-0014 visibly contains a post-mask studio return. The all-context alternative HYP-0008 is weakened, HYP-0009 supported with sampling/capture limits. No hypothesis is ruled out and H1-H7 remain untested.",
+      "revision": 2
+    },
+    {
+      "confidence": "moderate",
+      "id": "FND-0002",
+      "result": "Same five identifiable lab records, reordered, plus administrative deleted-page information sheet; official landscape pages omit visible side content retained in existing copy. No additional substantive lab report or changed legible overlapping wording identified. Full case completeness and excluded-page identity unresolved.",
+      "revision": 2
+    }
+  ],
+  "existing_objects_dataset": "AST-0113 r1",
+  "hypotheses": [
+    {
+      "id": "HYP-0001",
+      "status": "untested"
+    },
+    {
+      "id": "HYP-0002",
+      "status": "untested"
+    },
+    {
+      "id": "HYP-0003",
+      "status": "untested"
+    },
+    {
+      "id": "HYP-0004",
+      "status": "untested"
+    },
+    {
+      "id": "HYP-0005",
+      "status": "untested"
+    },
+    {
+      "id": "HYP-0006",
+      "status": "untested"
+    },
+    {
+      "id": "HYP-0007",
+      "status": "untested"
+    },
+    {
+      "id": "HYP-0008",
+      "status": "weakened"
+    },
+    {
+      "id": "HYP-0009",
+      "status": "supported"
+    }
+  ],
+  "prior_limits": [
+    "78 selected stills do not cover all encoded frames",
+    "Silent inputs; no audio/lip reading",
+    "Restored WTTW methods/capture lineage unknown",
+    "Program context must be separated from intrusion",
+    "No manufacturer, location, identity or mechanism established"
+  ]
+}

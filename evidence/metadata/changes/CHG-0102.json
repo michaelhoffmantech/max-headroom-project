@@ -1,0 +1,154 @@
+{
+  "actor": "research_assistant",
+  "created_at": "2026-12-31T23:48:55.177236+00:00",
+  "id": "CHG-0102",
+  "intended_final_file_manifest": {
+    "evidence/metadata/assets/AST-0134.json": {
+      "byte_count": 1539,
+      "sha256": "d5a6065a65931fb0d150e91a2be6d37b556fc6dc05733b46f88ea96defcbc7b3"
+    },
+    "registers/sources.csv": {
+      "byte_count": 71303,
+      "sha256": "5fee0b3c723b5d39678d40184f4e49015489bcf5ee5958e272aadf1041157166"
+    }
+  },
+  "operations": [
+    {
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-31T23:48:55.044270+00:00",
+        "actor": "research_assistant",
+        "byte_count": 130769,
+        "capture_date": null,
+        "completeness": null,
+        "created_at": "2026-12-31T23:48:55.044324+00:00",
+        "digitization_history": "Unchanged downloaded HTML before local analysis; historical transcription process unknown",
+        "id": "AST-0134",
+        "input_asset_ids": [],
+        "input_locators": [],
+        "kind": "acquired_original",
+        "known_edits": [],
+        "original_media_history": "Current HTML response for third-party patent representation; not historical paper original",
+        "processing": null,
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "b7226397960a5996db3740f9ea7606e1c517efe286a3912b3947cec86a881d26",
+        "source_id": "SRC-0035",
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "primary_evidence",
+          "relative_path": "AST-0134/US2934851A.html"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "completeness": "Not yet established; do not infer.",
+          "processing": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-12-31",
+        "account_status_json": {
+          "firsthand": "not_applicable",
+          "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+          "retrospective": "not_applicable"
+        },
+        "asset_ids_json": [],
+        "completeness": "partial",
+        "creator": "United States patent disclosure; Google Patents HTML transcription",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Technical comparison control, not incident record",
+            "precision": "not_applicable"
+          },
+          "publication_date": {
+            "basis": "Google Patents publication metadata and patent description header; third-party representation",
+            "precision": "day"
+          }
+        },
+        "event_date": "not_applicable",
+        "id": "SRC-0035",
+        "inspection_json": {
+          "limits": "Third-party HTML transcription; live text checked, no exact incident-object/product match or commercial availability inferred",
+          "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+          "text": "Root and actual separate reviewer read live HTML publication metadata and relevant Definitions/Description paragraphs: One-piece molded thermoplastic design",
+          "underlying_records": "Historical paper/original patent custody uninspected; HTML snapshot intake to follow"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "publication_date": "1960-05-03",
+        "restrictions": "Owner and selected reviewers; no publication action authorized",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 1,
+        "source_locator": "https://patents.google.com/patent/US2934851A/en",
+        "source_type": "Published patent text; dated technical design control",
+        "title": "US2934851A — Fly swatter",
+        "unknowns_json": {
+          "event_date": "Not established or not applicable to this bounded object/scene catalog."
+        }
+      },
+      "proposed": {
+        "access_date": "2026-12-31",
+        "account_status_json": {
+          "firsthand": "not_applicable",
+          "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+          "retrospective": "not_applicable"
+        },
+        "asset_ids_json": [
+          "AST-0134"
+        ],
+        "completeness": "partial",
+        "creator": "United States patent disclosure; Google Patents HTML transcription",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Technical comparison control, not incident record",
+            "precision": "not_applicable"
+          },
+          "publication_date": {
+            "basis": "Google Patents publication metadata and patent description header; third-party representation",
+            "precision": "day"
+          }
+        },
+        "event_date": "not_applicable",
+        "id": "SRC-0035",
+        "inspection_json": {
+          "limits": "Third-party HTML transcription; live text checked, no exact incident-object/product match or commercial availability inferred",
+          "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+          "text": "Root and actual separate reviewer read live HTML publication metadata and relevant Definitions/Description paragraphs: One-piece molded thermoplastic design",
+          "underlying_records": "Historical paper/original patent custody uninspected; HTML snapshot intake to follow"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "publication_date": "1960-05-03",
+        "restrictions": "Owner and selected reviewers; no publication action authorized",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 2,
+        "source_locator": "https://patents.google.com/patent/US2934851A/en",
+        "source_type": "Published patent text; dated technical design control",
+        "title": "US2934851A — Fly swatter",
+        "unknowns_json": {
+          "event_date": "Not established or not applicable to this bounded object/scene catalog."
+        }
+      }
+    }
+  ],
+  "reason": "Register unchanged supplied acquisition",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

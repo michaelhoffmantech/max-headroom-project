@@ -1,0 +1,193 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\dev\max-headroom-project\evidence\originals\AST-0034\V01Dv_TcxTI-video-only.mp4':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    creation_time   : 2026-06-11T06:06:01.000000Z
+  Duration: 00:01:39.27, start: 0.000000, bitrate: 4102 kb/s
+  Stream #0:0[0x1](und): Video: av1 (libaom-av1) (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 1440x1080 [SAR 1:1 DAR 4:3], 4090 kb/s, 59.94 fps, 59.94 tbr, 60k tbn (default)
+    Metadata:
+      creation_time   : 2026-06-11T06:06:01.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Stream mapping:
+  Stream #0:0 -> #0:0 (av1 (libaom-av1) -> png (native))
+[Parsed_showinfo_1 @ 000001e754aa0440] config in time_base: 1/60000, frame_rate: 60000/1001
+[Parsed_showinfo_1 @ 000001e754aa0440] config out time_base: 0/0, frame_rate: 0/0
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   0 pts:1681680 pts_time:28.028  duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:51F70FAC plane_checksum:[9B938126 7A899FDB F8EBEE8D] mean:[81 125 130] stdev:[69.4 8.9 6.1]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+Output #0, image2, to 'C:\dev\max-headroom-project\derived\frames\object-catalog-dense-2026-12-26\wttw-prop-a\frame-%04d.png':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: png, rgb24(pc, gbr/bt709/bt709, progressive), 1440x1080 [SAR 1:1 DAR 4:3], q=2-31, 200 kb/s, 59.94 fps, 59.94 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 png
+      creation_time   : 2026-06-11T06:06:01.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   1 pts:1689688 pts_time:28.161467 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:F3585970 plane_checksum:[8C519CB7 18CEEC10 FD96D08B] mean:[100 123 131] stdev:[72.5 10.9 7.8]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   2 pts:1697696 pts_time:28.294933 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:D6C8CD54 plane_checksum:[3B509CEE A036C2BC 637E6D9B] mean:[110 122 133] stdev:[72.8 11.2 9.2]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   3 pts:1705704 pts_time:28.4284 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:0D9E099E plane_checksum:[BD3CC359 CFC153C6 1E3FF261] mean:[124 120 134] stdev:[68.5 14.5 9.5]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   4 pts:1713712 pts_time:28.561867 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:B9FB31FF plane_checksum:[F5E2E2A9 F8FEF800 B93B5738] mean:[138 126 132] stdev:[62.4 14.6 7.9]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   5 pts:1721720 pts_time:28.695333 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:6D3266D9 plane_checksum:[77096482 E0425C3B 9ED6A60D] mean:[139 128 130] stdev:[62.6 13.5 7.2]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   6 pts:1729728 pts_time:28.8288 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:887FF8C0 plane_checksum:[133770F7 7D8BF2B6 13349504] mean:[134 128 130] stdev:[66.0 14.0 7.6]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   7 pts:1737736 pts_time:28.962267 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:43A74DFB plane_checksum:[5C57F55B 97EB0ECB 7DDC49C6] mean:[126 129 129] stdev:[69.9 12.5 7.3]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+frame=    4 fps=0.5 q=-0.0 size=N/A time=00:00:28.44 bitrate=N/A speed=3.24x elapsed=0:00:08.77    
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   8 pts:1745744 pts_time:29.095733 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:3280EBCB plane_checksum:[348D1461 99FA02E0 E2A5D48A] mean:[113 130 128] stdev:[72.3 10.9 6.7]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:   9 pts:1753752 pts_time:29.2292 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:0DFAA304 plane_checksum:[3BDC8D7F 1EFD8F95 C99A85E1] mean:[108 131 128] stdev:[71.6 10.1 6.3]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  10 pts:1761760 pts_time:29.362667 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:FCEB0474 plane_checksum:[E779527A F6221CA3 3CA39548] mean:[107 130 127] stdev:[70.7 8.8 6.0]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  11 pts:1769768 pts_time:29.496133 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:0DDB8B0A plane_checksum:[B97DF680 49C19DCC 025EF6A0] mean:[108 130 127] stdev:[68.7 8.3 5.4]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  12 pts:1777776 pts_time:29.6296 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:587ABB87 plane_checksum:[62C2CC92 1BB37839 4FD076AD] mean:[85 123 129] stdev:[59.4 5.2 4.1]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  13 pts:1785784 pts_time:29.763067 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:55B60CA8 plane_checksum:[F63D1F06 EDDCB554 0ACD383F] mean:[89 123 129] stdev:[61.2 4.4 3.7]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  14 pts:1793792 pts_time:29.896533 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:6F4FCCBF plane_checksum:[287FA54E 5E33793E 3DF4AE24] mean:[97 123 130] stdev:[65.5 4.2 3.5]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  15 pts:1801800 pts_time:30.03   duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:14CB08F3 plane_checksum:[C2B9D948 75D069E7 F64FC5A6] mean:[105 123 130] stdev:[70.5 4.5 3.6]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  16 pts:1809808 pts_time:30.163467 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:3C064490 plane_checksum:[5005F6B7 303DA305 3D2FAAB6] mean:[106 123 130] stdev:[73.7 4.4 3.5]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  17 pts:1817816 pts_time:30.296933 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:06EB44AE plane_checksum:[F4B706E0 8A61BA21 F1C9839E] mean:[108 123 130] stdev:[74.3 4.8 3.7]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+frame=   14 fps=1.5 q=-0.0 size=N/A time=00:00:29.77 bitrate=N/A speed=3.21x elapsed=0:00:09.28    
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  18 pts:1825824 pts_time:30.4304 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:2233C26A plane_checksum:[E8361437 5AB0E26B 3676CBB9] mean:[112 122 131] stdev:[73.9 6.7 5.0]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  19 pts:1833832 pts_time:30.563867 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:5D11C63C plane_checksum:[9B0E21AD 4E162107 16738388] mean:[118 119 133] stdev:[73.1 10.8 7.3]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  20 pts:1841840 pts_time:30.697333 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:10934E03 plane_checksum:[3BFD4219 D980435B D949C880] mean:[132 123 132] stdev:[72.4 11.5 8.2]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  21 pts:1849848 pts_time:30.8308 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:59142EF5 plane_checksum:[758C01F2 56F02E33 2ED4FEC1] mean:[113 124 131] stdev:[73.2 10.4 7.4]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  22 pts:1857856 pts_time:30.964267 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:1E08525E plane_checksum:[51626293 AA55BB44 9E2D3478] mean:[100 125 130] stdev:[72.9 9.0 6.8]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  23 pts:1865864 pts_time:31.097733 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:4BFCF864 plane_checksum:[38D1E3B8 C9EA5F63 7C46B53A] mean:[98 125 130] stdev:[71.8 8.5 6.7]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  24 pts:1873872 pts_time:31.2312 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:DE4C3BE0 plane_checksum:[3504542F C11005F7 8534E1AB] mean:[101 125 130] stdev:[72.8 8.4 6.3]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  25 pts:1881880 pts_time:31.364667 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:A434C4DA plane_checksum:[ECBBCEFB 8FB020BE 77D4D512] mean:[101 125 130] stdev:[72.7 8.9 6.8]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  26 pts:1889888 pts_time:31.498133 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:AA0202FD plane_checksum:[2ACC163F 44AD0C07 89FCE0A8] mean:[104 125 130] stdev:[73.2 8.6 7.1]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  27 pts:1897896 pts_time:31.6316 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:5F2625DC plane_checksum:[F69514C0 D3904734 863AC9D9] mean:[105 125 130] stdev:[74.4 8.4 6.8]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  28 pts:1905904 pts_time:31.765067 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:EFEB8442 plane_checksum:[B9F06F8E E1BDE22B 26EF327A] mean:[108 125 130] stdev:[75.5 8.3 6.7]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  29 pts:1913912 pts_time:31.898533 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:78D2AA6A plane_checksum:[A1C6766F 23BCF21E A40941CE] mean:[106 125 130] stdev:[74.3 8.8 6.7]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+frame=   26 fps=2.7 q=-0.0 size=N/A time=00:00:31.38 bitrate=N/A speed= 3.2x elapsed=0:00:09.80    
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  30 pts:1921920 pts_time:32.032  duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:1 type:I checksum:56B5A9AC plane_checksum:[E415B5F1 F0D80154 69E1F258] mean:[105 125 130] stdev:[74.1 9.0 7.1]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  31 pts:1929928 pts_time:32.165467 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:DAED9E64 plane_checksum:[C94292B6 0D7A8719 FC058486] mean:[106 125 130] stdev:[71.4 8.8 6.9]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  32 pts:1937936 pts_time:32.298933 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:E497C9D9 plane_checksum:[DE261AD0 3A66A72B B50A07DE] mean:[110 126 130] stdev:[67.6 9.1 6.8]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  33 pts:1945944 pts_time:32.4324 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:302F6669 plane_checksum:[7E6802C9 9704B18F 67B3B202] mean:[110 127 130] stdev:[70.4 9.3 6.8]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  34 pts:1953952 pts_time:32.565867 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:F4A945DC plane_checksum:[45C6EAE4 5C485B52 3BABFF88] mean:[108 126 130] stdev:[73.8 9.4 6.9]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  35 pts:1961960 pts_time:32.699333 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:7DF99BD4 plane_checksum:[14CEB607 9042399C F12FAC22] mean:[104 127 130] stdev:[76.3 8.9 7.0]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  36 pts:1969968 pts_time:32.8328 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:9E56DE98 plane_checksum:[D65406B6 FD803028 9A5BA7BA] mean:[100 126 130] stdev:[76.9 8.5 7.3]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  37 pts:1977976 pts_time:32.966267 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:D7AF1A58 plane_checksum:[F257F05C 9954F137 A3A538A7] mean:[102 126 130] stdev:[75.9 8.8 7.4]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  38 pts:1985984 pts_time:33.099733 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:424B5C14 plane_checksum:[E21F1BF3 2F0EAE09 997B9209] mean:[103 125 130] stdev:[74.8 9.1 7.5]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  39 pts:1993992 pts_time:33.2332 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:64EC6C8F plane_checksum:[048D2F84 95EC82D2 33F6BA2A] mean:[103 125 130] stdev:[72.1 9.2 7.3]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+frame=   36 fps=3.5 q=-0.0 size=N/A time=00:00:32.71 bitrate=N/A speed=3.17x elapsed=0:00:10.31    
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  40 pts:2002000 pts_time:33.366667 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:4B1FC36F plane_checksum:[B1C3950B 19E7FD92 C2AA30C3] mean:[104 125 130] stdev:[71.8 9.4 7.3]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  41 pts:2010008 pts_time:33.500133 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:6E607AF8 plane_checksum:[1EC6EE95 21F6D40A 4CEBB83B] mean:[103 124 130] stdev:[74.0 9.8 7.4]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  42 pts:2018016 pts_time:33.6336 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:07736032 plane_checksum:[048379CA F8A1F77E 42C0EECC] mean:[105 124 131] stdev:[75.9 10.0 7.5]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  43 pts:2026024 pts_time:33.767067 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:21B627CF plane_checksum:[1299CB66 EE967DCB 1F98DE80] mean:[106 124 131] stdev:[77.8 10.1 7.6]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  44 pts:2034032 pts_time:33.900533 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:107D0D21 plane_checksum:[8A1EBE74 0ED4534D A2D4FB42] mean:[107 124 131] stdev:[77.4 10.0 7.7]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  45 pts:2042040 pts_time:34.034  duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:48CEDB6A plane_checksum:[731583E5 773AF22C 468C654A] mean:[100 124 131] stdev:[74.4 10.0 8.5]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  46 pts:2050048 pts_time:34.167467 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:F77DBAAE plane_checksum:[D33B5008 D41E97DA 6139D2BD] mean:[99 124 131] stdev:[73.7 10.3 8.7]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  47 pts:2058056 pts_time:34.300933 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:E092D826 plane_checksum:[8D264814 19288C92 C3540380] mean:[101 124 130] stdev:[73.8 10.0 8.0]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  48 pts:2066064 pts_time:34.4344 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:680CE537 plane_checksum:[4EB485F4 F3C1020F 2CCF5D34] mean:[99 124 130] stdev:[72.2 9.6 8.1]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  49 pts:2074072 pts_time:34.567867 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:0826B17A plane_checksum:[B8975BB6 92CFE44B AACD716A] mean:[90 124 131] stdev:[71.7 9.6 7.8]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+frame=   46 fps=4.2 q=-0.0 size=N/A time=00:00:34.05 bitrate=N/A speed=3.14x elapsed=0:00:10.83    
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  50 pts:2082080 pts_time:34.701333 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:68751690 plane_checksum:[09755701 4F941CFE 3A75A282] mean:[98 124 131] stdev:[73.3 8.4 7.3]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  51 pts:2090088 pts_time:34.8348 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:EF0DF4E3 plane_checksum:[FC12C224 9678976E B8769B42] mean:[100 124 131] stdev:[72.3 7.9 7.0]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  52 pts:2098096 pts_time:34.968267 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:6D0EA382 plane_checksum:[778719F1 98E3E95D ADAAA025] mean:[105 124 131] stdev:[71.7 7.8 7.0]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  53 pts:2106104 pts_time:35.101733 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:3D230AFD plane_checksum:[B74EB522 BADC9114 126BC4A9] mean:[108 125 130] stdev:[72.8 7.4 6.5]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  54 pts:2114112 pts_time:35.2352 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:CAF26D92 plane_checksum:[55564FEA D9601D99 57B9000F] mean:[105 125 130] stdev:[73.0 8.4 6.7]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  55 pts:2122120 pts_time:35.368667 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:A649B878 plane_checksum:[B0AE22EB ADE824F3 31FD709A] mean:[103 125 130] stdev:[74.7 8.0 7.0]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  56 pts:2130128 pts_time:35.502133 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:276FC6DE plane_checksum:[C445A92B D181CBDC EB6B51C8] mean:[103 125 130] stdev:[74.7 7.5 6.4]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  57 pts:2138136 pts_time:35.6356 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:8779199F plane_checksum:[283368A1 3FEE09E8 801CA707] mean:[83 122 131] stdev:[67.7 6.7 6.2]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  58 pts:2146144 pts_time:35.769067 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:4C308B74 plane_checksum:[1E3EDA70 2B5226FB 10A789FA] mean:[81 121 132] stdev:[66.3 7.2 6.8]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 000001e754aa0440] n:  59 pts:2154152 pts_time:35.902533 duration:   1001 duration_time:0.0166833 fmt:yuv420p cl:unspecified sar:1/1 s:1440x1080 i:P iskey:0 type:P checksum:757082DA plane_checksum:[9B65CFD1 37073454 41737EA6] mean:[90 121 132] stdev:[66.7 6.8 7.0]
+[Parsed_showinfo_1 @ 000001e754aa0440] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+frame=   56 fps=4.9 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=3.12x elapsed=0:00:11.35    
+frame=   56 fps=4.7 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.98x elapsed=0:00:11.86    
+frame=   56 fps=4.5 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.86x elapsed=0:00:12.37    
+frame=   56 fps=4.3 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.75x elapsed=0:00:12.89    
+frame=   56 fps=4.2 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.64x elapsed=0:00:13.40    
+frame=   56 fps=4.0 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.54x elapsed=0:00:13.92    
+frame=   56 fps=3.9 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.45x elapsed=0:00:14.44    
+frame=   56 fps=3.7 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.37x elapsed=0:00:14.96    
+frame=   56 fps=3.6 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.29x elapsed=0:00:15.47    
+frame=   56 fps=3.5 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.21x elapsed=0:00:15.99    
+frame=   56 fps=3.4 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.14x elapsed=0:00:16.49    
+frame=   56 fps=3.3 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.08x elapsed=0:00:17.01    
+frame=   56 fps=3.2 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=2.02x elapsed=0:00:17.53    
+frame=   56 fps=3.1 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.96x elapsed=0:00:18.05    
+frame=   56 fps=3.0 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.91x elapsed=0:00:18.56    
+frame=   56 fps=2.9 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.85x elapsed=0:00:19.08    
+frame=   56 fps=2.9 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.81x elapsed=0:00:19.60    
+frame=   56 fps=2.8 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.76x elapsed=0:00:20.11    
+frame=   56 fps=2.7 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.71x elapsed=0:00:20.63    
+frame=   56 fps=2.6 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.67x elapsed=0:00:21.15    
+frame=   56 fps=2.6 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.63x elapsed=0:00:21.65    
+frame=   56 fps=2.5 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed= 1.6x elapsed=0:00:22.17    
+frame=   56 fps=2.5 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.56x elapsed=0:00:22.69    
+frame=   56 fps=2.4 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.52x elapsed=0:00:23.20    
+frame=   56 fps=2.4 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.49x elapsed=0:00:23.72    
+frame=   56 fps=2.3 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.46x elapsed=0:00:24.24    
+frame=   56 fps=2.3 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.43x elapsed=0:00:24.74    
+frame=   56 fps=2.2 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed= 1.4x elapsed=0:00:25.27    
+frame=   56 fps=2.2 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.37x elapsed=0:00:25.79    
+frame=   56 fps=2.1 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.35x elapsed=0:00:26.29    
+frame=   56 fps=2.1 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.32x elapsed=0:00:26.81    
+frame=   56 fps=2.0 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.29x elapsed=0:00:27.32    
+frame=   56 fps=2.0 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.27x elapsed=0:00:27.84    
+frame=   56 fps=2.0 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.25x elapsed=0:00:28.36    
+frame=   56 fps=1.9 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.23x elapsed=0:00:28.88    
+frame=   56 fps=1.9 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed= 1.2x elapsed=0:00:29.40    
+frame=   56 fps=1.9 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.18x elapsed=0:00:29.90    
+frame=   56 fps=1.8 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.16x elapsed=0:00:30.42    
+frame=   56 fps=1.8 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.14x elapsed=0:00:30.94    
+frame=   56 fps=1.8 q=-0.0 size=N/A time=00:00:35.38 bitrate=N/A speed=1.12x elapsed=0:00:31.45    
+[out#0/image2 @ 000001e75117c500] video:71404KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=   60 fps=1.9 q=-0.0 Lsize=N/A time=00:00:35.91 bitrate=N/A speed=1.13x elapsed=0:00:31.81    

@@ -1,0 +1,497 @@
+{
+  "created_at": "2026-12-31T23:46:58.767950+00:00",
+  "actor": "/root/objects_resumed_analyst",
+  "status": "Provisional analyst packet; Lead integration and separate review required",
+  "assignment": "CYC-0005 r2 / SES-0009 / TASK-0014 dense object/scene follow-up, independent proposed ranking then <=8min primary-source control search",
+  "frozen_predictions": "Read CYC-0005 r2 frozen_at2026-12-26T19:10:46.800357Z before this new inspection; analysis_started_at2026-12-26T19:11:18.025527Z. Recurrence, processing-detail deformation, program-boundary isolation and multiple-feature dated matches remain tests. Lead attests protected inputs/preflight; analyst does not certify backup.",
+  "scope": "This instance read prior consolidation/WGN supplement/WTTW packet/reviewer frozen notes. Their prior image inspection is not mine. Current inspection:48contact sheets/511sample cells plus12native PNGs. Cells overlap/duplicate and are not unique frames or independent source lineages.",
+  "inspection_logs": [
+    "inspection-log.json",
+    "adaptive-inspection-log.json",
+    "transition-correction-log.json"
+  ],
+  "observations": [
+    {
+      "label": "can-like-cylinder",
+      "observation": "Early raised object has red/orange side, light oval/circular top with dark curved/opening-like areas; held beside image-left head. Middle sequence has light oval top with dark opening-like mark above dark cylindrical side, held below face then brought upward. No reliable lettering.",
+      "interpretation": "Can-like container supported. Beverage/drinking, brand, volume, same physical item across moments unestablished.",
+      "evidence": [
+        {
+          "byte_count": 1400523,
+          "frame_id": "WTTW-PROP-EARLY-S0022",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-extra-2026-12-26/wttw-prop-early/frame-0022.png",
+          "sha256": "16a129e746dffcc130b26ec7acc569e49532635f3807b1ac5d2d803c7878aba0",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 23.4234
+        },
+        {
+          "byte_count": 1227265,
+          "frame_id": "WTTW-PROP-A-S0035",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-a/frame-0035.png",
+          "sha256": "1fd8a63eab790d085517a322c922f621a50a90c3706f17d97d87ce516aff4e71",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 32.565867
+        }
+      ],
+      "confidence": "moderate for container category, low specific product",
+      "counterevidence": "Copy/restoration distorts colors and outlines; hands obscure sides; opening mark alone is generic."
+    },
+    {
+      "label": "hand-covering-forms",
+      "observation": "Gray/dark digit-like lobes recur at face level in dense71.8\u201375.3 samples; overlapping pale digits also visible. At75.542 a pale open hand with separated digits is raised. Adaptive early69.0\u201369.5 shows a broad lobed light-gray form manipulated by hands. No stable logo, stitching, cuff seam, or material detail resolved.",
+      "interpretation": "Glove-like or soft held item/overlapping hand forms remain alternatives. A specific glove type or a clean donning/removal sequence is not established by sampled views.",
+      "evidence": [
+        {
+          "byte_count": 1232709,
+          "frame_id": "WTTW-PROP-B-S0015",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/frame-0015.png",
+          "sha256": "b780f03d885e24f57b522b75db2a548e54185ad348b24518809dc293f535cad1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 71.938533
+        },
+        {
+          "byte_count": 1374227,
+          "frame_id": "WTTW-PROP-B-S0034",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/frame-0034.png",
+          "sha256": "c5fcecfe9ca9fa22250ce6d791e4dd697d24cd01cc2fa97f0b61ebc7c23e71ef",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 74.4744
+        },
+        {
+          "byte_count": 1095701,
+          "frame_id": "WTTW-PROP-B-S0042",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/frame-0042.png",
+          "sha256": "140b1f64feb4205467dbc527efea8e46672be25370325d1488231b4a3e892efe",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 75.542133
+        },
+        {
+          "byte_count": 1167877,
+          "frame_id": "WTTW-HAND-EARLY-S0013",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-resumed-2026-12-31/wttw-hand-early/frame-0013.png",
+          "sha256": "14b0cbfe0bdd90de0f51e3e30fc7dfd5c066ddc8edb87a95c7a2e7d7ab14ab44",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 69.335933
+        }
+      ],
+      "confidence": "moderate for coherent hand-level form; unresolved construction",
+      "counterevidence": "Texture ripples across all scene surfaces, so apparent knit/leather grain is unsafe."
+    },
+    {
+      "label": "final-handled-item",
+      "observation": "Long narrow pale shaft extends diagonally from right hand toward broader flattened end. Several samples show the broad end face-on and others edge-on or blurred. Shaft appears segmented/kinked against displaced banded background.",
+      "interpretation": "Flyswatter/paddle-like broad morphology supported; zigzag is not reliable evidence of manufactured shaft construction.",
+      "evidence": [
+        {
+          "byte_count": 1187483,
+          "frame_id": "WTTW-FINAL-S0014",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/frame-0014.png",
+          "sha256": "05d1bee696994aa62ce8182fd6b703c96a4a724e8869efd8e944d15a9c1b3bbc",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 80.747333
+        },
+        {
+          "byte_count": 1033163,
+          "frame_id": "WTTW-FINAL-S0028",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/frame-0028.png",
+          "sha256": "6a7479f45fc92924e47c48638b1d867aed087361d84f550b85b59c650f80f91e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 82.615867
+        }
+      ],
+      "confidence": "moderate broad category, low exact construction",
+      "counterevidence": "No secure mesh, perforation layout, handle joint, dimensions or maker marking. Paddle/toy/improvised implement alternatives remain."
+    },
+    {
+      "label": "patterned-garment-and-scene",
+      "observation": "Right-edge torso/sleeve shows large contrasting curved light and dark regions; exposed forearm and grasping hand recur. Left head-covering form is large in foreground and held at upper edge, later moves out left as brown-clad torso bends. Small rounded projection near mouth in early final scene.",
+      "interpretation": "Additional cropped body segment and patterned garment retained descriptively. No gender/identity, total participant count, bodily linkage, fabric, brand, or meaning inference.",
+      "evidence": [
+        {
+          "byte_count": 1187483,
+          "frame_id": "WTTW-FINAL-S0014",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/frame-0014.png",
+          "sha256": "05d1bee696994aa62ce8182fd6b703c96a4a724e8869efd8e944d15a9c1b3bbc",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 80.747333
+        },
+        {
+          "byte_count": 1033163,
+          "frame_id": "WTTW-FINAL-S0028",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/frame-0028.png",
+          "sha256": "6a7479f45fc92924e47c48638b1d867aed087361d84f550b85b59c650f80f91e",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 82.615867
+        }
+      ],
+      "confidence": "high broad scene geometry, low product detail",
+      "counterevidence": "Crop and image-wide deformation prevent garment motif reconstruction."
+    },
+    {
+      "label": "backdrop",
+      "observation": "Alternating light/dark parallel bands change slope. Angular turns near top edge and uneven bright patches recur. Dense WGN upper-right edge appears irregular/dark, but no reliable support, fastening or material thickness resolved.",
+      "interpretation": "Banded backdrop stable; material, drive, physical sameness across copies and location unresolved. Lead owns public search.",
+      "evidence": [
+        {
+          "byte_count": 780018,
+          "frame_id": "WGN-BACKDROP-S0001",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-extra-2026-12-26/wgn-backdrop/frame-0001.png",
+          "sha256": "921956deff595c17467f1fd493a7385775ff40368290a883411358e9154acd74",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 36.036
+        },
+        {
+          "byte_count": 689242,
+          "frame_id": "WGN-BACKDROP-S0012",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-extra-2026-12-26/wgn-backdrop/frame-0012.png",
+          "sha256": "87baca2da081ff434f5ed7594802d01b947ccac0451845a9550dc6473f62ab58",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 36.770067
+        },
+        {
+          "byte_count": 1187483,
+          "frame_id": "WTTW-FINAL-S0014",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/frame-0014.png",
+          "sha256": "05d1bee696994aa62ce8182fd6b703c96a4a724e8869efd8e944d15a9c1b3bbc",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 80.747333
+        }
+      ],
+      "confidence": "high bands, low material",
+      "counterevidence": "The recording geometry and edge distortion can create apparent structure."
+    },
+    {
+      "label": "transient-crescent",
+      "observation": "AdaptiveS17\u2013S19 at6.473133\u20136.5065 show thick curved dark swath with thin bright inner curve amid severe full-image stretch/shear; head moves/deforms far right, bands stretch and colored horizontal breakup occurs. Adjacent normal scene returns; later top breakup remains.",
+      "interpretation": "Artifact-fit stronger than standalone prop. Source of deformation in reception/copy/encoding/restoration unresolved. Do not add a physical object from this transient alone.",
+      "evidence": [
+        {
+          "byte_count": 1228893,
+          "frame_id": "WTTW-CRESCENT-S0017",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-resumed-2026-12-31/wttw-crescent/frame-0017.png",
+          "sha256": "4d4d7767197f39b6b25fed4671e87c83927df67332dbca788aed25967aaf0e31",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 6.473133
+        },
+        {
+          "byte_count": 906009,
+          "frame_id": "WTTW-CRESCENT-S0019",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-resumed-2026-12-31/wttw-crescent/frame-0019.png",
+          "sha256": "94ce29a8460ca6a4e38bf089bd6aa9cb08f54fd7e3f79f3dcd8acf2a8f302fb1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 6.5065
+        }
+      ],
+      "confidence": "moderate artifact-fit; origin unassessed",
+      "counterevidence": "Cannot exclude all physical foreground contribution without less-processed lineage/qualified media review."
+    },
+    {
+      "label": "mixed-return-transition",
+      "observation": "DenseS0091 at91.024267 andRETURN-S0033 at94.360933 show dense image-wide rippling over faint structured image; latter contains pale upper-right panel-like region/lower face-like patch.",
+      "interpretation": "Program-like imagery can precede96.096 clearer scene. Do not carry prior continuous-dark description.",
+      "evidence": [
+        {
+          "byte_count": 1605100,
+          "frame_id": "WTTW-FINAL-S0091",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/frame-0091.png",
+          "sha256": "3cd77f92a3b483f8aa2b5b482cf773e806d1083c37aa456fb92ee9c78f397706",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 91.024267,
+          "actual_sha256": "3cd77f92a3b483f8aa2b5b482cf773e806d1083c37aa456fb92ee9c78f397706",
+          "hash_matches": true
+        },
+        {
+          "byte_count": 1595331,
+          "frame_id": "WTTW-RETURN-S0033",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/frame-0033.png",
+          "sha256": "f55f167541571df52c89637667b37edffc6a334d8aad5ab97885294c107c2979",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 94.360933,
+          "actual_sha256": "f55f167541571df52c89637667b37edffc6a334d8aad5ab97885294c107c2979",
+          "hash_matches": true
+        }
+      ],
+      "confidence": "moderate for mixed/artifact transition; low exact scene attributionS0091",
+      "counterevidence": "Noise obscures underlying shapes; reviewer interpretation exposure preceded native checks."
+    }
+  ],
+  "boundaries": [
+    {
+      "event": "WGN dark to recognizable scene",
+      "last_before": "WGN-START-S0005",
+      "first_after": "WGN-START-S0006",
+      "pts_bracket": [
+        34.300933,
+        34.367667
+      ],
+      "evidence": [
+        {
+          "byte_count": 31625,
+          "frame_id": "WGN-START-S0005",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-extra-2026-12-26/wgn-start/frame-0005.png",
+          "sha256": "7ee704d54158057dc5d91737cc63e496d93c0bfe2c481ef27dfa254442b1ddfb",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 34.300933
+        },
+        {
+          "byte_count": 639448,
+          "frame_id": "WGN-START-S0006",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-extra-2026-12-26/wgn-start/frame-0006.png",
+          "sha256": "1900244ca2334864d59e7dea8183aea81e778fcfc14c3fc0050fa27570380707",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 34.367667
+        }
+      ]
+    },
+    {
+      "event": "WGN recognizable scene to dark",
+      "last_before": "WGN-END-S0009",
+      "first_after": "WGN-END-S0010",
+      "pts_bracket": [
+        50.8508,
+        50.917533
+      ],
+      "evidence": [
+        {
+          "byte_count": 814790,
+          "frame_id": "WGN-END-S0009",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-extra-2026-12-26/wgn-end/frame-0009.png",
+          "sha256": "5efd7453df8ac54d9ca243d9fd47b5a0d1fcdead7d8bfc56c537d5078ad6c699",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 50.8508
+        },
+        {
+          "byte_count": 43626,
+          "frame_id": "WGN-END-S0010",
+          "input_asset_id": "AST-0033",
+          "input_sha256": "5470850ba4b256b92d43ef0099e29547b9e391c7ac37f64d37c6de85daeaf441",
+          "native_png": "derived/frames/object-catalog-extra-2026-12-26/wgn-end/frame-0010.png",
+          "sha256": "0e89b9597ba5b8baedc6350b7ab043cbbe1c583f9483dcd41b56ea837033a278",
+          "source_id": "SRC-0014",
+          "source_pts_seconds": 50.917533
+        }
+      ]
+    },
+    {
+      "event": "WTTW program to masked scene",
+      "last_before": "WTTW-START-S0017",
+      "first_after": "WTTW-START-S0018",
+      "pts_bracket": [
+        3.069733,
+        3.136467
+      ],
+      "limit": "before already severely degraded; first recognizable does not equal first intrusion signal",
+      "evidence": [
+        {
+          "byte_count": 1226213,
+          "frame_id": "WTTW-START-S0017",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-start/frame-0017.png",
+          "sha256": "aa8651920b9ebefd1462a96cf7307a1352149c31e378443fda93807336eb5414",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 3.069733
+        },
+        {
+          "byte_count": 1423881,
+          "frame_id": "WTTW-START-S0018",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-start/frame-0018.png",
+          "sha256": "57d4757f0e810ff75d72937e5556107ac34d79de794925ceb5e77fa8545ca307",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 3.136467
+        }
+      ]
+    },
+    {
+      "event": "WTTW frontal to final side scene",
+      "last_before": "WTTW-PROP-B-S0061",
+      "first_after": "WTTW-PROP-B-S0062",
+      "pts_bracket": [
+        78.078,
+        78.211467
+      ],
+      "evidence": [
+        {
+          "byte_count": 1337816,
+          "frame_id": "WTTW-PROP-B-S0061",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/frame-0061.png",
+          "sha256": "21a30a2c6c68991bdec5adfc507fe5ac8b1a65bbb731f9face66235edb5c24c1",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 78.078
+        },
+        {
+          "byte_count": 1164175,
+          "frame_id": "WTTW-PROP-B-S0062",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-prop-b/frame-0062.png",
+          "sha256": "cad52e9c91a9a4a525d487ae1400e77165c5f4c1db1b79925395d0de5c456c15",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 78.211467
+        }
+      ]
+    },
+    {
+      "event": "WTTW mixed/artifact image to sampled near-black",
+      "last_before": "WTTW-FINAL-S0091",
+      "first_after": "WTTW-FINAL-S0092",
+      "pts_bracket": [
+        91.024267,
+        91.157733
+      ],
+      "limit": "S0091 contains heavy rippling and possible program-like image, not a clean late-scene endpoint. Last clearer late sample90.8908; no exact scene-switch boundary established.",
+      "evidence": [
+        {
+          "byte_count": 1605100,
+          "frame_id": "WTTW-FINAL-S0091",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/frame-0091.png",
+          "sha256": "3cd77f92a3b483f8aa2b5b482cf773e806d1083c37aa456fb92ee9c78f397706",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 91.024267
+        },
+        {
+          "byte_count": 14401,
+          "frame_id": "WTTW-FINAL-S0092",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-final/frame-0092.png",
+          "sha256": "d1e05988bae28cdb22f9c45eba111e9c8dd2ff07a3966154b2afef1149b7d3f8",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 91.157733
+        }
+      ]
+    },
+    {
+      "event": "WTTW near-black sample to clearer returned-program sample",
+      "last_before": "WTTW-RETURN-S0045",
+      "first_after": "WTTW-RETURN-S0046",
+      "pts_bracket": [
+        95.962533,
+        96.096
+      ],
+      "evidence": [
+        {
+          "byte_count": 14986,
+          "frame_id": "WTTW-RETURN-S0045",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/frame-0045.png",
+          "sha256": "6561db64dc273e6927232feb513f2ba30a6be1e3a81437f252a2f27a32412027",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 95.962533
+        },
+        {
+          "byte_count": 1338958,
+          "frame_id": "WTTW-RETURN-S0046",
+          "input_asset_id": "AST-0034",
+          "input_sha256": "30d385e21ecd753de1f6b85cd730fa03d815e10151b4cfa83e01cf0a656b2d42",
+          "native_png": "derived/frames/object-catalog-dense-2026-12-26/wttw-return/frame-0046.png",
+          "sha256": "7bd9468b49ed6cb8bb6d7ec722c587df81f25cfae9cfc12dfd0954c7c958326d",
+          "source_id": "SRC-0017",
+          "source_pts_seconds": 96.096
+        }
+      ],
+      "limit": "Not first program appearance: faint program-like structure already visible94.360933 and possibly91.024267; sampled transition contains dark, gray and heavily degraded image."
+    }
+  ],
+  "program_context": "Opening ribbed high collar/torso and closing rough dark set, pale-topped rectangular slatted form/rounded shiny form/partial face are contextual program scenes, excluded from intrusion object inferences. TerminalWTTW99.165733\u201399.24915 retains returned scene; terminalWGN56.923533\u201356.990267 dark with uploader watermark. Corrected:91?95.5 is a mixed/artifact transition with near-black/gray samples and intermittent faint program-like imagery; no continuous dark interval or exact first historical program return claimed.",
+  "ranking_file": "ranked-features-frozen.json; saved before first web query; unchanged after adaptive test",
+  "public_research": {
+    "query_log": "web-query-log.json",
+    "summary": "Two1960 patent controls describe alternative flyswatter constructions predating incident. Generic long-shaft/flat-head morphology cannot identify the intrusion item or a maker/retailer. Patent disclosure is not proof of Chicago retail sale.",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/US2963816A/en",
+        "pdf": "https://patentimages.storage.googleapis.com/ab/14/8a/8ca569265f37d1/US2963816.pdf",
+        "date": "1960-12-13",
+        "locator": "HTML publication date and description lines95\u2013125; PDF physicalp2 text",
+        "observation": "Plastic head attached to wire handle; patent text treats this general construction as conventional.",
+        "fit": "Broad thin handle plus flattened head possible.",
+        "falsifier": "A clear one-piece molded handle or incompatible joint would weaken this construction. Neither diagnostic is visible.",
+        "inspection": "Returned text read; PDF figure screenshot returned only textual reference, no actual visual figure inspection."
+      },
+      {
+        "url": "https://patents.google.com/patent/US2934851A/en",
+        "pdf": "https://patentimages.storage.googleapis.com/b2/56/0c/ba0f0b297e0f6d/US2934851.pdf",
+        "date": "1960-05-03",
+        "locator": "HTML date and definitionslines88\u2013126; PDF physicalp2 openingdescription",
+        "observation": "One-piece molded thermoplastic swatter with rectangular lattice head and braced handle described.",
+        "fit": "Alternative period morphology; lattice and braces not resolved in intrusion frame.",
+        "falsifier": "Secure metal-wire shaft/joint or incompatible solid head would weaken this design.",
+        "inspection": "Returned text read; no actual visual figure inspection."
+      }
+    ],
+    "negative": "Smithsonian object page inaccessible via web tool; search snippet only, no source conclusion. Search results for other patents not fully inspected and unused.",
+    "not_searched": "Cylinder brand branch deferred because no stable text/graphic; no forced brand query. No downloads, no protected music/audio/video fetch.",
+    "barriers": "Web PDF screenshot calls yielded only textual references through orchestration; no figures visibly returned. If figure comparison needed, Lead should acquire/protect PDFs before local rendering."
+  },
+  "limitations": [
+    "AST34 uploader labels restoration/upscale; methods/capture lineage unverified; native PNG means native extraction dimensions, not original historical resolution.",
+    "No continuous playback, audio or transcription; no every-encoded-frame claim.",
+    "Scene boundary brackets are file-relative sampled decoded PTS, not historical clock times, exact signal switching, nor historical duration.",
+    "Individual display wall times not captured; logged at actual completion with exact files/hashes/PTS, never backdated.",
+    "Bootstrap broad multi-file reads were output-truncated; current relevant CYC/asset sidecars and packets inspected explicitly. Full canonical/register bootstrap requires Lead context; no independent claim of all historical records read."
+  ],
+  "proposed_changes": [
+    "Add cylinder to consolidated category list, preserving two moments and uncertainty of same item.",
+    "Refine dense sampled boundary brackets with these source locators.",
+    "Retain hand-covering category unresolved and crescent artifact-fit rather than physical prop.",
+    "Add two provisional primary patent source candidates for broad typology only; no canonical IDs allocated.",
+    "No task completion, finding or identity/product attribution proposed."
+  ],
+  "dependencies": [
+    "Lead canonical ingestion/protection of relied-on scratch outputs and public candidates",
+    "Separate reviewer inspection of selected new native evidence and wording",
+    "Dated retail catalog or packaging if commercial availability pursued; clearer copy for exact construction"
+  ],
+  "effort_outcome": "Dense planned sets and Lead adaptive supplemental contacts inspected. Bounded public control search completed within8minutes; exact brand branch stopped at insufficient diagnostic feature.",
+  "next_action": "Lead integrates descriptive refinements; separate reviewer checks native cylinder/hand/handled-item and boundary samples. Seek protected patent figures/catalog only if broad period-availability distinction remains consequential.",
+  "stopping_reopening": "Stop exact-maker/retailer branches at generic morphology; reopen on clearer unprocessed lineage, stable diagnostic mark/joint/mesh, missed object, or dated catalog matching multiple features.",
+  "revision_note": "Earlier scratch packet preserved as updated-observations-before-transition-correction.json; corrected transition language after reviewer alert and2native checks."
+}

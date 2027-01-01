@@ -1,0 +1,1377 @@
+{
+  "CLM-0029": {
+    "id": "CLM-0029",
+    "revision": 2,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {},
+    "proposition": "Can-shaped cylindrical-object appearances are visible beside the head and later below the face in the inspected denser WTTW frames; physical sameness across moments is unestablished.",
+    "category": "observation",
+    "supporting_evidence_json": [
+      {
+        "asset_id": "AST-0034",
+        "limits": "Silent restored/upscaled hosted copy; no brand/material/identity/historical clock inferred",
+        "locator": {
+          "description": "Visible cylinder geometry in neighboring/dense samples",
+          "kind": "frame",
+          "precision": "Exact decoded frame IDs/PTS and PNG SHA256 in new-frame-index",
+          "time_base": "Source AST0034 decoded PTS seconds",
+          "value": "WTTW-S0047/0048 at23.023/23.5235; WTTW-PROP-EARLY-S0022 at23.4234; WTTW-PROP-A-S0035 at32.565867"
+        },
+        "role": "Visible cylinder geometry in neighboring/dense samples",
+        "source_id": "SRC-0017",
+        "source_revision": 4
+      }
+    ],
+    "contradicting_evidence_json": [],
+    "confidence": "moderate",
+    "confidence_reasons": "Coherent top/body shape recurs in neighboring images, with actual separate native/dense checks. Brand, contents, size, drinking and same physical item remain unresolved.",
+    "caveats_json": [
+      "No person/product/location/mechanism identification or complete event/case claim.",
+      "Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report."
+    ]
+  },
+  "CLM-0030": {
+    "id": "CLM-0030",
+    "revision": 1,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {},
+    "proposition": "The transient curved dark region near WTTW6.5file seconds co-occurs with severe frame-wide stretching/displacement in the inspected every-frame6.2–6.8subwindow.",
+    "category": "observation",
+    "supporting_evidence_json": [
+      {
+        "asset_id": "AST-0034",
+        "limits": "Silent restored/upscaled hosted copy; no brand/material/identity/historical clock inferred",
+        "locator": {
+          "description": "Curve, displaced face/backdrop and black bands in adjacent encoded frames",
+          "kind": "frame",
+          "precision": "Exact decoded frame IDs/PTS and PNG SHA256 in new-frame-index",
+          "time_base": "Source AST0034 decoded PTS seconds",
+          "value": "WTTW-CRESCENT-S0017–0019 (6.473133–6.5065)"
+        },
+        "role": "Curve, displaced face/backdrop and black bands in adjacent encoded frames",
+        "source_id": "SRC-0017",
+        "source_revision": 4
+      }
+    ],
+    "contradicting_evidence_json": [],
+    "confidence": "high",
+    "confidence_reasons": "Direct adjacent-frame display supports co-occurrence; physical-prop identity and artifact origin are not established.",
+    "caveats_json": [
+      "No person/product/location/mechanism identification or complete event/case claim.",
+      "Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report."
+    ]
+  },
+  "CLM-0031": {
+    "id": "CLM-0031",
+    "revision": 1,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {},
+    "proposition": "The inspected1969and1981patent texts disclose metal and rigid-plastic corrugated panel constructions, respectively.",
+    "category": "reported_claim",
+    "supporting_evidence_json": [
+      {
+        "asset_id": "AST-0131",
+        "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+        "locator": {
+          "description": "Metal-panel disclosed design and publication date",
+          "kind": "section",
+          "precision": "Retained HTML and derived text; exact scoped passage",
+          "value": "Publication metadata and Definitions/Description: Metal building-sheet crests, valleys and sloping webs"
+        },
+        "role": "Metal-panel disclosed design and publication date",
+        "source_id": "SRC-0032",
+        "source_revision": 3
+      },
+      {
+        "asset_id": "AST-0132",
+        "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+        "locator": {
+          "description": "Rigid-plastic reflective-panel disclosed design and publication date",
+          "kind": "section",
+          "precision": "Retained HTML and derived text; exact scoped passage",
+          "value": "Publication metadata and Definitions/Description: Rigid plastic corrugations and reflective/transmitting zones"
+        },
+        "role": "Rigid-plastic reflective-panel disclosed design and publication date",
+        "source_id": "SRC-0033",
+        "source_revision": 3
+      }
+    ],
+    "contradicting_evidence_json": [],
+    "confidence": "moderate",
+    "confidence_reasons": "Exact publication metadata and descriptive text checked in protected third-party HTML and independently live; not an incident-material identification or retail finding.",
+    "caveats_json": [
+      "No person/product/location/mechanism identification or complete event/case claim.",
+      "Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report."
+    ]
+  },
+  "CLM-0032": {
+    "id": "CLM-0032",
+    "revision": 1,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {},
+    "proposition": "The inspected1960patent texts disclose a molded-plastic-head/wire-handle flyswatter construction and a one-piece molded thermoplastic construction.",
+    "category": "reported_claim",
+    "supporting_evidence_json": [
+      {
+        "asset_id": "AST-0133",
+        "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+        "locator": {
+          "description": "Head/socket/wire-handle disclosed design",
+          "kind": "section",
+          "precision": "Retained HTML and derived text; exact scoped passage",
+          "value": "Publication metadata and Definitions/Description: Molded plastic head and wire handle"
+        },
+        "role": "Head/socket/wire-handle disclosed design",
+        "source_id": "SRC-0034",
+        "source_revision": 3
+      },
+      {
+        "asset_id": "AST-0134",
+        "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+        "locator": {
+          "description": "One-piece molded disclosed design",
+          "kind": "section",
+          "precision": "Retained HTML and derived text; exact scoped passage",
+          "value": "Publication metadata and Definitions/Description: One-piece molded thermoplastic design"
+        },
+        "role": "One-piece molded disclosed design",
+        "source_id": "SRC-0035",
+        "source_revision": 3
+      }
+    ],
+    "contradicting_evidence_json": [],
+    "confidence": "moderate",
+    "confidence_reasons": "Protected text and independent live reads support the attributed design descriptions; figures, actual production/sales and incident match unverified.",
+    "caveats_json": [
+      "No person/product/location/mechanism identification or complete event/case claim.",
+      "Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report."
+    ]
+  },
+  "CLM-0033": {
+    "id": "CLM-0033",
+    "revision": 1,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {},
+    "proposition": "The retained object catalog crosswalks all78 prior selected rows and organizes the current observations into25 feature groups with exact source/frame references.",
+    "category": "observation",
+    "supporting_evidence_json": [
+      {
+        "asset_id": "AST-0140",
+        "limits": "Groups are not physical-object/person counts; samples not entire motion history",
+        "locator": {
+          "description": "Bounded catalog coverage and source-linked grouping",
+          "kind": "section",
+          "precision": "Exact JSON keys and78row IDs",
+          "value": "counts, catalog and row_crosswalk; frame index/coverage manifests"
+        },
+        "role": "Catalog accounting only",
+        "source_id": "SRC-0014",
+        "source_revision": 4
+      },
+      {
+        "asset_id": "AST-0140",
+        "limits": "25groups include unresolved/context/overlays; no automatic product truth",
+        "locator": {
+          "description": "WTTW sampled observations and program/artifact separation",
+          "kind": "section",
+          "precision": "Exact JSON groups and source-linked occurrences",
+          "value": "counts, catalog and row_crosswalk; dense_visual_supplements"
+        },
+        "role": "Catalog accounting only",
+        "source_id": "SRC-0017",
+        "source_revision": 4
+      }
+    ],
+    "contradicting_evidence_json": [],
+    "confidence": "high",
+    "confidence_reasons": "78unique prior rows retained; all25groups preserve descriptive features, exact references, uncertainty and questions; actual inspection scopes separately logged.",
+    "caveats_json": [
+      "No person/product/location/mechanism identification or complete event/case claim.",
+      "Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report."
+    ]
+  },
+  "FND-0001": {
+    "access_limits": "Private local dossier; acquired media/source rights not independently adjudicated; no research publication",
+    "actor": "research_assistant",
+    "alternatives": [
+      "Brief unsampled return",
+      "Prior capture/edit/encoding difference rather than historical event boundary"
+    ],
+    "audience": "owner_and_selected_reviewers",
+    "claims": [
+      {
+        "id": "CLM-0021",
+        "revision": 1
+      },
+      {
+        "id": "CLM-0022",
+        "revision": 1
+      }
+    ],
+    "confidence": "moderate",
+    "confidence_reasons": "Positive return visible; negative sampling and unverified capture/edit chain limit historical inference",
+    "created_at": "2026-11-08T20:56:37.621017+00:00",
+    "cycle_id": "CYC-0001",
+    "evidence": [
+      {
+        "limits": "Sampled imagery can miss very brief intermediate frames; no historical clock/authentication; SRC revision updated in same change",
+        "locator": {
+          "description": "AST-0013 decoded file: contact sheet 1s samples, final3s at5fps, native final frame; derived/frames/CYC-0001-retry/AST-0013-*",
+          "kind": "paragraph",
+          "precision": "Text passage/field as identified",
+          "value": "AST-0013 decoded file: contact sheet 1s samples, final3s at5fps, native final frame; derived/frames/CYC-0001-retry/AST-0013-*"
+        },
+        "role": "Direct observation of acquired digital file",
+        "source_id": "SRC-0012",
+        "source_revision": 3
+      },
+      {
+        "limits": "Approximate file-relative samples only; original capture/edits unknown; source revision updated in same change",
+        "locator": {
+          "description": "AST-0014 decoded file: contact sheet row-major6columns, about58s visible studio return, later WGN NEWS group, final3s and native final frame; derived/frames/CYC-0001-retry/AST-0014-*",
+          "kind": "paragraph",
+          "precision": "Text passage/field as identified",
+          "value": "AST-0014 decoded file: contact sheet row-major6columns, about58s visible studio return, later WGN NEWS group, final3s and native final frame; derived/frames/CYC-0001-retry/AST-0014-*"
+        },
+        "role": "Direct observation of acquired digital file",
+        "source_id": "SRC-0020",
+        "source_revision": 3
+      }
+    ],
+    "id": "FND-0001",
+    "limitations": [
+      "Original capture date/feed/tape generation/digitization/independence unknown for both files",
+      "Sampled images can miss a very brief return; precise phase boundaries not measured",
+      "Similar mask/backdrop movement is qualitative; different crop, watermark/resolution/encoding prohibit assumed independent corroboration",
+      "Audio decoded for error check, not listened/transcribed; continuity, pitch and disputed wording remain unassessed",
+      "Container runtime33.23/97.55s is not intrusion duration; Archive contains surrounding program material",
+      "Blackdetect threshold events are file-pixel statistics, not proof of RF failure; initial/final acquired streams are progressive/encoded and cannot recover lost analog/interlace detail"
+    ],
+    "method": "Protected-file FFmpeg decode, full-runtime one-second contact sheets, dense terminal samples and native final frame; see retained script/manifest",
+    "narrative": {
+      "access_limit": "Owner and selected reviewers only",
+      "alias": "project",
+      "relative_path": "reports/findings/FND-0001.md",
+      "sha256": "1193a27b6e8166e77508a5f6f44834da0d15e340106a5e2c2f5bf8366e7c21f0"
+    },
+    "next_action": "Obtain fuller/higher-generation evidence or dense transitions for a newly frozen question; blind listening remains waiting for disputed wording",
+    "novelty_category": "new_to_project",
+    "novelty_search_ids": [
+      "SRCH-0056",
+      "SRCH-0057",
+      "SRCH-0058"
+    ],
+    "question": "Do the selected acquired WGN candidate files retain visible studio/program return, or is at least one incomplete for that boundary?",
+    "result": "Within the selected acquired digital files, Commons AST-0013 lacks recognizable return in the inspected sampled/terminal sequence; Archive AST-0014 visibly contains a post-mask studio return. The all-context alternative HYP-0008 is weakened, HYP-0009 supported with sampling/capture limits. No hypothesis is ruled out and H1-H7 remain untested.",
+    "revision": 2,
+    "schema_version": 1,
+    "unknowns": {}
+  },
+  "FND-0002": {
+    "access_limits": "Private local research for owner and selected reviewers; no external publication",
+    "actor": "/root",
+    "alternatives": [
+      "Unseen clipped margin may contain a difference; no global redaction equivalence asserted",
+      "Administrative sheet describes processing, not contents or present availability of a named missing record"
+    ],
+    "audience": "owner_and_selected_reviewers",
+    "claims": [
+      {
+        "id": "CLM-0026",
+        "revision": 2
+      },
+      {
+        "id": "CLM-0027",
+        "revision": 2
+      },
+      {
+        "id": "CLM-0028",
+        "revision": 2
+      }
+    ],
+    "confidence": "moderate",
+    "confidence_reasons": "High confidence in legible sheet fields, record mapping and visible clipping; overall differences assessment limited by scan/crop/handwriting and unknown release processing.",
+    "created_at": "2026-12-26T16:49:26.106148+00:00",
+    "cycle_id": "CYC-0004",
+    "evidence": [
+      {
+        "asset_id": "AST-0114",
+        "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+        "locator": {
+          "description": "Administrative deletion-sheet fields",
+          "kind": "page",
+          "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+          "value": "1"
+        },
+        "role": "Administrative deletion-sheet fields",
+        "source_id": "SRC-0031",
+        "source_revision": 5
+      },
+      {
+        "asset_id": "AST-0114",
+        "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+        "locator": {
+          "description": "Official five historical record pages",
+          "kind": "page",
+          "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+          "value": "2–6"
+        },
+        "role": "Official five historical record pages",
+        "source_id": "SRC-0031",
+        "source_revision": 5
+      },
+      {
+        "asset_id": "AST-0011",
+        "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+        "locator": {
+          "description": "Retained five historical record pages",
+          "kind": "page",
+          "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+          "value": "1–5"
+        },
+        "role": "Retained five historical record pages",
+        "source_id": "SRC-0018",
+        "source_revision": 3
+      },
+      {
+        "asset_id": "AST-0114",
+        "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+        "locator": {
+          "description": "Visible clipping in official landscape pages",
+          "kind": "page",
+          "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+          "value": "5–6"
+        },
+        "role": "Visible clipping in official landscape pages",
+        "source_id": "SRC-0031",
+        "source_revision": 5
+      },
+      {
+        "asset_id": "AST-0011",
+        "limits": "Scanned released copy; no full file authenticity/completeness, original custody or unseen-page inference",
+        "locator": {
+          "description": "Fuller retained landscape form margins",
+          "kind": "page",
+          "precision": "Physical PDF page numbers; 160dpi native page render inspection",
+          "value": "4 and 3 respectively"
+        },
+        "role": "Fuller retained landscape form margins",
+        "source_id": "SRC-0018",
+        "source_revision": 3
+      },
+      {
+        "asset_id": "AST-0012",
+        "limits": "Third-party letter copy; no basis to assign official sheet to this request or treat generic/unselected clauses as determinations",
+        "locator": {
+          "description": "December13,2023 letter for1612675-000 and separate release/checkbox context",
+          "kind": "page",
+          "precision": "Physical PDF page numbers; complete160dpi page inspection",
+          "value": "1–5; particularly p1 request number/date and checked first prior-release paragraph; p1–2 unchecked alternatives"
+        },
+        "role": "Supports distinction between official deletion-sheet processing request and retained2023 response; qualified possible additional records only",
+        "source_id": "SRC-0019",
+        "source_revision": 3
+      }
+    ],
+    "id": "FND-0002",
+    "limitations": [
+      "No complete case file, Q1 cassette or prints inspected",
+      "No complete redaction/wording equivalence; processing/copy direction unknown",
+      "No suspect, mechanism or historical novelty inference",
+      "Prior catalog/index exposure and original dependency preflight correction disclosed"
+    ],
+    "method": "Complete protected16-page visual comparison; five-record crosswalk; scan geometry and limited decoded-pixel checks; original release letter treated separately",
+    "narrative": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "project",
+      "byte_count": 9216,
+      "relative_path": "reports/records/fbi-release-comparison-2026-12-26.md",
+      "sha256": "d454c0ef3e53061c9e6e77b5f8145c7c6c6c272bf13ca0eb8963ffc24ddccf43"
+    },
+    "next_action": "Retain both copies; check public request-number references, then owner may choose targeted processing/disposition inquiry",
+    "novelty_category": "new_to_project",
+    "novelty_search_ids": [
+      "SRCH-0086"
+    ],
+    "question": "What does the official FBI release add or change relative to the retained copies?",
+    "result": "Same five identifiable lab records, reordered, plus administrative deleted-page information sheet; official landscape pages omit visible side content retained in existing copy. No additional substantive lab report or changed legible overlapping wording identified. Full case completeness and excluded-page identity unresolved.",
+    "revision": 2,
+    "schema_version": 1,
+    "unknowns": {}
+  },
+  "FND-0003": {
+    "access_limits": "Owner and selected reviewers; no outreach/spending/publication",
+    "actor": "/root",
+    "alternatives": [
+      "Generic resemblance rather than exact product match",
+      "Processing or overlapping hands/soft item rather than confidently identified glove",
+      "Printed/folded scenery or varied panel materials; patent appearance alone cannot select one",
+      "Some short actions/props remain between sampled frames"
+    ],
+    "audience": "owner_and_selected_reviewers",
+    "claims": [
+      {
+        "id": "CLM-0029",
+        "revision": 2
+      },
+      {
+        "id": "CLM-0030",
+        "revision": 1
+      },
+      {
+        "id": "CLM-0031",
+        "revision": 1
+      },
+      {
+        "id": "CLM-0032",
+        "revision": 1
+      },
+      {
+        "id": "CLM-0033",
+        "revision": 1
+      }
+    ],
+    "confidence": "moderate",
+    "confidence_reasons": "Descriptive recurrence/adjacent-frame checks support broad categories; restored source, occlusion, sampling, generic designs and missing diagnostics constrain interpretation.",
+    "created_at": "2026-12-31T23:53:39.942508+00:00",
+    "cycle_id": "CYC-0005",
+    "evidence": [
+      {
+        "asset_id": "AST-0034",
+        "limits": "Silent restored/upscaled hosted copy; no brand/material/identity/historical clock inferred",
+        "locator": {
+          "description": "Visible cylinder geometry in neighboring/dense samples",
+          "kind": "frame",
+          "precision": "Exact decoded frame IDs/PTS and PNG SHA256 in new-frame-index",
+          "time_base": "Source AST0034 decoded PTS seconds",
+          "value": "WTTW-S0047/0048 at23.023/23.5235; WTTW-PROP-EARLY-S0022 at23.4234; WTTW-PROP-A-S0035 at32.565867"
+        },
+        "role": "Visible cylinder geometry in neighboring/dense samples",
+        "source_id": "SRC-0017",
+        "source_revision": 4
+      },
+      {
+        "asset_id": "AST-0034",
+        "limits": "Silent restored/upscaled hosted copy; no brand/material/identity/historical clock inferred",
+        "locator": {
+          "description": "Curve, displaced face/backdrop and black bands in adjacent encoded frames",
+          "kind": "frame",
+          "precision": "Exact decoded frame IDs/PTS and PNG SHA256 in new-frame-index",
+          "time_base": "Source AST0034 decoded PTS seconds",
+          "value": "WTTW-CRESCENT-S0017–0019 (6.473133–6.5065)"
+        },
+        "role": "Curve, displaced face/backdrop and black bands in adjacent encoded frames",
+        "source_id": "SRC-0017",
+        "source_revision": 4
+      },
+      {
+        "asset_id": "AST-0131",
+        "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+        "locator": {
+          "description": "Metal-panel disclosed design and publication date",
+          "kind": "section",
+          "precision": "Retained HTML and derived text; exact scoped passage",
+          "value": "Publication metadata and Definitions/Description: Metal building-sheet crests, valleys and sloping webs"
+        },
+        "role": "Metal-panel disclosed design and publication date",
+        "source_id": "SRC-0032",
+        "source_revision": 3
+      },
+      {
+        "asset_id": "AST-0132",
+        "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+        "locator": {
+          "description": "Rigid-plastic reflective-panel disclosed design and publication date",
+          "kind": "section",
+          "precision": "Retained HTML and derived text; exact scoped passage",
+          "value": "Publication metadata and Definitions/Description: Rigid plastic corrugations and reflective/transmitting zones"
+        },
+        "role": "Rigid-plastic reflective-panel disclosed design and publication date",
+        "source_id": "SRC-0033",
+        "source_revision": 3
+      },
+      {
+        "asset_id": "AST-0133",
+        "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+        "locator": {
+          "description": "Head/socket/wire-handle disclosed design",
+          "kind": "section",
+          "precision": "Retained HTML and derived text; exact scoped passage",
+          "value": "Publication metadata and Definitions/Description: Molded plastic head and wire handle"
+        },
+        "role": "Head/socket/wire-handle disclosed design",
+        "source_id": "SRC-0034",
+        "source_revision": 3
+      },
+      {
+        "asset_id": "AST-0134",
+        "limits": "Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established",
+        "locator": {
+          "description": "One-piece molded disclosed design",
+          "kind": "section",
+          "precision": "Retained HTML and derived text; exact scoped passage",
+          "value": "Publication metadata and Definitions/Description: One-piece molded thermoplastic design"
+        },
+        "role": "One-piece molded disclosed design",
+        "source_id": "SRC-0035",
+        "source_revision": 3
+      },
+      {
+        "asset_id": "AST-0140",
+        "limits": "Groups are not physical-object/person counts; samples not entire motion history",
+        "locator": {
+          "description": "Bounded catalog coverage and source-linked grouping",
+          "kind": "section",
+          "precision": "Exact JSON keys and78row IDs",
+          "value": "counts, catalog and row_crosswalk; frame index/coverage manifests"
+        },
+        "role": "Catalog accounting only",
+        "source_id": "SRC-0014",
+        "source_revision": 4
+      },
+      {
+        "asset_id": "AST-0140",
+        "limits": "25groups include unresolved/context/overlays; no automatic product truth",
+        "locator": {
+          "description": "WTTW sampled observations and program/artifact separation",
+          "kind": "section",
+          "precision": "Exact JSON groups and source-linked occurrences",
+          "value": "counts, catalog and row_crosswalk; dense_visual_supplements"
+        },
+        "role": "Catalog accounting only",
+        "source_id": "SRC-0017",
+        "source_revision": 4
+      }
+    ],
+    "id": "FND-0003",
+    "limitations": [
+      "Not continuous playback/everyencodedframe across full files",
+      "Silent inputs; no audio or transcript verification",
+      "764sample entries include708unique sourcePTS positions and overlap",
+      "No newly authenticated1987 original, original timing, product/retailer or person",
+      "Historical novelty unclaimed; new-to-project visual consolidation only"
+    ],
+    "method": "Consolidate78prior rows; complete-span253sample survey; adaptive dense/native checks across511additional samples; rank before targeted queries; inspect/preserve four dated patenttext controls; actual separate review pending fixedtargets",
+    "narrative": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "project",
+      "byte_count": 45979,
+      "relative_path": "reports/media/object-and-scene-catalog-2026-12-31.md",
+      "sha256": "e49104b06ca4d07052e506d158fca72c502991d4056bc84c8bfdb3220f51ad11"
+    },
+    "next_action": "Seek less-processed diagnostic edges/markings and dated exact packaging only where it could discriminate a candidate; retain broad catalog and stop generic searches without new evidence",
+    "novelty_category": "new_to_project",
+    "novelty_search_ids": [
+      "SRCH-0093"
+    ],
+    "question": "What does broad object/scene review add beyond the prior selected-still inventory, and which source comparisons are justified?",
+    "result": "25feature-group catalog includes can-shaped cylinder missed by earlier selected-object labels, glove-like unresolved forms, finalhandleditem and costume/backdrop/staging/context. Curve at6.5s is distortion-associated/unresolved. Four patents supply preincident disclosed design controls only; no exactmaker/material/retailer/identity conclusion. Programcontext and sample gaps retained.",
+    "revision": 2,
+    "schema_version": 1,
+    "unknowns": {}
+  },
+  "TASK-0007": {
+    "id": "TASK-0007",
+    "revision": 4,
+    "retired": false,
+    "legacy_aliases_json": [
+      "T07"
+    ],
+    "unknowns_json": {
+      "effort_timebox": "The initial backlog supplies no numerical effort/timebox for this task; define a bounded reassessment timebox before activating its research."
+    },
+    "question": "Transcribe and compare recordings",
+    "owner": "AI + user as independent listener",
+    "priority": "P2",
+    "dependencies_json": [
+      {
+        "id": "TASK-0004",
+        "note": "Required: original T04"
+      }
+    ],
+    "method": "Create reproducible derivatives, uncertainty annotations, and blind second transcription for disputed passages.",
+    "expected_output": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+    "completion_condition": "Reproducible derivatives, uncertainty annotations, and blind review of disputed passages",
+    "output_refs_json": [
+      "analysis/media-comparison/comparison-report.md",
+      "analysis/media-comparison/recording-inventory.md",
+      "reports/media/visual-inventory-2026-12-25.md",
+      "derived/transcripts/web-transcript-references.md"
+    ],
+    "effort_timebox": "unknown",
+    "external_wait": "Unprimed second listener and actual time-coded transcription, if disputed words are to be used",
+    "status": "closed",
+    "result": "Owner-directed stopping decision2026-12-25: use published transcript references/alternates for current leads; original listening/cultural-verification scope unperformed, not certified complete.",
+    "next_action": "Use attributed web readings only as leads; reopen for a consequential verified-content question.",
+    "reopening_condition": "Protected audio and unprimed listener for T067; verified relevant content and dated primary period evidence for T068, retaining original dependencies."
+  },
+  "TASK-0008": {
+    "id": "TASK-0008",
+    "revision": 3,
+    "retired": false,
+    "legacy_aliases_json": [
+      "T08"
+    ],
+    "unknowns_json": {
+      "effort_timebox": "The initial backlog supplies no numerical effort/timebox for this task; define a bounded reassessment timebox before activating its research."
+    },
+    "question": "Build period-reference catalog",
+    "owner": "AI + user",
+    "priority": "P2",
+    "dependencies_json": [
+      {
+        "id": "TASK-0007",
+        "note": "Required: original T07. Preliminary public-availability work uses a separate TASK and cannot complete T08."
+      }
+    ],
+    "method": "Assess verified words/images against dated pre-incident material or unresolved status and explain public availability/distinctiveness.",
+    "expected_output": "Each examined reference has an interpretation, pre-incident source or unresolved status, and distinctiveness assessment",
+    "completion_condition": "Each examined reference has an interpretation, pre-incident source or unresolved status, and distinctiveness assessment",
+    "output_refs_json": [
+      "derived/transcripts/web-transcript-references.md"
+    ],
+    "effort_timebox": "unknown",
+    "external_wait": "TASK-0007 verified transcription/comparison and required blind review",
+    "status": "closed",
+    "result": "Owner-directed stopping decision2026-12-25: use published transcript references/alternates for current leads; original listening/cultural-verification scope unperformed, not certified complete.",
+    "next_action": "Use attributed web readings only as leads; reopen for a consequential verified-content question.",
+    "reopening_condition": "Protected audio and unprimed listener for T067; verified relevant content and dated primary period evidence for T068, retaining original dependencies."
+  },
+  "TASK-0014": {
+    "id": "TASK-0014",
+    "revision": 2,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {},
+    "question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+    "owner": "AI Lead, Research Analysts and separate Reviewing Investigator",
+    "priority": "P1",
+    "dependencies_json": [
+      {
+        "id": "TASK-0012"
+      }
+    ],
+    "method": "Consolidate all78 prior rows into object/scene categories; sample WGN30–57 and complete WTTW file across interval including context, inspect denser contiguous event windows, separate scene from artifacts/program; rank features before search; research strongest leads with exact period/source/fit limits; review and preserve",
+    "expected_output": "Machine-readable object/feature catalog, frame/coverage manifests, scene timeline, ranked lead queue and public-source research report",
+    "completion_condition": "All78 rows crosswalked; complete chosen interval sampled with explicit remaining temporal gaps and dense event checks; every catalog item has source/frame/features/uncertainty/questions; ranking and at least two lead research branches documented; separate review and protection",
+    "output_refs_json": [
+      "reports/media/object-and-scene-catalog-2026-12-31.md",
+      "analysis/media-comparison/object-catalog-2026-12-26/object-catalog.json",
+      "analysis/media-comparison/object-catalog-2026-12-26/coverage.json",
+      "analysis/media-comparison/object-catalog-2026-12-26/packets/resumed-reviewer/assessment.json",
+      "FND-0003"
+    ],
+    "effort_timebox": "One sustained session; reassess if source access or restored artifacts prevent a test; timebox public search per branch",
+    "external_wait": "None for protected local inputs and public discovery; no paid/contact assumptions",
+    "status": "done",
+    "result": "All four owner stages performed:25feature groups/78-row mapping,764sample entries/708uniquePTS with named dense/native checks, pre-search rankings and public research of backdrop/handled-item disclosed-design controls. Separate fixed-target review accepted with limits. No exact product/person/mechanism conclusion.",
+    "next_action": "Seek diagnostic marks/edges or dated exact packaging; stop generic source searches until new discriminating evidence",
+    "reopening_condition": "Additional suitable visual evidence or specific contrary source"
+  },
+  "SES-0009": {
+    "actor": "/root",
+    "closed_branches": [
+      "Current generic public-control searches stop after bounded disclosed-design comparison; reopen for new distinguishing feature/source"
+    ],
+    "closure_snapshot_id": null,
+    "completed_task_outputs": [
+      {
+        "output_refs": [
+          "reports/media/object-and-scene-catalog-2026-12-31.md",
+          "analysis/media-comparison/object-catalog-2026-12-26/object-catalog.json"
+        ],
+        "result": "Four-stage object/scene work with actual separate extraction/reasoning review; complete chosen spans sampled, not continuous/every-frame viewing",
+        "task_id": "TASK-0014"
+      }
+    ],
+    "created_at": "2026-12-26T19:10:43.820831+00:00",
+    "current_milestone": "Whole-scene object/feature catalog and prioritized public lead research",
+    "current_question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
+    "deferred_branches": [
+      "Original audio/blind transcription/period-cultural tasks remain owner-closed/unperformed",
+      "Identity, RF mechanism, transmitter site and motive require other evidence"
+    ],
+    "disagreements": [
+      "Lead research-priority selection differs from independent mask-first geometry rankings; criteria and original lists retained.",
+      "Reviewer category-versus-same-item question resolved through explicit CLM0029r2/FND3r2 wording.",
+      "Dense frames correct earlier coarse continuous-dark shorthand after91s to mixed dark/noise/program."
+    ],
+    "final_handoff": null,
+    "findings": [
+      {
+        "confidence": "moderate",
+        "id": "FND-0001",
+        "result": "Unchanged selected WGN file-return context",
+        "revision": 2
+      },
+      {
+        "confidence": "moderate",
+        "id": "FND-0002",
+        "result": "Unchanged official FBI-release copy comparison",
+        "revision": 2
+      },
+      {
+        "confidence": "moderate",
+        "id": "FND-0003",
+        "result": "25feature-group catalog includes can-shaped cylinder missed by earlier selected-object labels, glove-like unresolved forms, finalhandleditem and costume/backdrop/staging/context. Curve at6.5s is distortion-associated/unresolved. Four patents supply preincident disclosed design controls only; no exactmaker/material/retailer/identity conclusion. Programcontext and sample gaps retained.",
+        "revision": 2
+      }
+    ],
+    "gaps": [
+      "Restoration/capture/feed/independence unknown; silent sampled files omit intersample actions",
+      "Exact maker/material/retailer and physical object continuity unestablished",
+      "Patents prove disclosed designs only; no manufacture/sale/stock/use",
+      "Specific FBI excluded-page processing and physical agency evidence remain unavailable"
+    ],
+    "hypothesis_changes": [],
+    "id": "SES-0009",
+    "intended_completion_at": null,
+    "intended_state": "active",
+    "next_actions": [
+      {
+        "dependencies": [
+          "Protected suitable input",
+          "Frozen distinguishing question"
+        ],
+        "output": "Seek attainable less-processed diagnostic marking/edge/profile for a catalog candidate",
+        "owner": "AI Lead and analyst"
+      },
+      {
+        "dependencies": [
+          "Inspectable period source",
+          "Explicit mismatch/reversal criteria"
+        ],
+        "output": "Compare exact dated mask/eyewear packaging or another prop against multiple stable features",
+        "owner": "AI Lead and reviewer"
+      },
+      {
+        "dependencies": [
+          "Owner authorization for any contact/fees",
+          "Verified custodian/access"
+        ],
+        "output": "Consider targeted existing-record retrieval only where useful, including FBI1759592-000 processing context",
+        "owner": "Owner with AI Lead assistance"
+      }
+    ],
+    "reopening_condition": "New suitable copy, missed frame/object or dated source contradicts catalog",
+    "reserved_receipt_id": null,
+    "revision": 2,
+    "schema_version": 1,
+    "started_at": "2026-12-26T19:10:43.820812+00:00",
+    "stopping_condition": "Four owner steps performed with exact coverage/limits, separate review and protected handoff",
+    "unknowns": {
+      "closure_snapshot_id": "Not yet established; do not infer.",
+      "final_handoff": "Not yet established; do not infer.",
+      "intended_completion_at": "Not yet established; do not infer.",
+      "reserved_receipt_id": "Not yet established; do not infer."
+    },
+    "waits": [
+      "Better visual diagnostics and exact period packaging; no essential owner input blocks this completed bounded increment"
+    ]
+  },
+  "SRC-0014": {
+    "id": "SRC-0014",
+    "revision": 4,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {
+      "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+      "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+      "event_date": "A title or linked URL does not independently establish the represented historical event date",
+      "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+      "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+      "publication_date": "No directly verified publication/upload date for this represented item",
+      "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+    },
+    "creator": "unknown",
+    "title": "WGN Channel9 - The Nine O'Clock News - The1st Max Headroom Incident (1987)",
+    "publication_date": "unknown",
+    "event_date": "unknown",
+    "date_precision_json": {
+      "event_date": {
+        "basis": "Not independently established from inspected publisher material",
+        "precision": "unknown"
+      },
+      "publication_date": {
+        "basis": "Publication date not independently established",
+        "precision": "unknown"
+      }
+    },
+    "source_locator": "URL: https://www.youtube.com/watch?v=dKnwhokvgxE",
+    "access_date": "2026-12-25",
+    "source_type": "Recording/player listing lead",
+    "account_status_json": {
+      "firsthand": "unknown",
+      "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+      "retrospective": "unknown"
+    },
+    "parent_source_ids_json": [],
+    "retrieval_status": "partial",
+    "inspection_json": {
+      "inherited_only": false,
+      "inspected_by": "/root plus actual separate analysts and /root/visual_inventory_review",
+      "limits": "Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.",
+      "linked_media": "28 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening",
+      "text": "Preserved YouTube title/format/uploader metadata plus retained prior metadata scope",
+      "underlying_records": "Physical capture, original tape, historical feed and restoration provenance unverified",
+      "visual_inventory": "reports/media/visual-inventory-2026-12-25.md"
+    },
+    "asset_ids_json": [
+      "AST-0033"
+    ],
+    "completeness": "unknown",
+    "known_edits_json": [],
+    "restrictions": "unknown",
+    "provenance_limits": "Current2026-12-25 scope: protected video-only acquired input AST-0033, confirmed receipt BAK-0013, and28 selected native PNGs individually inspected by assigned analyst and separate reviewer. No audio listening, physical-source authenticity or independent-capture conclusion. The following is retained historical2026-11-08 discovery scope; its no-acquired/no-inspection wording is superseded only for this later selected-frame acquisition/review: Museum attribution comes from the Commons description. Direct uploader metadata, upload date, playback and surrounding material remain unverified. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record."
+  },
+  "SRC-0017": {
+    "id": "SRC-0017",
+    "revision": 4,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {
+      "completeness": "Only the described host listing/metadata scope was inspected; historical capture completeness is not established",
+      "creator": "Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads",
+      "event_date": "A title or linked URL does not independently establish the represented historical event date",
+      "known_edits_json": "Detailed host/recording edit and digitization history remains unestablished",
+      "parent_source_ids_json": "Underlying dependence/capture/session relationship unestablished; no independence inferred",
+      "publication_date": "No directly verified publication/upload date for this represented item",
+      "restrictions": "No independent access/reuse restriction assessment for the represented recording"
+    },
+    "creator": "unknown",
+    "title": "Max Headroom Incident2nd Broadcast - RESTORED BY NOTELU (CC) (Upscaled)",
+    "publication_date": "unknown",
+    "event_date": "unknown",
+    "date_precision_json": {
+      "event_date": {
+        "basis": "Not independently established from inspected publisher material",
+        "precision": "unknown"
+      },
+      "publication_date": {
+        "basis": "Publication date not independently established",
+        "precision": "unknown"
+      }
+    },
+    "source_locator": "URL: https://www.youtube.com/watch?v=V01Dv_TcxTI",
+    "access_date": "2026-12-25",
+    "source_type": "Recording/player listing lead",
+    "account_status_json": {
+      "firsthand": "unknown",
+      "limits": "The record describes metadata, not an independently inspected historical capture or firsthand witness account",
+      "retrospective": "unknown"
+    },
+    "parent_source_ids_json": [],
+    "retrieval_status": "partial",
+    "inspection_json": {
+      "inherited_only": false,
+      "inspected_by": "/root plus actual separate analysts and /root/visual_inventory_review",
+      "limits": "Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.",
+      "linked_media": "50 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening",
+      "text": "Preserved YouTube title/format/uploader metadata plus retained prior metadata scope",
+      "underlying_records": "Physical capture, original tape, historical feed and restoration provenance unverified",
+      "visual_inventory": "reports/media/visual-inventory-2026-12-25.md"
+    },
+    "asset_ids_json": [
+      "AST-0034"
+    ],
+    "completeness": "unknown",
+    "known_edits_json": [
+      "Repository label reports restoration, upscaling and closed captions; method/settings/input history unverified"
+    ],
+    "restrictions": "unknown",
+    "provenance_limits": "Current2026-12-25 scope: protected video-only acquired input AST-0034, confirmed receipt BAK-0014, and50 selected native PNGs individually inspected by assigned analyst and separate reviewer. No audio listening, physical-source authenticity or independent-capture conclusion. The following is retained historical2026-11-08 discovery scope; its no-acquired/no-inspection wording is superseded only for this later selected-frame acquisition/review: Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record."
+  },
+  "SRC-0032": {
+    "id": "SRC-0032",
+    "revision": 3,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {
+      "event_date": "Not established or not applicable to this bounded object/scene catalog."
+    },
+    "creator": "United States patent disclosure; Google Patents HTML transcription",
+    "title": "US3421279A — Corrugated building sheet",
+    "publication_date": "1969-01-14",
+    "event_date": "not_applicable",
+    "date_precision_json": {
+      "event_date": {
+        "basis": "Technical comparison control, not incident record",
+        "precision": "not_applicable"
+      },
+      "publication_date": {
+        "basis": "Google Patents publication metadata and patent description header; third-party representation",
+        "precision": "day"
+      }
+    },
+    "source_locator": "https://patents.google.com/patent/US3421279A/en",
+    "access_date": "2026-12-31",
+    "source_type": "Published patent text; dated technical design control",
+    "account_status_json": {
+      "firsthand": "not_applicable",
+      "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+      "retrospective": "not_applicable"
+    },
+    "parent_source_ids_json": [],
+    "retrieval_status": "retrieved",
+    "inspection_json": {
+      "limits": "Preincident disclosed design only. No evidence of incident object match, manufacturing/sale/Chicago stock or participant. Third-party transcription and unseen-figure limits remain.",
+      "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+      "text": "Selected live HTML publication/date and relevant description passages read by Lead, Analyst as applicable and actual separate reviewer; now retained unchanged current HTML and standard-parser text checked against source hashes.",
+      "underlying_records": "Protected current HTML response AST-0131 and retained text derivative; historical paper/PDF figures not visually inspected"
+    },
+    "asset_ids_json": [
+      "AST-0131"
+    ],
+    "completeness": "partial",
+    "known_edits_json": [],
+    "restrictions": "Owner and selected reviewers; no publication action authorized",
+    "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified."
+  },
+  "SRC-0033": {
+    "id": "SRC-0033",
+    "revision": 3,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {
+      "event_date": "Not established or not applicable to this bounded object/scene catalog."
+    },
+    "creator": "United States patent disclosure; Google Patents HTML transcription",
+    "title": "US4283451A — Light-transmitting roofing and cladding panel",
+    "publication_date": "1981-08-11",
+    "event_date": "not_applicable",
+    "date_precision_json": {
+      "event_date": {
+        "basis": "Technical comparison control, not incident record",
+        "precision": "not_applicable"
+      },
+      "publication_date": {
+        "basis": "Google Patents publication metadata and patent description header; third-party representation",
+        "precision": "day"
+      }
+    },
+    "source_locator": "https://patents.google.com/patent/US4283451A/en",
+    "access_date": "2026-12-31",
+    "source_type": "Published patent text; dated technical design control",
+    "account_status_json": {
+      "firsthand": "not_applicable",
+      "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+      "retrospective": "not_applicable"
+    },
+    "parent_source_ids_json": [],
+    "retrieval_status": "retrieved",
+    "inspection_json": {
+      "limits": "Preincident disclosed design only. No evidence of incident object match, manufacturing/sale/Chicago stock or participant. Third-party transcription and unseen-figure limits remain.",
+      "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+      "text": "Selected live HTML publication/date and relevant description passages read by Lead, Analyst as applicable and actual separate reviewer; now retained unchanged current HTML and standard-parser text checked against source hashes.",
+      "underlying_records": "Protected current HTML response AST-0132 and retained text derivative; historical paper/PDF figures not visually inspected"
+    },
+    "asset_ids_json": [
+      "AST-0132"
+    ],
+    "completeness": "partial",
+    "known_edits_json": [],
+    "restrictions": "Owner and selected reviewers; no publication action authorized",
+    "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified."
+  },
+  "SRC-0034": {
+    "id": "SRC-0034",
+    "revision": 3,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {
+      "event_date": "Not established or not applicable to this bounded object/scene catalog."
+    },
+    "creator": "United States patent disclosure; Google Patents HTML transcription",
+    "title": "US2963816A — Fly swatter",
+    "publication_date": "1960-12-13",
+    "event_date": "not_applicable",
+    "date_precision_json": {
+      "event_date": {
+        "basis": "Technical comparison control, not incident record",
+        "precision": "not_applicable"
+      },
+      "publication_date": {
+        "basis": "Google Patents publication metadata and patent description header; third-party representation",
+        "precision": "day"
+      }
+    },
+    "source_locator": "https://patents.google.com/patent/US2963816A/en",
+    "access_date": "2026-12-31",
+    "source_type": "Published patent text; dated technical design control",
+    "account_status_json": {
+      "firsthand": "not_applicable",
+      "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+      "retrospective": "not_applicable"
+    },
+    "parent_source_ids_json": [],
+    "retrieval_status": "retrieved",
+    "inspection_json": {
+      "limits": "Preincident disclosed design only. No evidence of incident object match, manufacturing/sale/Chicago stock or participant. Third-party transcription and unseen-figure limits remain.",
+      "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+      "text": "Selected live HTML publication/date and relevant description passages read by Lead, Analyst as applicable and actual separate reviewer; now retained unchanged current HTML and standard-parser text checked against source hashes.",
+      "underlying_records": "Protected current HTML response AST-0133 and retained text derivative; historical paper/PDF figures not visually inspected"
+    },
+    "asset_ids_json": [
+      "AST-0133"
+    ],
+    "completeness": "partial",
+    "known_edits_json": [],
+    "restrictions": "Owner and selected reviewers; no publication action authorized",
+    "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified."
+  },
+  "SRC-0035": {
+    "id": "SRC-0035",
+    "revision": 3,
+    "retired": false,
+    "legacy_aliases_json": [],
+    "unknowns_json": {
+      "event_date": "Not established or not applicable to this bounded object/scene catalog."
+    },
+    "creator": "United States patent disclosure; Google Patents HTML transcription",
+    "title": "US2934851A — Fly swatter",
+    "publication_date": "1960-05-03",
+    "event_date": "not_applicable",
+    "date_precision_json": {
+      "event_date": {
+        "basis": "Technical comparison control, not incident record",
+        "precision": "not_applicable"
+      },
+      "publication_date": {
+        "basis": "Google Patents publication metadata and patent description header; third-party representation",
+        "precision": "day"
+      }
+    },
+    "source_locator": "https://patents.google.com/patent/US2934851A/en",
+    "access_date": "2026-12-31",
+    "source_type": "Published patent text; dated technical design control",
+    "account_status_json": {
+      "firsthand": "not_applicable",
+      "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+      "retrospective": "not_applicable"
+    },
+    "parent_source_ids_json": [],
+    "retrieval_status": "retrieved",
+    "inspection_json": {
+      "limits": "Preincident disclosed design only. No evidence of incident object match, manufacturing/sale/Chicago stock or participant. Third-party transcription and unseen-figure limits remain.",
+      "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+      "text": "Selected live HTML publication/date and relevant description passages read by Lead, Analyst as applicable and actual separate reviewer; now retained unchanged current HTML and standard-parser text checked against source hashes.",
+      "underlying_records": "Protected current HTML response AST-0134 and retained text derivative; historical paper/PDF figures not visually inspected"
+    },
+    "asset_ids_json": [
+      "AST-0134"
+    ],
+    "completeness": "partial",
+    "known_edits_json": [],
+    "restrictions": "Owner and selected reviewers; no publication action authorized",
+    "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified."
+  },
+  "AST-0131": {
+    "acquired_at": "2026-12-31T23:48:47.878364+00:00",
+    "actor": "research_assistant",
+    "byte_count": 132727,
+    "capture_date": null,
+    "completeness": null,
+    "created_at": "2026-12-31T23:48:47.878411+00:00",
+    "digitization_history": "Unchanged downloaded HTML before local analysis; historical transcription process unknown",
+    "id": "AST-0131",
+    "input_asset_ids": [],
+    "input_locators": [],
+    "kind": "acquired_original",
+    "known_edits": [],
+    "original_media_history": "Current HTML response for third-party patent representation; not historical paper original",
+    "processing": null,
+    "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+    "receiver_feed": null,
+    "restrictions": "Owner and selected reviewers",
+    "revision": 1,
+    "schema_version": 1,
+    "sha256": "7598b94ac8258ae4904e23e9f96d154d8b4f11cb5151624a1e8cc29a9c704a71",
+    "source_id": "SRC-0032",
+    "storage": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "primary_evidence",
+      "relative_path": "AST-0131/US3421279A.html"
+    },
+    "tape_generation": null,
+    "unknowns": {
+      "capture_date": "Not yet established; do not infer.",
+      "completeness": "Not yet established; do not infer.",
+      "processing": "Not yet established; do not infer.",
+      "receiver_feed": "Not yet established; do not infer.",
+      "tape_generation": "Not yet established; do not infer."
+    }
+  },
+  "AST-0132": {
+    "acquired_at": "2026-12-31T23:48:50.078411+00:00",
+    "actor": "research_assistant",
+    "byte_count": 136390,
+    "capture_date": null,
+    "completeness": null,
+    "created_at": "2026-12-31T23:48:50.078480+00:00",
+    "digitization_history": "Unchanged downloaded HTML before local analysis; historical transcription process unknown",
+    "id": "AST-0132",
+    "input_asset_ids": [],
+    "input_locators": [],
+    "kind": "acquired_original",
+    "known_edits": [],
+    "original_media_history": "Current HTML response for third-party patent representation; not historical paper original",
+    "processing": null,
+    "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+    "receiver_feed": null,
+    "restrictions": "Owner and selected reviewers",
+    "revision": 1,
+    "schema_version": 1,
+    "sha256": "98e99fba8a0a6293812c4c1938619d932fc71741e1421ba09d5f8ee66438198f",
+    "source_id": "SRC-0033",
+    "storage": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "primary_evidence",
+      "relative_path": "AST-0132/US4283451A.html"
+    },
+    "tape_generation": null,
+    "unknowns": {
+      "capture_date": "Not yet established; do not infer.",
+      "completeness": "Not yet established; do not infer.",
+      "processing": "Not yet established; do not infer.",
+      "receiver_feed": "Not yet established; do not infer.",
+      "tape_generation": "Not yet established; do not infer."
+    }
+  },
+  "AST-0133": {
+    "acquired_at": "2026-12-31T23:48:52.795713+00:00",
+    "actor": "research_assistant",
+    "byte_count": 98537,
+    "capture_date": null,
+    "completeness": null,
+    "created_at": "2026-12-31T23:48:52.795765+00:00",
+    "digitization_history": "Unchanged downloaded HTML before local analysis; historical transcription process unknown",
+    "id": "AST-0133",
+    "input_asset_ids": [],
+    "input_locators": [],
+    "kind": "acquired_original",
+    "known_edits": [],
+    "original_media_history": "Current HTML response for third-party patent representation; not historical paper original",
+    "processing": null,
+    "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+    "receiver_feed": null,
+    "restrictions": "Owner and selected reviewers",
+    "revision": 1,
+    "schema_version": 1,
+    "sha256": "0d0eb4ef09f329156c2f8b764d2c49dceb6b482057eef04d5bfbb1c373576ae5",
+    "source_id": "SRC-0034",
+    "storage": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "primary_evidence",
+      "relative_path": "AST-0133/US2963816A.html"
+    },
+    "tape_generation": null,
+    "unknowns": {
+      "capture_date": "Not yet established; do not infer.",
+      "completeness": "Not yet established; do not infer.",
+      "processing": "Not yet established; do not infer.",
+      "receiver_feed": "Not yet established; do not infer.",
+      "tape_generation": "Not yet established; do not infer."
+    }
+  },
+  "AST-0134": {
+    "acquired_at": "2026-12-31T23:48:55.044270+00:00",
+    "actor": "research_assistant",
+    "byte_count": 130769,
+    "capture_date": null,
+    "completeness": null,
+    "created_at": "2026-12-31T23:48:55.044324+00:00",
+    "digitization_history": "Unchanged downloaded HTML before local analysis; historical transcription process unknown",
+    "id": "AST-0134",
+    "input_asset_ids": [],
+    "input_locators": [],
+    "kind": "acquired_original",
+    "known_edits": [],
+    "original_media_history": "Current HTML response for third-party patent representation; not historical paper original",
+    "processing": null,
+    "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+    "receiver_feed": null,
+    "restrictions": "Owner and selected reviewers",
+    "revision": 1,
+    "schema_version": 1,
+    "sha256": "b7226397960a5996db3740f9ea7606e1c517efe286a3912b3947cec86a881d26",
+    "source_id": "SRC-0035",
+    "storage": {
+      "access_limit": "Owner and selected reviewers",
+      "alias": "primary_evidence",
+      "relative_path": "AST-0134/US2934851A.html"
+    },
+    "tape_generation": null,
+    "unknowns": {
+      "capture_date": "Not yet established; do not infer.",
+      "completeness": "Not yet established; do not infer.",
+      "processing": "Not yet established; do not infer.",
+      "receiver_feed": "Not yet established; do not infer.",
+      "tape_generation": "Not yet established; do not infer."
+    }
+  },
+  "BAK-0019": {
+    "actor": "research_assistant",
+    "attempted_at": "2026-12-31T23:48:48.780410+00:00",
+    "confirmed_at": "2026-12-31T23:48:48.780420+00:00",
+    "covered_ids": [
+      "AST-0131"
+    ],
+    "created_at": "2026-12-31T23:48:48.780429+00:00",
+    "destination_alias": "backup",
+    "failure_domain": "Owner-selected private separate directory on C:. Verified copies protect against accidental changes, not failure or loss of C:.",
+    "failure_reason": null,
+    "id": "BAK-0019",
+    "limits": "Integrity only; no historical authentication",
+    "manifest": [
+      {
+        "asset_id": "AST-0131",
+        "backup_relative_path": "objects/BAK-0019/AST-0131",
+        "byte_count": 132727,
+        "sha256": "7598b94ac8258ae4904e23e9f96d154d8b4f11cb5151624a1e8cc29a9c704a71",
+        "source": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "primary_evidence",
+          "relative_path": "AST-0131/US3421279A.html"
+        }
+      }
+    ],
+    "method": "stream-copy; SHA-256 and byte count readback",
+    "predecessor_attempt": null,
+    "restrictions": "Private backup; no publication authorization",
+    "result": "confirmed",
+    "revision": 1,
+    "schema_version": 1,
+    "scope": "original",
+    "source_alias": "primary_evidence",
+    "tool_version": "dossier schema1 Python 3.13.12",
+    "unknowns": {
+      "failure_reason": "Not yet established; do not infer.",
+      "predecessor_attempt": "Not yet established; do not infer."
+    }
+  },
+  "BAK-0020": {
+    "actor": "research_assistant",
+    "attempted_at": "2026-12-31T23:48:51.334273+00:00",
+    "confirmed_at": "2026-12-31T23:48:51.334284+00:00",
+    "covered_ids": [
+      "AST-0132"
+    ],
+    "created_at": "2026-12-31T23:48:51.334295+00:00",
+    "destination_alias": "backup",
+    "failure_domain": "Owner-selected private separate directory on C:. Verified copies protect against accidental changes, not failure or loss of C:.",
+    "failure_reason": null,
+    "id": "BAK-0020",
+    "limits": "Integrity only; no historical authentication",
+    "manifest": [
+      {
+        "asset_id": "AST-0132",
+        "backup_relative_path": "objects/BAK-0020/AST-0132",
+        "byte_count": 136390,
+        "sha256": "98e99fba8a0a6293812c4c1938619d932fc71741e1421ba09d5f8ee66438198f",
+        "source": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "primary_evidence",
+          "relative_path": "AST-0132/US4283451A.html"
+        }
+      }
+    ],
+    "method": "stream-copy; SHA-256 and byte count readback",
+    "predecessor_attempt": null,
+    "restrictions": "Private backup; no publication authorization",
+    "result": "confirmed",
+    "revision": 1,
+    "schema_version": 1,
+    "scope": "original",
+    "source_alias": "primary_evidence",
+    "tool_version": "dossier schema1 Python 3.13.12",
+    "unknowns": {
+      "failure_reason": "Not yet established; do not infer.",
+      "predecessor_attempt": "Not yet established; do not infer."
+    }
+  },
+  "BAK-0021": {
+    "actor": "research_assistant",
+    "attempted_at": "2026-12-31T23:48:53.656781+00:00",
+    "confirmed_at": "2026-12-31T23:48:53.656790+00:00",
+    "covered_ids": [
+      "AST-0133"
+    ],
+    "created_at": "2026-12-31T23:48:53.656797+00:00",
+    "destination_alias": "backup",
+    "failure_domain": "Owner-selected private separate directory on C:. Verified copies protect against accidental changes, not failure or loss of C:.",
+    "failure_reason": null,
+    "id": "BAK-0021",
+    "limits": "Integrity only; no historical authentication",
+    "manifest": [
+      {
+        "asset_id": "AST-0133",
+        "backup_relative_path": "objects/BAK-0021/AST-0133",
+        "byte_count": 98537,
+        "sha256": "0d0eb4ef09f329156c2f8b764d2c49dceb6b482057eef04d5bfbb1c373576ae5",
+        "source": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "primary_evidence",
+          "relative_path": "AST-0133/US2963816A.html"
+        }
+      }
+    ],
+    "method": "stream-copy; SHA-256 and byte count readback",
+    "predecessor_attempt": null,
+    "restrictions": "Private backup; no publication authorization",
+    "result": "confirmed",
+    "revision": 1,
+    "schema_version": 1,
+    "scope": "original",
+    "source_alias": "primary_evidence",
+    "tool_version": "dossier schema1 Python 3.13.12",
+    "unknowns": {
+      "failure_reason": "Not yet established; do not infer.",
+      "predecessor_attempt": "Not yet established; do not infer."
+    }
+  },
+  "BAK-0022": {
+    "actor": "research_assistant",
+    "attempted_at": "2026-12-31T23:48:55.964596+00:00",
+    "confirmed_at": "2026-12-31T23:48:55.964605+00:00",
+    "covered_ids": [
+      "AST-0134"
+    ],
+    "created_at": "2026-12-31T23:48:55.964611+00:00",
+    "destination_alias": "backup",
+    "failure_domain": "Owner-selected private separate directory on C:. Verified copies protect against accidental changes, not failure or loss of C:.",
+    "failure_reason": null,
+    "id": "BAK-0022",
+    "limits": "Integrity only; no historical authentication",
+    "manifest": [
+      {
+        "asset_id": "AST-0134",
+        "backup_relative_path": "objects/BAK-0022/AST-0134",
+        "byte_count": 130769,
+        "sha256": "b7226397960a5996db3740f9ea7606e1c517efe286a3912b3947cec86a881d26",
+        "source": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "primary_evidence",
+          "relative_path": "AST-0134/US2934851A.html"
+        }
+      }
+    ],
+    "method": "stream-copy; SHA-256 and byte count readback",
+    "predecessor_attempt": null,
+    "restrictions": "Private backup; no publication authorization",
+    "result": "confirmed",
+    "revision": 1,
+    "schema_version": 1,
+    "scope": "original",
+    "source_alias": "primary_evidence",
+    "tool_version": "dossier schema1 Python 3.13.12",
+    "unknowns": {
+      "failure_reason": "Not yet established; do not infer.",
+      "predecessor_attempt": "Not yet established; do not infer."
+    }
+  }
+}

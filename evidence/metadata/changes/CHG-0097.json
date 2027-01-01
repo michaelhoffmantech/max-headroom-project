@@ -1,0 +1,61 @@
+{
+  "actor": "research_assistant",
+  "created_at": "2026-12-31T23:48:48.876137+00:00",
+  "id": "CHG-0097",
+  "intended_final_file_manifest": {
+    "evidence/metadata/backups/BAK-0019.json": {
+      "byte_count": 1410,
+      "sha256": "5ea77f4d5a1b05332d39c2f57ae54f8af5eb6544901631a32b9313289eed1760"
+    }
+  },
+  "operations": [
+    {
+      "entity_type": "backups",
+      "previous": null,
+      "proposed": {
+        "actor": "research_assistant",
+        "attempted_at": "2026-12-31T23:48:48.780410+00:00",
+        "confirmed_at": "2026-12-31T23:48:48.780420+00:00",
+        "covered_ids": [
+          "AST-0131"
+        ],
+        "created_at": "2026-12-31T23:48:48.780429+00:00",
+        "destination_alias": "backup",
+        "failure_domain": "Owner-selected private separate directory on C:. Verified copies protect against accidental changes, not failure or loss of C:.",
+        "failure_reason": null,
+        "id": "BAK-0019",
+        "limits": "Integrity only; no historical authentication",
+        "manifest": [
+          {
+            "asset_id": "AST-0131",
+            "backup_relative_path": "objects/BAK-0019/AST-0131",
+            "byte_count": 132727,
+            "sha256": "7598b94ac8258ae4904e23e9f96d154d8b4f11cb5151624a1e8cc29a9c704a71",
+            "source": {
+              "access_limit": "Owner and selected reviewers",
+              "alias": "primary_evidence",
+              "relative_path": "AST-0131/US3421279A.html"
+            }
+          }
+        ],
+        "method": "stream-copy; SHA-256 and byte count readback",
+        "predecessor_attempt": null,
+        "restrictions": "Private backup; no publication authorization",
+        "result": "confirmed",
+        "revision": 1,
+        "schema_version": 1,
+        "scope": "original",
+        "source_alias": "primary_evidence",
+        "tool_version": "dossier schema1 Python 3.13.12",
+        "unknowns": {
+          "failure_reason": "Not yet established; do not infer.",
+          "predecessor_attempt": "Not yet established; do not infer."
+        }
+      }
+    }
+  ],
+  "reason": "Confirm matching copied bytes",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

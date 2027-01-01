@@ -37,7 +37,9 @@
     "Dated public product/catalog/technical sources for ranked leads"
   ],
   "expected_output": "Machine-readable object/feature catalog, frame/coverage manifests, scene timeline, ranked lead queue and public-source research report",
-  "finding_ids": [],
+  "finding_ids": [
+    "FND-0003"
+  ],
   "frozen_at": "2026-12-26T19:10:46.800357+00:00",
   "frozen_plan_sha256": "1c0b14342a23583e75211f4a491c0b88fa7d3e9e72453b6f2b8356aaf1940297",
   "hidden_assumptions": [
@@ -67,7 +69,24 @@
     "WTTW restored/upscaled; no recovered detail claims",
     "No audio, facial/speaker identification, outreach, spending or public publication"
   ],
-  "method": {},
+  "method": {
+    "catalog_asset_id": "AST-0140",
+    "coverage": "764sample entries/708unique positions;70contact sheets and individually loggednativechecks; not continuousplayback",
+    "frame_manifest_assets": [
+      "AST-0135",
+      "AST-0136",
+      "AST-0137",
+      "AST-0138"
+    ],
+    "performed_on": [
+      "2026-12-26",
+      "2026-12-31"
+    ],
+    "public_source_manifest_asset": "AST-0139",
+    "ranking_frozen_before_search": "lead-ranking-before-search-2026-12-31.json",
+    "report": "reports/media/object-and-scene-catalog-2026-12-31.md",
+    "resume": "Originalfreeze/analysisstart retained; new dates actualDec31; usageinterruption disclosed"
+  },
   "necessary_conditions": [
     "All inputs retain hashes/lineage and confirmed originals before analysis",
     "Observe prior/dense frames before assigning product labels",
@@ -114,19 +133,28 @@
   ],
   "question": "Which visual objects and staging features in both selected intrusion intervals are stable, distinguishable and worth public-source investigation?",
   "reopening_condition": "Clearer/dense copy, missed object, diagnostic marking or dated primary source",
-  "result": null,
+  "result": "25feature-group catalog includes can-shaped cylinder missed by earlier selected-object labels, glove-like unresolved forms, finalhandleditem and costume/backdrop/staging/context. Curve at6.5s is distortion-associated/unresolved. Four patents supply preincident disclosed design controls only; no exactmaker/material/retailer/identity conclusion. Programcontext and sample gaps retained.",
   "reversal_evidence": [
     "Neighboring frames or less-processed copy contradict shape",
     "Dated packaging lacks necessary feature",
     "Source postdates incident or is derivative speculation"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": 1,
-  "search_ids": [],
+  "search_ids": [
+    "SRCH-0087",
+    "SRCH-0088",
+    "SRCH-0089",
+    "SRCH-0090",
+    "SRCH-0091",
+    "SRCH-0092",
+    "SRCH-0093"
+  ],
   "source_dependence": "Existing two hosted copies are not independent historical capture authentication; public repeated labels not independent corroboration",
-  "state": "active",
+  "state": "reviewed",
   "stopping_condition": "Each scene item accounted, uncertainty retained, ranked branches researched/reviewed within bounded access",
   "strongest_alternative": "Familiar labels can be prompted by prior transcripts or popular descriptions rather than stable pixels",
+  "test_performed": true,
   "timebox": "One sustained session; reassess if source access or restored artifacts prevent a test; timebox public search per branch",
   "unknowns": {
     "result": "Not yet established; do not infer."

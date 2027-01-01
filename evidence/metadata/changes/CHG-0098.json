@@ -1,0 +1,154 @@
+{
+  "actor": "research_assistant",
+  "created_at": "2026-12-31T23:48:50.316695+00:00",
+  "id": "CHG-0098",
+  "intended_final_file_manifest": {
+    "evidence/metadata/assets/AST-0132.json": {
+      "byte_count": 1539,
+      "sha256": "87dcee5ae1e5a22f1a3faca62ba8c41f543a4f8885243455d9f7c2449c722aa5"
+    },
+    "registers/sources.csv": {
+      "byte_count": 71275,
+      "sha256": "0aeee4c0aeb84a3958085ffdb97643b9848998195bec259716a86ea6bcaf84e4"
+    }
+  },
+  "operations": [
+    {
+      "entity_type": "assets",
+      "previous": null,
+      "proposed": {
+        "acquired_at": "2026-12-31T23:48:50.078411+00:00",
+        "actor": "research_assistant",
+        "byte_count": 136390,
+        "capture_date": null,
+        "completeness": null,
+        "created_at": "2026-12-31T23:48:50.078480+00:00",
+        "digitization_history": "Unchanged downloaded HTML before local analysis; historical transcription process unknown",
+        "id": "AST-0132",
+        "input_asset_ids": [],
+        "input_locators": [],
+        "kind": "acquired_original",
+        "known_edits": [],
+        "original_media_history": "Current HTML response for third-party patent representation; not historical paper original",
+        "processing": null,
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "receiver_feed": null,
+        "restrictions": "Owner and selected reviewers",
+        "revision": 1,
+        "schema_version": 1,
+        "sha256": "98e99fba8a0a6293812c4c1938619d932fc71741e1421ba09d5f8ee66438198f",
+        "source_id": "SRC-0033",
+        "storage": {
+          "access_limit": "Owner and selected reviewers",
+          "alias": "primary_evidence",
+          "relative_path": "AST-0132/US4283451A.html"
+        },
+        "tape_generation": null,
+        "unknowns": {
+          "capture_date": "Not yet established; do not infer.",
+          "completeness": "Not yet established; do not infer.",
+          "processing": "Not yet established; do not infer.",
+          "receiver_feed": "Not yet established; do not infer.",
+          "tape_generation": "Not yet established; do not infer."
+        }
+      }
+    },
+    {
+      "entity_type": "sources",
+      "previous": {
+        "access_date": "2026-12-31",
+        "account_status_json": {
+          "firsthand": "not_applicable",
+          "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+          "retrospective": "not_applicable"
+        },
+        "asset_ids_json": [],
+        "completeness": "partial",
+        "creator": "United States patent disclosure; Google Patents HTML transcription",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Technical comparison control, not incident record",
+            "precision": "not_applicable"
+          },
+          "publication_date": {
+            "basis": "Google Patents publication metadata and patent description header; third-party representation",
+            "precision": "day"
+          }
+        },
+        "event_date": "not_applicable",
+        "id": "SRC-0033",
+        "inspection_json": {
+          "limits": "Third-party HTML transcription; live text checked, no exact incident-object/product match or commercial availability inferred",
+          "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+          "text": "Root and actual separate reviewer read live HTML publication metadata and relevant Definitions/Description paragraphs: Rigid plastic corrugations and reflective/transmitting zones",
+          "underlying_records": "Historical paper/original patent custody uninspected; HTML snapshot intake to follow"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "publication_date": "1981-08-11",
+        "restrictions": "Owner and selected reviewers; no publication action authorized",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 1,
+        "source_locator": "https://patents.google.com/patent/US4283451A/en",
+        "source_type": "Published patent text; dated technical design control",
+        "title": "US4283451A — Light-transmitting roofing and cladding panel",
+        "unknowns_json": {
+          "event_date": "Not established or not applicable to this bounded object/scene catalog."
+        }
+      },
+      "proposed": {
+        "access_date": "2026-12-31",
+        "account_status_json": {
+          "firsthand": "not_applicable",
+          "limits": "Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.",
+          "retrospective": "not_applicable"
+        },
+        "asset_ids_json": [
+          "AST-0132"
+        ],
+        "completeness": "partial",
+        "creator": "United States patent disclosure; Google Patents HTML transcription",
+        "date_precision_json": {
+          "event_date": {
+            "basis": "Technical comparison control, not incident record",
+            "precision": "not_applicable"
+          },
+          "publication_date": {
+            "basis": "Google Patents publication metadata and patent description header; third-party representation",
+            "precision": "day"
+          }
+        },
+        "event_date": "not_applicable",
+        "id": "SRC-0033",
+        "inspection_json": {
+          "limits": "Third-party HTML transcription; live text checked, no exact incident-object/product match or commercial availability inferred",
+          "linked_media": "Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired",
+          "text": "Root and actual separate reviewer read live HTML publication metadata and relevant Definitions/Description paragraphs: Rigid plastic corrugations and reflective/transmitting zones",
+          "underlying_records": "Historical paper/original patent custody uninspected; HTML snapshot intake to follow"
+        },
+        "known_edits_json": [],
+        "legacy_aliases_json": [],
+        "parent_source_ids_json": [],
+        "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified.",
+        "publication_date": "1981-08-11",
+        "restrictions": "Owner and selected reviewers; no publication action authorized",
+        "retired": false,
+        "retrieval_status": "retrieved",
+        "revision": 2,
+        "source_locator": "https://patents.google.com/patent/US4283451A/en",
+        "source_type": "Published patent text; dated technical design control",
+        "title": "US4283451A — Light-transmitting roofing and cladding panel",
+        "unknowns_json": {
+          "event_date": "Not established or not applicable to this bounded object/scene catalog."
+        }
+      }
+    }
+  ],
+  "reason": "Register unchanged supplied acquisition",
+  "revision": 1,
+  "schema_version": 1,
+  "unknowns": {}
+}

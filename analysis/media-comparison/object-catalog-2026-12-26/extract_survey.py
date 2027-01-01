@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[3]
 sys.path[:0]=[str(ROOT/'tools'),str(ROOT/'work/pdf-tools')]
 import dossier as d
 import pymupdf
-p=argparse.ArgumentParser();p.add_argument('--output',required=True);p.add_argument('--dense',action='store_true');p.add_argument('--extra',action='store_true');args=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--output',required=True);p.add_argument('--dense',action='store_true');p.add_argument('--extra',action='store_true');p.add_argument('--resumed',action='store_true');args=p.parse_args()
 out=ROOT/args.output;out.mkdir(parents=True,exist_ok=False)
 ds=d.Dataset(ROOT);ff=ROOT/'work/bin/ffmpeg.exe'
 ver=subprocess.run([str(ff),'-version'],capture_output=True,text=True,encoding='utf-8').stdout.splitlines()[0]
@@ -15,6 +15,7 @@ manifest={'created_at':d.utcnow(),'script':'analysis/media-comparison/object-cat
 sets=[('wgn','AST-0033',30,57,15),('wttw','AST-0034',0,99.265834,30)]
 if args.dense:sets=[('wttw-prop-a','AST-0034',28,36,8),('wttw-prop-b','AST-0034',70,80,8),('wttw-final','AST-0034',79,92,8),('wttw-start','AST-0034',2,5,4),('wttw-return','AST-0034',90,99.265834,8)]
 if args.extra:sets=[('wttw-prop-early','AST-0034',22,25.5,4),('wgn-start','AST-0033',34,35,2),('wgn-end','AST-0033',50.3,51.3,2),('wgn-backdrop','AST-0033',36,36.8,2)]
+if args.resumed:sets=[('wttw-crescent','AST-0034',6.2,6.8,1),('wttw-hand-early','AST-0034',68.5,70.1,4),('wttw-terminal','AST-0034',99.15,99.265834,1),('wgn-terminal','AST-0033',56.9,57,1)]
 for label,asset,start,end,step in sets:
  a=ds._verify_asset(asset,True);folder=out/label;folder.mkdir()
  filt=f"select='gte(t,{start})*lt(t,{end})*not(mod(n,{step}))',showinfo"

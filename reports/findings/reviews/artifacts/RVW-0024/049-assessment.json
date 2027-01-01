@@ -1,0 +1,480 @@
+{
+  "reviewer_instance": "/root/objects_resumed_review",
+  "reviewer_identity": "/root/objects_resumed_review",
+  "reviewer_type": "Separate replacement AI generalist Reviewing Investigator; no specialist credentials",
+  "reviewed_at": "2026-12-31T23:56:08.909924+00:00",
+  "exposure": {
+    "preferred_interpretation_shown": true,
+    "details": "Read assignment categories, current dossier and prior /root/object_catalog_review frozen initial observations before own displays. Own visual observations/ranking frozen at visual-observations-frozen.md before new Lead catalog/ranking/report read. Then read full report, catalog and fixed claims/finding. Not blind; no audio heard. Different instance from Lead and prior reviewer, not a same-instance role switch."
+  },
+  "targets": [
+    {
+      "id": "CLM-0029",
+      "revision": 2,
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reason": "Native WTTW-S0048 and S0067, all early/mid cylinder contacts: coherent short cylindrical body and light top support category at two times. Physical continuity, brand, contents, drinking and material unresolved.",
+      "proposition": "Can-shaped cylindrical-object appearances are visible beside the head and later below the face in the inspected denser WTTW frames; physical sameness across moments is unestablished."
+    },
+    {
+      "id": "CLM-0030",
+      "revision": 1,
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reason": "All36 encoded-frame panels in the6.2-6.8 subwindow plus native CRESCENT-S0018/19 show the curve and concurrent whole-picture stretching/displacement; observation is co-occurrence, not a causal diagnosis.",
+      "proposition": "The transient curved dark region near WTTW6.5file seconds co-occurs with severe frame-wide stretching/displacement in the inspected every-frame6.2–6.8subwindow."
+    },
+    {
+      "id": "CLM-0031",
+      "revision": 1,
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reason": "Live and retained HTML text metadata/description support1969 metal and1981 rigid-plastic corrugated design disclosures; no figure-to-video match or commerce claim.",
+      "proposition": "The inspected1969and1981patent texts disclose metal and rigid-plastic corrugated panel constructions, respectively."
+    },
+    {
+      "id": "CLM-0032",
+      "revision": 1,
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reason": "Live and retained HTML text supports the two1960 flyswatter constructions. Wire is specified as preferred in one text; this is a disclosed embodiment, not scene material proof.",
+      "proposition": "The inspected1960patent texts disclose a molded-plastic-head/wire-handle flyswatter construction and a one-piece molded thermoplastic construction."
+    },
+    {
+      "id": "CLM-0033",
+      "revision": 1,
+      "review_type": "extraction",
+      "decision": "accepted_with_limits",
+      "reason": "Read-only equality check found78/78 crosswalk rows retaining specified prior extraction fields,279 object entries and25 groups;764 new sample entries contain708 unique input/PTS positions. This checks catalog accounting, not every prior image anew.",
+      "proposition": "The retained object catalog crosswalks all78 prior selected rows and organizes the current observations into25 feature groups with exact source/frame references."
+    },
+    {
+      "id": "FND-0003",
+      "revision": 2,
+      "review_type": "reasoning",
+      "decision": "accepted_with_limits",
+      "narrative": {
+        "access_limit": "Owner and selected reviewers",
+        "alias": "project",
+        "byte_count": 45979,
+        "relative_path": "reports/media/object-and-scene-catalog-2026-12-31.md",
+        "sha256": "e49104b06ca4d07052e506d158fca72c502991d4056bc84c8bfdb3220f51ad11"
+      },
+      "reason": "Useful sampled visual consolidation and bounded public text controls. Broad recurrent categories and artifact co-occurrence are supported; exact manufacture/material/retailer/participant/location and historical broadcast timing remain unresolved. Alternatives and missing diagnostics constrain the result; no hypothesis promotion or historical corroboration follows."
+    }
+  ],
+  "fixed_claim_rows": [
+    {
+      "id": "CLM-0029",
+      "revision": "2",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{}",
+      "proposition": "Can-shaped cylindrical-object appearances are visible beside the head and later below the face in the inspected denser WTTW frames; physical sameness across moments is unestablished.",
+      "category": "observation",
+      "supporting_evidence_json": "[{\"asset_id\": \"AST-0034\", \"limits\": \"Silent restored/upscaled hosted copy; no brand/material/identity/historical clock inferred\", \"locator\": {\"description\": \"Visible cylinder geometry in neighboring/dense samples\", \"kind\": \"frame\", \"precision\": \"Exact decoded frame IDs/PTS and PNG SHA256 in new-frame-index\", \"time_base\": \"Source AST0034 decoded PTS seconds\", \"value\": \"WTTW-S0047/0048 at23.023/23.5235; WTTW-PROP-EARLY-S0022 at23.4234; WTTW-PROP-A-S0035 at32.565867\"}, \"role\": \"Visible cylinder geometry in neighboring/dense samples\", \"source_id\": \"SRC-0017\", \"source_revision\": 4}]",
+      "contradicting_evidence_json": "[]",
+      "confidence": "moderate",
+      "confidence_reasons": "Coherent top/body shape recurs in neighboring images, with actual separate native/dense checks. Brand, contents, size, drinking and same physical item remain unresolved.",
+      "caveats_json": "[\"No person/product/location/mechanism identification or complete event/case claim.\", \"Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report.\"]"
+    },
+    {
+      "id": "CLM-0030",
+      "revision": "1",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{}",
+      "proposition": "The transient curved dark region near WTTW6.5file seconds co-occurs with severe frame-wide stretching/displacement in the inspected every-frame6.2–6.8subwindow.",
+      "category": "observation",
+      "supporting_evidence_json": "[{\"asset_id\": \"AST-0034\", \"limits\": \"Silent restored/upscaled hosted copy; no brand/material/identity/historical clock inferred\", \"locator\": {\"description\": \"Curve, displaced face/backdrop and black bands in adjacent encoded frames\", \"kind\": \"frame\", \"precision\": \"Exact decoded frame IDs/PTS and PNG SHA256 in new-frame-index\", \"time_base\": \"Source AST0034 decoded PTS seconds\", \"value\": \"WTTW-CRESCENT-S0017–0019 (6.473133–6.5065)\"}, \"role\": \"Curve, displaced face/backdrop and black bands in adjacent encoded frames\", \"source_id\": \"SRC-0017\", \"source_revision\": 4}]",
+      "contradicting_evidence_json": "[]",
+      "confidence": "high",
+      "confidence_reasons": "Direct adjacent-frame display supports co-occurrence; physical-prop identity and artifact origin are not established.",
+      "caveats_json": "[\"No person/product/location/mechanism identification or complete event/case claim.\", \"Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report.\"]"
+    },
+    {
+      "id": "CLM-0031",
+      "revision": "1",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{}",
+      "proposition": "The inspected1969and1981patent texts disclose metal and rigid-plastic corrugated panel constructions, respectively.",
+      "category": "reported_claim",
+      "supporting_evidence_json": "[{\"asset_id\": \"AST-0131\", \"limits\": \"Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established\", \"locator\": {\"description\": \"Metal-panel disclosed design and publication date\", \"kind\": \"section\", \"precision\": \"Retained HTML and derived text; exact scoped passage\", \"value\": \"Publication metadata and Definitions/Description: Metal building-sheet crests, valleys and sloping webs\"}, \"role\": \"Metal-panel disclosed design and publication date\", \"source_id\": \"SRC-0032\", \"source_revision\": 3}, {\"asset_id\": \"AST-0132\", \"limits\": \"Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established\", \"locator\": {\"description\": \"Rigid-plastic reflective-panel disclosed design and publication date\", \"kind\": \"section\", \"precision\": \"Retained HTML and derived text; exact scoped passage\", \"value\": \"Publication metadata and Definitions/Description: Rigid plastic corrugations and reflective/transmitting zones\"}, \"role\": \"Rigid-plastic reflective-panel disclosed design and publication date\", \"source_id\": \"SRC-0033\", \"source_revision\": 3}]",
+      "contradicting_evidence_json": "[]",
+      "confidence": "moderate",
+      "confidence_reasons": "Exact publication metadata and descriptive text checked in protected third-party HTML and independently live; not an incident-material identification or retail finding.",
+      "caveats_json": "[\"No person/product/location/mechanism identification or complete event/case claim.\", \"Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report.\"]"
+    },
+    {
+      "id": "CLM-0032",
+      "revision": "1",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{}",
+      "proposition": "The inspected1960patent texts disclose a molded-plastic-head/wire-handle flyswatter construction and a one-piece molded thermoplastic construction.",
+      "category": "reported_claim",
+      "supporting_evidence_json": "[{\"asset_id\": \"AST-0133\", \"limits\": \"Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established\", \"locator\": {\"description\": \"Head/socket/wire-handle disclosed design\", \"kind\": \"section\", \"precision\": \"Retained HTML and derived text; exact scoped passage\", \"value\": \"Publication metadata and Definitions/Description: Molded plastic head and wire handle\"}, \"role\": \"Head/socket/wire-handle disclosed design\", \"source_id\": \"SRC-0034\", \"source_revision\": 3}, {\"asset_id\": \"AST-0134\", \"limits\": \"Published technical disclosure via third-party HTML; no drawings inspected, retail availability or incident object match established\", \"locator\": {\"description\": \"One-piece molded disclosed design\", \"kind\": \"section\", \"precision\": \"Retained HTML and derived text; exact scoped passage\", \"value\": \"Publication metadata and Definitions/Description: One-piece molded thermoplastic design\"}, \"role\": \"One-piece molded disclosed design\", \"source_id\": \"SRC-0035\", \"source_revision\": 3}]",
+      "contradicting_evidence_json": "[]",
+      "confidence": "moderate",
+      "confidence_reasons": "Protected text and independent live reads support the attributed design descriptions; figures, actual production/sales and incident match unverified.",
+      "caveats_json": "[\"No person/product/location/mechanism identification or complete event/case claim.\", \"Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report.\"]"
+    },
+    {
+      "id": "CLM-0033",
+      "revision": "1",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{}",
+      "proposition": "The retained object catalog crosswalks all78 prior selected rows and organizes the current observations into25 feature groups with exact source/frame references.",
+      "category": "observation",
+      "supporting_evidence_json": "[{\"asset_id\": \"AST-0140\", \"limits\": \"Groups are not physical-object/person counts; samples not entire motion history\", \"locator\": {\"description\": \"Bounded catalog coverage and source-linked grouping\", \"kind\": \"section\", \"precision\": \"Exact JSON keys and78row IDs\", \"value\": \"counts, catalog and row_crosswalk; frame index/coverage manifests\"}, \"role\": \"Catalog accounting only\", \"source_id\": \"SRC-0014\", \"source_revision\": 4}, {\"asset_id\": \"AST-0140\", \"limits\": \"25groups include unresolved/context/overlays; no automatic product truth\", \"locator\": {\"description\": \"WTTW sampled observations and program/artifact separation\", \"kind\": \"section\", \"precision\": \"Exact JSON groups and source-linked occurrences\", \"value\": \"counts, catalog and row_crosswalk; dense_visual_supplements\"}, \"role\": \"Catalog accounting only\", \"source_id\": \"SRC-0017\", \"source_revision\": 4}]",
+      "contradicting_evidence_json": "[]",
+      "confidence": "high",
+      "confidence_reasons": "78unique prior rows retained; all25groups preserve descriptive features, exact references, uncertainty and questions; actual inspection scopes separately logged.",
+      "caveats_json": "[\"No person/product/location/mechanism identification or complete event/case claim.\", \"Sampling/processing/source-dependence and public-disclosure-versus-sale limits retained in report.\"]"
+    }
+  ],
+  "fixed_source_rows": [
+    {
+      "id": "SRC-0014",
+      "revision": "4",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{\"completeness\": \"Only the described host listing/metadata scope was inspected; historical capture completeness is not established\", \"creator\": \"Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads\", \"event_date\": \"A title or linked URL does not independently establish the represented historical event date\", \"known_edits_json\": \"Detailed host/recording edit and digitization history remains unestablished\", \"parent_source_ids_json\": \"Underlying dependence/capture/session relationship unestablished; no independence inferred\", \"publication_date\": \"No directly verified publication/upload date for this represented item\", \"restrictions\": \"No independent access/reuse restriction assessment for the represented recording\"}",
+      "creator": "unknown",
+      "title": "WGN Channel9 - The Nine O'Clock News - The1st Max Headroom Incident (1987)",
+      "publication_date": "unknown",
+      "event_date": "unknown",
+      "date_precision_json": "{\"event_date\": {\"basis\": \"Not independently established from inspected publisher material\", \"precision\": \"unknown\"}, \"publication_date\": {\"basis\": \"Publication date not independently established\", \"precision\": \"unknown\"}}",
+      "source_locator": "URL: https://www.youtube.com/watch?v=dKnwhokvgxE",
+      "access_date": "2026-12-25",
+      "source_type": "Recording/player listing lead",
+      "account_status_json": "{\"firsthand\": \"unknown\", \"limits\": \"The record describes metadata, not an independently inspected historical capture or firsthand witness account\", \"retrospective\": \"unknown\"}",
+      "parent_source_ids_json": "[]",
+      "retrieval_status": "partial",
+      "inspection_json": "{\"inherited_only\": false, \"inspected_by\": \"/root plus actual separate analysts and /root/visual_inventory_review\", \"limits\": \"Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.\", \"linked_media\": \"28 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening\", \"text\": \"Preserved YouTube title/format/uploader metadata plus retained prior metadata scope\", \"underlying_records\": \"Physical capture, original tape, historical feed and restoration provenance unverified\", \"visual_inventory\": \"reports/media/visual-inventory-2026-12-25.md\"}",
+      "asset_ids_json": "[\"AST-0033\"]",
+      "completeness": "unknown",
+      "known_edits_json": "[]",
+      "restrictions": "unknown",
+      "provenance_limits": "Current2026-12-25 scope: protected video-only acquired input AST-0033, confirmed receipt BAK-0013, and28 selected native PNGs individually inspected by assigned analyst and separate reviewer. No audio listening, physical-source authenticity or independent-capture conclusion. The following is retained historical2026-11-08 discovery scope; its no-acquired/no-inspection wording is superseded only for this later selected-frame acquisition/review: Museum attribution comes from the Commons description. Direct uploader metadata, upload date, playback and surrounding material remain unverified. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record."
+    },
+    {
+      "id": "SRC-0017",
+      "revision": "4",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{\"completeness\": \"Only the described host listing/metadata scope was inspected; historical capture completeness is not established\", \"creator\": \"Publisher creator/uploader metadata not independently inspected; linked attributions remain reported leads\", \"event_date\": \"A title or linked URL does not independently establish the represented historical event date\", \"known_edits_json\": \"Detailed host/recording edit and digitization history remains unestablished\", \"parent_source_ids_json\": \"Underlying dependence/capture/session relationship unestablished; no independence inferred\", \"publication_date\": \"No directly verified publication/upload date for this represented item\", \"restrictions\": \"No independent access/reuse restriction assessment for the represented recording\"}",
+      "creator": "unknown",
+      "title": "Max Headroom Incident2nd Broadcast - RESTORED BY NOTELU (CC) (Upscaled)",
+      "publication_date": "unknown",
+      "event_date": "unknown",
+      "date_precision_json": "{\"event_date\": {\"basis\": \"Not independently established from inspected publisher material\", \"precision\": \"unknown\"}, \"publication_date\": {\"basis\": \"Publication date not independently established\", \"precision\": \"unknown\"}}",
+      "source_locator": "URL: https://www.youtube.com/watch?v=V01Dv_TcxTI",
+      "access_date": "2026-12-25",
+      "source_type": "Recording/player listing lead",
+      "account_status_json": "{\"firsthand\": \"unknown\", \"limits\": \"The record describes metadata, not an independently inspected historical capture or firsthand witness account\", \"retrospective\": \"unknown\"}",
+      "parent_source_ids_json": "[]",
+      "retrieval_status": "partial",
+      "inspection_json": "{\"inherited_only\": false, \"inspected_by\": \"/root plus actual separate analysts and /root/visual_inventory_review\", \"limits\": \"Earlier blocked/metadata-only scope retained in revisions. Current scope is sampled silent video appearance only; upstream processing and independence unknown.\", \"linked_media\": \"50 exact selected native PNGs visually inspected separately by analyst and reviewer; no continuous playback or audio listening\", \"text\": \"Preserved YouTube title/format/uploader metadata plus retained prior metadata scope\", \"underlying_records\": \"Physical capture, original tape, historical feed and restoration provenance unverified\", \"visual_inventory\": \"reports/media/visual-inventory-2026-12-25.md\"}",
+      "asset_ids_json": "[\"AST-0034\"]",
+      "completeness": "unknown",
+      "known_edits_json": "[\"Repository label reports restoration, upscaling and closed captions; method/settings/input history unverified\"]",
+      "restrictions": "unknown",
+      "provenance_limits": "Current2026-12-25 scope: protected video-only acquired input AST-0034, confirmed receipt BAK-0014, and50 selected native PNGs individually inspected by assigned analyst and separate reviewer. No audio listening, physical-source authenticity or independent-capture conclusion. The following is retained historical2026-11-08 discovery scope; its no-acquired/no-inspection wording is superseded only for this later selected-frame acquisition/review: Restored/captioned/upscaled derivative candidate. Processing could alter clues; no particular algorithm, generated detail, or source-capture independence was established. Metadata/title inspection only: no acquired file, playback, timing measurement, authentication, independent-capture conclusion, or byte-integrity record."
+    },
+    {
+      "id": "SRC-0032",
+      "revision": "3",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{\"event_date\": \"Not established or not applicable to this bounded object/scene catalog.\"}",
+      "creator": "United States patent disclosure; Google Patents HTML transcription",
+      "title": "US3421279A — Corrugated building sheet",
+      "publication_date": "1969-01-14",
+      "event_date": "not_applicable",
+      "date_precision_json": "{\"event_date\": {\"basis\": \"Technical comparison control, not incident record\", \"precision\": \"not_applicable\"}, \"publication_date\": {\"basis\": \"Google Patents publication metadata and patent description header; third-party representation\", \"precision\": \"day\"}}",
+      "source_locator": "https://patents.google.com/patent/US3421279A/en",
+      "access_date": "2026-12-31",
+      "source_type": "Published patent text; dated technical design control",
+      "account_status_json": "{\"firsthand\": \"not_applicable\", \"limits\": \"Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.\", \"retrospective\": \"not_applicable\"}",
+      "parent_source_ids_json": "[]",
+      "retrieval_status": "retrieved",
+      "inspection_json": "{\"limits\": \"Preincident disclosed design only. No evidence of incident object match, manufacturing/sale/Chicago stock or participant. Third-party transcription and unseen-figure limits remain.\", \"linked_media\": \"Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired\", \"text\": \"Selected live HTML publication/date and relevant description passages read by Lead, Analyst as applicable and actual separate reviewer; now retained unchanged current HTML and standard-parser text checked against source hashes.\", \"underlying_records\": \"Protected current HTML response AST-0131 and retained text derivative; historical paper/PDF figures not visually inspected\"}",
+      "asset_ids_json": "[\"AST-0131\"]",
+      "completeness": "partial",
+      "known_edits_json": "[]",
+      "restrictions": "Owner and selected reviewers; no publication action authorized",
+      "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified."
+    },
+    {
+      "id": "SRC-0033",
+      "revision": "3",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{\"event_date\": \"Not established or not applicable to this bounded object/scene catalog.\"}",
+      "creator": "United States patent disclosure; Google Patents HTML transcription",
+      "title": "US4283451A — Light-transmitting roofing and cladding panel",
+      "publication_date": "1981-08-11",
+      "event_date": "not_applicable",
+      "date_precision_json": "{\"event_date\": {\"basis\": \"Technical comparison control, not incident record\", \"precision\": \"not_applicable\"}, \"publication_date\": {\"basis\": \"Google Patents publication metadata and patent description header; third-party representation\", \"precision\": \"day\"}}",
+      "source_locator": "https://patents.google.com/patent/US4283451A/en",
+      "access_date": "2026-12-31",
+      "source_type": "Published patent text; dated technical design control",
+      "account_status_json": "{\"firsthand\": \"not_applicable\", \"limits\": \"Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.\", \"retrospective\": \"not_applicable\"}",
+      "parent_source_ids_json": "[]",
+      "retrieval_status": "retrieved",
+      "inspection_json": "{\"limits\": \"Preincident disclosed design only. No evidence of incident object match, manufacturing/sale/Chicago stock or participant. Third-party transcription and unseen-figure limits remain.\", \"linked_media\": \"Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired\", \"text\": \"Selected live HTML publication/date and relevant description passages read by Lead, Analyst as applicable and actual separate reviewer; now retained unchanged current HTML and standard-parser text checked against source hashes.\", \"underlying_records\": \"Protected current HTML response AST-0132 and retained text derivative; historical paper/PDF figures not visually inspected\"}",
+      "asset_ids_json": "[\"AST-0132\"]",
+      "completeness": "partial",
+      "known_edits_json": "[]",
+      "restrictions": "Owner and selected reviewers; no publication action authorized",
+      "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified."
+    },
+    {
+      "id": "SRC-0034",
+      "revision": "3",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{\"event_date\": \"Not established or not applicable to this bounded object/scene catalog.\"}",
+      "creator": "United States patent disclosure; Google Patents HTML transcription",
+      "title": "US2963816A — Fly swatter",
+      "publication_date": "1960-12-13",
+      "event_date": "not_applicable",
+      "date_precision_json": "{\"event_date\": {\"basis\": \"Technical comparison control, not incident record\", \"precision\": \"not_applicable\"}, \"publication_date\": {\"basis\": \"Google Patents publication metadata and patent description header; third-party representation\", \"precision\": \"day\"}}",
+      "source_locator": "https://patents.google.com/patent/US2963816A/en",
+      "access_date": "2026-12-31",
+      "source_type": "Published patent text; dated technical design control",
+      "account_status_json": "{\"firsthand\": \"not_applicable\", \"limits\": \"Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.\", \"retrospective\": \"not_applicable\"}",
+      "parent_source_ids_json": "[]",
+      "retrieval_status": "retrieved",
+      "inspection_json": "{\"limits\": \"Preincident disclosed design only. No evidence of incident object match, manufacturing/sale/Chicago stock or participant. Third-party transcription and unseen-figure limits remain.\", \"linked_media\": \"Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired\", \"text\": \"Selected live HTML publication/date and relevant description passages read by Lead, Analyst as applicable and actual separate reviewer; now retained unchanged current HTML and standard-parser text checked against source hashes.\", \"underlying_records\": \"Protected current HTML response AST-0133 and retained text derivative; historical paper/PDF figures not visually inspected\"}",
+      "asset_ids_json": "[\"AST-0133\"]",
+      "completeness": "partial",
+      "known_edits_json": "[]",
+      "restrictions": "Owner and selected reviewers; no publication action authorized",
+      "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified."
+    },
+    {
+      "id": "SRC-0035",
+      "revision": "3",
+      "retired": "false",
+      "legacy_aliases_json": "[]",
+      "unknowns_json": "{\"event_date\": \"Not established or not applicable to this bounded object/scene catalog.\"}",
+      "creator": "United States patent disclosure; Google Patents HTML transcription",
+      "title": "US2934851A — Fly swatter",
+      "publication_date": "1960-05-03",
+      "event_date": "not_applicable",
+      "date_precision_json": "{\"event_date\": {\"basis\": \"Technical comparison control, not incident record\", \"precision\": \"not_applicable\"}, \"publication_date\": {\"basis\": \"Google Patents publication metadata and patent description header; third-party representation\", \"precision\": \"day\"}}",
+      "source_locator": "https://patents.google.com/patent/US2934851A/en",
+      "access_date": "2026-12-31",
+      "source_type": "Published patent text; dated technical design control",
+      "account_status_json": "{\"firsthand\": \"not_applicable\", \"limits\": \"Not a witness account. Preincident publication does not establish retail manufacture, sale, local stock or use in the incident.\", \"retrospective\": \"not_applicable\"}",
+      "parent_source_ids_json": "[]",
+      "retrieval_status": "retrieved",
+      "inspection_json": "{\"limits\": \"Preincident disclosed design only. No evidence of incident object match, manufacturing/sale/Chicago stock or participant. Third-party transcription and unseen-figure limits remain.\", \"linked_media\": \"Patent figures/PDF drawings not visually inspected; no video/audio linked or acquired\", \"text\": \"Selected live HTML publication/date and relevant description passages read by Lead, Analyst as applicable and actual separate reviewer; now retained unchanged current HTML and standard-parser text checked against source hashes.\", \"underlying_records\": \"Protected current HTML response AST-0134 and retained text derivative; historical paper/PDF figures not visually inspected\"}",
+      "asset_ids_json": "[\"AST-0134\"]",
+      "completeness": "partial",
+      "known_edits_json": "[]",
+      "restrictions": "Owner and selected reviewers; no publication action authorized",
+      "provenance_limits": "Primary technical disclosure via third-party HTML. Comparison control only; no link to physical incident object, retailer, purchaser or participant. Figures and exact original-paper state not verified."
+    }
+  ],
+  "reviewed_basis_files": [
+    {
+      "path": "reports/media/object-and-scene-catalog-2026-12-31.md",
+      "sha256": "e49104b06ca4d07052e506d158fca72c502991d4056bc84c8bfdb3220f51ad11",
+      "byte_count": 45979
+    },
+    {
+      "path": "reports/findings/FND-0003.json",
+      "sha256": "8cdd1cc8f2bfeee9006ff7e70de07e82bc615773501eabde3bc93ad5acc1dc79",
+      "byte_count": 7902
+    },
+    {
+      "path": "analysis/media-comparison/object-catalog-2026-12-26/object-catalog.json",
+      "sha256": "abee626d43d1231c5a7d0854834f2a7648da71368a0b76c2017908063a8647ed",
+      "byte_count": 990941
+    },
+    {
+      "path": "analysis/media-comparison/object-catalog-2026-12-26/object-catalog.csv",
+      "sha256": "c2dc1088b4c44f6f33712ec6ba7828acf4c5c9ed87226e1602a70f85694c3253",
+      "byte_count": 21955
+    },
+    {
+      "path": "analysis/media-comparison/object-catalog-2026-12-26/new-frame-index.json",
+      "sha256": "511373f2ba804681312c4f859be610feb9edce3f8af1bc85660e7c52a4c19e7e",
+      "byte_count": 524944
+    },
+    {
+      "path": "analysis/media-comparison/object-catalog-2026-12-26/coverage.json",
+      "sha256": "ba8ed535bda8ae7bb84ebe3f87cf51def1e1a90718553134a6b51a09316f1a69",
+      "byte_count": 9322
+    },
+    {
+      "path": "analysis/media-comparison/object-catalog-2026-12-26/public-source-snapshots.json",
+      "sha256": "35b2525a4745a564eb41daa37529a06a9aeae32a835cea77c553edff5286f70f",
+      "byte_count": 3280
+    },
+    {
+      "path": "analysis/media-comparison/object-catalog-2026-12-26/lead-ranking-before-search-2026-12-31.json",
+      "sha256": "f8a2fe8b2e9c0fb56f864139a76e333af76da45e73cdf1701690041bf24954a3",
+      "byte_count": 4604
+    },
+    {
+      "path": "analysis/media-comparison/object-catalog-2026-12-26/resumption-check-2026-12-31.json",
+      "sha256": "8fd630ec6a46df877238219a2306223498978ed12044ee2ccdeb79bb3fd3a8f0",
+      "byte_count": 1069
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0033.json",
+      "sha256": "1374799f7bc1674e5ccc81c636aaea387221d9f7ba2f6a4273d9352aa1decfad",
+      "byte_count": 1783
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0034.json",
+      "sha256": "a64998a75138edb32ec08a6c0d53f7abb602972407b601ccb6418568eeea1692",
+      "byte_count": 1821
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0113.json",
+      "sha256": "7a8b8350a03f7d26e7aff83c48965be9173ce25e7c1adcd3dcf34c1b08a86888",
+      "byte_count": 11661
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0131.json",
+      "sha256": "ed502f30f70c70ffe631cb5dbcb9ea2ab7058da125a3c587e74d13829a2299b5",
+      "byte_count": 1539
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0132.json",
+      "sha256": "87dcee5ae1e5a22f1a3faca62ba8c41f543a4f8885243455d9f7c2449c722aa5",
+      "byte_count": 1539
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0133.json",
+      "sha256": "2a3808d1a036aef4b7cf6d4815fca56bae2b5c85f4ea045b9ec578e1aa9dfff1",
+      "byte_count": 1538
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0134.json",
+      "sha256": "d5a6065a65931fb0d150e91a2be6d37b556fc6dc05733b46f88ea96defcbc7b3",
+      "byte_count": 1539
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0135.json",
+      "sha256": "43d48a566f0b5caabd5a71908ea40b83fa452adcacd047fa98479313eeddbdf9",
+      "byte_count": 2955
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0136.json",
+      "sha256": "9a8467dc76e1ed2af5ca861cca4160f7322f8b06245c25a44cd94ce01e02b7cf",
+      "byte_count": 2823
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0137.json",
+      "sha256": "5282661523f78a027810d08956422ea1088b5b18a19a8faf1a40a039ee69b03d",
+      "byte_count": 2947
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0138.json",
+      "sha256": "bf7f9d1d174b5ced2541296519b1040f9d84514e5ab3eec7c38731a3d39ea09c",
+      "byte_count": 2949
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0139.json",
+      "sha256": "75d5b52bd26b122b39e3c0e09e74a1c8f51545f72e4f3291a89fa26e8de537cc",
+      "byte_count": 3062
+    },
+    {
+      "path": "evidence/metadata/assets/AST-0140.json",
+      "sha256": "192873301208c5a0366bcad29a7c8c434bb5eaa3ad57042e8e45c436df8d1214",
+      "byte_count": 3682
+    },
+    {
+      "path": "work/investigators/reviewing_investigator/objects-resumed-2026-12-31/inspection-log.json",
+      "sha256": "93e11c3a62c6dd6853fa617fbb1052babae41d366c69f4492c42c5a139aab6db",
+      "byte_count": 69342
+    },
+    {
+      "path": "work/investigators/reviewing_investigator/objects-resumed-2026-12-31/source-inspection-log.json",
+      "sha256": "2616bee57d23ee58daf6e89e23fab205db1fde8c4dfc3943206ed4db3e27c4e1",
+      "byte_count": 3245
+    },
+    {
+      "path": "work/investigators/reviewing_investigator/objects-resumed-2026-12-31/visual-observations-frozen.md",
+      "sha256": "9c36c9440146f7242e203ecef1923fc95026c05f4783644b023ab182a3ae697d",
+      "byte_count": 6624
+    },
+    {
+      "path": "work/investigators/reviewing_investigator/objects-resumed-2026-12-31/source-review-notes.md",
+      "sha256": "1b4735d5a2b7af2669b04108bd02cfbdeac486e6dbdfa4a9597639ea8f206d12",
+      "byte_count": 2130
+    },
+    {
+      "path": "work/investigators/reviewing_investigator/objects-resumed-2026-12-31/catalog-check.json",
+      "sha256": "a115bed4ac1c1f626d20e39af917dc3c227fae6b91796ae949db0dfa9ed5bd3f",
+      "byte_count": 472
+    }
+  ],
+  "inspected_evidence": {
+    "images": "All70 contact sheets and21 individually displayed native PNGs, exact paths/hashes/PTS in inspection-log.json; WGN contact003 omitted on first batch was redisplayed. These are764 extracted sample entries/708 unique positions, not continuous motion or all encoded frames of whole files. Earlier78-row extraction inherited and metadata-crosswalk checked; not all78 prior native PNGs re-displayed by this instance.",
+    "sources": "Four current retained original HTML source copies AST131-134, corresponding derived-text selected passages/date fields and live Google Patents text, exact hashes in source-inspection-log.json. Final source metadata revision3 read. No patent PDF figure/page image inspected.",
+    "integrity": "Displayed image and retained source bytes hashed and matched manifests; no historical authentication or independent capture inference. Original backup/preflight receipts read as metadata; no backup object readback independently repeated."
+  },
+  "questions_and_answers": [
+    {
+      "question": "What selected interval does whole-scene catalog cover, and does it exclude later WGN return?",
+      "lead_answer": "WGN[30,57) owner-selected interval; WTTW entire[0,99.265834) silent file. Context stays excluded from intrusion props.",
+      "verification": "Exact windows in four manifests and report match."
+    },
+    {
+      "question": "Can the after91s phase be called continuously near-black until95.5s?",
+      "lead_answer": "No; accept correction to mixed program-like/dark/distorted sampled images.",
+      "verification": "Native FINAL-S0091 and RETURN-S0033 plus return contact sheets; final report includes explicit correction."
+    },
+    {
+      "question": "Do patent disclosures prove actual manufacture, sales or local availability, or identify scene construction?",
+      "lead_answer": "No; preserve current HTML, describe preincident disclosed designs and missing diagnostics.",
+      "verification": "Final report section4 and CLM0031/32/SRC32-35r3 retain limits; raw HTML/text passages support only design disclosure."
+    },
+    {
+      "question": "Does CLM0029 mean the same physical cylinder across two moments?",
+      "lead_answer": "Confirmed category recurrence only; Lead published CHG0105 CLM0029r2 explicitly saying physical sameness unestablished and FND0003r2 referencing it.",
+      "verification": "Refreshed proposition and finding claim references read; report and catalog bytes unchanged. Ambiguity corrected before acceptance."
+    }
+  ],
+  "corrections": [
+    {
+      "status": "incorporated and verified",
+      "severity": "blocking if omitted from a continuous-dark assertion",
+      "description": "Replace uninterrupted91-95.5dark shorthand with mixed/noisy program context; retain exact sampled locators."
+    },
+    {
+      "status": "incorporated and verified",
+      "severity": "blocking for a physical construction match",
+      "description": "Final handled shaft zigzag is not reliable evidence of physically bent/segmented construction; image displacement affects backdrop too."
+    },
+    {
+      "status": "incorporated and verified",
+      "severity": "nonblocking bounded category refinement",
+      "description": "Transient crescent should not be promoted to physical prop; classify distortion-associated/unresolved."
+    }
+  ],
+  "remaining_uncertainty": [
+    "Original capture/feed/tape/digitization/restoration lineage and historical authenticity",
+    "Unsampled actions and exact historical intrusion/program boundaries",
+    "Physical identity across sequences or cylinder moments",
+    "Products/materials/markings/seams/joints/profile scale not resolved",
+    "Patent drawings, commercial production, retail stock and any exact incident connection unverified"
+  ],
+  "specialist_needs": [
+    "None required for accepted bounded visible descriptions, text attribution or metadata accounting.",
+    "Qualified historical broadcast/video specialist needed for artifact cause, signal path or historical timing conclusions.",
+    "Archival/product expertise and dated packaging/catalog evidence needed for actual manufacture, commerce or exact product identification; not supplied by this generalist review.",
+    "Unprimed listener needed if disputed speech becomes consequential; no listening review here."
+  ],
+  "decision": "accepted_with_limits",
+  "scope_limit": "Extraction and reasoning against listed target revisions/bytes only. No final milestone/session closure acceptance, historical corroboration, source authentication, identity/motive/suspect-profile promotion or external publication authorization."
+}
